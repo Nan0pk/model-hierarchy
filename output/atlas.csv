@@ -41,7 +41,7 @@ models,39,Mistral Large 4,16.7,3,35.1,12.2,2.8,1.735
 models,40,Inkling,16.6,3,14.9,29.3,5.6,0.985
 models,41,Nemotron 3.5 Super VL,14.7,2,20.3,,8.3,0.55
 models,42,Gemma 4 31B,13.9,3,2.7,39,0,
-models,43,Gemma 4 26B A4B,10.6,2,2.7,24.4,,0.19
+models,43,Gemma 4 26B A4B,10.6,2,2.7,24.4,,0.16
 models,44,Muse Glimmer,9.8,2,10.8,14.6,,0.15
 models,45,Mistral Medium 3.5,9.7,2,8.1,17.1,,1.04
 models,46,Solar Pro 4,9.6,2,20.3,4.9,,1.33
