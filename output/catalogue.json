@@ -274,6 +274,12 @@
       "artificial_analysis"
     ]
   },
+  "amazon ergo": {
+    "model": "Amazon Ergo",
+    "boards": [
+      "artificial_analysis"
+    ]
+  },
   "gpt 6.1 terra (medium)": {
     "model": "GPT-6.1 Terra (Medium)",
     "boards": [
@@ -416,13 +422,6 @@
     "boards": [
       "artificial_analysis",
       "livebench"
-    ]
-  },
-  "step 5 preview": {
-    "model": "Step 5 Preview",
-    "boards": [
-      "artificial_analysis",
-      "arena_text"
     ]
   },
   "glm 5.3 flash (max)": {
@@ -1278,6 +1277,12 @@
   },
   "kimi k2.5 (thinking)": {
     "model": "Kimi K2.5 (Thinking)",
+    "boards": [
+      "arena_text"
+    ]
+  },
+  "step 5 preview": {
+    "model": "Step 5 Preview",
     "boards": [
       "arena_text"
     ]
@@ -3391,6 +3396,12 @@
       "livebench"
     ]
   },
+  "ergo 1.0": {
+    "model": "Ergo 1.0",
+    "boards": [
+      "livebench"
+    ]
+  },
   "gpt 6 luna": {
     "model": "GPT-6 Luna",
     "boards": [
@@ -3531,6 +3542,12 @@
   },
   "opus 5 (medium)": {
     "model": "Opus 5 (medium)",
+    "boards": [
+      "terminal_bench"
+    ]
+  },
+  "qwen4 max (xhigh)": {
+    "model": "Qwen4 Max (xhigh)",
     "boards": [
       "terminal_bench"
     ]

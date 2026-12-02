@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-26 07:55 UTC",
+  "generated_at": "2026-12-02 00:48 UTC",
   "tool_version": "2.1.3",
   "method": "Experimental composite · methodology v2.1.3",
   "weights_version": "2.0.0",
@@ -8,7 +8,7 @@
   "bootstrap_reps": 2000,
   "seed": 42,
   "demo": false,
-  "cohort_size": 32,
+  "cohort_size": 0,
   "data_as_of": {
     "lm_arena_elo": "2026-11-22",
     "gpqa_diamond": "2026-09-01",
@@ -7938,13 +7938,13 @@
       }
     }
   },
-  "stale": [
+  "stale": [],
+  "excluded_stale": [
     "gpqa_diamond",
     "livecodebench",
     "mmlu_pro",
     "swebench_verified"
   ],
-  "excluded_stale": [],
   "name_reconciliation": {
     "Gemini 4 Carbon (High)": "gemini 4 carbon (high)",
     "Gemini 4 Argon (High)": "gemini 4 argon (high)",
@@ -8752,18 +8752,6 @@
       "reason": "insufficient_comparable_evidence"
     },
     {
-      "model": "claude 3.5 haiku latest",
-      "n_benchmarks": 3,
-      "n_pillars": 2,
-      "eligible": false,
-      "benchmarks": [
-        "gpqa_diamond",
-        "livecodebench",
-        "mmlu_pro"
-      ],
-      "reason": "insufficient_comparable_evidence"
-    },
-    {
       "model": "claude 3.5 sonnet (20240620)",
       "n_benchmarks": 1,
       "n_pillars": 1,
@@ -8784,36 +8772,12 @@
       "reason": "insufficient_comparable_evidence"
     },
     {
-      "model": "claude 3.5 sonnet latest",
-      "n_benchmarks": 3,
-      "n_pillars": 2,
-      "eligible": false,
-      "benchmarks": [
-        "gpqa_diamond",
-        "livecodebench",
-        "mmlu_pro"
-      ],
-      "reason": "insufficient_comparable_evidence"
-    },
-    {
       "model": "claude 3.7 sonnet (20250219)",
       "n_benchmarks": 1,
       "n_pillars": 1,
       "eligible": false,
       "benchmarks": [
         "lm_arena_elo"
-      ],
-      "reason": "insufficient_comparable_evidence"
-    },
-    {
-      "model": "claude 3.7 sonnet (nonthinking)",
-      "n_benchmarks": 3,
-      "n_pillars": 2,
-      "eligible": false,
-      "benchmarks": [
-        "gpqa_diamond",
-        "livecodebench",
-        "mmlu_pro"
       ],
       "reason": "insufficient_comparable_evidence"
     },
@@ -8828,49 +8792,12 @@
       "reason": "insufficient_comparable_evidence"
     },
     {
-      "model": "claude 3.7 sonnet (thinking)",
-      "n_benchmarks": 3,
-      "n_pillars": 2,
-      "eligible": false,
-      "benchmarks": [
-        "gpqa_diamond",
-        "livecodebench",
-        "mmlu_pro"
-      ],
-      "reason": "insufficient_comparable_evidence"
-    },
-    {
-      "model": "claude fable 5",
-      "n_benchmarks": 4,
-      "n_pillars": 2,
-      "eligible": false,
-      "benchmarks": [
-        "gpqa_diamond",
-        "livecodebench",
-        "mmlu_pro",
-        "swebench_verified"
-      ],
-      "reason": "insufficient_comparable_evidence"
-    },
-    {
       "model": "claude fable 5 (high)",
       "n_benchmarks": 1,
       "n_pillars": 1,
       "eligible": false,
       "benchmarks": [
         "lm_arena_elo"
-      ],
-      "reason": "insufficient_comparable_evidence"
-    },
-    {
-      "model": "claude fable 5.1",
-      "n_benchmarks": 3,
-      "n_pillars": 2,
-      "eligible": false,
-      "benchmarks": [
-        "gpqa_diamond",
-        "livecodebench",
-        "mmlu_pro"
       ],
       "reason": "insufficient_comparable_evidence"
     },
@@ -8905,19 +8832,6 @@
       "reason": "insufficient_comparable_evidence"
     },
     {
-      "model": "claude haiku 4.5 (thinking)",
-      "n_benchmarks": 4,
-      "n_pillars": 2,
-      "eligible": false,
-      "benchmarks": [
-        "gpqa_diamond",
-        "livecodebench",
-        "mmlu_pro",
-        "swebench_verified"
-      ],
-      "reason": "insufficient_comparable_evidence"
-    },
-    {
       "model": "claude haiku 5.5 (high)",
       "n_benchmarks": 1,
       "n_pillars": 1,
@@ -8938,34 +8852,12 @@
       "reason": "insufficient_comparable_evidence"
     },
     {
-      "model": "claude opus 4 (nonthinking)",
-      "n_benchmarks": 3,
-      "n_pillars": 2,
-      "eligible": false,
-      "benchmarks": [
-        "gpqa_diamond",
-        "livecodebench",
-        "mmlu_pro"
-      ],
-      "reason": "insufficient_comparable_evidence"
-    },
-    {
       "model": "claude opus 4 (thinking 16k, 20250514)",
       "n_benchmarks": 1,
       "n_pillars": 1,
       "eligible": false,
       "benchmarks": [
         "lm_arena_elo"
-      ],
-      "reason": "insufficient_comparable_evidence"
-    },
-    {
-      "model": "claude opus 4 (thinking)",
-      "n_benchmarks": 1,
-      "n_pillars": 1,
-      "eligible": false,
-      "benchmarks": [
-        "livecodebench"
       ],
       "reason": "insufficient_comparable_evidence"
     },
@@ -8980,36 +8872,12 @@
       "reason": "insufficient_comparable_evidence"
     },
     {
-      "model": "claude opus 4.1 (nonthinking)",
-      "n_benchmarks": 3,
-      "n_pillars": 2,
-      "eligible": false,
-      "benchmarks": [
-        "gpqa_diamond",
-        "livecodebench",
-        "mmlu_pro"
-      ],
-      "reason": "insufficient_comparable_evidence"
-    },
-    {
       "model": "claude opus 4.1 (thinking 16k, 20250805)",
       "n_benchmarks": 1,
       "n_pillars": 1,
       "eligible": false,
       "benchmarks": [
         "lm_arena_elo"
-      ],
-      "reason": "insufficient_comparable_evidence"
-    },
-    {
-      "model": "claude opus 4.1 (thinking)",
-      "n_benchmarks": 3,
-      "n_pillars": 2,
-      "eligible": false,
-      "benchmarks": [
-        "gpqa_diamond",
-        "livecodebench",
-        "mmlu_pro"
       ],
       "reason": "insufficient_comparable_evidence"
     },
@@ -9034,31 +8902,6 @@
       "reason": "insufficient_comparable_evidence"
     },
     {
-      "model": "claude opus 4.5 (nonthinking)",
-      "n_benchmarks": 3,
-      "n_pillars": 2,
-      "eligible": false,
-      "benchmarks": [
-        "gpqa_diamond",
-        "livecodebench",
-        "mmlu_pro"
-      ],
-      "reason": "insufficient_comparable_evidence"
-    },
-    {
-      "model": "claude opus 4.5 (thinking)",
-      "n_benchmarks": 4,
-      "n_pillars": 2,
-      "eligible": false,
-      "benchmarks": [
-        "gpqa_diamond",
-        "livecodebench",
-        "mmlu_pro",
-        "swebench_verified"
-      ],
-      "reason": "insufficient_comparable_evidence"
-    },
-    {
       "model": "claude opus 4.6",
       "n_benchmarks": 1,
       "n_pillars": 1,
@@ -9079,31 +8922,14 @@
       "reason": "insufficient_comparable_evidence"
     },
     {
-      "model": "claude opus 4.6 (thinking)",
-      "n_benchmarks": 4,
-      "n_pillars": 2,
+      "model": "claude opus 4.7",
+      "n_benchmarks": 1,
+      "n_pillars": 1,
       "eligible": false,
       "benchmarks": [
-        "gpqa_diamond",
-        "livecodebench",
-        "mmlu_pro",
-        "swebench_verified"
+        "lm_arena_elo"
       ],
       "reason": "insufficient_comparable_evidence"
-    },
-    {
-      "model": "claude opus 4.7",
-      "n_benchmarks": 5,
-      "n_pillars": 3,
-      "eligible": true,
-      "benchmarks": [
-        "gpqa_diamond",
-        "livecodebench",
-        "lm_arena_elo",
-        "mmlu_pro",
-        "swebench_verified"
-      ],
-      "reason": "publication_gate"
     },
     {
       "model": "claude opus 4.7 (high)",
@@ -9117,20 +8943,6 @@
     },
     {
       "model": "claude opus 4.8",
-      "n_benchmarks": 5,
-      "n_pillars": 3,
-      "eligible": true,
-      "benchmarks": [
-        "gpqa_diamond",
-        "livecodebench",
-        "lm_arena_elo",
-        "mmlu_pro",
-        "swebench_verified"
-      ],
-      "reason": "publication_gate"
-    },
-    {
-      "model": "claude opus 4.8 (high)",
       "n_benchmarks": 1,
       "n_pillars": 1,
       "eligible": false,
@@ -9140,15 +8952,12 @@
       "reason": "insufficient_comparable_evidence"
     },
     {
-      "model": "claude opus 5",
-      "n_benchmarks": 4,
-      "n_pillars": 2,
+      "model": "claude opus 4.8 (high)",
+      "n_benchmarks": 1,
+      "n_pillars": 1,
       "eligible": false,
       "benchmarks": [
-        "gpqa_diamond",
-        "livecodebench",
-        "mmlu_pro",
-        "swebench_verified"
+        "lm_arena_elo"
       ],
       "reason": "insufficient_comparable_evidence"
     },
@@ -9193,36 +9002,12 @@
       "reason": "insufficient_comparable_evidence"
     },
     {
-      "model": "claude sonnet 4 (nonthinking)",
-      "n_benchmarks": 3,
-      "n_pillars": 2,
-      "eligible": false,
-      "benchmarks": [
-        "gpqa_diamond",
-        "livecodebench",
-        "mmlu_pro"
-      ],
-      "reason": "insufficient_comparable_evidence"
-    },
-    {
       "model": "claude sonnet 4 (thinking 32k, 20250514)",
       "n_benchmarks": 1,
       "n_pillars": 1,
       "eligible": false,
       "benchmarks": [
         "lm_arena_elo"
-      ],
-      "reason": "insufficient_comparable_evidence"
-    },
-    {
-      "model": "claude sonnet 4 (thinking)",
-      "n_benchmarks": 3,
-      "n_pillars": 2,
-      "eligible": false,
-      "benchmarks": [
-        "gpqa_diamond",
-        "livecodebench",
-        "mmlu_pro"
       ],
       "reason": "insufficient_comparable_evidence"
     },
@@ -9247,42 +9032,12 @@
       "reason": "insufficient_comparable_evidence"
     },
     {
-      "model": "claude sonnet 4.5 (thinking)",
-      "n_benchmarks": 4,
-      "n_pillars": 2,
-      "eligible": false,
-      "benchmarks": [
-        "gpqa_diamond",
-        "livecodebench",
-        "mmlu_pro",
-        "swebench_verified"
-      ],
-      "reason": "insufficient_comparable_evidence"
-    },
-    {
       "model": "claude sonnet 4.6",
-      "n_benchmarks": 5,
-      "n_pillars": 3,
-      "eligible": true,
-      "benchmarks": [
-        "gpqa_diamond",
-        "livecodebench",
-        "lm_arena_elo",
-        "mmlu_pro",
-        "swebench_verified"
-      ],
-      "reason": "publication_gate"
-    },
-    {
-      "model": "claude sonnet 5",
-      "n_benchmarks": 4,
-      "n_pillars": 2,
+      "n_benchmarks": 1,
+      "n_pillars": 1,
       "eligible": false,
       "benchmarks": [
-        "gpqa_diamond",
-        "livecodebench",
-        "mmlu_pro",
-        "swebench_verified"
+        "lm_arena_elo"
       ],
       "reason": "insufficient_comparable_evidence"
     },
@@ -9327,19 +9082,6 @@
       "reason": "insufficient_comparable_evidence"
     },
     {
-      "model": "command a",
-      "n_benchmarks": 4,
-      "n_pillars": 2,
-      "eligible": false,
-      "benchmarks": [
-        "gpqa_diamond",
-        "livecodebench",
-        "mmlu_pro",
-        "swebench_verified"
-      ],
-      "reason": "insufficient_comparable_evidence"
-    },
-    {
       "model": "command a (03 2025)",
       "n_benchmarks": 1,
       "n_pillars": 1,
@@ -9371,14 +9113,11 @@
     },
     {
       "model": "command r+",
-      "n_benchmarks": 4,
-      "n_pillars": 3,
+      "n_benchmarks": 1,
+      "n_pillars": 1,
       "eligible": false,
       "benchmarks": [
-        "gpqa_diamond",
-        "livecodebench",
-        "lm_arena_elo",
-        "mmlu_pro"
+        "lm_arena_elo"
       ],
       "reason": "insufficient_comparable_evidence"
     },
@@ -9424,13 +9163,11 @@
     },
     {
       "model": "deepseek r1",
-      "n_benchmarks": 3,
-      "n_pillars": 3,
+      "n_benchmarks": 1,
+      "n_pillars": 1,
       "eligible": false,
       "benchmarks": [
-        "livecodebench",
-        "lm_arena_elo",
-        "mmlu_pro"
+        "lm_arena_elo"
       ],
       "reason": "insufficient_comparable_evidence"
     },
@@ -9466,25 +9203,11 @@
     },
     {
       "model": "deepseek v3",
-      "n_benchmarks": 3,
-      "n_pillars": 2,
+      "n_benchmarks": 1,
+      "n_pillars": 1,
       "eligible": false,
       "benchmarks": [
-        "gpqa_diamond",
-        "lm_arena_elo",
-        "mmlu_pro"
-      ],
-      "reason": "insufficient_comparable_evidence"
-    },
-    {
-      "model": "deepseek v3 (03/24/2025)",
-      "n_benchmarks": 3,
-      "n_pillars": 2,
-      "eligible": false,
-      "benchmarks": [
-        "gpqa_diamond",
-        "livecodebench",
-        "mmlu_pro"
+        "lm_arena_elo"
       ],
       "reason": "insufficient_comparable_evidence"
     },
@@ -9549,30 +9272,14 @@
       "reason": "insufficient_comparable_evidence"
     },
     {
-      "model": "deepseek v3.2 (nonthinking)",
-      "n_benchmarks": 3,
-      "n_pillars": 2,
+      "model": "deepseek v3.2 (thinking)",
+      "n_benchmarks": 1,
+      "n_pillars": 1,
       "eligible": false,
       "benchmarks": [
-        "gpqa_diamond",
-        "livecodebench",
-        "mmlu_pro"
+        "lm_arena_elo"
       ],
       "reason": "insufficient_comparable_evidence"
-    },
-    {
-      "model": "deepseek v3.2 (thinking)",
-      "n_benchmarks": 5,
-      "n_pillars": 3,
-      "eligible": true,
-      "benchmarks": [
-        "gpqa_diamond",
-        "livecodebench",
-        "lm_arena_elo",
-        "mmlu_pro",
-        "swebench_verified"
-      ],
-      "reason": "publication_gate"
     },
     {
       "model": "deepseek v3.2 exp",
@@ -9595,38 +9302,12 @@
       "reason": "insufficient_comparable_evidence"
     },
     {
-      "model": "deepseek v4",
-      "n_benchmarks": 4,
-      "n_pillars": 2,
-      "eligible": false,
-      "benchmarks": [
-        "gpqa_diamond",
-        "livecodebench",
-        "mmlu_pro",
-        "swebench_verified"
-      ],
-      "reason": "insufficient_comparable_evidence"
-    },
-    {
       "model": "deepseek v4 flash",
       "n_benchmarks": 1,
       "n_pillars": 1,
       "eligible": false,
       "benchmarks": [
         "lm_arena_elo"
-      ],
-      "reason": "insufficient_comparable_evidence"
-    },
-    {
-      "model": "deepseek v4 flash 0731",
-      "n_benchmarks": 4,
-      "n_pillars": 2,
-      "eligible": false,
-      "benchmarks": [
-        "gpqa_diamond",
-        "livecodebench",
-        "mmlu_pro",
-        "swebench_verified"
       ],
       "reason": "insufficient_comparable_evidence"
     },
@@ -9661,19 +9342,6 @@
       "reason": "insufficient_comparable_evidence"
     },
     {
-      "model": "deepseek v4 pro 0813",
-      "n_benchmarks": 4,
-      "n_pillars": 2,
-      "eligible": false,
-      "benchmarks": [
-        "gpqa_diamond",
-        "livecodebench",
-        "mmlu_pro",
-        "swebench_verified"
-      ],
-      "reason": "insufficient_comparable_evidence"
-    },
-    {
       "model": "deepseek v4 pro preview (high)",
       "n_benchmarks": 1,
       "n_pillars": 1,
@@ -9690,27 +9358,6 @@
       "eligible": false,
       "benchmarks": [
         "lm_arena_elo"
-      ],
-      "reason": "insufficient_comparable_evidence"
-    },
-    {
-      "model": "devstral 2",
-      "n_benchmarks": 2,
-      "n_pillars": 1,
-      "eligible": false,
-      "benchmarks": [
-        "livecodebench",
-        "swebench_verified"
-      ],
-      "reason": "insufficient_comparable_evidence"
-    },
-    {
-      "model": "devstral small 2",
-      "n_benchmarks": 1,
-      "n_pillars": 1,
-      "eligible": false,
-      "benchmarks": [
-        "livecodebench"
       ],
       "reason": "insufficient_comparable_evidence"
     },
@@ -9816,14 +9463,11 @@
     },
     {
       "model": "gemini 1.5 flash (002)",
-      "n_benchmarks": 4,
-      "n_pillars": 3,
+      "n_benchmarks": 1,
+      "n_pillars": 1,
       "eligible": false,
       "benchmarks": [
-        "gpqa_diamond",
-        "livecodebench",
-        "lm_arena_elo",
-        "mmlu_pro"
+        "lm_arena_elo"
       ],
       "reason": "insufficient_comparable_evidence"
     },
@@ -9849,27 +9493,21 @@
     },
     {
       "model": "gemini 1.5 pro (002)",
-      "n_benchmarks": 4,
-      "n_pillars": 3,
+      "n_benchmarks": 1,
+      "n_pillars": 1,
       "eligible": false,
       "benchmarks": [
-        "gpqa_diamond",
-        "livecodebench",
-        "lm_arena_elo",
-        "mmlu_pro"
+        "lm_arena_elo"
       ],
       "reason": "insufficient_comparable_evidence"
     },
     {
       "model": "gemini 2.0 flash (001)",
-      "n_benchmarks": 4,
-      "n_pillars": 3,
+      "n_benchmarks": 1,
+      "n_pillars": 1,
       "eligible": false,
       "benchmarks": [
-        "gpqa_diamond",
-        "livecodebench",
-        "lm_arena_elo",
-        "mmlu_pro"
+        "lm_arena_elo"
       ],
       "reason": "insufficient_comparable_evidence"
     },
@@ -9890,30 +9528,6 @@
       "eligible": false,
       "benchmarks": [
         "lm_arena_elo"
-      ],
-      "reason": "insufficient_comparable_evidence"
-    },
-    {
-      "model": "gemini 2.5 flash lite (9/25) (nonthinking)",
-      "n_benchmarks": 3,
-      "n_pillars": 2,
-      "eligible": false,
-      "benchmarks": [
-        "gpqa_diamond",
-        "livecodebench",
-        "mmlu_pro"
-      ],
-      "reason": "insufficient_comparable_evidence"
-    },
-    {
-      "model": "gemini 2.5 flash lite (9/25) (thinking)",
-      "n_benchmarks": 3,
-      "n_pillars": 2,
-      "eligible": false,
-      "benchmarks": [
-        "gpqa_diamond",
-        "livecodebench",
-        "mmlu_pro"
       ],
       "reason": "insufficient_comparable_evidence"
     },
@@ -9948,95 +9562,24 @@
       "reason": "insufficient_comparable_evidence"
     },
     {
-      "model": "gemini 2.5 flash preview (9/25) (nonthinking)",
-      "n_benchmarks": 3,
-      "n_pillars": 2,
-      "eligible": false,
-      "benchmarks": [
-        "gpqa_diamond",
-        "livecodebench",
-        "mmlu_pro"
-      ],
-      "reason": "insufficient_comparable_evidence"
-    },
-    {
-      "model": "gemini 2.5 flash preview (9/25) (thinking)",
-      "n_benchmarks": 3,
-      "n_pillars": 2,
-      "eligible": false,
-      "benchmarks": [
-        "gpqa_diamond",
-        "livecodebench",
-        "mmlu_pro"
-      ],
-      "reason": "insufficient_comparable_evidence"
-    },
-    {
-      "model": "gemini 2.5 flash preview 4/17 (nonthinking)",
-      "n_benchmarks": 2,
-      "n_pillars": 2,
-      "eligible": false,
-      "benchmarks": [
-        "gpqa_diamond",
-        "livecodebench"
-      ],
-      "reason": "insufficient_comparable_evidence"
-    },
-    {
-      "model": "gemini 2.5 flash preview 4/17 (thinking)",
-      "n_benchmarks": 1,
-      "n_pillars": 1,
-      "eligible": false,
-      "benchmarks": [
-        "livecodebench"
-      ],
-      "reason": "insufficient_comparable_evidence"
-    },
-    {
       "model": "gemini 2.5 pro",
-      "n_benchmarks": 2,
-      "n_pillars": 2,
-      "eligible": false,
-      "benchmarks": [
-        "lm_arena_elo",
-        "swebench_verified"
-      ],
-      "reason": "insufficient_comparable_evidence"
-    },
-    {
-      "model": "gemini 2.5 pro exp",
-      "n_benchmarks": 2,
-      "n_pillars": 1,
-      "eligible": false,
-      "benchmarks": [
-        "gpqa_diamond",
-        "mmlu_pro"
-      ],
-      "reason": "insufficient_comparable_evidence"
-    },
-    {
-      "model": "gemini 2.5 pro preview",
       "n_benchmarks": 1,
       "n_pillars": 1,
       "eligible": false,
       "benchmarks": [
-        "livecodebench"
+        "lm_arena_elo"
       ],
       "reason": "insufficient_comparable_evidence"
     },
     {
       "model": "gemini 3 flash",
-      "n_benchmarks": 5,
-      "n_pillars": 3,
-      "eligible": true,
+      "n_benchmarks": 1,
+      "n_pillars": 1,
+      "eligible": false,
       "benchmarks": [
-        "gpqa_diamond",
-        "livecodebench",
-        "lm_arena_elo",
-        "mmlu_pro",
-        "swebench_verified"
+        "lm_arena_elo"
       ],
-      "reason": "publication_gate"
+      "reason": "insufficient_comparable_evidence"
     },
     {
       "model": "gemini 3 flash (minimal)",
@@ -10050,56 +9593,31 @@
     },
     {
       "model": "gemini 3 pro",
-      "n_benchmarks": 5,
-      "n_pillars": 3,
-      "eligible": true,
+      "n_benchmarks": 1,
+      "n_pillars": 1,
+      "eligible": false,
       "benchmarks": [
-        "gpqa_diamond",
-        "livecodebench",
-        "lm_arena_elo",
-        "mmlu_pro",
-        "swebench_verified"
+        "lm_arena_elo"
       ],
-      "reason": "publication_gate"
+      "reason": "insufficient_comparable_evidence"
     },
     {
       "model": "gemini 3.1 flash lite preview",
-      "n_benchmarks": 5,
-      "n_pillars": 3,
-      "eligible": true,
+      "n_benchmarks": 1,
+      "n_pillars": 1,
+      "eligible": false,
       "benchmarks": [
-        "gpqa_diamond",
-        "livecodebench",
-        "lm_arena_elo",
-        "mmlu_pro",
-        "swebench_verified"
+        "lm_arena_elo"
       ],
-      "reason": "publication_gate"
+      "reason": "insufficient_comparable_evidence"
     },
     {
       "model": "gemini 3.1 pro preview",
-      "n_benchmarks": 5,
-      "n_pillars": 3,
-      "eligible": true,
-      "benchmarks": [
-        "gpqa_diamond",
-        "livecodebench",
-        "lm_arena_elo",
-        "mmlu_pro",
-        "swebench_verified"
-      ],
-      "reason": "publication_gate"
-    },
-    {
-      "model": "gemini 3.5 flash",
-      "n_benchmarks": 4,
-      "n_pillars": 2,
+      "n_benchmarks": 1,
+      "n_pillars": 1,
       "eligible": false,
       "benchmarks": [
-        "gpqa_diamond",
-        "livecodebench",
-        "mmlu_pro",
-        "swebench_verified"
+        "lm_arena_elo"
       ],
       "reason": "insufficient_comparable_evidence"
     },
@@ -10125,28 +9643,11 @@
     },
     {
       "model": "gemini 3.5 flash lite",
-      "n_benchmarks": 5,
-      "n_pillars": 3,
-      "eligible": true,
-      "benchmarks": [
-        "gpqa_diamond",
-        "livecodebench",
-        "lm_arena_elo",
-        "mmlu_pro",
-        "swebench_verified"
-      ],
-      "reason": "publication_gate"
-    },
-    {
-      "model": "gemini 3.6 flash",
-      "n_benchmarks": 4,
-      "n_pillars": 2,
+      "n_benchmarks": 1,
+      "n_pillars": 1,
       "eligible": false,
       "benchmarks": [
-        "gpqa_diamond",
-        "livecodebench",
-        "mmlu_pro",
-        "swebench_verified"
+        "lm_arena_elo"
       ],
       "reason": "insufficient_comparable_evidence"
     },
@@ -10161,38 +9662,12 @@
       "reason": "insufficient_comparable_evidence"
     },
     {
-      "model": "gemini 3.7 flash",
-      "n_benchmarks": 4,
-      "n_pillars": 2,
-      "eligible": false,
-      "benchmarks": [
-        "gpqa_diamond",
-        "livecodebench",
-        "mmlu_pro",
-        "swebench_verified"
-      ],
-      "reason": "insufficient_comparable_evidence"
-    },
-    {
       "model": "gemini 3.7 flash (high)",
       "n_benchmarks": 1,
       "n_pillars": 1,
       "eligible": false,
       "benchmarks": [
         "lm_arena_elo"
-      ],
-      "reason": "insufficient_comparable_evidence"
-    },
-    {
-      "model": "gemini 3.8 flash",
-      "n_benchmarks": 4,
-      "n_pillars": 2,
-      "eligible": false,
-      "benchmarks": [
-        "gpqa_diamond",
-        "livecodebench",
-        "mmlu_pro",
-        "swebench_verified"
       ],
       "reason": "insufficient_comparable_evidence"
     },
@@ -10448,14 +9923,11 @@
     },
     {
       "model": "glm 4.5",
-      "n_benchmarks": 4,
-      "n_pillars": 3,
+      "n_benchmarks": 1,
+      "n_pillars": 1,
       "eligible": false,
       "benchmarks": [
-        "gpqa_diamond",
-        "livecodebench",
-        "lm_arena_elo",
-        "mmlu_pro"
+        "lm_arena_elo"
       ],
       "reason": "insufficient_comparable_evidence"
     },
@@ -10481,14 +9953,11 @@
     },
     {
       "model": "glm 4.6",
-      "n_benchmarks": 4,
-      "n_pillars": 3,
+      "n_benchmarks": 1,
+      "n_pillars": 1,
       "eligible": false,
       "benchmarks": [
-        "gpqa_diamond",
-        "livecodebench",
-        "lm_arena_elo",
-        "mmlu_pro"
+        "lm_arena_elo"
       ],
       "reason": "insufficient_comparable_evidence"
     },
@@ -10504,17 +9973,13 @@
     },
     {
       "model": "glm 4.7",
-      "n_benchmarks": 5,
-      "n_pillars": 3,
-      "eligible": true,
+      "n_benchmarks": 1,
+      "n_pillars": 1,
+      "eligible": false,
       "benchmarks": [
-        "gpqa_diamond",
-        "livecodebench",
-        "lm_arena_elo",
-        "mmlu_pro",
-        "swebench_verified"
+        "lm_arena_elo"
       ],
-      "reason": "publication_gate"
+      "reason": "insufficient_comparable_evidence"
     },
     {
       "model": "glm 4.7 flash",
@@ -10528,42 +9993,21 @@
     },
     {
       "model": "glm 5",
-      "n_benchmarks": 5,
-      "n_pillars": 3,
-      "eligible": true,
+      "n_benchmarks": 1,
+      "n_pillars": 1,
+      "eligible": false,
       "benchmarks": [
-        "gpqa_diamond",
-        "livecodebench",
-        "lm_arena_elo",
-        "mmlu_pro",
-        "swebench_verified"
+        "lm_arena_elo"
       ],
-      "reason": "publication_gate"
+      "reason": "insufficient_comparable_evidence"
     },
     {
       "model": "glm 5.1",
-      "n_benchmarks": 5,
-      "n_pillars": 3,
-      "eligible": true,
-      "benchmarks": [
-        "gpqa_diamond",
-        "livecodebench",
-        "lm_arena_elo",
-        "mmlu_pro",
-        "swebench_verified"
-      ],
-      "reason": "publication_gate"
-    },
-    {
-      "model": "glm 5.2",
-      "n_benchmarks": 4,
-      "n_pillars": 2,
+      "n_benchmarks": 1,
+      "n_pillars": 1,
       "eligible": false,
       "benchmarks": [
-        "gpqa_diamond",
-        "livecodebench",
-        "mmlu_pro",
-        "swebench_verified"
+        "lm_arena_elo"
       ],
       "reason": "insufficient_comparable_evidence"
     },
@@ -10574,19 +10018,6 @@
       "eligible": false,
       "benchmarks": [
         "lm_arena_elo"
-      ],
-      "reason": "insufficient_comparable_evidence"
-    },
-    {
-      "model": "glm 5.3",
-      "n_benchmarks": 4,
-      "n_pillars": 2,
-      "eligible": false,
-      "benchmarks": [
-        "gpqa_diamond",
-        "livecodebench",
-        "mmlu_pro",
-        "swebench_verified"
       ],
       "reason": "insufficient_comparable_evidence"
     },
@@ -10602,25 +10033,11 @@
     },
     {
       "model": "glm 5.3 flash",
-      "n_benchmarks": 5,
-      "n_pillars": 3,
-      "eligible": true,
-      "benchmarks": [
-        "gpqa_diamond",
-        "livecodebench",
-        "lm_arena_elo",
-        "mmlu_pro",
-        "swebench_verified"
-      ],
-      "reason": "publication_gate"
-    },
-    {
-      "model": "gpt 3.5",
       "n_benchmarks": 1,
       "n_pillars": 1,
       "eligible": false,
       "benchmarks": [
-        "gpqa_diamond"
+        "lm_arena_elo"
       ],
       "reason": "insufficient_comparable_evidence"
     },
@@ -10695,18 +10112,6 @@
       "reason": "insufficient_comparable_evidence"
     },
     {
-      "model": "gpt 4.1",
-      "n_benchmarks": 3,
-      "n_pillars": 2,
-      "eligible": false,
-      "benchmarks": [
-        "gpqa_diamond",
-        "livecodebench",
-        "mmlu_pro"
-      ],
-      "reason": "insufficient_comparable_evidence"
-    },
-    {
       "model": "gpt 4.1 (2025 04 14)",
       "n_benchmarks": 1,
       "n_pillars": 1,
@@ -10717,36 +10122,12 @@
       "reason": "insufficient_comparable_evidence"
     },
     {
-      "model": "gpt 4.1 mini",
-      "n_benchmarks": 3,
-      "n_pillars": 2,
-      "eligible": false,
-      "benchmarks": [
-        "gpqa_diamond",
-        "livecodebench",
-        "mmlu_pro"
-      ],
-      "reason": "insufficient_comparable_evidence"
-    },
-    {
       "model": "gpt 4.1 mini (2025 04 14)",
       "n_benchmarks": 1,
       "n_pillars": 1,
       "eligible": false,
       "benchmarks": [
         "lm_arena_elo"
-      ],
-      "reason": "insufficient_comparable_evidence"
-    },
-    {
-      "model": "gpt 4.1 nano",
-      "n_benchmarks": 3,
-      "n_pillars": 2,
-      "eligible": false,
-      "benchmarks": [
-        "gpqa_diamond",
-        "livecodebench",
-        "mmlu_pro"
       ],
       "reason": "insufficient_comparable_evidence"
     },
@@ -10772,47 +10153,21 @@
     },
     {
       "model": "gpt 4o (2024 05 13)",
-      "n_benchmarks": 2,
-      "n_pillars": 2,
+      "n_benchmarks": 1,
+      "n_pillars": 1,
       "eligible": false,
       "benchmarks": [
-        "gpqa_diamond",
         "lm_arena_elo"
       ],
       "reason": "insufficient_comparable_evidence"
     },
     {
       "model": "gpt 4o (2024 08 06)",
-      "n_benchmarks": 2,
-      "n_pillars": 2,
+      "n_benchmarks": 1,
+      "n_pillars": 1,
       "eligible": false,
       "benchmarks": [
-        "lm_arena_elo",
-        "mmlu_pro"
-      ],
-      "reason": "insufficient_comparable_evidence"
-    },
-    {
-      "model": "gpt 4o (2024 11 20)",
-      "n_benchmarks": 3,
-      "n_pillars": 2,
-      "eligible": false,
-      "benchmarks": [
-        "gpqa_diamond",
-        "livecodebench",
-        "mmlu_pro"
-      ],
-      "reason": "insufficient_comparable_evidence"
-    },
-    {
-      "model": "gpt 4o mini",
-      "n_benchmarks": 3,
-      "n_pillars": 2,
-      "eligible": false,
-      "benchmarks": [
-        "gpqa_diamond",
-        "livecodebench",
-        "mmlu_pro"
+        "lm_arena_elo"
       ],
       "reason": "insufficient_comparable_evidence"
     },
@@ -10823,19 +10178,6 @@
       "eligible": false,
       "benchmarks": [
         "lm_arena_elo"
-      ],
-      "reason": "insufficient_comparable_evidence"
-    },
-    {
-      "model": "gpt 5",
-      "n_benchmarks": 4,
-      "n_pillars": 2,
-      "eligible": false,
-      "benchmarks": [
-        "gpqa_diamond",
-        "livecodebench",
-        "mmlu_pro",
-        "swebench_verified"
       ],
       "reason": "insufficient_comparable_evidence"
     },
@@ -10860,47 +10202,12 @@
       "reason": "insufficient_comparable_evidence"
     },
     {
-      "model": "gpt 5 codex",
-      "n_benchmarks": 1,
-      "n_pillars": 1,
-      "eligible": false,
-      "benchmarks": [
-        "livecodebench"
-      ],
-      "reason": "insufficient_comparable_evidence"
-    },
-    {
-      "model": "gpt 5 mini",
-      "n_benchmarks": 4,
-      "n_pillars": 2,
-      "eligible": false,
-      "benchmarks": [
-        "gpqa_diamond",
-        "livecodebench",
-        "mmlu_pro",
-        "swebench_verified"
-      ],
-      "reason": "insufficient_comparable_evidence"
-    },
-    {
       "model": "gpt 5 mini (high)",
       "n_benchmarks": 1,
       "n_pillars": 1,
       "eligible": false,
       "benchmarks": [
         "lm_arena_elo"
-      ],
-      "reason": "insufficient_comparable_evidence"
-    },
-    {
-      "model": "gpt 5 nano",
-      "n_benchmarks": 3,
-      "n_pillars": 2,
-      "eligible": false,
-      "benchmarks": [
-        "gpqa_diamond",
-        "livecodebench",
-        "mmlu_pro"
       ],
       "reason": "insufficient_comparable_evidence"
     },
@@ -10916,17 +10223,13 @@
     },
     {
       "model": "gpt 5.1",
-      "n_benchmarks": 5,
-      "n_pillars": 3,
-      "eligible": true,
+      "n_benchmarks": 1,
+      "n_pillars": 1,
+      "eligible": false,
       "benchmarks": [
-        "gpqa_diamond",
-        "livecodebench",
-        "lm_arena_elo",
-        "mmlu_pro",
-        "swebench_verified"
+        "lm_arena_elo"
       ],
-      "reason": "publication_gate"
+      "reason": "insufficient_comparable_evidence"
     },
     {
       "model": "gpt 5.1 (high)",
@@ -10939,38 +10242,14 @@
       "reason": "insufficient_comparable_evidence"
     },
     {
-      "model": "gpt 5.1 codex",
-      "n_benchmarks": 1,
-      "n_pillars": 1,
-      "eligible": false,
-      "benchmarks": [
-        "livecodebench"
-      ],
-      "reason": "insufficient_comparable_evidence"
-    },
-    {
-      "model": "gpt 5.1 codex max",
-      "n_benchmarks": 1,
-      "n_pillars": 1,
-      "eligible": false,
-      "benchmarks": [
-        "livecodebench"
-      ],
-      "reason": "insufficient_comparable_evidence"
-    },
-    {
       "model": "gpt 5.2",
-      "n_benchmarks": 5,
-      "n_pillars": 3,
-      "eligible": true,
+      "n_benchmarks": 1,
+      "n_pillars": 1,
+      "eligible": false,
       "benchmarks": [
-        "gpqa_diamond",
-        "livecodebench",
-        "lm_arena_elo",
-        "mmlu_pro",
-        "swebench_verified"
+        "lm_arena_elo"
       ],
-      "reason": "publication_gate"
+      "reason": "insufficient_comparable_evidence"
     },
     {
       "model": "gpt 5.2 (high)",
@@ -10993,34 +10272,12 @@
       "reason": "insufficient_comparable_evidence"
     },
     {
-      "model": "gpt 5.2 codex",
-      "n_benchmarks": 2,
-      "n_pillars": 1,
-      "eligible": false,
-      "benchmarks": [
-        "livecodebench",
-        "swebench_verified"
-      ],
-      "reason": "insufficient_comparable_evidence"
-    },
-    {
       "model": "gpt 5.3 chat",
       "n_benchmarks": 1,
       "n_pillars": 1,
       "eligible": false,
       "benchmarks": [
         "lm_arena_elo"
-      ],
-      "reason": "insufficient_comparable_evidence"
-    },
-    {
-      "model": "gpt 5.3 codex",
-      "n_benchmarks": 2,
-      "n_pillars": 1,
-      "eligible": false,
-      "benchmarks": [
-        "livecodebench",
-        "swebench_verified"
       ],
       "reason": "insufficient_comparable_evidence"
     },
@@ -11045,51 +10302,12 @@
       "reason": "insufficient_comparable_evidence"
     },
     {
-      "model": "gpt 5.4 (xhigh)",
-      "n_benchmarks": 4,
-      "n_pillars": 2,
-      "eligible": false,
-      "benchmarks": [
-        "gpqa_diamond",
-        "livecodebench",
-        "mmlu_pro",
-        "swebench_verified"
-      ],
-      "reason": "insufficient_comparable_evidence"
-    },
-    {
-      "model": "gpt 5.4 mini",
-      "n_benchmarks": 4,
-      "n_pillars": 2,
-      "eligible": false,
-      "benchmarks": [
-        "gpqa_diamond",
-        "livecodebench",
-        "mmlu_pro",
-        "swebench_verified"
-      ],
-      "reason": "insufficient_comparable_evidence"
-    },
-    {
       "model": "gpt 5.4 mini (high)",
       "n_benchmarks": 1,
       "n_pillars": 1,
       "eligible": false,
       "benchmarks": [
         "lm_arena_elo"
-      ],
-      "reason": "insufficient_comparable_evidence"
-    },
-    {
-      "model": "gpt 5.4 nano",
-      "n_benchmarks": 4,
-      "n_pillars": 2,
-      "eligible": false,
-      "benchmarks": [
-        "gpqa_diamond",
-        "livecodebench",
-        "mmlu_pro",
-        "swebench_verified"
       ],
       "reason": "insufficient_comparable_evidence"
     },
@@ -11105,17 +10323,13 @@
     },
     {
       "model": "gpt 5.5",
-      "n_benchmarks": 5,
-      "n_pillars": 3,
-      "eligible": true,
+      "n_benchmarks": 1,
+      "n_pillars": 1,
+      "eligible": false,
       "benchmarks": [
-        "gpqa_diamond",
-        "livecodebench",
-        "lm_arena_elo",
-        "mmlu_pro",
-        "swebench_verified"
+        "lm_arena_elo"
       ],
-      "reason": "publication_gate"
+      "reason": "insufficient_comparable_evidence"
     },
     {
       "model": "gpt 5.5 (high)",
@@ -11138,18 +10352,6 @@
       "reason": "insufficient_comparable_evidence"
     },
     {
-      "model": "gpt 5.6 luna",
-      "n_benchmarks": 3,
-      "n_pillars": 2,
-      "eligible": false,
-      "benchmarks": [
-        "gpqa_diamond",
-        "mmlu_pro",
-        "swebench_verified"
-      ],
-      "reason": "insufficient_comparable_evidence"
-    },
-    {
       "model": "gpt 5.6 luna (xhigh)",
       "n_benchmarks": 1,
       "n_pillars": 1,
@@ -11160,38 +10362,12 @@
       "reason": "insufficient_comparable_evidence"
     },
     {
-      "model": "gpt 5.6 sol",
-      "n_benchmarks": 4,
-      "n_pillars": 2,
-      "eligible": false,
-      "benchmarks": [
-        "gpqa_diamond",
-        "livecodebench",
-        "mmlu_pro",
-        "swebench_verified"
-      ],
-      "reason": "insufficient_comparable_evidence"
-    },
-    {
       "model": "gpt 5.6 sol (xhigh)",
       "n_benchmarks": 1,
       "n_pillars": 1,
       "eligible": false,
       "benchmarks": [
         "lm_arena_elo"
-      ],
-      "reason": "insufficient_comparable_evidence"
-    },
-    {
-      "model": "gpt 5.6 terra",
-      "n_benchmarks": 4,
-      "n_pillars": 2,
-      "eligible": false,
-      "benchmarks": [
-        "gpqa_diamond",
-        "livecodebench",
-        "mmlu_pro",
-        "swebench_verified"
       ],
       "reason": "insufficient_comparable_evidence"
     },
@@ -11277,28 +10453,21 @@
     },
     {
       "model": "gpt oss 120b",
-      "n_benchmarks": 5,
-      "n_pillars": 3,
-      "eligible": true,
+      "n_benchmarks": 1,
+      "n_pillars": 1,
+      "eligible": false,
       "benchmarks": [
-        "gpqa_diamond",
-        "livecodebench",
-        "lm_arena_elo",
-        "mmlu_pro",
-        "swebench_verified"
+        "lm_arena_elo"
       ],
-      "reason": "publication_gate"
+      "reason": "insufficient_comparable_evidence"
     },
     {
       "model": "gpt oss 20b",
-      "n_benchmarks": 4,
-      "n_pillars": 3,
+      "n_benchmarks": 1,
+      "n_pillars": 1,
       "eligible": false,
       "benchmarks": [
-        "gpqa_diamond",
-        "livecodebench",
-        "lm_arena_elo",
-        "mmlu_pro"
+        "lm_arena_elo"
       ],
       "reason": "insufficient_comparable_evidence"
     },
@@ -11403,18 +10572,6 @@
       "reason": "insufficient_comparable_evidence"
     },
     {
-      "model": "grok 2",
-      "n_benchmarks": 3,
-      "n_pillars": 2,
-      "eligible": false,
-      "benchmarks": [
-        "gpqa_diamond",
-        "livecodebench",
-        "mmlu_pro"
-      ],
-      "reason": "insufficient_comparable_evidence"
-    },
-    {
       "model": "grok 2 (2024 08 13)",
       "n_benchmarks": 1,
       "n_pillars": 1,
@@ -11431,18 +10588,6 @@
       "eligible": false,
       "benchmarks": [
         "lm_arena_elo"
-      ],
-      "reason": "insufficient_comparable_evidence"
-    },
-    {
-      "model": "grok 3",
-      "n_benchmarks": 3,
-      "n_pillars": 2,
-      "eligible": false,
-      "benchmarks": [
-        "gpqa_diamond",
-        "livecodebench",
-        "mmlu_pro"
       ],
       "reason": "insufficient_comparable_evidence"
     },
@@ -11467,37 +10612,12 @@
       "reason": "insufficient_comparable_evidence"
     },
     {
-      "model": "grok 3 mini reasoning",
-      "n_benchmarks": 3,
-      "n_pillars": 2,
-      "eligible": false,
-      "benchmarks": [
-        "gpqa_diamond",
-        "livecodebench",
-        "mmlu_pro"
-      ],
-      "reason": "insufficient_comparable_evidence"
-    },
-    {
       "model": "grok 3 preview (02 24)",
       "n_benchmarks": 1,
       "n_pillars": 1,
       "eligible": false,
       "benchmarks": [
         "lm_arena_elo"
-      ],
-      "reason": "insufficient_comparable_evidence"
-    },
-    {
-      "model": "grok 4",
-      "n_benchmarks": 4,
-      "n_pillars": 2,
-      "eligible": false,
-      "benchmarks": [
-        "gpqa_diamond",
-        "livecodebench",
-        "mmlu_pro",
-        "swebench_verified"
       ],
       "reason": "insufficient_comparable_evidence"
     },
@@ -11513,30 +10633,23 @@
     },
     {
       "model": "grok 4 fast (non reasoning)",
-      "n_benchmarks": 4,
-      "n_pillars": 3,
+      "n_benchmarks": 1,
+      "n_pillars": 1,
       "eligible": false,
       "benchmarks": [
-        "gpqa_diamond",
-        "livecodebench",
-        "lm_arena_elo",
-        "mmlu_pro"
+        "lm_arena_elo"
       ],
       "reason": "insufficient_comparable_evidence"
     },
     {
       "model": "grok 4 fast (reasoning)",
-      "n_benchmarks": 5,
-      "n_pillars": 3,
-      "eligible": true,
+      "n_benchmarks": 1,
+      "n_pillars": 1,
+      "eligible": false,
       "benchmarks": [
-        "gpqa_diamond",
-        "livecodebench",
-        "lm_arena_elo",
-        "mmlu_pro",
-        "swebench_verified"
+        "lm_arena_elo"
       ],
-      "reason": "publication_gate"
+      "reason": "insufficient_comparable_evidence"
     },
     {
       "model": "grok 4.1",
@@ -11560,40 +10673,11 @@
     },
     {
       "model": "grok 4.1 fast (reasoning)",
-      "n_benchmarks": 5,
-      "n_pillars": 3,
-      "eligible": true,
-      "benchmarks": [
-        "gpqa_diamond",
-        "livecodebench",
-        "lm_arena_elo",
-        "mmlu_pro",
-        "swebench_verified"
-      ],
-      "reason": "publication_gate"
-    },
-    {
-      "model": "grok 4.1 fast non reasoning",
-      "n_benchmarks": 3,
-      "n_pillars": 2,
+      "n_benchmarks": 1,
+      "n_pillars": 1,
       "eligible": false,
       "benchmarks": [
-        "gpqa_diamond",
-        "livecodebench",
-        "mmlu_pro"
-      ],
-      "reason": "insufficient_comparable_evidence"
-    },
-    {
-      "model": "grok 4.20 (reasoning)",
-      "n_benchmarks": 4,
-      "n_pillars": 2,
-      "eligible": false,
-      "benchmarks": [
-        "gpqa_diamond",
-        "livecodebench",
-        "mmlu_pro",
-        "swebench_verified"
+        "lm_arena_elo"
       ],
       "reason": "insufficient_comparable_evidence"
     },
@@ -11629,42 +10713,21 @@
     },
     {
       "model": "grok 4.3",
-      "n_benchmarks": 5,
-      "n_pillars": 3,
-      "eligible": true,
+      "n_benchmarks": 1,
+      "n_pillars": 1,
+      "eligible": false,
       "benchmarks": [
-        "gpqa_diamond",
-        "livecodebench",
-        "lm_arena_elo",
-        "mmlu_pro",
-        "swebench_verified"
+        "lm_arena_elo"
       ],
-      "reason": "publication_gate"
+      "reason": "insufficient_comparable_evidence"
     },
     {
       "model": "grok 4.5",
-      "n_benchmarks": 5,
-      "n_pillars": 3,
-      "eligible": true,
-      "benchmarks": [
-        "gpqa_diamond",
-        "livecodebench",
-        "lm_arena_elo",
-        "mmlu_pro",
-        "swebench_verified"
-      ],
-      "reason": "publication_gate"
-    },
-    {
-      "model": "grok 4.6",
-      "n_benchmarks": 4,
-      "n_pillars": 2,
+      "n_benchmarks": 1,
+      "n_pillars": 1,
       "eligible": false,
       "benchmarks": [
-        "gpqa_diamond",
-        "livecodebench",
-        "mmlu_pro",
-        "swebench_verified"
+        "lm_arena_elo"
       ],
       "reason": "insufficient_comparable_evidence"
     },
@@ -11685,16 +10748,6 @@
       "eligible": false,
       "benchmarks": [
         "lm_arena_elo"
-      ],
-      "reason": "insufficient_comparable_evidence"
-    },
-    {
-      "model": "grok code fast",
-      "n_benchmarks": 1,
-      "n_pillars": 1,
-      "eligible": false,
-      "benchmarks": [
-        "livecodebench"
       ],
       "reason": "insufficient_comparable_evidence"
     },
@@ -11820,17 +10873,13 @@
     },
     {
       "model": "inkling",
-      "n_benchmarks": 5,
-      "n_pillars": 3,
-      "eligible": true,
+      "n_benchmarks": 1,
+      "n_pillars": 1,
+      "eligible": false,
       "benchmarks": [
-        "gpqa_diamond",
-        "livecodebench",
-        "lm_arena_elo",
-        "mmlu_pro",
-        "swebench_verified"
+        "lm_arena_elo"
       ],
-      "reason": "publication_gate"
+      "reason": "insufficient_comparable_evidence"
     },
     {
       "model": "inkling 2 mini",
@@ -11854,17 +10903,13 @@
     },
     {
       "model": "inkling small",
-      "n_benchmarks": 5,
-      "n_pillars": 3,
-      "eligible": true,
+      "n_benchmarks": 1,
+      "n_pillars": 1,
+      "eligible": false,
       "benchmarks": [
-        "gpqa_diamond",
-        "livecodebench",
-        "lm_arena_elo",
-        "mmlu_pro",
-        "swebench_verified"
+        "lm_arena_elo"
       ],
-      "reason": "publication_gate"
+      "reason": "insufficient_comparable_evidence"
     },
     {
       "model": "intellect 3",
@@ -11907,42 +10952,6 @@
       "reason": "insufficient_comparable_evidence"
     },
     {
-      "model": "jamba 1.6 large",
-      "n_benchmarks": 3,
-      "n_pillars": 2,
-      "eligible": false,
-      "benchmarks": [
-        "gpqa_diamond",
-        "livecodebench",
-        "mmlu_pro"
-      ],
-      "reason": "insufficient_comparable_evidence"
-    },
-    {
-      "model": "jamba 1.6 mini",
-      "n_benchmarks": 3,
-      "n_pillars": 2,
-      "eligible": false,
-      "benchmarks": [
-        "gpqa_diamond",
-        "livecodebench",
-        "mmlu_pro"
-      ],
-      "reason": "insufficient_comparable_evidence"
-    },
-    {
-      "model": "kimi k2 instruct",
-      "n_benchmarks": 3,
-      "n_pillars": 2,
-      "eligible": false,
-      "benchmarks": [
-        "gpqa_diamond",
-        "livecodebench",
-        "mmlu_pro"
-      ],
-      "reason": "insufficient_comparable_evidence"
-    },
-    {
       "model": "kimi k2 preview (0711)",
       "n_benchmarks": 1,
       "n_pillars": 1,
@@ -11963,38 +10972,12 @@
       "reason": "insufficient_comparable_evidence"
     },
     {
-      "model": "kimi k2 thinking",
-      "n_benchmarks": 4,
-      "n_pillars": 2,
-      "eligible": false,
-      "benchmarks": [
-        "gpqa_diamond",
-        "livecodebench",
-        "mmlu_pro",
-        "swebench_verified"
-      ],
-      "reason": "insufficient_comparable_evidence"
-    },
-    {
       "model": "kimi k2 thinking turbo",
       "n_benchmarks": 1,
       "n_pillars": 1,
       "eligible": false,
       "benchmarks": [
         "lm_arena_elo"
-      ],
-      "reason": "insufficient_comparable_evidence"
-    },
-    {
-      "model": "kimi k2.5",
-      "n_benchmarks": 4,
-      "n_pillars": 2,
-      "eligible": false,
-      "benchmarks": [
-        "gpqa_diamond",
-        "livecodebench",
-        "mmlu_pro",
-        "swebench_verified"
       ],
       "reason": "insufficient_comparable_evidence"
     },
@@ -12020,39 +11003,11 @@
     },
     {
       "model": "kimi k2.6",
-      "n_benchmarks": 5,
-      "n_pillars": 3,
-      "eligible": true,
-      "benchmarks": [
-        "gpqa_diamond",
-        "livecodebench",
-        "lm_arena_elo",
-        "mmlu_pro",
-        "swebench_verified"
-      ],
-      "reason": "publication_gate"
-    },
-    {
-      "model": "kimi k2.7 code",
-      "n_benchmarks": 2,
+      "n_benchmarks": 1,
       "n_pillars": 1,
       "eligible": false,
       "benchmarks": [
-        "livecodebench",
-        "swebench_verified"
-      ],
-      "reason": "insufficient_comparable_evidence"
-    },
-    {
-      "model": "kimi k3",
-      "n_benchmarks": 4,
-      "n_pillars": 2,
-      "eligible": false,
-      "benchmarks": [
-        "gpqa_diamond",
-        "livecodebench",
-        "mmlu_pro",
-        "swebench_verified"
+        "lm_arena_elo"
       ],
       "reason": "insufficient_comparable_evidence"
     },
@@ -12083,45 +11038,6 @@
       "eligible": false,
       "benchmarks": [
         "lm_arena_elo"
-      ],
-      "reason": "insufficient_comparable_evidence"
-    },
-    {
-      "model": "laguna m.1",
-      "n_benchmarks": 4,
-      "n_pillars": 2,
-      "eligible": false,
-      "benchmarks": [
-        "gpqa_diamond",
-        "livecodebench",
-        "mmlu_pro",
-        "swebench_verified"
-      ],
-      "reason": "insufficient_comparable_evidence"
-    },
-    {
-      "model": "laguna xs.2",
-      "n_benchmarks": 4,
-      "n_pillars": 2,
-      "eligible": false,
-      "benchmarks": [
-        "gpqa_diamond",
-        "livecodebench",
-        "mmlu_pro",
-        "swebench_verified"
-      ],
-      "reason": "insufficient_comparable_evidence"
-    },
-    {
-      "model": "ling 3.0 flash",
-      "n_benchmarks": 4,
-      "n_pillars": 2,
-      "eligible": false,
-      "benchmarks": [
-        "gpqa_diamond",
-        "livecodebench",
-        "mmlu_pro",
-        "swebench_verified"
       ],
       "reason": "insufficient_comparable_evidence"
     },
@@ -12326,42 +11242,6 @@
       "reason": "insufficient_comparable_evidence"
     },
     {
-      "model": "llama 3.3 instruct turbo (70b)",
-      "n_benchmarks": 3,
-      "n_pillars": 2,
-      "eligible": false,
-      "benchmarks": [
-        "gpqa_diamond",
-        "livecodebench",
-        "mmlu_pro"
-      ],
-      "reason": "insufficient_comparable_evidence"
-    },
-    {
-      "model": "llama 3.3 nemotron super (nonthinking)",
-      "n_benchmarks": 3,
-      "n_pillars": 2,
-      "eligible": false,
-      "benchmarks": [
-        "gpqa_diamond",
-        "livecodebench",
-        "mmlu_pro"
-      ],
-      "reason": "insufficient_comparable_evidence"
-    },
-    {
-      "model": "llama 3.3 nemotron super (thinking)",
-      "n_benchmarks": 3,
-      "n_pillars": 2,
-      "eligible": false,
-      "benchmarks": [
-        "gpqa_diamond",
-        "livecodebench",
-        "mmlu_pro"
-      ],
-      "reason": "insufficient_comparable_evidence"
-    },
-    {
       "model": "llama 3.3 nemotron super 49b v1",
       "n_benchmarks": 1,
       "n_pillars": 1,
@@ -12382,36 +11262,12 @@
       "reason": "insufficient_comparable_evidence"
     },
     {
-      "model": "llama 4 maverick",
-      "n_benchmarks": 3,
-      "n_pillars": 2,
-      "eligible": false,
-      "benchmarks": [
-        "gpqa_diamond",
-        "livecodebench",
-        "mmlu_pro"
-      ],
-      "reason": "insufficient_comparable_evidence"
-    },
-    {
       "model": "llama 4 maverick 17b 128e instruct",
       "n_benchmarks": 1,
       "n_pillars": 1,
       "eligible": false,
       "benchmarks": [
         "lm_arena_elo"
-      ],
-      "reason": "insufficient_comparable_evidence"
-    },
-    {
-      "model": "llama 4 scout",
-      "n_benchmarks": 3,
-      "n_pillars": 2,
-      "eligible": false,
-      "benchmarks": [
-        "gpqa_diamond",
-        "livecodebench",
-        "mmlu_pro"
       ],
       "reason": "insufficient_comparable_evidence"
     },
@@ -12456,30 +11312,6 @@
       "reason": "insufficient_comparable_evidence"
     },
     {
-      "model": "magistral medium 1.2 (09/2025)",
-      "n_benchmarks": 3,
-      "n_pillars": 2,
-      "eligible": false,
-      "benchmarks": [
-        "gpqa_diamond",
-        "livecodebench",
-        "mmlu_pro"
-      ],
-      "reason": "insufficient_comparable_evidence"
-    },
-    {
-      "model": "magistral small 1.2 (09/2025)",
-      "n_benchmarks": 3,
-      "n_pillars": 2,
-      "eligible": false,
-      "benchmarks": [
-        "gpqa_diamond",
-        "livecodebench",
-        "mmlu_pro"
-      ],
-      "reason": "insufficient_comparable_evidence"
-    },
-    {
       "model": "mercury",
       "n_benchmarks": 1,
       "n_pillars": 1,
@@ -12496,16 +11328,6 @@
       "eligible": false,
       "benchmarks": [
         "lm_arena_elo"
-      ],
-      "reason": "insufficient_comparable_evidence"
-    },
-    {
-      "model": "mimo v2 flash",
-      "n_benchmarks": 1,
-      "n_pillars": 1,
-      "eligible": false,
-      "benchmarks": [
-        "gpqa_diamond"
       ],
       "reason": "insufficient_comparable_evidence"
     },
@@ -12551,31 +11373,23 @@
     },
     {
       "model": "mimo v2.5",
-      "n_benchmarks": 5,
-      "n_pillars": 3,
-      "eligible": true,
+      "n_benchmarks": 1,
+      "n_pillars": 1,
+      "eligible": false,
       "benchmarks": [
-        "gpqa_diamond",
-        "livecodebench",
-        "lm_arena_elo",
-        "mmlu_pro",
-        "swebench_verified"
+        "lm_arena_elo"
       ],
-      "reason": "publication_gate"
+      "reason": "insufficient_comparable_evidence"
     },
     {
       "model": "mimo v2.5 pro",
-      "n_benchmarks": 5,
-      "n_pillars": 3,
-      "eligible": true,
+      "n_benchmarks": 1,
+      "n_pillars": 1,
+      "eligible": false,
       "benchmarks": [
-        "gpqa_diamond",
-        "livecodebench",
-        "lm_arena_elo",
-        "mmlu_pro",
-        "swebench_verified"
+        "lm_arena_elo"
       ],
-      "reason": "publication_gate"
+      "reason": "insufficient_comparable_evidence"
     },
     {
       "model": "mimo v2.6 flash",
@@ -12618,19 +11432,6 @@
       "reason": "insufficient_comparable_evidence"
     },
     {
-      "model": "minimax m2.1",
-      "n_benchmarks": 4,
-      "n_pillars": 2,
-      "eligible": false,
-      "benchmarks": [
-        "gpqa_diamond",
-        "livecodebench",
-        "mmlu_pro",
-        "swebench_verified"
-      ],
-      "reason": "insufficient_comparable_evidence"
-    },
-    {
       "model": "minimax m2.1 preview",
       "n_benchmarks": 1,
       "n_pillars": 1,
@@ -12642,45 +11443,33 @@
     },
     {
       "model": "minimax m2.5",
-      "n_benchmarks": 5,
-      "n_pillars": 3,
-      "eligible": true,
+      "n_benchmarks": 1,
+      "n_pillars": 1,
+      "eligible": false,
       "benchmarks": [
-        "gpqa_diamond",
-        "livecodebench",
-        "lm_arena_elo",
-        "mmlu_pro",
-        "swebench_verified"
+        "lm_arena_elo"
       ],
-      "reason": "publication_gate"
+      "reason": "insufficient_comparable_evidence"
     },
     {
       "model": "minimax m2.7",
-      "n_benchmarks": 5,
-      "n_pillars": 3,
-      "eligible": true,
+      "n_benchmarks": 1,
+      "n_pillars": 1,
+      "eligible": false,
       "benchmarks": [
-        "gpqa_diamond",
-        "livecodebench",
-        "lm_arena_elo",
-        "mmlu_pro",
-        "swebench_verified"
+        "lm_arena_elo"
       ],
-      "reason": "publication_gate"
+      "reason": "insufficient_comparable_evidence"
     },
     {
       "model": "minimax m3",
-      "n_benchmarks": 5,
-      "n_pillars": 3,
-      "eligible": true,
+      "n_benchmarks": 1,
+      "n_pillars": 1,
+      "eligible": false,
       "benchmarks": [
-        "gpqa_diamond",
-        "livecodebench",
-        "lm_arena_elo",
-        "mmlu_pro",
-        "swebench_verified"
+        "lm_arena_elo"
       ],
-      "reason": "publication_gate"
+      "reason": "insufficient_comparable_evidence"
     },
     {
       "model": "ministral 8b (2410)",
@@ -12709,18 +11498,6 @@
       "eligible": false,
       "benchmarks": [
         "lm_arena_elo"
-      ],
-      "reason": "insufficient_comparable_evidence"
-    },
-    {
-      "model": "mistral large (11/2024)",
-      "n_benchmarks": 3,
-      "n_pillars": 2,
-      "eligible": false,
-      "benchmarks": [
-        "gpqa_diamond",
-        "livecodebench",
-        "mmlu_pro"
       ],
       "reason": "insufficient_comparable_evidence"
     },
@@ -12756,17 +11533,13 @@
     },
     {
       "model": "mistral large 3",
-      "n_benchmarks": 5,
-      "n_pillars": 3,
-      "eligible": true,
+      "n_benchmarks": 1,
+      "n_pillars": 1,
+      "eligible": false,
       "benchmarks": [
-        "gpqa_diamond",
-        "livecodebench",
-        "lm_arena_elo",
-        "mmlu_pro",
-        "swebench_verified"
+        "lm_arena_elo"
       ],
-      "reason": "publication_gate"
+      "reason": "insufficient_comparable_evidence"
     },
     {
       "model": "mistral large 4",
@@ -12799,17 +11572,6 @@
       "reason": "insufficient_comparable_evidence"
     },
     {
-      "model": "mistral medium 3.1 (05/2025)",
-      "n_benchmarks": 2,
-      "n_pillars": 2,
-      "eligible": false,
-      "benchmarks": [
-        "livecodebench",
-        "mmlu_pro"
-      ],
-      "reason": "insufficient_comparable_evidence"
-    },
-    {
       "model": "mistral medium 3.1 (2508)",
       "n_benchmarks": 1,
       "n_pillars": 1,
@@ -12821,26 +11583,11 @@
     },
     {
       "model": "mistral medium 3.5",
-      "n_benchmarks": 4,
-      "n_pillars": 3,
+      "n_benchmarks": 1,
+      "n_pillars": 1,
       "eligible": false,
       "benchmarks": [
-        "gpqa_diamond",
-        "lm_arena_elo",
-        "mmlu_pro",
-        "swebench_verified"
-      ],
-      "reason": "insufficient_comparable_evidence"
-    },
-    {
-      "model": "mistral small (02/2024)",
-      "n_benchmarks": 3,
-      "n_pillars": 2,
-      "eligible": false,
-      "benchmarks": [
-        "gpqa_diamond",
-        "livecodebench",
-        "mmlu_pro"
+        "lm_arena_elo"
       ],
       "reason": "insufficient_comparable_evidence"
     },
@@ -12851,18 +11598,6 @@
       "eligible": false,
       "benchmarks": [
         "lm_arena_elo"
-      ],
-      "reason": "insufficient_comparable_evidence"
-    },
-    {
-      "model": "mistral small 3.1 (03/2025)",
-      "n_benchmarks": 3,
-      "n_pillars": 2,
-      "eligible": false,
-      "benchmarks": [
-        "gpqa_diamond",
-        "livecodebench",
-        "mmlu_pro"
       ],
       "reason": "insufficient_comparable_evidence"
     },
@@ -12948,39 +11683,21 @@
     },
     {
       "model": "muse spark",
-      "n_benchmarks": 4,
-      "n_pillars": 3,
+      "n_benchmarks": 1,
+      "n_pillars": 1,
       "eligible": false,
       "benchmarks": [
-        "gpqa_diamond",
-        "lm_arena_elo",
-        "mmlu_pro",
-        "swebench_verified"
+        "lm_arena_elo"
       ],
       "reason": "insufficient_comparable_evidence"
     },
     {
       "model": "muse spark 1.1",
-      "n_benchmarks": 5,
-      "n_pillars": 3,
-      "eligible": true,
-      "benchmarks": [
-        "gpqa_diamond",
-        "livecodebench",
-        "lm_arena_elo",
-        "mmlu_pro",
-        "swebench_verified"
-      ],
-      "reason": "publication_gate"
-    },
-    {
-      "model": "muse spark 1.2",
-      "n_benchmarks": 2,
-      "n_pillars": 2,
+      "n_benchmarks": 1,
+      "n_pillars": 1,
       "eligible": false,
       "benchmarks": [
-        "mmlu_pro",
-        "swebench_verified"
+        "lm_arena_elo"
       ],
       "reason": "insufficient_comparable_evidence"
     },
@@ -13011,29 +11728,6 @@
       "eligible": false,
       "benchmarks": [
         "lm_arena_elo"
-      ],
-      "reason": "insufficient_comparable_evidence"
-    },
-    {
-      "model": "nemotron 3 ultra",
-      "n_benchmarks": 4,
-      "n_pillars": 2,
-      "eligible": false,
-      "benchmarks": [
-        "gpqa_diamond",
-        "livecodebench",
-        "mmlu_pro",
-        "swebench_verified"
-      ],
-      "reason": "insufficient_comparable_evidence"
-    },
-    {
-      "model": "nemotron 3.5 lightning",
-      "n_benchmarks": 1,
-      "n_pillars": 1,
-      "eligible": false,
-      "benchmarks": [
-        "swebench_verified"
       ],
       "reason": "insufficient_comparable_evidence"
     },
@@ -13108,18 +11802,6 @@
       "reason": "insufficient_comparable_evidence"
     },
     {
-      "model": "o1",
-      "n_benchmarks": 3,
-      "n_pillars": 2,
-      "eligible": false,
-      "benchmarks": [
-        "gpqa_diamond",
-        "livecodebench",
-        "mmlu_pro"
-      ],
-      "reason": "insufficient_comparable_evidence"
-    },
-    {
       "model": "o1 (2024 12 17)",
       "n_benchmarks": 1,
       "n_pillars": 1,
@@ -13150,18 +11832,6 @@
       "reason": "insufficient_comparable_evidence"
     },
     {
-      "model": "o3",
-      "n_benchmarks": 3,
-      "n_pillars": 2,
-      "eligible": false,
-      "benchmarks": [
-        "gpqa_diamond",
-        "livecodebench",
-        "mmlu_pro"
-      ],
-      "reason": "insufficient_comparable_evidence"
-    },
-    {
       "model": "o3 (2025 04 16)",
       "n_benchmarks": 1,
       "n_pillars": 1,
@@ -13173,14 +11843,11 @@
     },
     {
       "model": "o3 mini",
-      "n_benchmarks": 4,
-      "n_pillars": 3,
+      "n_benchmarks": 1,
+      "n_pillars": 1,
       "eligible": false,
       "benchmarks": [
-        "gpqa_diamond",
-        "livecodebench",
-        "lm_arena_elo",
-        "mmlu_pro"
+        "lm_arena_elo"
       ],
       "reason": "insufficient_comparable_evidence"
     },
@@ -13191,18 +11858,6 @@
       "eligible": false,
       "benchmarks": [
         "lm_arena_elo"
-      ],
-      "reason": "insufficient_comparable_evidence"
-    },
-    {
-      "model": "o4 mini",
-      "n_benchmarks": 3,
-      "n_pillars": 2,
-      "eligible": false,
-      "benchmarks": [
-        "gpqa_diamond",
-        "livecodebench",
-        "mmlu_pro"
       ],
       "reason": "insufficient_comparable_evidence"
     },
@@ -13383,138 +12038,6 @@
       "eligible": false,
       "benchmarks": [
         "lm_arena_elo"
-      ],
-      "reason": "insufficient_comparable_evidence"
-    },
-    {
-      "model": "qwen 3 (235b)",
-      "n_benchmarks": 3,
-      "n_pillars": 2,
-      "eligible": false,
-      "benchmarks": [
-        "gpqa_diamond",
-        "livecodebench",
-        "mmlu_pro"
-      ],
-      "reason": "insufficient_comparable_evidence"
-    },
-    {
-      "model": "qwen 3 max",
-      "n_benchmarks": 3,
-      "n_pillars": 2,
-      "eligible": false,
-      "benchmarks": [
-        "gpqa_diamond",
-        "livecodebench",
-        "mmlu_pro"
-      ],
-      "reason": "insufficient_comparable_evidence"
-    },
-    {
-      "model": "qwen 3 max preview",
-      "n_benchmarks": 3,
-      "n_pillars": 2,
-      "eligible": false,
-      "benchmarks": [
-        "gpqa_diamond",
-        "livecodebench",
-        "mmlu_pro"
-      ],
-      "reason": "insufficient_comparable_evidence"
-    },
-    {
-      "model": "qwen 3 max thinking",
-      "n_benchmarks": 2,
-      "n_pillars": 1,
-      "eligible": false,
-      "benchmarks": [
-        "gpqa_diamond",
-        "mmlu_pro"
-      ],
-      "reason": "insufficient_comparable_evidence"
-    },
-    {
-      "model": "qwen 3.5 flash",
-      "n_benchmarks": 4,
-      "n_pillars": 2,
-      "eligible": false,
-      "benchmarks": [
-        "gpqa_diamond",
-        "livecodebench",
-        "mmlu_pro",
-        "swebench_verified"
-      ],
-      "reason": "insufficient_comparable_evidence"
-    },
-    {
-      "model": "qwen 3.5 plus",
-      "n_benchmarks": 4,
-      "n_pillars": 2,
-      "eligible": false,
-      "benchmarks": [
-        "gpqa_diamond",
-        "livecodebench",
-        "mmlu_pro",
-        "swebench_verified"
-      ],
-      "reason": "insufficient_comparable_evidence"
-    },
-    {
-      "model": "qwen 3.6 27b",
-      "n_benchmarks": 1,
-      "n_pillars": 1,
-      "eligible": false,
-      "benchmarks": [
-        "swebench_verified"
-      ],
-      "reason": "insufficient_comparable_evidence"
-    },
-    {
-      "model": "qwen 3.6 max preview",
-      "n_benchmarks": 1,
-      "n_pillars": 1,
-      "eligible": false,
-      "benchmarks": [
-        "swebench_verified"
-      ],
-      "reason": "insufficient_comparable_evidence"
-    },
-    {
-      "model": "qwen 3.6 plus",
-      "n_benchmarks": 4,
-      "n_pillars": 2,
-      "eligible": false,
-      "benchmarks": [
-        "gpqa_diamond",
-        "livecodebench",
-        "mmlu_pro",
-        "swebench_verified"
-      ],
-      "reason": "insufficient_comparable_evidence"
-    },
-    {
-      "model": "qwen 3.7 max",
-      "n_benchmarks": 4,
-      "n_pillars": 2,
-      "eligible": false,
-      "benchmarks": [
-        "gpqa_diamond",
-        "livecodebench",
-        "mmlu_pro",
-        "swebench_verified"
-      ],
-      "reason": "insufficient_comparable_evidence"
-    },
-    {
-      "model": "qwen 3.8 27b",
-      "n_benchmarks": 4,
-      "n_pillars": 2,
-      "eligible": false,
-      "benchmarks": [
-        "gpqa_diamond",
-        "livecodebench",
-        "mmlu_pro",
-        "swebench_verified"
       ],
       "reason": "insufficient_comparable_evidence"
     },
@@ -13900,17 +12423,13 @@
     },
     {
       "model": "qwen3.8 max",
-      "n_benchmarks": 5,
-      "n_pillars": 3,
-      "eligible": true,
+      "n_benchmarks": 1,
+      "n_pillars": 1,
+      "eligible": false,
       "benchmarks": [
-        "gpqa_diamond",
-        "livecodebench",
-        "lm_arena_elo",
-        "mmlu_pro",
-        "swebench_verified"
+        "lm_arena_elo"
       ],
-      "reason": "publication_gate"
+      "reason": "insufficient_comparable_evidence"
     },
     {
       "model": "qwq 32b",
@@ -14269,15 +12788,3022 @@
   "quality": {
     "status": "withheld",
     "blockers": [
-      "No comparable data for entire pillars: agentic, math."
+      "Only 0 comparable models; need at least 5.",
+      "No comparable data for entire pillars: agentic, coding, human_preference, knowledge_reasoning, math."
     ],
-    "roster_size": 536,
-    "excluded_sparse": [],
+    "roster_size": 427,
+    "excluded_sparse": [
+      "lm_arena_elo"
+    ],
     "missing_pillars": [
       "agentic",
+      "coding",
+      "human_preference",
+      "knowledge_reasoning",
       "math"
     ],
-    "rejected_observations": [],
+    "rejected_observations": [
+      {
+        "benchmark": "gpqa_diamond",
+        "model": "gemini 3.1 pro preview",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "gpqa_diamond",
+        "model": "gpt 5.6 sol",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "gpqa_diamond",
+        "model": "grok 4.6",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "gpqa_diamond",
+        "model": "gemini 3.8 flash",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "gpqa_diamond",
+        "model": "gemini 3.7 flash",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "gpqa_diamond",
+        "model": "qwen3.8 max",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "gpqa_diamond",
+        "model": "gemini 3.6 flash",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "gpqa_diamond",
+        "model": "claude opus 5",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "gpqa_diamond",
+        "model": "claude fable 5.1",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "gpqa_diamond",
+        "model": "claude fable 5",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "gpqa_diamond",
+        "model": "gpt 5.5",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "gpqa_diamond",
+        "model": "kimi k3",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "gpqa_diamond",
+        "model": "grok 4.5",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "gpqa_diamond",
+        "model": "gemini 3.5 flash",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "gpqa_diamond",
+        "model": "minimax m3",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "gpqa_diamond",
+        "model": "claude opus 4.8",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "gpqa_diamond",
+        "model": "deepseek v4 pro 0813",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "gpqa_diamond",
+        "model": "gpt 5.6 luna",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "gpqa_diamond",
+        "model": "gemini 3 pro",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "gpqa_diamond",
+        "model": "gpt 5.2",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "gpqa_diamond",
+        "model": "gpt 5.4 (xhigh)",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "gpqa_diamond",
+        "model": "grok 4.3",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "gpqa_diamond",
+        "model": "muse spark 1.1",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "gpqa_diamond",
+        "model": "gpt 5.6 terra",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "gpqa_diamond",
+        "model": "qwen 3.7 max",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "gpqa_diamond",
+        "model": "claude opus 4.7",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "gpqa_diamond",
+        "model": "deepseek v4 flash 0731",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "gpqa_diamond",
+        "model": "muse spark",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "gpqa_diamond",
+        "model": "claude opus 4.6 (thinking)",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "gpqa_diamond",
+        "model": "deepseek v4",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "gpqa_diamond",
+        "model": "kimi k2.6",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "gpqa_diamond",
+        "model": "claude sonnet 5",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "gpqa_diamond",
+        "model": "qwen 3.8 27b",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "gpqa_diamond",
+        "model": "grok 4.20 (reasoning)",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "gpqa_diamond",
+        "model": "grok 4",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "gpqa_diamond",
+        "model": "glm 5.3",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "gpqa_diamond",
+        "model": "gemini 3 flash",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "gpqa_diamond",
+        "model": "qwen 3.5 plus",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "gpqa_diamond",
+        "model": "qwen 3.6 plus",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "gpqa_diamond",
+        "model": "inkling",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "gpqa_diamond",
+        "model": "gpt 5.1",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "gpqa_diamond",
+        "model": "minimax m2.7",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "gpqa_diamond",
+        "model": "glm 5.3 flash",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "gpqa_diamond",
+        "model": "nemotron 3 ultra",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "gpqa_diamond",
+        "model": "claude opus 4.5 (thinking)",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "gpqa_diamond",
+        "model": "gpt 5",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "gpqa_diamond",
+        "model": "glm 5.2",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "gpqa_diamond",
+        "model": "claude sonnet 4.6",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "gpqa_diamond",
+        "model": "grok 4 fast (reasoning)",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "gpqa_diamond",
+        "model": "ling 3.0 flash",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "gpqa_diamond",
+        "model": "qwen 3 max thinking",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "gpqa_diamond",
+        "model": "glm 5.1",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "gpqa_diamond",
+        "model": "grok 4.1 fast (reasoning)",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "gpqa_diamond",
+        "model": "o3",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "gpqa_diamond",
+        "model": "kimi k2.5",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "gpqa_diamond",
+        "model": "gemini 3.5 flash lite",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "gpqa_diamond",
+        "model": "inkling small",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "gpqa_diamond",
+        "model": "glm 5",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "gpqa_diamond",
+        "model": "gpt 5.4 mini",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "gpqa_diamond",
+        "model": "qwen 3.5 flash",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "gpqa_diamond",
+        "model": "mimo v2.5 pro",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "gpqa_diamond",
+        "model": "minimax m2.5",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "gpqa_diamond",
+        "model": "claude sonnet 4.5 (thinking)",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "gpqa_diamond",
+        "model": "gemini 2.5 flash preview (9/25) (nonthinking)",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "gpqa_diamond",
+        "model": "mimo v2.5",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "gpqa_diamond",
+        "model": "gemini 3.1 flash lite preview",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "gpqa_diamond",
+        "model": "gemini 2.5 pro exp",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "gpqa_diamond",
+        "model": "gpt 5 mini",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "gpqa_diamond",
+        "model": "deepseek v3.2 (thinking)",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "gpqa_diamond",
+        "model": "glm 4.7",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "gpqa_diamond",
+        "model": "claude opus 4.5 (nonthinking)",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "gpqa_diamond",
+        "model": "qwen 3 max",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "gpqa_diamond",
+        "model": "grok 3 mini reasoning",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "gpqa_diamond",
+        "model": "gpt oss 120b",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "gpqa_diamond",
+        "model": "minimax m2.1",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "gpqa_diamond",
+        "model": "kimi k2 thinking",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "gpqa_diamond",
+        "model": "qwen 3 max preview",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "gpqa_diamond",
+        "model": "gpt 5.4 nano",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "gpqa_diamond",
+        "model": "gemini 2.5 flash preview (9/25) (thinking)",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "gpqa_diamond",
+        "model": "claude opus 4.1 (thinking)",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "gpqa_diamond",
+        "model": "deepseek v3.2 (nonthinking)",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "gpqa_diamond",
+        "model": "o3 mini",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "gpqa_diamond",
+        "model": "claude 3.7 sonnet (thinking)",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "gpqa_diamond",
+        "model": "claude sonnet 4 (thinking)",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "gpqa_diamond",
+        "model": "o4 mini",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "gpqa_diamond",
+        "model": "glm 4.6",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "gpqa_diamond",
+        "model": "grok 3",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "gpqa_diamond",
+        "model": "o1",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "gpqa_diamond",
+        "model": "claude haiku 4.5 (thinking)",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "gpqa_diamond",
+        "model": "glm 4.5",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "gpqa_diamond",
+        "model": "claude opus 4 (nonthinking)",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "gpqa_diamond",
+        "model": "kimi k2 instruct",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "gpqa_diamond",
+        "model": "gemini 2.5 flash lite (9/25) (thinking)",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "gpqa_diamond",
+        "model": "qwen 3 (235b)",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "gpqa_diamond",
+        "model": "claude opus 4.1 (nonthinking)",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "gpqa_diamond",
+        "model": "llama 4 maverick",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "gpqa_diamond",
+        "model": "claude sonnet 4 (nonthinking)",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "gpqa_diamond",
+        "model": "gpt oss 20b",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "gpqa_diamond",
+        "model": "mistral large 3",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "gpqa_diamond",
+        "model": "gpt 4.1 mini",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "gpqa_diamond",
+        "model": "claude 3.7 sonnet (nonthinking)",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "gpqa_diamond",
+        "model": "gpt 4.1",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "gpqa_diamond",
+        "model": "gemini 2.0 flash (001)",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "gpqa_diamond",
+        "model": "grok 4.1 fast non reasoning",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "gpqa_diamond",
+        "model": "gemini 2.5 flash lite (9/25) (nonthinking)",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "gpqa_diamond",
+        "model": "gpt 5 nano",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "gpqa_diamond",
+        "model": "llama 3.3 nemotron super (thinking)",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "gpqa_diamond",
+        "model": "magistral medium 1.2 (09/2025)",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "gpqa_diamond",
+        "model": "grok 4 fast (non reasoning)",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "gpqa_diamond",
+        "model": "deepseek v3 (03/24/2025)",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "gpqa_diamond",
+        "model": "claude 3.5 sonnet latest",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "gpqa_diamond",
+        "model": "mimo v2 flash",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "gpqa_diamond",
+        "model": "gemini 1.5 pro (002)",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "gpqa_diamond",
+        "model": "magistral small 1.2 (09/2025)",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "gpqa_diamond",
+        "model": "gemini 2.5 flash preview 4/17 (nonthinking)",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "gpqa_diamond",
+        "model": "laguna xs.2",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "gpqa_diamond",
+        "model": "deepseek v3",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "gpqa_diamond",
+        "model": "gpt 4o (2024 11 20)",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "gpqa_diamond",
+        "model": "gpt 4.1 nano",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "gpqa_diamond",
+        "model": "mistral small (02/2024)",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "gpqa_diamond",
+        "model": "grok 2",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "gpqa_diamond",
+        "model": "gpt 4o (2024 05 13)",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "gpqa_diamond",
+        "model": "llama 3.3 instruct turbo (70b)",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "gpqa_diamond",
+        "model": "command a",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "gpqa_diamond",
+        "model": "mistral large (11/2024)",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "gpqa_diamond",
+        "model": "llama 3.3 nemotron super (nonthinking)",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "gpqa_diamond",
+        "model": "llama 4 scout",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "gpqa_diamond",
+        "model": "gemini 1.5 flash (002)",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "gpqa_diamond",
+        "model": "mistral small 3.1 (03/2025)",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "gpqa_diamond",
+        "model": "gpt 4o mini",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "gpqa_diamond",
+        "model": "claude 3.5 haiku latest",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "gpqa_diamond",
+        "model": "jamba 1.6 large",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "gpqa_diamond",
+        "model": "mistral medium 3.5",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "gpqa_diamond",
+        "model": "jamba 1.6 mini",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "gpqa_diamond",
+        "model": "command r+",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "gpqa_diamond",
+        "model": "gpt 3.5",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "gpqa_diamond",
+        "model": "laguna m.1",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "mmlu_pro",
+        "model": "claude fable 5.1",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "mmlu_pro",
+        "model": "claude opus 5",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "mmlu_pro",
+        "model": "claude fable 5",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "mmlu_pro",
+        "model": "gemini 3.1 pro preview",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "mmlu_pro",
+        "model": "gemini 3.8 flash",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "mmlu_pro",
+        "model": "gemini 3.7 flash",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "mmlu_pro",
+        "model": "gemini 3 pro",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "mmlu_pro",
+        "model": "claude opus 4.7",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "mmlu_pro",
+        "model": "claude opus 4.8",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "mmlu_pro",
+        "model": "gemini 3.5 flash",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "mmlu_pro",
+        "model": "grok 4.6",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "mmlu_pro",
+        "model": "qwen 3.7 max",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "mmlu_pro",
+        "model": "gemini 3.6 flash",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "mmlu_pro",
+        "model": "grok 4.5",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "mmlu_pro",
+        "model": "claude opus 4.6 (thinking)",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "mmlu_pro",
+        "model": "gpt 5.6 sol",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "mmlu_pro",
+        "model": "muse spark 1.1",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "mmlu_pro",
+        "model": "qwen3.8 max",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "mmlu_pro",
+        "model": "gemini 3 flash",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "mmlu_pro",
+        "model": "muse spark 1.2",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "mmlu_pro",
+        "model": "gpt 5.5",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "mmlu_pro",
+        "model": "kimi k3",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "mmlu_pro",
+        "model": "claude opus 4.1 (thinking)",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "mmlu_pro",
+        "model": "qwen 3.6 plus",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "mmlu_pro",
+        "model": "kimi k2.6",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "mmlu_pro",
+        "model": "claude sonnet 5",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "mmlu_pro",
+        "model": "gpt 5.4 (xhigh)",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "mmlu_pro",
+        "model": "claude sonnet 4.5 (thinking)",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "mmlu_pro",
+        "model": "claude sonnet 4.6",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "mmlu_pro",
+        "model": "muse spark",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "mmlu_pro",
+        "model": "claude opus 4.5 (thinking)",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "mmlu_pro",
+        "model": "deepseek v4",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "mmlu_pro",
+        "model": "claude opus 4.1 (nonthinking)",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "mmlu_pro",
+        "model": "qwen 3.5 plus",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "mmlu_pro",
+        "model": "minimax m2.1",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "mmlu_pro",
+        "model": "deepseek v4 pro 0813",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "mmlu_pro",
+        "model": "glm 5.1",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "mmlu_pro",
+        "model": "glm 5.3",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "mmlu_pro",
+        "model": "glm 5.2",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "mmlu_pro",
+        "model": "gpt 5.6 terra",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "mmlu_pro",
+        "model": "gpt 5",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "mmlu_pro",
+        "model": "gpt 5.1",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "mmlu_pro",
+        "model": "inkling",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "mmlu_pro",
+        "model": "grok 4.20 (reasoning)",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "mmlu_pro",
+        "model": "gemini 3.1 flash lite preview",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "mmlu_pro",
+        "model": "gpt 5.2",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "mmlu_pro",
+        "model": "deepseek v4 flash 0731",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "mmlu_pro",
+        "model": "claude opus 4 (nonthinking)",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "mmlu_pro",
+        "model": "glm 5.3 flash",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "mmlu_pro",
+        "model": "gpt 5.6 luna",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "mmlu_pro",
+        "model": "glm 5",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "mmlu_pro",
+        "model": "kimi k2.5",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "mmlu_pro",
+        "model": "grok 4.3",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "mmlu_pro",
+        "model": "gemini 3.5 flash lite",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "mmlu_pro",
+        "model": "nemotron 3 ultra",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "mmlu_pro",
+        "model": "o3",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "mmlu_pro",
+        "model": "claude opus 4.5 (nonthinking)",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "mmlu_pro",
+        "model": "inkling small",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "mmlu_pro",
+        "model": "grok 4",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "mmlu_pro",
+        "model": "qwen 3 max thinking",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "mmlu_pro",
+        "model": "deepseek v3.2 (thinking)",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "mmlu_pro",
+        "model": "mimo v2.5 pro",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "mmlu_pro",
+        "model": "gpt 5.4 mini",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "mmlu_pro",
+        "model": "qwen 3 max",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "mmlu_pro",
+        "model": "qwen 3.8 27b",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "mmlu_pro",
+        "model": "minimax m3",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "mmlu_pro",
+        "model": "grok 4.1 fast (reasoning)",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "mmlu_pro",
+        "model": "qwen 3.5 flash",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "mmlu_pro",
+        "model": "gemini 2.5 pro exp",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "mmlu_pro",
+        "model": "claude sonnet 4 (thinking)",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "mmlu_pro",
+        "model": "gemini 2.5 flash preview (9/25) (nonthinking)",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "mmlu_pro",
+        "model": "gemini 2.5 flash preview (9/25) (thinking)",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "mmlu_pro",
+        "model": "qwen 3 max preview",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "mmlu_pro",
+        "model": "o1",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "mmlu_pro",
+        "model": "deepseek r1",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "mmlu_pro",
+        "model": "deepseek v3.2 (nonthinking)",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "mmlu_pro",
+        "model": "mimo v2.5",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "mmlu_pro",
+        "model": "glm 4.7",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "mmlu_pro",
+        "model": "claude 3.7 sonnet (thinking)",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "mmlu_pro",
+        "model": "gpt 5 mini",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "mmlu_pro",
+        "model": "glm 4.6",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "mmlu_pro",
+        "model": "ling 3.0 flash",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "mmlu_pro",
+        "model": "grok 3 mini reasoning",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "mmlu_pro",
+        "model": "qwen 3 (235b)",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "mmlu_pro",
+        "model": "glm 4.5",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "mmlu_pro",
+        "model": "kimi k2 thinking",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "mmlu_pro",
+        "model": "claude 3.7 sonnet (nonthinking)",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "mmlu_pro",
+        "model": "o4 mini",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "mmlu_pro",
+        "model": "gpt 4.1",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "mmlu_pro",
+        "model": "minimax m2.7",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "mmlu_pro",
+        "model": "minimax m2.5",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "mmlu_pro",
+        "model": "grok 3",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "mmlu_pro",
+        "model": "mistral large 3",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "mmlu_pro",
+        "model": "grok 4 fast (reasoning)",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "mmlu_pro",
+        "model": "deepseek v3 (03/24/2025)",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "mmlu_pro",
+        "model": "claude sonnet 4 (nonthinking)",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "mmlu_pro",
+        "model": "llama 4 maverick",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "mmlu_pro",
+        "model": "kimi k2 instruct",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "mmlu_pro",
+        "model": "gpt oss 120b",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "mmlu_pro",
+        "model": "gemini 2.5 flash lite (9/25) (thinking)",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "mmlu_pro",
+        "model": "claude haiku 4.5 (thinking)",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "mmlu_pro",
+        "model": "o3 mini",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "mmlu_pro",
+        "model": "gemini 2.5 flash lite (9/25) (nonthinking)",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "mmlu_pro",
+        "model": "claude 3.5 sonnet latest",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "mmlu_pro",
+        "model": "gemini 2.0 flash (001)",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "mmlu_pro",
+        "model": "gpt 4.1 mini",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "mmlu_pro",
+        "model": "gpt 5.4 nano",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "mmlu_pro",
+        "model": "gpt 5 nano",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "mmlu_pro",
+        "model": "grok 2",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "mmlu_pro",
+        "model": "mistral medium 3.5",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "mmlu_pro",
+        "model": "gemini 1.5 pro (002)",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "mmlu_pro",
+        "model": "mistral medium 3.1 (05/2025)",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "mmlu_pro",
+        "model": "grok 4.1 fast non reasoning",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "mmlu_pro",
+        "model": "gpt 4o (2024 08 06)",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "mmlu_pro",
+        "model": "deepseek v3",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "mmlu_pro",
+        "model": "gpt 4o (2024 11 20)",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "mmlu_pro",
+        "model": "gpt oss 20b",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "mmlu_pro",
+        "model": "llama 3.3 nemotron super (nonthinking)",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "mmlu_pro",
+        "model": "grok 4 fast (non reasoning)",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "mmlu_pro",
+        "model": "llama 3.3 instruct turbo (70b)",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "mmlu_pro",
+        "model": "mistral large (11/2024)",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "mmlu_pro",
+        "model": "llama 4 scout",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "mmlu_pro",
+        "model": "llama 3.3 nemotron super (thinking)",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "mmlu_pro",
+        "model": "command a",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "mmlu_pro",
+        "model": "laguna xs.2",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "mmlu_pro",
+        "model": "laguna m.1",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "mmlu_pro",
+        "model": "magistral medium 1.2 (09/2025)",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "mmlu_pro",
+        "model": "mistral small 3.1 (03/2025)",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "mmlu_pro",
+        "model": "gemini 1.5 flash (002)",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "mmlu_pro",
+        "model": "mistral small (02/2024)",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "mmlu_pro",
+        "model": "claude 3.5 haiku latest",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "mmlu_pro",
+        "model": "gpt 4.1 nano",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "mmlu_pro",
+        "model": "gpt 4o mini",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "mmlu_pro",
+        "model": "magistral small 1.2 (09/2025)",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "mmlu_pro",
+        "model": "jamba 1.6 large",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "mmlu_pro",
+        "model": "command r+",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "mmlu_pro",
+        "model": "jamba 1.6 mini",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "swebench_verified",
+        "model": "claude opus 5",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "swebench_verified",
+        "model": "deepseek v4 pro 0813",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "swebench_verified",
+        "model": "gpt 5.6 sol",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "swebench_verified",
+        "model": "grok 4.6",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "swebench_verified",
+        "model": "gpt 5.6 terra",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "swebench_verified",
+        "model": "glm 5.3",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "swebench_verified",
+        "model": "claude fable 5",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "swebench_verified",
+        "model": "kimi k3",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "swebench_verified",
+        "model": "gpt 5.6 luna",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "swebench_verified",
+        "model": "glm 5.3 flash",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "swebench_verified",
+        "model": "deepseek v4 flash 0731",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "swebench_verified",
+        "model": "claude opus 4.8",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "swebench_verified",
+        "model": "grok 4.5",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "swebench_verified",
+        "model": "muse spark 1.2",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "swebench_verified",
+        "model": "qwen 3.8 27b",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "swebench_verified",
+        "model": "qwen3.8 max",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "swebench_verified",
+        "model": "glm 5.2",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "swebench_verified",
+        "model": "gpt 5.5",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "swebench_verified",
+        "model": "inkling small",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "swebench_verified",
+        "model": "muse spark 1.1",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "swebench_verified",
+        "model": "claude opus 4.7",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "swebench_verified",
+        "model": "gemini 3.7 flash",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "swebench_verified",
+        "model": "gemini 3.8 flash",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "swebench_verified",
+        "model": "gemini 3.6 flash",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "swebench_verified",
+        "model": "claude sonnet 5",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "swebench_verified",
+        "model": "gemini 3.5 flash",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "swebench_verified",
+        "model": "gemini 3.1 pro preview",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "swebench_verified",
+        "model": "gpt 5.4 (xhigh)",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "swebench_verified",
+        "model": "claude opus 4.6 (thinking)",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "swebench_verified",
+        "model": "kimi k2.7 code",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "swebench_verified",
+        "model": "gpt 5.3 codex",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "swebench_verified",
+        "model": "inkling",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "swebench_verified",
+        "model": "claude sonnet 4.6",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "swebench_verified",
+        "model": "deepseek v4",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "swebench_verified",
+        "model": "claude opus 4.5 (thinking)",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "swebench_verified",
+        "model": "gemini 3 pro",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "swebench_verified",
+        "model": "glm 5.1",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "swebench_verified",
+        "model": "kimi k2.6",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "swebench_verified",
+        "model": "gpt 5.2",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "swebench_verified",
+        "model": "gemini 3 flash",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "swebench_verified",
+        "model": "gemini 3.5 flash lite",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "swebench_verified",
+        "model": "minimax m3",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "swebench_verified",
+        "model": "minimax m2.1",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "swebench_verified",
+        "model": "muse spark",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "swebench_verified",
+        "model": "minimax m2.5",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "swebench_verified",
+        "model": "mimo v2.5 pro",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "swebench_verified",
+        "model": "minimax m2.7",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "swebench_verified",
+        "model": "qwen 3.6 plus",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "swebench_verified",
+        "model": "gpt 5.4 mini",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "swebench_verified",
+        "model": "qwen 3.6 max preview",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "swebench_verified",
+        "model": "gpt 5.2 codex",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "swebench_verified",
+        "model": "grok 4.20 (reasoning)",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "swebench_verified",
+        "model": "grok 4.3",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "swebench_verified",
+        "model": "glm 5",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "swebench_verified",
+        "model": "qwen 3.5 plus",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "swebench_verified",
+        "model": "mimo v2.5",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "swebench_verified",
+        "model": "kimi k2.5",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "swebench_verified",
+        "model": "claude sonnet 4.5 (thinking)",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "swebench_verified",
+        "model": "qwen 3.6 27b",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "swebench_verified",
+        "model": "gpt 5.4 nano",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "swebench_verified",
+        "model": "gpt 5.1",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "swebench_verified",
+        "model": "glm 4.7",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "swebench_verified",
+        "model": "gpt 5",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "swebench_verified",
+        "model": "nemotron 3 ultra",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "swebench_verified",
+        "model": "qwen 3.7 max",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "swebench_verified",
+        "model": "deepseek v3.2 (thinking)",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "swebench_verified",
+        "model": "claude haiku 4.5 (thinking)",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "swebench_verified",
+        "model": "mistral medium 3.5",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "swebench_verified",
+        "model": "ling 3.0 flash",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "swebench_verified",
+        "model": "qwen 3.5 flash",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "swebench_verified",
+        "model": "gemini 3.1 flash lite preview",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "swebench_verified",
+        "model": "devstral 2",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "swebench_verified",
+        "model": "gpt 5 mini",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "swebench_verified",
+        "model": "kimi k2 thinking",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "swebench_verified",
+        "model": "grok 4",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "swebench_verified",
+        "model": "laguna m.1",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "swebench_verified",
+        "model": "laguna xs.2",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "swebench_verified",
+        "model": "gemini 2.5 pro",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "swebench_verified",
+        "model": "nemotron 3.5 lightning",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "swebench_verified",
+        "model": "grok 4 fast (reasoning)",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "swebench_verified",
+        "model": "grok 4.1 fast (reasoning)",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "swebench_verified",
+        "model": "mistral large 3",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "swebench_verified",
+        "model": "gpt oss 120b",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "swebench_verified",
+        "model": "command a",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "livecodebench",
+        "model": "claude fable 5.1",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "livecodebench",
+        "model": "claude fable 5",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "livecodebench",
+        "model": "gemini 3.8 flash",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "livecodebench",
+        "model": "claude opus 5",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "livecodebench",
+        "model": "gemini 3.7 flash",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "livecodebench",
+        "model": "gemini 3.1 pro preview",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "livecodebench",
+        "model": "grok 4.6",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "livecodebench",
+        "model": "gemini 3.6 flash",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "livecodebench",
+        "model": "gpt 5.2 codex",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "livecodebench",
+        "model": "qwen3.8 max",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "livecodebench",
+        "model": "claude opus 4.8",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "livecodebench",
+        "model": "gemini 3.5 flash",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "livecodebench",
+        "model": "deepseek v4 pro 0813",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "livecodebench",
+        "model": "deepseek v4",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "livecodebench",
+        "model": "grok 4.5",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "livecodebench",
+        "model": "gpt 5.3 codex",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "livecodebench",
+        "model": "deepseek v4 flash 0731",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "livecodebench",
+        "model": "kimi k3",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "livecodebench",
+        "model": "qwen 3.7 max",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "livecodebench",
+        "model": "kimi k2.6",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "livecodebench",
+        "model": "gpt 5 mini",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "livecodebench",
+        "model": "gpt 5.1",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "livecodebench",
+        "model": "gemini 3 pro",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "livecodebench",
+        "model": "nemotron 3 ultra",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "livecodebench",
+        "model": "qwen 3.6 plus",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "livecodebench",
+        "model": "inkling small",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "livecodebench",
+        "model": "gpt 5.6 terra",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "livecodebench",
+        "model": "gpt 5",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "livecodebench",
+        "model": "muse spark 1.1",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "livecodebench",
+        "model": "gemini 3 flash",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "livecodebench",
+        "model": "gpt 5.1 codex",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "livecodebench",
+        "model": "inkling",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "livecodebench",
+        "model": "gpt 5.2",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "livecodebench",
+        "model": "qwen 3.5 plus",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "livecodebench",
+        "model": "gpt 5.5",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "livecodebench",
+        "model": "claude opus 4.7",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "livecodebench",
+        "model": "gpt 5 codex",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "livecodebench",
+        "model": "claude opus 4.6 (thinking)",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "livecodebench",
+        "model": "grok 4.3",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "livecodebench",
+        "model": "grok 4.20 (reasoning)",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "livecodebench",
+        "model": "gpt 5.4 (xhigh)",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "livecodebench",
+        "model": "gpt 5.4 nano",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "livecodebench",
+        "model": "qwen 3.8 27b",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "livecodebench",
+        "model": "ling 3.0 flash",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "livecodebench",
+        "model": "o3",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "livecodebench",
+        "model": "kimi k2.5",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "livecodebench",
+        "model": "claude opus 4.5 (thinking)",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "livecodebench",
+        "model": "gpt 5.1 codex max",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "livecodebench",
+        "model": "qwen 3.5 flash",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "livecodebench",
+        "model": "grok 4",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "livecodebench",
+        "model": "gpt oss 120b",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "livecodebench",
+        "model": "gpt 5.6 sol",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "livecodebench",
+        "model": "claude sonnet 5",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "livecodebench",
+        "model": "glm 4.7",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "livecodebench",
+        "model": "o4 mini",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "livecodebench",
+        "model": "minimax m3",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "livecodebench",
+        "model": "claude sonnet 4.6",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "livecodebench",
+        "model": "kimi k2.7 code",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "livecodebench",
+        "model": "glm 5",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "livecodebench",
+        "model": "minimax m2.1",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "livecodebench",
+        "model": "mimo v2.5",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "livecodebench",
+        "model": "gpt 5.4 mini",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "livecodebench",
+        "model": "glm 5.1",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "livecodebench",
+        "model": "mimo v2.5 pro",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "livecodebench",
+        "model": "glm 4.6",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "livecodebench",
+        "model": "deepseek v3.2 (thinking)",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "livecodebench",
+        "model": "grok 4.1 fast (reasoning)",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "livecodebench",
+        "model": "glm 5.3",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "livecodebench",
+        "model": "glm 5.3 flash",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "livecodebench",
+        "model": "gpt oss 20b",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "livecodebench",
+        "model": "gemini 3.1 flash lite preview",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "livecodebench",
+        "model": "minimax m2.7",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "livecodebench",
+        "model": "minimax m2.5",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "livecodebench",
+        "model": "gemini 2.5 pro preview",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "livecodebench",
+        "model": "gemini 3.5 flash lite",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "livecodebench",
+        "model": "grok 4 fast (reasoning)",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "livecodebench",
+        "model": "qwen 3 max",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "livecodebench",
+        "model": "grok 3 mini reasoning",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "livecodebench",
+        "model": "gemini 2.5 flash preview (9/25) (thinking)",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "livecodebench",
+        "model": "gemini 2.5 flash preview (9/25) (nonthinking)",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "livecodebench",
+        "model": "claude opus 4.5 (nonthinking)",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "livecodebench",
+        "model": "magistral medium 1.2 (09/2025)",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "livecodebench",
+        "model": "claude sonnet 4.5 (thinking)",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "livecodebench",
+        "model": "magistral small 1.2 (09/2025)",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "livecodebench",
+        "model": "o3 mini",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "livecodebench",
+        "model": "gemini 2.5 flash lite (9/25) (thinking)",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "livecodebench",
+        "model": "qwen 3 (235b)",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "livecodebench",
+        "model": "kimi k2 instruct",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "livecodebench",
+        "model": "deepseek r1",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "livecodebench",
+        "model": "gpt 5 nano",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "livecodebench",
+        "model": "claude opus 4 (thinking)",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "livecodebench",
+        "model": "deepseek v3.2 (nonthinking)",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "livecodebench",
+        "model": "glm 5.2",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "livecodebench",
+        "model": "laguna m.1",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "livecodebench",
+        "model": "laguna xs.2",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "livecodebench",
+        "model": "gemini 2.5 flash lite (9/25) (nonthinking)",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "livecodebench",
+        "model": "glm 4.5",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "livecodebench",
+        "model": "qwen 3 max preview",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "livecodebench",
+        "model": "claude opus 4.1 (thinking)",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "livecodebench",
+        "model": "deepseek v3 (03/24/2025)",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "livecodebench",
+        "model": "claude opus 4.1 (nonthinking)",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "livecodebench",
+        "model": "kimi k2 thinking",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "livecodebench",
+        "model": "claude opus 4 (nonthinking)",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "livecodebench",
+        "model": "claude sonnet 4 (thinking)",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "livecodebench",
+        "model": "grok code fast",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "livecodebench",
+        "model": "claude 3.7 sonnet (thinking)",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "livecodebench",
+        "model": "claude sonnet 4 (nonthinking)",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "livecodebench",
+        "model": "llama 3.3 nemotron super (thinking)",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "livecodebench",
+        "model": "gpt 4.1 mini",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "livecodebench",
+        "model": "gemini 2.5 flash preview 4/17 (nonthinking)",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "livecodebench",
+        "model": "claude 3.7 sonnet (nonthinking)",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "livecodebench",
+        "model": "mistral large 3",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "livecodebench",
+        "model": "gpt 4.1",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "livecodebench",
+        "model": "grok 3",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "livecodebench",
+        "model": "devstral 2",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "livecodebench",
+        "model": "o1",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "livecodebench",
+        "model": "claude 3.5 sonnet latest",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "livecodebench",
+        "model": "llama 4 maverick",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "livecodebench",
+        "model": "gemini 2.5 flash preview 4/17 (thinking)",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "livecodebench",
+        "model": "grok 4 fast (non reasoning)",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "livecodebench",
+        "model": "mistral medium 3.1 (05/2025)",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "livecodebench",
+        "model": "gemini 2.0 flash (001)",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "livecodebench",
+        "model": "gpt 4o (2024 11 20)",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "livecodebench",
+        "model": "devstral small 2",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "livecodebench",
+        "model": "gpt 4.1 nano",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "livecodebench",
+        "model": "grok 4.1 fast non reasoning",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "livecodebench",
+        "model": "claude 3.5 haiku latest",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "livecodebench",
+        "model": "gemini 1.5 pro (002)",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "livecodebench",
+        "model": "claude haiku 4.5 (thinking)",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "livecodebench",
+        "model": "grok 2",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "livecodebench",
+        "model": "llama 4 scout",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "livecodebench",
+        "model": "mistral large (11/2024)",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "livecodebench",
+        "model": "gemini 1.5 flash (002)",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "livecodebench",
+        "model": "llama 3.3 instruct turbo (70b)",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "livecodebench",
+        "model": "llama 3.3 nemotron super (nonthinking)",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "livecodebench",
+        "model": "command a",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "livecodebench",
+        "model": "mistral small 3.1 (03/2025)",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "livecodebench",
+        "model": "gpt 4o mini",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "livecodebench",
+        "model": "jamba 1.6 large",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "livecodebench",
+        "model": "command r+",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "livecodebench",
+        "model": "mistral small (02/2024)",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      },
+      {
+        "benchmark": "livecodebench",
+        "model": "jamba 1.6 mini",
+        "as_of": "2026-09-01",
+        "reason": "expired"
+      }
+    ],
     "note": "Usage is not capability or eligibility. Missing data is not evidence of a weak model."
   }
 }

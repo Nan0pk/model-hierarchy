@@ -105,7 +105,7 @@ Source-native rankings. **Scores from different boards are not interchangeable.*
 
 ### Artificial Analysis — Intelligence Index v5.0.2
 
-[Source](https://artificialanalysis.ai/leaderboards/models) · 129 scored entries · published: not supplied · observed: 2026-11-30 · **available**
+[Source](https://artificialanalysis.ai/leaderboards/models) · 129 scored entries · published: not supplied · observed: 2026-12-02 · **available**
 
 | Rank | Model / configuration | Score |
 |---|---|---|
@@ -126,7 +126,7 @@ Source-native Intelligence Index v5.0.2 (CritPt v2 regrade across the 9-benchmar
 
 ### Arena — Text · style-controlled · overall
 
-[Source](https://arena.ai/leaderboard/text) · 427 scored entries · published: 2026-11-22 · observed: 2026-11-30 · **available**
+[Source](https://arena.ai/leaderboard/text) · 427 scored entries · published: 2026-11-22 · observed: 2026-12-02 · **available**
 
 | Rank | Model / configuration | Score |
 |---|---|---|
@@ -145,7 +145,7 @@ Official text_style_control dataset, overall category only. Not the raw text, co
 
 ### LiveBench — LiveBench 2.0
 
-[Source](https://livebench.ai/) · 41 scored entries · published: 2026-11-11 · observed: 2026-11-30 · **available**
+[Source](https://livebench.ai/) · 42 scored entries · published: 2026-11-11 · observed: 2026-12-02 · **available**
 
 | Rank | Model / configuration | Score |
 |---|---|---|
@@ -164,7 +164,7 @@ LiveBench 2.0 official release feed, NOT the retired LiveBench overall benchmark
 
 ### Terminal-Bench — Terminal-Bench 4.1
 
-[Source](https://www.tbench.ai/) · 67 scored entries · published: 2026-11-26 · observed: 2026-11-30 · **available**
+[Source](https://www.tbench.ai/) · 68 scored entries · published: 2026-12-01 · observed: 2026-12-02 · **available**
 
 | Rank | Model / configuration | Score |
 |---|---|---|
@@ -195,9 +195,10 @@ publishes rankings. Usage is context-only, split aliases count once, and data ga
 
 **Experimental composite withheld.**
 
-- No comparable data for entire pillars: agentic, math.
+- Only 0 comparable models; need at least 5.
+- No comparable data for entire pillars: agentic, coding, human_preference, knowledge_reasoning, math.
 
-536 models remain in the evidence roster; none are deleted for being absent from a usage top ten. Use the source-native rankings above. Missing data is not a low score.
+427 models remain in the evidence roster; none are deleted for being absent from a usage top ten. Use the source-native rankings above. Missing data is not a low score.
 
 <!-- composite:end -->
 
