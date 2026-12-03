@@ -105,7 +105,7 @@ Source-native rankings. **Scores from different boards are not interchangeable.*
 
 ### Artificial Analysis — Intelligence Index v5.0.2
 
-[Source](https://artificialanalysis.ai/leaderboards/models) · 129 scored entries · published: not supplied · observed: 2026-12-02 · **available**
+[Source](https://artificialanalysis.ai/leaderboards/models) · 129 scored entries · published: not supplied · observed: 2026-12-03 · **available**
 
 | Rank | Model / configuration | Score |
 |---|---|---|
@@ -143,9 +143,11 @@ Source-native Intelligence Index v5.0.2 (CritPt v2 regrade across the 9-benchmar
 
 Official text_style_control dataset, overall category only. Not the raw text, coding, or agent board. Retains the full source roster, including historical models. A recent board publication does not mean every model was recently released or re-evaluated. Source 95% intervals and vote counts are preserved; adjacent ranks are not claims of statistical separation.
 
+> Last refresh failed; retaining the last valid snapshot.
+
 ### LiveBench — LiveBench 2.0
 
-[Source](https://livebench.ai/) · 42 scored entries · published: 2026-11-11 · observed: 2026-12-02 · **available**
+[Source](https://livebench.ai/) · 43 scored entries · published: 2026-11-11 · observed: 2026-12-03 · **available**
 
 | Rank | Model / configuration | Score |
 |---|---|---|
@@ -164,7 +166,7 @@ LiveBench 2.0 official release feed, NOT the retired LiveBench overall benchmark
 
 ### Terminal-Bench — Terminal-Bench 4.1
 
-[Source](https://www.tbench.ai/) · 68 scored entries · published: 2026-12-01 · observed: 2026-12-02 · **available**
+[Source](https://www.tbench.ai/) · 68 scored entries · published: 2026-12-01 · observed: 2026-12-03 · **available**
 
 | Rank | Model / configuration | Score |
 |---|---|---|

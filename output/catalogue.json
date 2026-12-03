@@ -3372,6 +3372,12 @@
       "livebench"
     ]
   },
+  "glm 5.4": {
+    "model": "GLM-5.4",
+    "boards": [
+      "livebench"
+    ]
+  },
   "grok 4.7": {
     "model": "Grok 4.7",
     "boards": [

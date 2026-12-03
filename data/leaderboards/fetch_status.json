@@ -2,21 +2,21 @@
   "artificial_analysis": {
     "status": "ok",
     "rows": 129,
-    "attempted_at": "2026-12-02T00:48:53+00:00"
+    "attempted_at": "2026-12-03T05:58:44+00:00"
   },
   "arena_text": {
-    "status": "ok",
-    "rows": 427,
-    "attempted_at": "2026-12-02T00:48:53+00:00"
+    "status": "failed",
+    "error": "https://datasets-server.huggingface.co/filter -> HTTP 503",
+    "attempted_at": "2026-12-03T05:58:45+00:00"
   },
   "livebench": {
     "status": "ok",
-    "rows": 42,
-    "attempted_at": "2026-12-02T00:48:53+00:00"
+    "rows": 43,
+    "attempted_at": "2026-12-03T05:58:45+00:00"
   },
   "terminal_bench": {
     "status": "ok",
     "rows": 68,
-    "attempted_at": "2026-12-02T00:48:55+00:00"
+    "attempted_at": "2026-12-03T05:58:47+00:00"
   }
 }
