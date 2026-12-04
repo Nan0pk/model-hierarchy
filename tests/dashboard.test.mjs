@@ -378,7 +378,7 @@ test('per-board freshness windows match each publisher cadence', () => {
 test('published subscriptions.json matches live client reconcileSubscriptions and clears expired boards', async () => {
   const leaderboards = JSON.parse(await readFile(new URL('../output/leaderboards.json', import.meta.url), 'utf8'));
   const published = JSON.parse(await readFile(new URL('../output/subscriptions.json', import.meta.url), 'utf8'));
-  const now = new Date('2026-12-04T12:00:00Z');
+  const now = new Date(leaderboards.generated_at || Date.now());
   const atlas = atlasHierarchy(leaderboards.boards, leaderboards.freshness, false, now, leaderboards.aliases || {});
   const live = helpers.reconcileSubscriptions(published, leaderboards, atlas, now);
   for (const [pid, p] of Object.entries(published.providers)) {
@@ -394,11 +394,18 @@ test('published subscriptions.json matches live client reconcileSubscriptions an
     }
   }
   // When snapshots expire in the future without a rebuild, subscription scores clear rather than staying frozen.
-  const future = new Date('2028-01-01T00:00:00Z');
+  const future = new Date(now.getTime() + 365 * 86400_000);
   const expiredAtlas = atlasHierarchy(leaderboards.boards, leaderboards.freshness, false, future, leaderboards.aliases || {});
   const expiredLive = helpers.reconcileSubscriptions(published, leaderboards, expiredAtlas, future);
-  assert.equal(expiredLive.providers.opencode_go.models.find(m => m.id === 'gemini-4-argon').evaluation.atlas_score, null);
-  assert.equal(expiredLive.providers.opencode_go.models.find(m => m.id === 'kimi-k3.1-pro').evaluation.terminal_bench_score, null);
+  for (const p of Object.values(expiredLive.providers)) {
+    for (const m of p.models) {
+      assert.equal(m.evaluation.atlas_score, null);
+      assert.equal(m.evaluation.aa_score, null);
+      assert.equal(m.evaluation.arena_elo, null);
+      assert.equal(m.evaluation.livebench_score, null);
+      assert.equal(m.evaluation.terminal_bench_score, null);
+    }
+  }
 });
 
 test('subscription model filtering and sorting never turn missing scores or costs into zero', async () => {
@@ -410,7 +417,10 @@ test('subscription model filtering and sorting never turn missing scores or cost
   assert.equal(helpers.selectSubscriptionModels(goModels, {filter: 'hermes_zdr'}).length, 22);
   assert.equal(helpers.selectSubscriptionModels(goModels, {filter: 'auxiliary'}).length, 6);
   const byCost = helpers.selectSubscriptionModels(goModels, {sort: 'aa_cost_per_task:asc'});
-  assert.equal(byCost[0].id, 'hy4-flash');
+  const priced = byCost.filter(m => m.evaluation.aa_cost_per_task != null);
+  for (let i = 1; i < priced.length; i++) {
+    assert.ok(priced[i - 1].evaluation.aa_cost_per_task <= priced[i].evaluation.aa_cost_per_task);
+  }
   assert.equal(byCost.at(-1).evaluation.aa_cost_per_task, null);
 });
 
@@ -423,8 +433,9 @@ test('dashboard renders interactive Subscription Routing section, cross-provider
   const dom = new JSDOM(html, {url: 'https://atlas.test/dashboard/', runScripts: 'outside-only'});
   const win = dom.window;
   const RealDate = Date;
+  const refNow = leaderboards.generated_at || '2026-12-04T12:00:00Z';
   win.Date = class extends RealDate {
-    constructor(...args) { super(...(args.length ? args : ['2026-12-04T12:00:00Z'])); }
+    constructor(...args) { super(...(args.length ? args : [refNow])); }
     static UTC(...args) { return RealDate.UTC(...args); }
     static parse(...args) { return RealDate.parse(...args); }
   };
