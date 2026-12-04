@@ -218,3 +218,16 @@ def test_subscription_outputs_preserve_timestamp_on_noop_and_align_with_readme(t
     assert "OpenCode Go" in subscription_markdown(report)
     assert (OUTPUT_DIR / "subscriptions.json").exists()
     assert (OUTPUT_DIR / "subscriptions.csv").exists()
+
+    # Verify entry_quota_usd and est_tasks_entry_plan math on synthetic fixtures.
+    go_argon = next(m for m in report["providers"]["opencode_go"]["models"] if m["id"] == "gemini-4-argon")
+    assert go_argon["entry_quota_usd"] == 15.0
+    assert go_argon["est_tasks_entry_plan"] == round(15.0 / 0.91, 1)
+
+    go_kimi = next(m for m in report["providers"]["opencode_go"]["models"] if m["id"] == "kimi-k3.1-pro")
+    assert go_kimi["entry_quota_usd"] == 60.0
+    assert go_kimi["est_tasks_entry_plan"] is None  # no AA row in synthetic fixture -> never fabricated
+
+    ollama_first = report["providers"]["ollama_cloud"]["models"][0]
+    assert ollama_first["entry_quota_usd"] == 60.0
+

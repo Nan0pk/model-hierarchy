@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-04T19:52:24Z",
+  "generated_at": "2026-12-04T20:40:09Z",
   "observed_at": "2026-12-04",
   "qualification": "Subscription catalogs and quota rules are commercial routing overlays observed on 2026-12-04 from each provider's public documentation and /models endpoints. Included dollar figures are provider-published list-price usage equivalents under rolling window caps (typically 20% per 5 hours and 50% per week), not withdrawable cash. Models absent from an evaluator keep a dash (—), never a synthetic score.",
   "autorouter": {
@@ -102,6 +102,8 @@
           "label": "Go",
           "monthly_usd": 10,
           "api_eligible": true,
+          "window_5h_fraction": 0.2,
+          "window_weekly_fraction": 0.5,
           "headline_cap": "$15–$200/mo model-equivalent (20% / 5h, 50% / wk)"
         },
         {
@@ -109,6 +111,8 @@
           "label": "Go Plus",
           "monthly_usd": 40,
           "api_eligible": true,
+          "window_5h_fraction": 0.2,
+          "window_weekly_fraction": 0.5,
           "headline_cap": "$60–$400/mo model-equivalent (2–4x Go caps)"
         },
         {
@@ -118,6 +122,8 @@
           "per_seat": true,
           "min_seats": 2,
           "api_eligible": true,
+          "window_5h_fraction": 0.2,
+          "window_weekly_fraction": 0.5,
           "headline_cap": "$20–$205/mo per seat (+$5/model over Go)"
         }
       ],
@@ -179,6 +185,8 @@
         "label": "Go",
         "monthly_usd": 10,
         "api_eligible": true,
+        "window_5h_fraction": 0.2,
+        "window_weekly_fraction": 0.5,
         "headline_cap": "$15–$200/mo model-equivalent (20% / 5h, 50% / wk)"
       },
       "summary": {
@@ -255,7 +263,9 @@
             "terminal_bench_rank": 33,
             "terminal_bench_harness": "Claude Code"
           },
-          "entry_cap_usd": 200.0
+          "entry_cap_usd": 200.0,
+          "entry_quota_usd": 200.0,
+          "est_tasks_entry_plan": null
         },
         {
           "id": "deepseek-v4.1-flash",
@@ -307,7 +317,9 @@
             "terminal_bench_rank": 36,
             "terminal_bench_harness": "Claude Code"
           },
-          "entry_cap_usd": 100.0
+          "entry_cap_usd": 100.0,
+          "entry_quota_usd": 100.0,
+          "est_tasks_entry_plan": 217.4
         },
         {
           "id": "hy4-flash",
@@ -364,7 +376,9 @@
             "terminal_bench_rank": 61,
             "terminal_bench_harness": "mini-swe-agent"
           },
-          "entry_cap_usd": 100.0
+          "entry_cap_usd": 100.0,
+          "entry_quota_usd": 100.0,
+          "est_tasks_entry_plan": 1666.7
         },
         {
           "id": "hy4",
@@ -421,7 +435,9 @@
             "terminal_bench_rank": 38,
             "terminal_bench_harness": "Claude Code"
           },
-          "entry_cap_usd": 60.0
+          "entry_cap_usd": 60.0,
+          "entry_quota_usd": 60.0,
+          "est_tasks_entry_plan": 58.3
         },
         {
           "id": "hy3",
@@ -473,7 +489,9 @@
             "terminal_bench_rank": null,
             "terminal_bench_harness": null
           },
-          "entry_cap_usd": 60.0
+          "entry_cap_usd": 60.0,
+          "entry_quota_usd": 60.0,
+          "est_tasks_entry_plan": null
         },
         {
           "id": "longcat-2.5",
@@ -525,7 +543,9 @@
             "terminal_bench_rank": null,
             "terminal_bench_harness": null
           },
-          "entry_cap_usd": 60.0
+          "entry_cap_usd": 60.0,
+          "entry_quota_usd": 60.0,
+          "est_tasks_entry_plan": null
         },
         {
           "id": "glm-5.3-flash",
@@ -577,7 +597,9 @@
             "terminal_bench_rank": 39,
             "terminal_bench_harness": "Claude Code"
           },
-          "entry_cap_usd": 60.0
+          "entry_cap_usd": 60.0,
+          "entry_quota_usd": 60.0,
+          "est_tasks_entry_plan": 103.4
         },
         {
           "id": "minimax-m3",
@@ -629,7 +651,9 @@
             "terminal_bench_rank": 62,
             "terminal_bench_harness": "mini-swe-agent"
           },
-          "entry_cap_usd": 60.0
+          "entry_cap_usd": 60.0,
+          "entry_quota_usd": 60.0,
+          "est_tasks_entry_plan": 46.5
         },
         {
           "id": "qwen3.7-plus",
@@ -681,7 +705,9 @@
             "terminal_bench_rank": null,
             "terminal_bench_harness": null
           },
-          "entry_cap_usd": 60.0
+          "entry_cap_usd": 60.0,
+          "entry_quota_usd": 60.0,
+          "est_tasks_entry_plan": null
         },
         {
           "id": "kimi-k3.1-pro",
@@ -733,7 +759,9 @@
             "terminal_bench_rank": 12,
             "terminal_bench_harness": "Claude Code"
           },
-          "entry_cap_usd": 60.0
+          "entry_cap_usd": 60.0,
+          "entry_quota_usd": 60.0,
+          "est_tasks_entry_plan": 16.3
         },
         {
           "id": "mimo-v2.6-flash",
@@ -785,7 +813,9 @@
             "terminal_bench_rank": 54,
             "terminal_bench_harness": "mini-swe-agent"
           },
-          "entry_cap_usd": 60.0
+          "entry_cap_usd": 60.0,
+          "entry_quota_usd": 60.0,
+          "est_tasks_entry_plan": 461.5
         },
         {
           "id": "muse-spark-1.3-contributor",
@@ -838,7 +868,9 @@
             "terminal_bench_rank": 56,
             "terminal_bench_harness": "Muse Code"
           },
-          "entry_cap_usd": 60.0
+          "entry_cap_usd": 60.0,
+          "entry_quota_usd": 60.0,
+          "est_tasks_entry_plan": null
         },
         {
           "id": "muse-spark-1.2-contributor",
@@ -891,7 +923,9 @@
             "terminal_bench_rank": null,
             "terminal_bench_harness": null
           },
-          "entry_cap_usd": 60.0
+          "entry_cap_usd": 60.0,
+          "entry_quota_usd": 60.0,
+          "est_tasks_entry_plan": null
         },
         {
           "id": "hy4-preview",
@@ -943,7 +977,9 @@
             "terminal_bench_rank": 51,
             "terminal_bench_harness": "Claude Code"
           },
-          "entry_cap_usd": 30.0
+          "entry_cap_usd": 30.0,
+          "entry_quota_usd": 30.0,
+          "est_tasks_entry_plan": null
         },
         {
           "id": "qwen3.8-flash",
@@ -995,7 +1031,9 @@
             "terminal_bench_rank": null,
             "terminal_bench_harness": null
           },
-          "entry_cap_usd": 30.0
+          "entry_cap_usd": 30.0,
+          "entry_quota_usd": 30.0,
+          "est_tasks_entry_plan": null
         },
         {
           "id": "minimax-m3.1-flash",
@@ -1047,7 +1085,9 @@
             "terminal_bench_rank": null,
             "terminal_bench_harness": null
           },
-          "entry_cap_usd": 20.0
+          "entry_cap_usd": 20.0,
+          "entry_quota_usd": 20.0,
+          "est_tasks_entry_plan": 40.8
         },
         {
           "id": "gemini-4-argon",
@@ -1099,7 +1139,9 @@
             "terminal_bench_rank": 17,
             "terminal_bench_harness": "Antigravity CLI"
           },
-          "entry_cap_usd": 15.0
+          "entry_cap_usd": 15.0,
+          "entry_quota_usd": 15.0,
+          "est_tasks_entry_plan": 1.9
         },
         {
           "id": "qwen4-max",
@@ -1151,7 +1193,9 @@
             "terminal_bench_rank": 28,
             "terminal_bench_harness": "mini-swe-agent"
           },
-          "entry_cap_usd": 15.0
+          "entry_cap_usd": 15.0,
+          "entry_quota_usd": 15.0,
+          "est_tasks_entry_plan": 4.6
         },
         {
           "id": "glm-5.4",
@@ -1203,7 +1247,9 @@
             "terminal_bench_rank": 31,
             "terminal_bench_harness": "Claude Code"
           },
-          "entry_cap_usd": 15.0
+          "entry_cap_usd": 15.0,
+          "entry_quota_usd": 15.0,
+          "est_tasks_entry_plan": 3.0
         },
         {
           "id": "claude-haiku-5-5",
@@ -1261,7 +1307,9 @@
             "terminal_bench_rank": 34,
             "terminal_bench_harness": "Claude Code"
           },
-          "entry_cap_usd": 15.0
+          "entry_cap_usd": 15.0,
+          "entry_quota_usd": 15.0,
+          "est_tasks_entry_plan": 93.8
         },
         {
           "id": "grok-4.7",
@@ -1313,7 +1361,9 @@
             "terminal_bench_rank": 35,
             "terminal_bench_harness": "Grok Build"
           },
-          "entry_cap_usd": 15.0
+          "entry_cap_usd": 15.0,
+          "entry_quota_usd": 15.0,
+          "est_tasks_entry_plan": 2.4
         },
         {
           "id": "mimo-v2.6-pro",
@@ -1365,7 +1415,9 @@
             "terminal_bench_rank": 44,
             "terminal_bench_harness": "mini-swe-agent"
           },
-          "entry_cap_usd": 15.0
+          "entry_cap_usd": 15.0,
+          "entry_quota_usd": 15.0,
+          "est_tasks_entry_plan": 57.7
         },
         {
           "id": "kimi-k3",
@@ -1417,7 +1469,9 @@
             "terminal_bench_rank": 47,
             "terminal_bench_harness": "Claude Code"
           },
-          "entry_cap_usd": 15.0
+          "entry_cap_usd": 15.0,
+          "entry_quota_usd": 15.0,
+          "est_tasks_entry_plan": null
         },
         {
           "id": "qwen3.8-max",
@@ -1473,7 +1527,9 @@
             "terminal_bench_rank": null,
             "terminal_bench_harness": null
           },
-          "entry_cap_usd": 15.0
+          "entry_cap_usd": 15.0,
+          "entry_quota_usd": 15.0,
+          "est_tasks_entry_plan": null
         },
         {
           "id": "minimax-m4",
@@ -1525,7 +1581,9 @@
             "terminal_bench_rank": null,
             "terminal_bench_harness": null
           },
-          "entry_cap_usd": 15.0
+          "entry_cap_usd": 15.0,
+          "entry_quota_usd": 15.0,
+          "est_tasks_entry_plan": 8.6
         },
         {
           "id": "step-5",
@@ -1577,7 +1635,9 @@
             "terminal_bench_rank": null,
             "terminal_bench_harness": null
           },
-          "entry_cap_usd": 15.0
+          "entry_cap_usd": 15.0,
+          "entry_quota_usd": 15.0,
+          "est_tasks_entry_plan": 10.1
         },
         {
           "id": "deepseek-v4-pro",
@@ -1629,7 +1689,9 @@
             "terminal_bench_rank": null,
             "terminal_bench_harness": null
           },
-          "entry_cap_usd": 15.0
+          "entry_cap_usd": 15.0,
+          "entry_quota_usd": 15.0,
+          "est_tasks_entry_plan": null
         },
         {
           "id": "gpt-6-luna",
@@ -1681,7 +1743,9 @@
             "terminal_bench_rank": 55,
             "terminal_bench_harness": "Codex"
           },
-          "entry_cap_usd": 15.0
+          "entry_cap_usd": 15.0,
+          "entry_quota_usd": 15.0,
+          "est_tasks_entry_plan": 214.3
         },
         {
           "id": "gpt-5.6-luna",
@@ -1733,7 +1797,9 @@
             "terminal_bench_rank": 53,
             "terminal_bench_harness": "Codex"
           },
-          "entry_cap_usd": 15.0
+          "entry_cap_usd": 15.0,
+          "entry_quota_usd": 15.0,
+          "est_tasks_entry_plan": null
         },
         {
           "id": "beam-contributor",
@@ -1791,7 +1857,9 @@
             "terminal_bench_rank": 64,
             "terminal_bench_harness": "mini-swe-agent"
           },
-          "entry_cap_usd": null
+          "entry_cap_usd": null,
+          "entry_quota_usd": null,
+          "est_tasks_entry_plan": null
         },
         {
           "id": "iceman-contributor-free",
@@ -1843,7 +1911,9 @@
             "terminal_bench_rank": null,
             "terminal_bench_harness": null
           },
-          "entry_cap_usd": null
+          "entry_cap_usd": null,
+          "entry_quota_usd": null,
+          "est_tasks_entry_plan": null
         },
         {
           "id": "jev-1.14",
@@ -1896,7 +1966,9 @@
             "terminal_bench_rank": null,
             "terminal_bench_harness": null
           },
-          "entry_cap_usd": 10.0
+          "entry_cap_usd": 10.0,
+          "entry_quota_usd": 10.0,
+          "est_tasks_entry_plan": null
         },
         {
           "id": "gemini-decision-1",
@@ -1948,7 +2020,9 @@
             "terminal_bench_rank": null,
             "terminal_bench_harness": null
           },
-          "entry_cap_usd": 10.0
+          "entry_cap_usd": 10.0,
+          "entry_quota_usd": 10.0,
+          "est_tasks_entry_plan": null
         },
         {
           "id": "gpt-6-luna-decision",
@@ -2000,7 +2074,9 @@
             "terminal_bench_rank": null,
             "terminal_bench_harness": null
           },
-          "entry_cap_usd": 10.0
+          "entry_cap_usd": 10.0,
+          "entry_quota_usd": 10.0,
+          "est_tasks_entry_plan": null
         },
         {
           "id": "text-embedding-3-small",
@@ -2052,7 +2128,9 @@
             "terminal_bench_rank": null,
             "terminal_bench_harness": null
           },
-          "entry_cap_usd": 10.0
+          "entry_cap_usd": 10.0,
+          "entry_quota_usd": 10.0,
+          "est_tasks_entry_plan": null
         },
         {
           "id": "qwen3-embedding-8b",
@@ -2104,7 +2182,9 @@
             "terminal_bench_rank": null,
             "terminal_bench_harness": null
           },
-          "entry_cap_usd": 10.0
+          "entry_cap_usd": 10.0,
+          "entry_quota_usd": 10.0,
+          "est_tasks_entry_plan": null
         },
         {
           "id": "gemini-embedding-2",
@@ -2156,7 +2236,9 @@
             "terminal_bench_rank": null,
             "terminal_bench_harness": null
           },
-          "entry_cap_usd": 10.0
+          "entry_cap_usd": 10.0,
+          "entry_quota_usd": 10.0,
+          "est_tasks_entry_plan": null
         }
       ]
     },
@@ -2197,6 +2279,7 @@
           "label": "GOAT",
           "monthly_usd": 10,
           "api_eligible": true,
+          "window_5h_cap_usd": 20,
           "headline_cap": "82 models · up to $100/mo ($20 / 5h, $50 / 7d)"
         },
         {
@@ -2204,6 +2287,7 @@
           "label": "Pro",
           "monthly_usd": 20,
           "api_eligible": true,
+          "window_5h_cap_usd": 22,
           "headline_cap": "101 models · up to $110/mo ($22 / 5h, $55 / 7d) · unlocks Gemini 4 Neon/Carbon & GPT-6.2 Sol"
         },
         {
@@ -2211,6 +2295,7 @@
           "label": "Max (10x / 20x)",
           "monthly_usd": 100,
           "api_eligible": true,
+          "window_5h_cap_usd": 100,
           "headline_cap": "113 models · $100 or $200 tier · unlocks Claude Fable 5.2 & Claude Opus 5.5"
         }
       ],
@@ -2269,6 +2354,7 @@
         "label": "GOAT",
         "monthly_usd": 10,
         "api_eligible": true,
+        "window_5h_cap_usd": 20,
         "headline_cap": "82 models · up to $100/mo ($20 / 5h, $50 / 7d)"
       },
       "summary": {
@@ -2339,7 +2425,9 @@
             "terminal_bench_rank": 8,
             "terminal_bench_harness": "Antigravity CLI"
           },
-          "entry_cap_usd": 20.0
+          "entry_cap_usd": 20.0,
+          "entry_quota_usd": null,
+          "est_tasks_entry_plan": null
         },
         {
           "id": "google/gemini-4-carbon",
@@ -2385,7 +2473,9 @@
             "terminal_bench_rank": 4,
             "terminal_bench_harness": "Antigravity CLI"
           },
-          "entry_cap_usd": 30.0
+          "entry_cap_usd": 30.0,
+          "entry_quota_usd": null,
+          "est_tasks_entry_plan": null
         },
         {
           "id": "claude-fable-5-2",
@@ -2437,7 +2527,9 @@
             "terminal_bench_rank": 2,
             "terminal_bench_harness": "Claude Code"
           },
-          "entry_cap_usd": 100.0
+          "entry_cap_usd": 100.0,
+          "entry_quota_usd": null,
+          "est_tasks_entry_plan": null
         },
         {
           "id": "claude-opus-5-5",
@@ -2489,7 +2581,9 @@
             "terminal_bench_rank": 2,
             "terminal_bench_harness": "Claude Code"
           },
-          "entry_cap_usd": 100.0
+          "entry_cap_usd": 100.0,
+          "entry_quota_usd": null,
+          "est_tasks_entry_plan": null
         },
         {
           "id": "google/gemini-4-argon",
@@ -2535,7 +2629,9 @@
             "terminal_bench_rank": 17,
             "terminal_bench_harness": "Antigravity CLI"
           },
-          "entry_cap_usd": 20.0
+          "entry_cap_usd": 20.0,
+          "entry_quota_usd": null,
+          "est_tasks_entry_plan": null
         },
         {
           "id": "gpt-6.2-sol",
@@ -2581,7 +2677,9 @@
             "terminal_bench_rank": 7,
             "terminal_bench_harness": "Codex"
           },
-          "entry_cap_usd": 20.0
+          "entry_cap_usd": 20.0,
+          "entry_quota_usd": null,
+          "est_tasks_entry_plan": null
         },
         {
           "id": "gpt-6.1-terra",
@@ -2627,7 +2725,9 @@
             "terminal_bench_rank": 21,
             "terminal_bench_harness": "Codex"
           },
-          "entry_cap_usd": 20.0
+          "entry_cap_usd": 20.0,
+          "entry_quota_usd": null,
+          "est_tasks_entry_plan": null
         },
         {
           "id": "claude-sonnet-5-5",
@@ -2679,7 +2779,9 @@
             "terminal_bench_rank": 5,
             "terminal_bench_harness": "Claude Code"
           },
-          "entry_cap_usd": 10.0
+          "entry_cap_usd": 10.0,
+          "entry_quota_usd": 10.0,
+          "est_tasks_entry_plan": 6.1
         },
         {
           "id": "moonshotai/Kimi-K3.1-Pro",
@@ -2725,7 +2827,9 @@
             "terminal_bench_rank": 12,
             "terminal_bench_harness": "Claude Code"
           },
-          "entry_cap_usd": 20.0
+          "entry_cap_usd": 20.0,
+          "entry_quota_usd": 20.0,
+          "est_tasks_entry_plan": 5.4
         },
         {
           "id": "alibaba/qwen4-max",
@@ -2771,7 +2875,9 @@
             "terminal_bench_rank": 28,
             "terminal_bench_harness": "mini-swe-agent"
           },
-          "entry_cap_usd": 15.0
+          "entry_cap_usd": 15.0,
+          "entry_quota_usd": 15.0,
+          "est_tasks_entry_plan": 4.6
         },
         {
           "id": "z-ai/glm-5.4",
@@ -2817,7 +2923,9 @@
             "terminal_bench_rank": 31,
             "terminal_bench_harness": "Claude Code"
           },
-          "entry_cap_usd": 15.0
+          "entry_cap_usd": 15.0,
+          "entry_quota_usd": 15.0,
+          "est_tasks_entry_plan": 3.0
         },
         {
           "id": "deepseek/deepseek-v4.1-flash",
@@ -2863,7 +2971,9 @@
             "terminal_bench_rank": 36,
             "terminal_bench_harness": "Claude Code"
           },
-          "entry_cap_usd": 100.0
+          "entry_cap_usd": 100.0,
+          "entry_quota_usd": 100.0,
+          "est_tasks_entry_plan": 217.4
         },
         {
           "id": "z-ai/glm-5.3-flash",
@@ -2909,7 +3019,9 @@
             "terminal_bench_rank": 39,
             "terminal_bench_harness": "Claude Code"
           },
-          "entry_cap_usd": 100.0
+          "entry_cap_usd": 100.0,
+          "entry_quota_usd": 100.0,
+          "est_tasks_entry_plan": 172.4
         },
         {
           "id": "inclusionai/ling-3.1-flash-1019",
@@ -2955,7 +3067,9 @@
             "terminal_bench_rank": null,
             "terminal_bench_harness": null
           },
-          "entry_cap_usd": 100.0
+          "entry_cap_usd": 100.0,
+          "entry_quota_usd": 100.0,
+          "est_tasks_entry_plan": 31.3
         },
         {
           "id": "z-ai/glm-5.3",
@@ -3001,7 +3115,9 @@
             "terminal_bench_rank": 33,
             "terminal_bench_harness": "Claude Code"
           },
-          "entry_cap_usd": 70.0
+          "entry_cap_usd": 70.0,
+          "entry_quota_usd": 70.0,
+          "est_tasks_entry_plan": null
         },
         {
           "id": "google/gemini-3.8-flash",
@@ -3047,7 +3163,9 @@
             "terminal_bench_rank": 52,
             "terminal_bench_harness": "mini-SWE-agent"
           },
-          "entry_cap_usd": 40.0
+          "entry_cap_usd": 40.0,
+          "entry_quota_usd": 40.0,
+          "est_tasks_entry_plan": null
         },
         {
           "id": "thinkingmachines/inkling-2-small",
@@ -3098,7 +3216,9 @@
             "terminal_bench_rank": 57,
             "terminal_bench_harness": "mini-swe-agent"
           },
-          "entry_cap_usd": 20.0
+          "entry_cap_usd": 20.0,
+          "entry_quota_usd": 20.0,
+          "est_tasks_entry_plan": 16.9
         },
         {
           "id": "mistralai/mistral-large-4",
@@ -3144,7 +3264,9 @@
             "terminal_bench_rank": 43,
             "terminal_bench_harness": "Claude Code"
           },
-          "entry_cap_usd": 20.0
+          "entry_cap_usd": 20.0,
+          "entry_quota_usd": 20.0,
+          "est_tasks_entry_plan": 11.5
         },
         {
           "id": "tencent/hy4-flash",
@@ -3195,7 +3317,9 @@
             "terminal_bench_rank": 61,
             "terminal_bench_harness": "mini-swe-agent"
           },
-          "entry_cap_usd": 15.0
+          "entry_cap_usd": 15.0,
+          "entry_quota_usd": 15.0,
+          "est_tasks_entry_plan": 250.0
         },
         {
           "id": "reflection/beam-contributor:free",
@@ -3248,7 +3372,9 @@
             "terminal_bench_rank": 64,
             "terminal_bench_harness": "mini-swe-agent"
           },
-          "entry_cap_usd": null
+          "entry_cap_usd": null,
+          "entry_quota_usd": null,
+          "est_tasks_entry_plan": null
         }
       ]
     },
@@ -3279,6 +3405,9 @@
           "label": "Go",
           "monthly_usd": 9,
           "api_eligible": true,
+          "shared_pool": true,
+          "pool_usd_weekly": 22.5,
+          "pool_usd_monthly": 97.5,
           "headline_cap": "$22.50/wk credit pool (regenerates +2% / 202m)"
         },
         {
@@ -3286,6 +3415,9 @@
           "label": "Standard",
           "monthly_usd": 30,
           "api_eligible": true,
+          "shared_pool": true,
+          "pool_usd_weekly": 75.0,
+          "pool_usd_monthly": 325.0,
           "headline_cap": "$75/wk regenerating credit pool · 5 concurrent"
         },
         {
@@ -3293,6 +3425,9 @@
           "label": "Big",
           "monthly_usd": 90,
           "api_eligible": true,
+          "shared_pool": true,
+          "pool_usd_weekly": 225.0,
+          "pool_usd_monthly": 975.0,
           "headline_cap": "$225/wk pool + Infinite zero-quota slow DeepSeek-V4.1-Flash-1017 + Fast 2x mode"
         },
         {
@@ -3300,6 +3435,9 @@
           "label": "Bigger",
           "monthly_usd": 300,
           "api_eligible": true,
+          "shared_pool": true,
+          "pool_usd_weekly": 750.0,
+          "pool_usd_monthly": 3250.0,
           "headline_cap": "$750/wk regenerating pool + Infinite & Fast modes"
         }
       ],
@@ -3347,6 +3485,9 @@
         "label": "Go",
         "monthly_usd": 9,
         "api_eligible": true,
+        "shared_pool": true,
+        "pool_usd_weekly": 22.5,
+        "pool_usd_monthly": 97.5,
         "headline_cap": "$22.50/wk credit pool (regenerates +2% / 202m)"
       },
       "summary": {
@@ -3417,7 +3558,9 @@
             "terminal_bench_rank": 12,
             "terminal_bench_harness": "Claude Code"
           },
-          "entry_cap_usd": null
+          "entry_cap_usd": null,
+          "entry_quota_usd": 97.5,
+          "est_tasks_entry_plan": 26.5
         },
         {
           "id": "hf:zai-org/GLM-5.3",
@@ -3463,7 +3606,9 @@
             "terminal_bench_rank": 33,
             "terminal_bench_harness": "Claude Code"
           },
-          "entry_cap_usd": null
+          "entry_cap_usd": null,
+          "entry_quota_usd": 97.5,
+          "est_tasks_entry_plan": null
         },
         {
           "id": "hf:deepseek-ai/DeepSeek-V4.1-Flash-1017",
@@ -3509,7 +3654,9 @@
             "terminal_bench_rank": 36,
             "terminal_bench_harness": "Claude Code"
           },
-          "entry_cap_usd": null
+          "entry_cap_usd": null,
+          "entry_quota_usd": 97.5,
+          "est_tasks_entry_plan": 212.0
         },
         {
           "id": "hf:zai-org/GLM-5.3-Flash",
@@ -3555,7 +3702,9 @@
             "terminal_bench_rank": 39,
             "terminal_bench_harness": "Claude Code"
           },
-          "entry_cap_usd": null
+          "entry_cap_usd": null,
+          "entry_quota_usd": 97.5,
+          "est_tasks_entry_plan": 168.1
         },
         {
           "id": "hf:Qwen/Qwen3.8-27B",
@@ -3601,7 +3750,9 @@
             "terminal_bench_rank": null,
             "terminal_bench_harness": null
           },
-          "entry_cap_usd": null
+          "entry_cap_usd": null,
+          "entry_quota_usd": 97.5,
+          "est_tasks_entry_plan": null
         },
         {
           "id": "hf:thinkingmachines/Inkling-2-Mini",
@@ -3647,7 +3798,9 @@
             "terminal_bench_rank": null,
             "terminal_bench_harness": null
           },
-          "entry_cap_usd": null
+          "entry_cap_usd": null,
+          "entry_quota_usd": 97.5,
+          "est_tasks_entry_plan": 165.3
         },
         {
           "id": "hf:openai/gpt-oss-120b",
@@ -3693,7 +3846,9 @@
             "terminal_bench_rank": null,
             "terminal_bench_harness": null
           },
-          "entry_cap_usd": null
+          "entry_cap_usd": null,
+          "entry_quota_usd": 97.5,
+          "est_tasks_entry_plan": 278.6
         }
       ]
     },
@@ -3723,6 +3878,8 @@
           "label": "Pro",
           "monthly_usd": 20,
           "api_eligible": true,
+          "shared_pool": true,
+          "pool_usd_monthly": 60.0,
           "headline_cap": "$60/mo open-model usage pool (3x fee) · 3 concurrent · zero 5h/wk caps"
         },
         {
@@ -3730,6 +3887,8 @@
           "label": "Max",
           "monthly_usd": 100,
           "api_eligible": true,
+          "shared_pool": true,
+          "pool_usd_monthly": 300.0,
           "headline_cap": "$300/mo open-model usage pool (3x fee) · 10 concurrent · zero 5h/wk caps"
         }
       ],
@@ -3781,6 +3940,8 @@
         "label": "Pro",
         "monthly_usd": 20,
         "api_eligible": true,
+        "shared_pool": true,
+        "pool_usd_monthly": 60.0,
         "headline_cap": "$60/mo open-model usage pool (3x fee) · 3 concurrent · zero 5h/wk caps"
       },
       "summary": {
@@ -3850,7 +4011,9 @@
             "terminal_bench_rank": 12,
             "terminal_bench_harness": "Claude Code"
           },
-          "entry_cap_usd": 60.0
+          "entry_cap_usd": 60.0,
+          "entry_quota_usd": 60.0,
+          "est_tasks_entry_plan": 16.3
         },
         {
           "id": "glm-5.4",
@@ -3895,7 +4058,9 @@
             "terminal_bench_rank": 31,
             "terminal_bench_harness": "Claude Code"
           },
-          "entry_cap_usd": 60.0
+          "entry_cap_usd": 60.0,
+          "entry_quota_usd": 60.0,
+          "est_tasks_entry_plan": 11.8
         },
         {
           "id": "deepseek-v4.1-flash",
@@ -3940,7 +4105,9 @@
             "terminal_bench_rank": 36,
             "terminal_bench_harness": "Claude Code"
           },
-          "entry_cap_usd": 60.0
+          "entry_cap_usd": 60.0,
+          "entry_quota_usd": 60.0,
+          "est_tasks_entry_plan": 130.4
         },
         {
           "id": "mimo-v2.6-pro",
@@ -3985,7 +4152,9 @@
             "terminal_bench_rank": 44,
             "terminal_bench_harness": "mini-swe-agent"
           },
-          "entry_cap_usd": 60.0
+          "entry_cap_usd": 60.0,
+          "entry_quota_usd": 60.0,
+          "est_tasks_entry_plan": 230.8
         },
         {
           "id": "mimo-v2.6-flash",
@@ -4030,7 +4199,9 @@
             "terminal_bench_rank": 54,
             "terminal_bench_harness": "mini-swe-agent"
           },
-          "entry_cap_usd": 60.0
+          "entry_cap_usd": 60.0,
+          "entry_quota_usd": 60.0,
+          "est_tasks_entry_plan": 461.5
         }
       ]
     },
@@ -4189,7 +4360,9 @@
             "terminal_bench_rank": 31,
             "terminal_bench_harness": "Claude Code"
           },
-          "entry_cap_usd": null
+          "entry_cap_usd": null,
+          "entry_quota_usd": null,
+          "est_tasks_entry_plan": null
         },
         {
           "id": "glm-5.3",
@@ -4235,7 +4408,9 @@
             "terminal_bench_rank": 33,
             "terminal_bench_harness": "Claude Code"
           },
-          "entry_cap_usd": null
+          "entry_cap_usd": null,
+          "entry_quota_usd": null,
+          "est_tasks_entry_plan": null
         },
         {
           "id": "glm-5.3-flash",
@@ -4281,7 +4456,9 @@
             "terminal_bench_rank": 39,
             "terminal_bench_harness": "Claude Code"
           },
-          "entry_cap_usd": null
+          "entry_cap_usd": null,
+          "entry_quota_usd": null,
+          "est_tasks_entry_plan": null
         }
       ]
     },
@@ -4433,7 +4610,9 @@
             "terminal_bench_rank": null,
             "terminal_bench_harness": null
           },
-          "entry_cap_usd": null
+          "entry_cap_usd": null,
+          "entry_quota_usd": null,
+          "est_tasks_entry_plan": null
         },
         {
           "id": "MiniMax-M3.1-Flash",
@@ -4479,7 +4658,9 @@
             "terminal_bench_rank": null,
             "terminal_bench_harness": null
           },
-          "entry_cap_usd": null
+          "entry_cap_usd": null,
+          "entry_quota_usd": null,
+          "est_tasks_entry_plan": null
         }
       ]
     },
@@ -4612,7 +4793,9 @@
             "terminal_bench_rank": null,
             "terminal_bench_harness": null
           },
-          "entry_cap_usd": null
+          "entry_cap_usd": null,
+          "entry_quota_usd": null,
+          "est_tasks_entry_plan": null
         },
         {
           "id": "glm-5",
@@ -4656,7 +4839,9 @@
             "terminal_bench_rank": null,
             "terminal_bench_harness": null
           },
-          "entry_cap_usd": null
+          "entry_cap_usd": null,
+          "entry_quota_usd": null,
+          "est_tasks_entry_plan": null
         },
         {
           "id": "kimi-k2.5",
@@ -4700,7 +4885,9 @@
             "terminal_bench_rank": null,
             "terminal_bench_harness": null
           },
-          "entry_cap_usd": null
+          "entry_cap_usd": null,
+          "entry_quota_usd": null,
+          "est_tasks_entry_plan": null
         },
         {
           "id": "MiniMax-M2.5",
@@ -4744,7 +4931,9 @@
             "terminal_bench_rank": null,
             "terminal_bench_harness": null
           },
-          "entry_cap_usd": null
+          "entry_cap_usd": null,
+          "entry_quota_usd": null,
+          "est_tasks_entry_plan": null
         }
       ]
     },
@@ -4865,7 +5054,9 @@
             "terminal_bench_rank": 28,
             "terminal_bench_harness": "mini-swe-agent"
           },
-          "entry_cap_usd": null
+          "entry_cap_usd": null,
+          "entry_quota_usd": null,
+          "est_tasks_entry_plan": null
         },
         {
           "id": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
@@ -4909,7 +5100,9 @@
             "terminal_bench_rank": 36,
             "terminal_bench_harness": "Claude Code"
           },
-          "entry_cap_usd": null
+          "entry_cap_usd": null,
+          "entry_quota_usd": null,
+          "est_tasks_entry_plan": null
         }
       ]
     }
@@ -4939,6 +5132,7 @@
           "provider_id": "command_code",
           "provider_label": "Command Code",
           "subscription": true,
+          "entry_plan_usd": 10,
           "model_id": "google/gemini-4-neon",
           "allowances": {
             "goat": null,
@@ -4946,6 +5140,8 @@
             "max": 200
           },
           "entry_cap_usd": 20.0,
+          "entry_quota_usd": null,
+          "est_tasks_entry_plan": null,
           "input_per_m": 3.0,
           "output_per_m": 15.0,
           "zdr": false,
@@ -4979,6 +5175,7 @@
           "provider_id": "command_code",
           "provider_label": "Command Code",
           "subscription": true,
+          "entry_plan_usd": 10,
           "model_id": "claude-fable-5-2",
           "allowances": {
             "goat": null,
@@ -4986,6 +5183,8 @@
             "max": 100
           },
           "entry_cap_usd": 100.0,
+          "entry_quota_usd": null,
+          "est_tasks_entry_plan": null,
           "input_per_m": 10.0,
           "output_per_m": 50.0,
           "zdr": false,
@@ -5019,6 +5218,7 @@
           "provider_id": "command_code",
           "provider_label": "Command Code",
           "subscription": true,
+          "entry_plan_usd": 10,
           "model_id": "google/gemini-4-carbon",
           "allowances": {
             "goat": null,
@@ -5026,6 +5226,8 @@
             "max": 300
           },
           "entry_cap_usd": 30.0,
+          "entry_quota_usd": null,
+          "est_tasks_entry_plan": null,
           "input_per_m": 2.0,
           "output_per_m": 12.0,
           "zdr": false,
@@ -5059,6 +5261,7 @@
           "provider_id": "command_code",
           "provider_label": "Command Code",
           "subscription": true,
+          "entry_plan_usd": 10,
           "model_id": "claude-opus-5-5",
           "allowances": {
             "goat": null,
@@ -5066,6 +5269,8 @@
             "max": 100
           },
           "entry_cap_usd": 100.0,
+          "entry_quota_usd": null,
+          "est_tasks_entry_plan": null,
           "input_per_m": 5.0,
           "output_per_m": 25.0,
           "zdr": false,
@@ -5099,6 +5304,7 @@
           "provider_id": "opencode_go",
           "provider_label": "OpenCode Go",
           "subscription": true,
+          "entry_plan_usd": 10,
           "model_id": "gemini-4-argon",
           "allowances": {
             "go": 15,
@@ -5106,6 +5312,8 @@
             "go_teams": 20
           },
           "entry_cap_usd": 15.0,
+          "entry_quota_usd": 15.0,
+          "est_tasks_entry_plan": 1.9,
           "input_per_m": 4.0,
           "output_per_m": 20.0,
           "zdr": false,
@@ -5117,6 +5325,7 @@
           "provider_id": "command_code",
           "provider_label": "Command Code",
           "subscription": true,
+          "entry_plan_usd": 10,
           "model_id": "google/gemini-4-argon",
           "allowances": {
             "goat": null,
@@ -5124,6 +5333,8 @@
             "max": 200
           },
           "entry_cap_usd": 20.0,
+          "entry_quota_usd": null,
+          "est_tasks_entry_plan": null,
           "input_per_m": 2.0,
           "output_per_m": 10.0,
           "zdr": false,
@@ -5157,6 +5368,7 @@
           "provider_id": "opencode_go",
           "provider_label": "OpenCode Go",
           "subscription": true,
+          "entry_plan_usd": 10,
           "model_id": "minimax-m4",
           "allowances": {
             "go": 15,
@@ -5164,6 +5376,8 @@
             "go_teams": 20
           },
           "entry_cap_usd": 15.0,
+          "entry_quota_usd": 15.0,
+          "est_tasks_entry_plan": 8.6,
           "input_per_m": 0.8,
           "output_per_m": 3.1,
           "zdr": true,
@@ -5175,6 +5389,7 @@
           "provider_id": "minimax_m_plan",
           "provider_label": "MiniMax M Plan",
           "subscription": true,
+          "entry_plan_usd": 22,
           "model_id": "MiniMax-M4",
           "allowances": {
             "go": "weekly_pool",
@@ -5182,6 +5397,8 @@
             "build": "7.5x_weekly"
           },
           "entry_cap_usd": null,
+          "entry_quota_usd": null,
+          "est_tasks_entry_plan": null,
           "input_per_m": 0.8,
           "output_per_m": 3.1,
           "zdr": true,
@@ -5215,6 +5432,7 @@
           "provider_id": "command_code",
           "provider_label": "Command Code",
           "subscription": true,
+          "entry_plan_usd": 10,
           "model_id": "gpt-6.2-sol",
           "allowances": {
             "goat": null,
@@ -5222,6 +5440,8 @@
             "max": 200
           },
           "entry_cap_usd": 20.0,
+          "entry_quota_usd": null,
+          "est_tasks_entry_plan": null,
           "input_per_m": 1.75,
           "output_per_m": 14.0,
           "zdr": false,
@@ -5255,6 +5475,7 @@
           "provider_id": "opencode_go",
           "provider_label": "OpenCode Go",
           "subscription": true,
+          "entry_plan_usd": 10,
           "model_id": "qwen4-max",
           "allowances": {
             "go": 15,
@@ -5262,6 +5483,8 @@
             "go_teams": 20
           },
           "entry_cap_usd": 15.0,
+          "entry_quota_usd": 15.0,
+          "est_tasks_entry_plan": 4.6,
           "input_per_m": 1.5,
           "output_per_m": 4.5,
           "zdr": true,
@@ -5273,6 +5496,7 @@
           "provider_id": "command_code",
           "provider_label": "Command Code",
           "subscription": true,
+          "entry_plan_usd": 10,
           "model_id": "alibaba/qwen4-max",
           "allowances": {
             "goat": 15,
@@ -5280,6 +5504,8 @@
             "max": 200
           },
           "entry_cap_usd": 15.0,
+          "entry_quota_usd": 15.0,
+          "est_tasks_entry_plan": 4.6,
           "input_per_m": 1.5,
           "output_per_m": 4.5,
           "zdr": true,
@@ -5291,11 +5517,14 @@
           "provider_id": "chutes_payg",
           "provider_label": "Chutes.ai (PAYG ref.)",
           "subscription": false,
+          "entry_plan_usd": 0,
           "model_id": "Qwen/Qwen4-Max-TEE",
           "allowances": {
             "payg": "metered"
           },
           "entry_cap_usd": null,
+          "entry_quota_usd": null,
+          "est_tasks_entry_plan": null,
           "input_per_m": 1.2,
           "output_per_m": 3.8,
           "zdr": true,
@@ -5329,6 +5558,7 @@
           "provider_id": "opencode_go",
           "provider_label": "OpenCode Go",
           "subscription": true,
+          "entry_plan_usd": 10,
           "model_id": "kimi-k3.1-pro",
           "allowances": {
             "go": 60,
@@ -5336,6 +5566,8 @@
             "go_teams": 65
           },
           "entry_cap_usd": 60.0,
+          "entry_quota_usd": 60.0,
+          "est_tasks_entry_plan": 16.3,
           "input_per_m": 2.0,
           "output_per_m": 10.0,
           "zdr": true,
@@ -5347,6 +5579,7 @@
           "provider_id": "command_code",
           "provider_label": "Command Code",
           "subscription": true,
+          "entry_plan_usd": 10,
           "model_id": "moonshotai/Kimi-K3.1-Pro",
           "allowances": {
             "goat": 20,
@@ -5354,6 +5587,8 @@
             "max": 200
           },
           "entry_cap_usd": 20.0,
+          "entry_quota_usd": 20.0,
+          "est_tasks_entry_plan": 5.4,
           "input_per_m": 2.0,
           "output_per_m": 10.0,
           "zdr": true,
@@ -5365,6 +5600,7 @@
           "provider_id": "synthetic",
           "provider_label": "Synthetic",
           "subscription": true,
+          "entry_plan_usd": 9,
           "model_id": "hf:moonshotai/Kimi-K3.1-Pro",
           "allowances": {
             "go": "shared_weekly",
@@ -5372,6 +5608,8 @@
             "big": "shared_weekly"
           },
           "entry_cap_usd": null,
+          "entry_quota_usd": 97.5,
+          "est_tasks_entry_plan": 26.5,
           "input_per_m": 1.2,
           "output_per_m": 4.0,
           "zdr": true,
@@ -5383,12 +5621,15 @@
           "provider_id": "ollama_cloud",
           "provider_label": "Ollama Cloud",
           "subscription": true,
+          "entry_plan_usd": 20,
           "model_id": "kimi-k3.1-pro",
           "allowances": {
             "pro": 60,
             "max": 300
           },
           "entry_cap_usd": 60.0,
+          "entry_quota_usd": 60.0,
+          "est_tasks_entry_plan": 16.3,
           "input_per_m": 2.0,
           "output_per_m": 10.0,
           "zdr": true,
@@ -5422,6 +5663,7 @@
           "provider_id": "opencode_go",
           "provider_label": "OpenCode Go",
           "subscription": true,
+          "entry_plan_usd": 10,
           "model_id": "muse-spark-1.3-contributor",
           "allowances": {
             "go": 60,
@@ -5429,6 +5671,8 @@
             "go_teams": 65
           },
           "entry_cap_usd": 60.0,
+          "entry_quota_usd": 60.0,
+          "est_tasks_entry_plan": null,
           "input_per_m": 0.1,
           "output_per_m": 0.2,
           "zdr": false,
@@ -5462,6 +5706,7 @@
           "provider_id": "command_code",
           "provider_label": "Command Code",
           "subscription": true,
+          "entry_plan_usd": 10,
           "model_id": "gpt-6.1-terra",
           "allowances": {
             "goat": null,
@@ -5469,6 +5714,8 @@
             "max": 200
           },
           "entry_cap_usd": 20.0,
+          "entry_quota_usd": null,
+          "est_tasks_entry_plan": null,
           "input_per_m": 0.75,
           "output_per_m": 4.5,
           "zdr": false,
@@ -5502,6 +5749,7 @@
           "provider_id": "command_code",
           "provider_label": "Command Code",
           "subscription": true,
+          "entry_plan_usd": 10,
           "model_id": "claude-sonnet-5-5",
           "allowances": {
             "goat": 10,
@@ -5509,6 +5757,8 @@
             "max": 200
           },
           "entry_cap_usd": 10.0,
+          "entry_quota_usd": 10.0,
+          "est_tasks_entry_plan": 6.1,
           "input_per_m": 3.0,
           "output_per_m": 15.0,
           "zdr": false,
@@ -5542,6 +5792,7 @@
           "provider_id": "opencode_go",
           "provider_label": "OpenCode Go",
           "subscription": true,
+          "entry_plan_usd": 10,
           "model_id": "glm-5.4",
           "allowances": {
             "go": 15,
@@ -5549,6 +5800,8 @@
             "go_teams": 20
           },
           "entry_cap_usd": 15.0,
+          "entry_quota_usd": 15.0,
+          "est_tasks_entry_plan": 3.0,
           "input_per_m": 1.4,
           "output_per_m": 4.4,
           "zdr": true,
@@ -5560,6 +5813,7 @@
           "provider_id": "command_code",
           "provider_label": "Command Code",
           "subscription": true,
+          "entry_plan_usd": 10,
           "model_id": "z-ai/glm-5.4",
           "allowances": {
             "goat": 15,
@@ -5567,6 +5821,8 @@
             "max": 200
           },
           "entry_cap_usd": 15.0,
+          "entry_quota_usd": 15.0,
+          "est_tasks_entry_plan": 3.0,
           "input_per_m": 1.4,
           "output_per_m": 4.4,
           "zdr": true,
@@ -5578,12 +5834,15 @@
           "provider_id": "ollama_cloud",
           "provider_label": "Ollama Cloud",
           "subscription": true,
+          "entry_plan_usd": 20,
           "model_id": "glm-5.4",
           "allowances": {
             "pro": 60,
             "max": 300
           },
           "entry_cap_usd": 60.0,
+          "entry_quota_usd": 60.0,
+          "est_tasks_entry_plan": 11.8,
           "input_per_m": 1.4,
           "output_per_m": 4.4,
           "zdr": true,
@@ -5595,6 +5854,7 @@
           "provider_id": "zai_coding",
           "provider_label": "Z.ai GLM Coding Plan",
           "subscription": true,
+          "entry_plan_usd": 18,
           "model_id": "glm-5.4",
           "allowances": {
             "lite": "1.5x_glm53_pool",
@@ -5602,6 +5862,8 @@
             "max": "1.5x_glm53_pool"
           },
           "entry_cap_usd": null,
+          "entry_quota_usd": null,
+          "est_tasks_entry_plan": null,
           "input_per_m": 1.4,
           "output_per_m": 4.4,
           "zdr": true,
@@ -5635,6 +5897,7 @@
           "provider_id": "opencode_go",
           "provider_label": "OpenCode Go",
           "subscription": true,
+          "entry_plan_usd": 10,
           "model_id": "kimi-k3",
           "allowances": {
             "go": 15,
@@ -5642,6 +5905,8 @@
             "go_teams": 20
           },
           "entry_cap_usd": 15.0,
+          "entry_quota_usd": 15.0,
+          "est_tasks_entry_plan": null,
           "input_per_m": 3.0,
           "output_per_m": 15.0,
           "zdr": true,
@@ -5675,6 +5940,7 @@
           "provider_id": "opencode_go",
           "provider_label": "OpenCode Go",
           "subscription": true,
+          "entry_plan_usd": 10,
           "model_id": "deepseek-v4.1-flash",
           "allowances": {
             "go": 100,
@@ -5682,6 +5948,8 @@
             "go_teams": 105
           },
           "entry_cap_usd": 100.0,
+          "entry_quota_usd": 100.0,
+          "est_tasks_entry_plan": 217.4,
           "input_per_m": 0.15,
           "output_per_m": 0.6,
           "zdr": true,
@@ -5693,6 +5961,7 @@
           "provider_id": "command_code",
           "provider_label": "Command Code",
           "subscription": true,
+          "entry_plan_usd": 10,
           "model_id": "deepseek/deepseek-v4.1-flash",
           "allowances": {
             "goat": 100,
@@ -5700,6 +5969,8 @@
             "max": 400
           },
           "entry_cap_usd": 100.0,
+          "entry_quota_usd": 100.0,
+          "est_tasks_entry_plan": 217.4,
           "input_per_m": 0.3,
           "output_per_m": 1.2,
           "zdr": true,
@@ -5711,6 +5982,7 @@
           "provider_id": "synthetic",
           "provider_label": "Synthetic",
           "subscription": true,
+          "entry_plan_usd": 9,
           "model_id": "hf:deepseek-ai/DeepSeek-V4.1-Flash-1017",
           "allowances": {
             "go": "shared_weekly",
@@ -5718,6 +5990,8 @@
             "big": "infinite_eligible"
           },
           "entry_cap_usd": null,
+          "entry_quota_usd": 97.5,
+          "est_tasks_entry_plan": 212.0,
           "input_per_m": 0.3,
           "output_per_m": 0.9,
           "zdr": true,
@@ -5729,12 +6003,15 @@
           "provider_id": "ollama_cloud",
           "provider_label": "Ollama Cloud",
           "subscription": true,
+          "entry_plan_usd": 20,
           "model_id": "deepseek-v4.1-flash",
           "allowances": {
             "pro": 60,
             "max": 300
           },
           "entry_cap_usd": 60.0,
+          "entry_quota_usd": 60.0,
+          "est_tasks_entry_plan": 130.4,
           "input_per_m": 0.15,
           "output_per_m": 0.6,
           "zdr": true,
@@ -5746,11 +6023,14 @@
           "provider_id": "chutes_payg",
           "provider_label": "Chutes.ai (PAYG ref.)",
           "subscription": false,
+          "entry_plan_usd": 0,
           "model_id": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
           "allowances": {
             "payg": "metered"
           },
           "entry_cap_usd": null,
+          "entry_quota_usd": null,
+          "est_tasks_entry_plan": null,
           "input_per_m": 0.14,
           "output_per_m": 0.55,
           "zdr": true,
@@ -5784,6 +6064,7 @@
           "provider_id": "opencode_go",
           "provider_label": "OpenCode Go",
           "subscription": true,
+          "entry_plan_usd": 10,
           "model_id": "mimo-v2.6-pro",
           "allowances": {
             "go": 15,
@@ -5791,6 +6072,8 @@
             "go_teams": 20
           },
           "entry_cap_usd": 15.0,
+          "entry_quota_usd": 15.0,
+          "est_tasks_entry_plan": 57.7,
           "input_per_m": 0.435,
           "output_per_m": 0.87,
           "zdr": true,
@@ -5802,12 +6085,15 @@
           "provider_id": "ollama_cloud",
           "provider_label": "Ollama Cloud",
           "subscription": true,
+          "entry_plan_usd": 20,
           "model_id": "mimo-v2.6-pro",
           "allowances": {
             "pro": 60,
             "max": 300
           },
           "entry_cap_usd": 60.0,
+          "entry_quota_usd": 60.0,
+          "est_tasks_entry_plan": 230.8,
           "input_per_m": 0.435,
           "output_per_m": 0.87,
           "zdr": true,
@@ -5841,6 +6127,7 @@
           "provider_id": "command_code",
           "provider_label": "Command Code",
           "subscription": true,
+          "entry_plan_usd": 10,
           "model_id": "google/gemini-3.8-flash",
           "allowances": {
             "goat": 40,
@@ -5848,6 +6135,8 @@
             "max": 200
           },
           "entry_cap_usd": 40.0,
+          "entry_quota_usd": 40.0,
+          "est_tasks_entry_plan": null,
           "input_per_m": 0.5,
           "output_per_m": 3.0,
           "zdr": false,
@@ -5881,6 +6170,7 @@
           "provider_id": "opencode_go",
           "provider_label": "OpenCode Go",
           "subscription": true,
+          "entry_plan_usd": 10,
           "model_id": "qwen3.8-max",
           "allowances": {
             "go": 15,
@@ -5888,6 +6178,8 @@
             "go_teams": 20
           },
           "entry_cap_usd": 15.0,
+          "entry_quota_usd": 15.0,
+          "est_tasks_entry_plan": null,
           "input_per_m": 2.0,
           "output_per_m": 6.0,
           "zdr": true,
@@ -5921,6 +6213,7 @@
           "provider_id": "opencode_go",
           "provider_label": "OpenCode Go",
           "subscription": true,
+          "entry_plan_usd": 10,
           "model_id": "grok-4.7",
           "allowances": {
             "go": 15,
@@ -5928,6 +6221,8 @@
             "go_teams": 20
           },
           "entry_cap_usd": 15.0,
+          "entry_quota_usd": 15.0,
+          "est_tasks_entry_plan": 2.4,
           "input_per_m": 2.0,
           "output_per_m": 6.0,
           "zdr": false,
@@ -5961,6 +6256,7 @@
           "provider_id": "opencode_go",
           "provider_label": "OpenCode Go",
           "subscription": true,
+          "entry_plan_usd": 10,
           "model_id": "glm-5.3-flash",
           "allowances": {
             "go": 60,
@@ -5968,6 +6264,8 @@
             "go_teams": 65
           },
           "entry_cap_usd": 60.0,
+          "entry_quota_usd": 60.0,
+          "est_tasks_entry_plan": 103.4,
           "input_per_m": 0.15,
           "output_per_m": 0.5,
           "zdr": true,
@@ -5979,6 +6277,7 @@
           "provider_id": "command_code",
           "provider_label": "Command Code",
           "subscription": true,
+          "entry_plan_usd": 10,
           "model_id": "z-ai/glm-5.3-flash",
           "allowances": {
             "goat": 100,
@@ -5986,6 +6285,8 @@
             "max": 400
           },
           "entry_cap_usd": 100.0,
+          "entry_quota_usd": 100.0,
+          "est_tasks_entry_plan": 172.4,
           "input_per_m": 0.15,
           "output_per_m": 0.5,
           "zdr": true,
@@ -5997,6 +6298,7 @@
           "provider_id": "synthetic",
           "provider_label": "Synthetic",
           "subscription": true,
+          "entry_plan_usd": 9,
           "model_id": "hf:zai-org/GLM-5.3-Flash",
           "allowances": {
             "go": "shared_weekly",
@@ -6004,6 +6306,8 @@
             "big": "shared_weekly"
           },
           "entry_cap_usd": null,
+          "entry_quota_usd": 97.5,
+          "est_tasks_entry_plan": 168.1,
           "input_per_m": 0.15,
           "output_per_m": 0.5,
           "zdr": true,
@@ -6015,6 +6319,7 @@
           "provider_id": "zai_coding",
           "provider_label": "Z.ai GLM Coding Plan",
           "subscription": true,
+          "entry_plan_usd": 18,
           "model_id": "glm-5.3-flash",
           "allowances": {
             "lite": "3x_glm53_pool",
@@ -6022,6 +6327,8 @@
             "max": "3x_glm53_pool"
           },
           "entry_cap_usd": null,
+          "entry_quota_usd": null,
+          "est_tasks_entry_plan": null,
           "input_per_m": 0.15,
           "output_per_m": 0.5,
           "zdr": true,
@@ -6055,6 +6362,7 @@
           "provider_id": "opencode_go",
           "provider_label": "OpenCode Go",
           "subscription": true,
+          "entry_plan_usd": 10,
           "model_id": "minimax-m3.1-flash",
           "allowances": {
             "go": 20,
@@ -6062,6 +6370,8 @@
             "go_teams": 25
           },
           "entry_cap_usd": 20.0,
+          "entry_quota_usd": 20.0,
+          "est_tasks_entry_plan": 40.8,
           "input_per_m": 0.15,
           "output_per_m": 0.6,
           "zdr": true,
@@ -6073,6 +6383,7 @@
           "provider_id": "minimax_m_plan",
           "provider_label": "MiniMax M Plan",
           "subscription": true,
+          "entry_plan_usd": 22,
           "model_id": "MiniMax-M3.1-Flash",
           "allowances": {
             "go": "5h_and_weekly",
@@ -6080,6 +6391,8 @@
             "build": "7.5x_pool"
           },
           "entry_cap_usd": null,
+          "entry_quota_usd": null,
+          "est_tasks_entry_plan": null,
           "input_per_m": 0.15,
           "output_per_m": 0.6,
           "zdr": true,
@@ -6113,6 +6426,7 @@
           "provider_id": "opencode_go",
           "provider_label": "OpenCode Go",
           "subscription": true,
+          "entry_plan_usd": 10,
           "model_id": "claude-haiku-5-5",
           "allowances": {
             "go": 15,
@@ -6120,6 +6434,8 @@
             "go_teams": 20
           },
           "entry_cap_usd": 15.0,
+          "entry_quota_usd": 15.0,
+          "est_tasks_entry_plan": 93.8,
           "input_per_m": 0.1,
           "output_per_m": 0.5,
           "zdr": false,
@@ -6153,6 +6469,7 @@
           "provider_id": "opencode_go",
           "provider_label": "OpenCode Go",
           "subscription": true,
+          "entry_plan_usd": 10,
           "model_id": "mimo-v2.6-flash",
           "allowances": {
             "go": 60,
@@ -6160,6 +6477,8 @@
             "go_teams": 65
           },
           "entry_cap_usd": 60.0,
+          "entry_quota_usd": 60.0,
+          "est_tasks_entry_plan": 461.5,
           "input_per_m": 0.14,
           "output_per_m": 0.28,
           "zdr": true,
@@ -6171,12 +6490,15 @@
           "provider_id": "ollama_cloud",
           "provider_label": "Ollama Cloud",
           "subscription": true,
+          "entry_plan_usd": 20,
           "model_id": "mimo-v2.6-flash",
           "allowances": {
             "pro": 60,
             "max": 300
           },
           "entry_cap_usd": 60.0,
+          "entry_quota_usd": 60.0,
+          "est_tasks_entry_plan": 461.5,
           "input_per_m": 0.14,
           "output_per_m": 0.28,
           "zdr": true,
@@ -6210,6 +6532,7 @@
           "provider_id": "command_code",
           "provider_label": "Command Code",
           "subscription": true,
+          "entry_plan_usd": 10,
           "model_id": "thinkingmachines/inkling-2-small",
           "allowances": {
             "goat": 20,
@@ -6217,6 +6540,8 @@
             "max": 200
           },
           "entry_cap_usd": 20.0,
+          "entry_quota_usd": 20.0,
+          "est_tasks_entry_plan": 16.9,
           "input_per_m": 0.3,
           "output_per_m": 0.9,
           "zdr": true,
@@ -6250,6 +6575,7 @@
           "provider_id": "opencode_go",
           "provider_label": "OpenCode Go",
           "subscription": true,
+          "entry_plan_usd": 10,
           "model_id": "gpt-6-luna",
           "allowances": {
             "go": 15,
@@ -6257,6 +6583,8 @@
             "go_teams": 20
           },
           "entry_cap_usd": 15.0,
+          "entry_quota_usd": 15.0,
+          "est_tasks_entry_plan": 214.3,
           "input_per_m": 0.1,
           "output_per_m": 0.5,
           "zdr": false,
@@ -6290,6 +6618,7 @@
           "provider_id": "synthetic",
           "provider_label": "Synthetic",
           "subscription": true,
+          "entry_plan_usd": 9,
           "model_id": "hf:Qwen/Qwen3.8-27B",
           "allowances": {
             "go": "shared_weekly",
@@ -6297,6 +6626,8 @@
             "big": "shared_weekly"
           },
           "entry_cap_usd": null,
+          "entry_quota_usd": 97.5,
+          "est_tasks_entry_plan": null,
           "input_per_m": 0.25,
           "output_per_m": 0.75,
           "zdr": true,
@@ -6330,6 +6661,7 @@
           "provider_id": "opencode_go",
           "provider_label": "OpenCode Go",
           "subscription": true,
+          "entry_plan_usd": 10,
           "model_id": "minimax-m3",
           "allowances": {
             "go": 60,
@@ -6337,6 +6669,8 @@
             "go_teams": 65
           },
           "entry_cap_usd": 60.0,
+          "entry_quota_usd": 60.0,
+          "est_tasks_entry_plan": 46.5,
           "input_per_m": 0.3,
           "output_per_m": 1.2,
           "zdr": true,
@@ -6370,6 +6704,7 @@
           "provider_id": "command_code",
           "provider_label": "Command Code",
           "subscription": true,
+          "entry_plan_usd": 10,
           "model_id": "mistralai/mistral-large-4",
           "allowances": {
             "goat": 20,
@@ -6377,6 +6712,8 @@
             "max": 200
           },
           "entry_cap_usd": 20.0,
+          "entry_quota_usd": 20.0,
+          "est_tasks_entry_plan": 11.5,
           "input_per_m": 0.8,
           "output_per_m": 2.4,
           "zdr": true,
@@ -6410,6 +6747,7 @@
           "provider_id": "synthetic",
           "provider_label": "Synthetic",
           "subscription": true,
+          "entry_plan_usd": 9,
           "model_id": "hf:thinkingmachines/Inkling-2-Mini",
           "allowances": {
             "go": "shared_weekly",
@@ -6417,6 +6755,8 @@
             "big": "shared_weekly"
           },
           "entry_cap_usd": null,
+          "entry_quota_usd": 97.5,
+          "est_tasks_entry_plan": 165.3,
           "input_per_m": 0.1,
           "output_per_m": 0.3,
           "zdr": true,
@@ -6450,6 +6790,7 @@
           "provider_id": "synthetic",
           "provider_label": "Synthetic",
           "subscription": true,
+          "entry_plan_usd": 9,
           "model_id": "hf:openai/gpt-oss-120b",
           "allowances": {
             "go": "shared_weekly",
@@ -6457,6 +6798,8 @@
             "big": "shared_weekly"
           },
           "entry_cap_usd": null,
+          "entry_quota_usd": 97.5,
+          "est_tasks_entry_plan": 278.6,
           "input_per_m": 0.15,
           "output_per_m": 0.6,
           "zdr": true,
@@ -6490,6 +6833,7 @@
           "provider_id": "opencode_go",
           "provider_label": "OpenCode Go",
           "subscription": true,
+          "entry_plan_usd": 10,
           "model_id": "glm-5.3",
           "allowances": {
             "go": 200,
@@ -6497,6 +6841,8 @@
             "go_teams": 205
           },
           "entry_cap_usd": 200.0,
+          "entry_quota_usd": 200.0,
+          "est_tasks_entry_plan": null,
           "input_per_m": 1.4,
           "output_per_m": 4.4,
           "zdr": true,
@@ -6508,6 +6854,7 @@
           "provider_id": "command_code",
           "provider_label": "Command Code",
           "subscription": true,
+          "entry_plan_usd": 10,
           "model_id": "z-ai/glm-5.3",
           "allowances": {
             "goat": 70,
@@ -6515,6 +6862,8 @@
             "max": 300
           },
           "entry_cap_usd": 70.0,
+          "entry_quota_usd": 70.0,
+          "est_tasks_entry_plan": null,
           "input_per_m": 1.4,
           "output_per_m": 4.4,
           "zdr": true,
@@ -6526,6 +6875,7 @@
           "provider_id": "synthetic",
           "provider_label": "Synthetic",
           "subscription": true,
+          "entry_plan_usd": 9,
           "model_id": "hf:zai-org/GLM-5.3",
           "allowances": {
             "go": "shared_weekly",
@@ -6533,6 +6883,8 @@
             "big": "shared_weekly"
           },
           "entry_cap_usd": null,
+          "entry_quota_usd": 97.5,
+          "est_tasks_entry_plan": null,
           "input_per_m": 0.9,
           "output_per_m": 2.7,
           "zdr": true,
@@ -6544,6 +6896,7 @@
           "provider_id": "zai_coding",
           "provider_label": "Z.ai GLM Coding Plan",
           "subscription": true,
+          "entry_plan_usd": 18,
           "model_id": "glm-5.3",
           "allowances": {
             "lite": "base_pool",
@@ -6551,6 +6904,8 @@
             "max": "base_pool"
           },
           "entry_cap_usd": null,
+          "entry_quota_usd": null,
+          "est_tasks_entry_plan": null,
           "input_per_m": 1.4,
           "output_per_m": 4.4,
           "zdr": true,
@@ -6584,6 +6939,7 @@
           "provider_id": "opencode_go",
           "provider_label": "OpenCode Go",
           "subscription": true,
+          "entry_plan_usd": 10,
           "model_id": "hy4",
           "allowances": {
             "go": 60,
@@ -6591,6 +6947,8 @@
             "go_teams": 65
           },
           "entry_cap_usd": 60.0,
+          "entry_quota_usd": 60.0,
+          "est_tasks_entry_plan": 58.3,
           "input_per_m": 0.834,
           "output_per_m": 2.501,
           "zdr": true,
@@ -6624,6 +6982,7 @@
           "provider_id": "opencode_go",
           "provider_label": "OpenCode Go",
           "subscription": true,
+          "entry_plan_usd": 10,
           "model_id": "hy4-preview",
           "allowances": {
             "go": 30,
@@ -6631,6 +6990,8 @@
             "go_teams": 35
           },
           "entry_cap_usd": 30.0,
+          "entry_quota_usd": 30.0,
+          "est_tasks_entry_plan": null,
           "input_per_m": 0.834,
           "output_per_m": 2.501,
           "zdr": true,
@@ -6664,6 +7025,7 @@
           "provider_id": "opencode_go",
           "provider_label": "OpenCode Go",
           "subscription": true,
+          "entry_plan_usd": 10,
           "model_id": "gpt-5.6-luna",
           "allowances": {
             "go": 15,
@@ -6671,6 +7033,8 @@
             "go_teams": 20
           },
           "entry_cap_usd": 15.0,
+          "entry_quota_usd": 15.0,
+          "est_tasks_entry_plan": null,
           "input_per_m": 0.2,
           "output_per_m": 1.2,
           "zdr": false,
@@ -6704,6 +7068,7 @@
           "provider_id": "opencode_go",
           "provider_label": "OpenCode Go",
           "subscription": true,
+          "entry_plan_usd": 10,
           "model_id": "hy4-flash",
           "allowances": {
             "go": 100,
@@ -6711,6 +7076,8 @@
             "go_teams": 105
           },
           "entry_cap_usd": 100.0,
+          "entry_quota_usd": 100.0,
+          "est_tasks_entry_plan": 1666.7,
           "input_per_m": 0.07,
           "output_per_m": 0.281,
           "zdr": true,
@@ -6722,6 +7089,7 @@
           "provider_id": "command_code",
           "provider_label": "Command Code",
           "subscription": true,
+          "entry_plan_usd": 10,
           "model_id": "tencent/hy4-flash",
           "allowances": {
             "goat": 15,
@@ -6729,6 +7097,8 @@
             "max": 200
           },
           "entry_cap_usd": 15.0,
+          "entry_quota_usd": 15.0,
+          "est_tasks_entry_plan": 250.0,
           "input_per_m": 0.07,
           "output_per_m": 0.281,
           "zdr": true,
@@ -6762,6 +7132,7 @@
           "provider_id": "opencode_go",
           "provider_label": "OpenCode Go",
           "subscription": true,
+          "entry_plan_usd": 10,
           "model_id": "beam-contributor",
           "allowances": {
             "go": "unlimited",
@@ -6769,6 +7140,8 @@
             "go_teams": "unlimited"
           },
           "entry_cap_usd": null,
+          "entry_quota_usd": null,
+          "est_tasks_entry_plan": null,
           "input_per_m": 0,
           "output_per_m": 0,
           "zdr": false,
@@ -6780,6 +7153,7 @@
           "provider_id": "command_code",
           "provider_label": "Command Code",
           "subscription": true,
+          "entry_plan_usd": 10,
           "model_id": "reflection/beam-contributor:free",
           "allowances": {
             "goat": "unlimited",
@@ -6787,6 +7161,8 @@
             "max": "unlimited"
           },
           "entry_cap_usd": null,
+          "entry_quota_usd": null,
+          "est_tasks_entry_plan": null,
           "input_per_m": 0,
           "output_per_m": 0,
           "zdr": false,
@@ -6820,6 +7196,7 @@
           "provider_id": "opencode_go",
           "provider_label": "OpenCode Go",
           "subscription": true,
+          "entry_plan_usd": 10,
           "model_id": "deepseek-v4-pro",
           "allowances": {
             "go": 15,
@@ -6827,6 +7204,8 @@
             "go_teams": 20
           },
           "entry_cap_usd": 15.0,
+          "entry_quota_usd": 15.0,
+          "est_tasks_entry_plan": null,
           "input_per_m": 0.66,
           "output_per_m": 1.98,
           "zdr": true,
@@ -6860,11 +7239,14 @@
           "provider_id": "alibaba_coding",
           "provider_label": "Alibaba Coding Plan",
           "subscription": true,
+          "entry_plan_usd": 50,
           "model_id": "glm-5",
           "allowances": {
             "pro": "90k_req_mo"
           },
           "entry_cap_usd": null,
+          "entry_quota_usd": null,
+          "est_tasks_entry_plan": null,
           "input_per_m": 1.0,
           "output_per_m": 3.2,
           "zdr": true,
@@ -6898,6 +7280,7 @@
           "provider_id": "opencode_go",
           "provider_label": "OpenCode Go",
           "subscription": true,
+          "entry_plan_usd": 10,
           "model_id": "hy3",
           "allowances": {
             "go": 60,
@@ -6905,6 +7288,8 @@
             "go_teams": 65
           },
           "entry_cap_usd": 60.0,
+          "entry_quota_usd": 60.0,
+          "est_tasks_entry_plan": null,
           "input_per_m": 0.14,
           "output_per_m": 0.58,
           "zdr": true,
@@ -6938,6 +7323,7 @@
           "provider_id": "opencode_go",
           "provider_label": "OpenCode Go",
           "subscription": true,
+          "entry_plan_usd": 10,
           "model_id": "iceman-contributor-free",
           "allowances": {
             "go": "unlimited",
@@ -6945,6 +7331,8 @@
             "go_teams": "unlimited"
           },
           "entry_cap_usd": null,
+          "entry_quota_usd": null,
+          "est_tasks_entry_plan": null,
           "input_per_m": 0,
           "output_per_m": 0,
           "zdr": false,
@@ -6978,11 +7366,14 @@
           "provider_id": "alibaba_coding",
           "provider_label": "Alibaba Coding Plan",
           "subscription": true,
+          "entry_plan_usd": 50,
           "model_id": "kimi-k2.5",
           "allowances": {
             "pro": "90k_req_mo"
           },
           "entry_cap_usd": null,
+          "entry_quota_usd": null,
+          "est_tasks_entry_plan": null,
           "input_per_m": 0.6,
           "output_per_m": 3.0,
           "zdr": true,
@@ -7016,6 +7407,7 @@
           "provider_id": "command_code",
           "provider_label": "Command Code",
           "subscription": true,
+          "entry_plan_usd": 10,
           "model_id": "inclusionai/ling-3.1-flash-1019",
           "allowances": {
             "goat": 100,
@@ -7023,6 +7415,8 @@
             "max": 400
           },
           "entry_cap_usd": 100.0,
+          "entry_quota_usd": 100.0,
+          "est_tasks_entry_plan": 31.3,
           "input_per_m": 0.2,
           "output_per_m": 0.8,
           "zdr": true,
@@ -7056,6 +7450,7 @@
           "provider_id": "opencode_go",
           "provider_label": "OpenCode Go",
           "subscription": true,
+          "entry_plan_usd": 10,
           "model_id": "longcat-2.5",
           "allowances": {
             "go": 60,
@@ -7063,6 +7458,8 @@
             "go_teams": 65
           },
           "entry_cap_usd": 60.0,
+          "entry_quota_usd": 60.0,
+          "est_tasks_entry_plan": null,
           "input_per_m": 0.3,
           "output_per_m": 1.2,
           "zdr": true,
@@ -7096,11 +7493,14 @@
           "provider_id": "alibaba_coding",
           "provider_label": "Alibaba Coding Plan",
           "subscription": true,
+          "entry_plan_usd": 50,
           "model_id": "MiniMax-M2.5",
           "allowances": {
             "pro": "90k_req_mo"
           },
           "entry_cap_usd": null,
+          "entry_quota_usd": null,
+          "est_tasks_entry_plan": null,
           "input_per_m": 0.3,
           "output_per_m": 1.2,
           "zdr": true,
@@ -7134,6 +7534,7 @@
           "provider_id": "opencode_go",
           "provider_label": "OpenCode Go",
           "subscription": true,
+          "entry_plan_usd": 10,
           "model_id": "muse-spark-1.2-contributor",
           "allowances": {
             "go": 60,
@@ -7141,6 +7542,8 @@
             "go_teams": 65
           },
           "entry_cap_usd": 60.0,
+          "entry_quota_usd": 60.0,
+          "est_tasks_entry_plan": null,
           "input_per_m": 0.1,
           "output_per_m": 0.2,
           "zdr": false,
@@ -7174,6 +7577,7 @@
           "provider_id": "opencode_go",
           "provider_label": "OpenCode Go",
           "subscription": true,
+          "entry_plan_usd": 10,
           "model_id": "qwen3.7-plus",
           "allowances": {
             "go": 60,
@@ -7181,6 +7585,8 @@
             "go_teams": 65
           },
           "entry_cap_usd": 60.0,
+          "entry_quota_usd": 60.0,
+          "est_tasks_entry_plan": null,
           "input_per_m": 0.4,
           "output_per_m": 1.6,
           "zdr": true,
@@ -7192,11 +7598,14 @@
           "provider_id": "alibaba_coding",
           "provider_label": "Alibaba Coding Plan",
           "subscription": true,
+          "entry_plan_usd": 50,
           "model_id": "qwen3.7-plus",
           "allowances": {
             "pro": "90k_req_mo"
           },
           "entry_cap_usd": null,
+          "entry_quota_usd": null,
+          "est_tasks_entry_plan": null,
           "input_per_m": 0.4,
           "output_per_m": 1.6,
           "zdr": true,
@@ -7230,6 +7639,7 @@
           "provider_id": "opencode_go",
           "provider_label": "OpenCode Go",
           "subscription": true,
+          "entry_plan_usd": 10,
           "model_id": "qwen3.8-flash",
           "allowances": {
             "go": 30,
@@ -7237,6 +7647,8 @@
             "go_teams": 35
           },
           "entry_cap_usd": 30.0,
+          "entry_quota_usd": 30.0,
+          "est_tasks_entry_plan": null,
           "input_per_m": 0.15,
           "output_per_m": 0.47,
           "zdr": true,
@@ -7270,6 +7682,7 @@
           "provider_id": "opencode_go",
           "provider_label": "OpenCode Go",
           "subscription": true,
+          "entry_plan_usd": 10,
           "model_id": "step-5",
           "allowances": {
             "go": 15,
@@ -7277,6 +7690,8 @@
             "go_teams": 20
           },
           "entry_cap_usd": 15.0,
+          "entry_quota_usd": 15.0,
+          "est_tasks_entry_plan": 10.1,
           "input_per_m": 1.0,
           "output_per_m": 2.7,
           "zdr": true,

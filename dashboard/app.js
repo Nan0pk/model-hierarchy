@@ -1,13 +1,13 @@
 import {atlasHierarchy} from './hierarchy.js';
-import {PAGE_SIZE, escapeHTML as esc, safeURL, selectRows, formatValue, boardFreshness, otherMatches, valueFrontier, spotlightPicks, reconcileSubscriptions, selectSubscriptionModels, formatAllowanceSummary, formatCapToken} from './model.js';
+import {PAGE_SIZE, escapeHTML as esc, safeURL, selectRows, formatValue, boardFreshness, otherMatches, valueFrontier, spotlightPicks, reconcileSubscriptions, selectSubscriptionModels, formatAllowanceSummary, formatCapToken, resolveProviderPlan, modelPlanEconomics, subscriptionFrontier, subscriptionSpotlightPicks} from './model.js';
 
 const $ = selector => document.querySelector(selector);
-const state = {data: null, board: '', page: 0, expanded: null, rawSubs: null, subs: null, subProvider: 'opencode_go', subExpanded: null};
+const state = {data: null, board: '', page: 0, expanded: null, rawSubs: null, subs: null, subProvider: 'opencode_go', subPlan: {}, subAxis: 'tasks', subExpanded: null};
 const friendlyDate = date => date ? new Date(date.slice(0, 10) + 'T00:00:00Z').toLocaleDateString('en-GB', {day: '2-digit', month: 'short', year: 'numeric', timeZone: 'UTC'}) : null;
 const link = (url, text) => safeURL(url) ? `<a href="${esc(safeURL(url))}" target="_blank" rel="noopener">${esc(text)} ↗</a>` : esc(text);
 
 const DEFAULT_TAGLINE = 'One fair ranking from three independent evaluators, with the price of each task beside it.';
-const SUBS_TAGLINE = 'Commercial coding plans, quota windows, and model catalogs joined to verified Model Atlas & Terminal-Bench evidence.';
+const SUBS_TAGLINE = 'AA cost per task against each plan’s USD quota and Atlas intelligence — how many real tasks your subscription buys.';
 
 function changeBoard(id, keepQuery = true) {
   const isSubs = id === 'subscriptions' && Boolean(state.subs || state.rawSubs);
@@ -38,7 +38,7 @@ function renderBoard() {
   if (state.board === 'subscriptions' && state.subs) {
     renderTabs();
     $('.ranking-panel').hidden = true;
-    $('#board-title').textContent = 'Subscription routing & AutoRouter';
+    $('#board-title').textContent = 'Subscription economics & routing';
     if ($('.tagline')) $('.tagline').textContent = SUBS_TAGLINE;
     if (subsSec) {
       subsSec.hidden = false;
@@ -304,13 +304,19 @@ const hermesBadgeLabel = {
   excluded_metered: 'Metered PAYG',
 };
 
-function singleBoardHint(ev) {
-  if (!ev || ev.atlas_score != null) return '';
-  const hints = [];
-  if (ev.aa_score != null) hints.push(`AA ${formatValue(ev.aa_score, 'number', 1)}`);
-  if (ev.arena_elo != null) hints.push(`Arena ${Math.round(ev.arena_elo)}`);
-  if (ev.livebench_score != null) hints.push(`LB ${formatValue(ev.livebench_score, 'number', 1)}`);
-  return hints.length ? `<small class="sub-single-board" title="Measured by one model evaluator; Atlas requires at least two">${esc(hints.join(' · '))}</small>` : '';
+const USD_PROVIDERS = ['opencode_go', 'command_code', 'synthetic', 'ollama_cloud'];
+
+function fmtTasks(n) {
+  if (!Number.isFinite(n) || n <= 0) return '—';
+  if (n >= 100) return Math.round(n).toLocaleString('en-US');
+  if (n >= 10) return n.toFixed(0);
+  return n.toFixed(1);
+}
+
+function activePlanId(pid = state.subProvider) {
+  const p = state.subs?.providers?.[pid];
+  if (!p) return null;
+  return resolveProviderPlan(p, state.subPlan[pid]).id;
 }
 
 function selectSubProvider(id) {
@@ -318,10 +324,234 @@ function selectSubProvider(id) {
   if (id !== 'cross' && !state.subs.providers[id]) return;
   state.subProvider = id;
   state.subExpanded = null;
-  renderSubMatrix();
   renderSubTabs();
-  renderSubHarnesses();
+  renderSubPlanPicker();
+  renderSubSpotlight();
   renderSubTable();
+  renderSubMatrix();
+  renderSubHarnesses();
+}
+
+function renderSubPlanPicker() {
+  const wrap = $('#sub-plan-wrap');
+  const sel = $('#sub-plan');
+  if (!wrap || !sel || !state.subs) return;
+  if (state.subProvider === 'cross') {
+    wrap.hidden = true;
+    return;
+  }
+  const p = state.subs.providers[state.subProvider];
+  const plans = (p?.plans || []).filter(pl => pl.api_eligible !== false);
+  if (!plans.length) {
+    wrap.hidden = true;
+    return;
+  }
+  wrap.hidden = false;
+  const chosen = activePlanId(state.subProvider);
+  sel.innerHTML = plans.map(pl => {
+    const price = pl.monthly_usd > 0 ? `$${pl.monthly_usd}/mo${pl.per_seat ? ' · seat' : ''}` : '$0 base';
+    return `<option value="${esc(pl.id)}" ${pl.id === chosen ? 'selected' : ''}>${esc(pl.label)} · ${esc(price)}</option>`;
+  }).join('');
+}
+
+function renderSubTabs() {
+  const bar = $('#sub-provider-tabs');
+  if (!bar || !state.subs) return;
+  const primary = USD_PROVIDERS.filter(id => state.subs.providers[id]);
+  const secondary = Object.keys(state.subs.providers).filter(id => !USD_PROVIDERS.includes(id));
+  const buttons = primary.map(id => {
+    const p = state.subs.providers[id];
+    const fee = p.entry_api_plan?.monthly_usd;
+    return `<button type="button" data-sub-provider="${esc(id)}" aria-pressed="${state.subProvider === id}">${esc(p.label)}${fee != null ? ` <small>$${fee}</small>` : ''}</button>`;
+  });
+  buttons.push(`<button type="button" data-sub-provider="cross" aria-pressed="${state.subProvider === 'cross'}">Cross-plan frontier <small>${state.subs.cross_provider_models.length}</small></button>`);
+  const secOptions = secondary.map(id => {
+    const p = state.subs.providers[id];
+    return `<option value="${esc(id)}" ${state.subProvider === id ? 'selected' : ''}>${esc(p.label)}</option>`;
+  }).join('');
+  bar.innerHTML = buttons.join('') + (secondary.length
+    ? `<label>Token / metered <select id="sub-other-provider"><option value="">More plans…</option>${secOptions}</select></label>`
+    : '');
+  bar.querySelectorAll('button').forEach(btn => btn.addEventListener('click', () => selectSubProvider(btn.dataset.subProvider)));
+  bar.querySelector('#sub-other-provider')?.addEventListener('change', e => { if (e.target.value) selectSubProvider(e.target.value); });
+  const filterWrap = $('#sub-filter-wrap');
+  if (filterWrap) filterWrap.hidden = state.subProvider === 'cross';
+}
+
+function subscriptionMapSVG(econRows, axis, planContextLabel) {
+  const {plottable, frontier} = subscriptionFrontier(econRows, axis);
+  if (plottable.length < 3) {
+    return `<figure class="value-map sub-empty-map"><figcaption><strong>Quota vs. intelligence</strong> · ${esc(planContextLabel)}</figcaption>
+      <p class="sub-muted sub-map-fallback">This provider meters quotas in vendor request/credit units rather than USD caps, so exact tasks-per-dollar-quota cannot be plotted without inventing an exchange rate. Inspect benchmarked intelligence and AA $/task in the table below.</p></figure>`;
+  }
+  const W = 560, H = 304, L = 44, R = 18, T = 32, B = 38;
+  const xVal = r => axis === 'cost' ? r.costPerTask : r.tasksPerMonth;
+  const xs = plottable.map(xVal);
+  const ys = plottable.map(r => r.intelligence);
+  const quotas = plottable.map(r => r.quotaUSD || 20);
+  const qMin = Math.min(...quotas), qMax = Math.max(...quotas, qMin + 1);
+  const radiusOf = r => {
+    const q = r.quotaUSD || 20;
+    if (qMax <= qMin) return 6;
+    return 4.5 + 5.5 * Math.sqrt((q - qMin) / (qMax - qMin));
+  };
+  const lo = Math.log10(Math.min(...xs) / 1.35), hi = Math.log10(Math.max(...xs) * 1.35);
+  const yMin = Math.max(0, Math.floor((Math.min(...ys) - 6) / 10) * 10);
+  const yMax = Math.min(100, Math.ceil((Math.max(...ys) + 4) / 10) * 10);
+  const x = v => L + (Math.log10(v) - lo) / (hi - lo) * (W - L - R);
+  const y = s => T + (yMax - Math.min(yMax, s)) / (yMax - yMin) * (H - T - B);
+  const rawTicks = axis === 'cost'
+    ? [0.05, 0.1, 0.25, 0.5, 1, 2, 5, 10, 20]
+    : [1, 2, 5, 10, 25, 50, 100, 250, 500, 1000, 2500];
+  const ticks = rawTicks.filter(t => Math.log10(t) > lo && Math.log10(t) < hi);
+  const grid = [];
+  for (let s = yMin; s <= yMax; s += 10) {
+    grid.push(`<line x1="${L}" x2="${W - R}" y1="${y(s)}" y2="${y(s)}"/><text class="axis" x="${L - 6}" y="${y(s) + 4}" text-anchor="end">${s}</text>`);
+  }
+  for (const t of ticks) {
+    const lbl = axis === 'cost' ? `$${t}` : (t >= 1000 ? `${t / 1000}k` : String(t));
+    grid.push(`<line x1="${x(t)}" x2="${x(t)}" y1="${T}" y2="${H - B}"/><text class="axis" x="${x(t)}" y="${H - B + 16}" text-anchor="middle">${lbl}</text>`);
+  }
+  const onFrontier = new Set(frontier.map(r => r.model.id));
+  const tipOf = r => {
+    const qLabel = r.quotaUSD != null ? `$${r.quotaUSD}${r.isSharedPool ? ' shared' : ''}/mo quota` : 'quota';
+    const tLabel = r.tasksPerMonth != null ? `~${fmtTasks(r.tasksPerMonth)} tasks/mo` : '';
+    const provTag = r.providerLabel ? ` (${r.providerLabel})` : '';
+    return `${r.model.name}${provTag} · Atlas ${formatValue(r.intelligence)} · ${money(r.costPerTask)}/task · ${qLabel}${tLabel ? ` → ${tLabel}` : ''}`;
+  };
+  const dots = plottable.filter(r => !onFrontier.has(r.model.id)).map(r =>
+    `<circle class="dot sub-bubble" cx="${x(xVal(r))}" cy="${y(r.intelligence)}" r="${radiusOf(r).toFixed(1)}"><title>${esc(tipOf(r))}</title></circle>`);
+  const line = frontier.map(r => `${x(xVal(r))},${y(r.intelligence)}`).join(' ');
+  // Label frontier points cleanly without vertical collision.
+  const orderedForLabels = [...frontier].sort((a, b) => b.intelligence - a.intelligence);
+  const placedY = [];
+  const labelMap = new Map();
+  for (const r of orderedForLabels) {
+    let targetY = y(r.intelligence) - radiusOf(r) - 5;
+    targetY = Math.max(T + 8, Math.min(H - B - 6, targetY));
+    if (placedY.some(py => Math.abs(py - targetY) < 13)) continue;
+    placedY.push(targetY);
+    labelMap.set(r.model.id, targetY);
+  }
+  const best = frontier.map(r => {
+    const px = x(xVal(r)), py = y(r.intelligence), rad = radiusOf(r);
+    const anchor = px > W * 0.68 ? 'end' : px < W * 0.28 ? 'start' : 'middle';
+    const dx = anchor === 'end' ? -rad - 4 : anchor === 'start' ? rad + 4 : 0;
+    const tag = axis === 'cost' ? money(r.costPerTask) : `${fmtTasks(r.tasksPerMonth)}t`;
+    const shortName = r.providerShort ? `${r.model.name} (${r.providerShort})` : r.model.name;
+    const label = labelMap.has(r.model.id)
+      ? `<text x="${px + dx}" y="${labelMap.get(r.model.id)}" text-anchor="${anchor}">${esc(shortName)} · ${esc(tag)}</text>`
+      : '';
+    return `<g class="frontier-point"><circle cx="${px}" cy="${py}" r="${(rad + 1).toFixed(1)}"><title>${esc(tipOf(r))}</title></circle>${label}</g>`;
+  });
+  const xAxisTitle = axis === 'cost'
+    ? 'AA cost per task ($, log) →'
+    : (state.subProvider === 'cross' ? 'tasks per $10/mo subscription spend (log) →' : 'benchmarked tasks in monthly USD quota (Quota $ ÷ AA $/task, log) →');
+  return `<figure class="value-map sub-value-map">
+    <figcaption class="sub-map-head">
+      <span><strong>${axis === 'cost' ? 'Cost vs. quota map' : 'Quota runway map'}</strong> · circle size = USD quota · <span class="frontier-key">line</span> = Pareto frontier</span>
+      <span class="sub-axis-toggle" role="group" aria-label="Horizontal axis">
+        <button type="button" data-sub-axis="tasks" aria-pressed="${axis === 'tasks'}">Tasks in quota</button>
+        <button type="button" data-sub-axis="cost" aria-pressed="${axis === 'cost'}">AA $/task</button>
+      </span>
+    </figcaption>
+    <svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Atlas intelligence against ${axis === 'cost' ? 'AA cost per task' : 'included monthly tasks'} for ${plottable.length} models.">
+      <g class="grid">${grid.join('')}</g>
+      <text class="axis-title" x="${W - R}" y="${H - 4}" text-anchor="end">${esc(xAxisTitle)}</text>
+      <text class="axis-title" x="${L}" y="${T - 8}">↑ Intelligence (Atlas)</text>
+      ${dots.join('')}<polyline class="frontier" points="${line}"/>${best.join('')}
+    </svg></figure>`;
+}
+
+function buildCrossFrontierRows() {
+  const shortProv = {opencode_go: 'Go', command_code: 'CC', synthetic: 'Syn', ollama_cloud: 'Ollama'};
+  const out = [];
+  for (const item of state.subs.cross_provider_models) {
+    let best = null;
+    for (const off of item.offerings) {
+      const prov = state.subs.providers[off.provider_id];
+      if (!prov?.subscription) continue;
+      for (const pl of (prov.plans || []).filter(x => x.api_eligible !== false && x.monthly_usd > 0 && x.monthly_usd <= 40)) {
+        const fakeModel = {id: `${off.provider_id}:${off.model_id}`, name: item.name, kind: 'chat', allowances: off.allowances, evaluation: item.evaluation};
+        const econ = modelPlanEconomics(fakeModel, prov, pl.id);
+        if (!econ.tasksPerMonth || econ.isLocked) continue;
+        const normTasks = econ.tasksPerMonth * (10 / pl.monthly_usd);
+        if (!best || normTasks > best.tasksPerMonth) {
+          best = {
+            ...econ,
+            tasksPerMonth: normTasks,
+            rawPlanTasks: econ.tasksPerMonth,
+            providerId: off.provider_id,
+            providerLabel: `${prov.label} ${pl.label} ($${pl.monthly_usd}/mo)`,
+            providerShort: `${shortProv[off.provider_id] || prov.label} ${pl.label}`,
+          };
+        }
+      }
+    }
+    if (best) out.push(best);
+  }
+  return out;
+}
+
+function renderSubSpotlight() {
+  const box = $('#sub-spotlight');
+  if (!box || !state.subs) return;
+  const icons = {top: '🏆', value: '⚖️', budget: '⚡'};
+  if (state.subProvider === 'cross') {
+    const crossEcon = buildCrossFrontierRows();
+    const picks = subscriptionSpotlightPicks(crossEcon);
+    const cards = picks.map(({key, label, item}) => `<article class="pick pick-${key}">
+      <p class="pick-label"><span aria-hidden="true">${icons[key]}</span> ${esc(label)} · <span>${esc(item.providerLabel)}</span></p>
+      <h3>${esc(item.model.name)}</h3>
+      <p class="pick-stats"><strong>${formatValue(item.intelligence)}</strong><span>Atlas · ${money(item.costPerTask)}/task</span><span class="pick-cost">~${esc(fmtTasks(item.tasksPerMonth))}<small> tasks / $10</small></span></p>
+    </article>`);
+    box.innerHTML = `<div class="picks">${cards.join('')}</div>${subscriptionMapSVG(crossEcon, state.subAxis, 'Best plan per $10/mo')}`;
+    box.querySelectorAll('button[data-sub-axis]').forEach(btn => btn.addEventListener('click', () => {
+      state.subAxis = btn.dataset.subAxis;
+      renderSubSpotlight();
+    }));
+    return;
+  }
+  const p = state.subs.providers[state.subProvider];
+  if (!p) { box.replaceChildren(); return; }
+  const plan = resolveProviderPlan(p, state.subPlan[state.subProvider]);
+  const econRows = p.models.map(m => modelPlanEconomics(m, p, plan.id));
+  const picks = subscriptionSpotlightPicks(econRows);
+  const lockedFrontier = econRows.filter(r => r.isLocked && (r.intelligence ?? 0) >= 70);
+  const nextPlan = lockedFrontier.length
+    ? (p.plans || []).find(pl => pl.api_eligible !== false && pl.monthly_usd > plan.monthly_usd && lockedFrontier.some(r => typeof r.model.allowances?.[pl.id] === 'number'))
+    : null;
+  const unlockNote = nextPlan
+    ? `<button type="button" class="sub-unlock-banner" data-unlock-plan="${esc(nextPlan.id)}"><strong>${lockedFrontier.length} frontier models locked on ${esc(plan.label)} ($${plan.monthly_usd}/mo)</strong> — preview ${esc(nextPlan.label)} ($${nextPlan.monthly_usd}/mo) for ${esc(lockedFrontier.slice(0, 2).map(r => r.model.name).join(' & '))} →</button>`
+    : '';
+  const cards = picks.length ? picks.map(({key, label, item}) => {
+    const qBadge = item.quotaUSD != null
+      ? `$${item.quotaUSD}${item.isSharedPool ? ' shared' : ''}/mo${item.quota5hUSD != null ? ` · $${formatValue(item.quota5hUSD, 'number', item.quota5hUSD % 1 ? 1 : 0)}/5h` : ''}`
+      : formatCapToken(item.rawAllowance);
+    const runway = item.tasksPerMonth != null
+      ? `<span class="pick-cost">~${esc(fmtTasks(item.tasksPerMonth))}<small> tasks/mo</small></span>`
+      : '';
+    const scoreVal = item.intelligence ?? item.singleAA;
+    const scoreKind = item.intelligence != null ? `Atlas · #${item.model.evaluation.atlas_rank}` : 'AA Index';
+    return `<article class="pick pick-${key}">
+      <p class="pick-label"><span aria-hidden="true">${icons[key]}</span> ${esc(label)}</p>
+      <div class="pick-strip"><i class="heat-2">${esc(qBadge)}</i></div>
+      <h3>${esc(item.model.name)}</h3>
+      <p class="pick-stats"><strong>${scoreVal != null ? formatValue(scoreVal) : '—'}</strong><span>${esc(scoreKind)}${item.costPerTask != null ? ` · ${money(item.costPerTask)}/task` : ''}</span>${runway}</p>
+    </article>`;
+  }).join('') : `<article class="pick"><p class="pick-label">${esc(p.label)} · ${esc(plan.label)}</p><h3>${esc(plan.headline_cap || p.window_policy)}</h3><p class="pick-stats"><span>Inspect model evaluations and plan terms below.</span></p></article>`;
+
+  box.innerHTML = `<div class="picks">${cards}${unlockNote}</div>${subscriptionMapSVG(econRows, state.subAxis, `${p.label} ${plan.label} ($${plan.monthly_usd}/mo)`)}`;
+  box.querySelectorAll('button[data-sub-axis]').forEach(btn => btn.addEventListener('click', () => {
+    state.subAxis = btn.dataset.subAxis;
+    renderSubSpotlight();
+  }));
+  box.querySelector('button[data-unlock-plan]')?.addEventListener('click', e => {
+    state.subPlan[state.subProvider] = e.currentTarget.dataset.unlockPlan;
+    renderSubPlanPicker();
+    renderSubSpotlight();
+    renderSubTable();
+  });
 }
 
 function renderSubMatrix() {
@@ -346,22 +576,10 @@ function renderSubMatrix() {
       <td class="sub-left"><span class="sub-verdict">${esc(p.autorouter_assessment?.verdict || '—')}</span></td>
     </tr>`;
   }).join('');
-  wrap.innerHTML = `<table class="sub-matrix-table"><caption class="sr-only">Head-to-head comparison of coding subscriptions and compatible providers. Select a provider to inspect its models and AutoRouter configuration.</caption>
+  wrap.innerHTML = `<table class="sub-matrix-table"><caption class="sr-only">Head-to-head comparison of coding subscriptions and compatible providers.</caption>
     <thead><tr><th scope="col" class="sub-left">Provider</th><th scope="col">Entry API</th><th scope="col">Catalog</th><th scope="col" class="sub-left">Quota windows &amp; telemetry</th><th scope="col">Peak Atlas</th><th scope="col">Peak Terminal-Bench</th><th scope="col" class="sub-left">AutoRouter fit</th></tr></thead>
     <tbody>${rows}</tbody></table>`;
   wrap.querySelectorAll('button[data-provider]').forEach(btn => btn.addEventListener('click', () => selectSubProvider(btn.dataset.provider)));
-}
-
-function renderSubTabs() {
-  const bar = $('#sub-provider-tabs');
-  if (!bar || !state.subs) return;
-  const buttons = Object.entries(state.subs.providers).map(([id, p]) =>
-    `<button type="button" data-sub-provider="${esc(id)}" aria-pressed="${state.subProvider === id}">${esc(p.label)} <small>${p.models.length}</small></button>`);
-  buttons.push(`<button type="button" data-sub-provider="cross" aria-pressed="${state.subProvider === 'cross'}">Cross-provider compare <small>${state.subs.cross_provider_models.length}</small></button>`);
-  bar.innerHTML = buttons.join('');
-  bar.querySelectorAll('button').forEach(btn => btn.addEventListener('click', () => selectSubProvider(btn.dataset.subProvider)));
-  const filterWrap = $('#sub-filter-wrap');
-  if (filterWrap) filterWrap.hidden = state.subProvider === 'cross';
 }
 
 function renderSubHarnesses() {
@@ -414,7 +632,7 @@ function renderSubHarnesses() {
         <h3>${link(ar.harnesses?.hermes_autorouter?.url || ar.repo, 'Hermes AutoRouter')} · ${esc(p.label)}</h3>
         ${meterChip}
       </div>
-      <p class="sub-card-meta"><strong>${esc(p.summary?.hermes_eligible_count ?? 0)}</strong> of ${esc(p.models.length)} listed models eligible (${esc(p.summary?.hermes_no_training_count ?? 0)} no-training default · ${esc(p.summary?.hermes_zdr_count ?? 0)} strict 0d ZDR) · 2-slot Chat Completions routing</p>
+      <p class="sub-card-meta"><strong>${esc(p.summary?.hermes_eligible_count ?? 0)}</strong> of ${esc(p.models.length)} listed models eligible (${esc(p.summary?.hermes_no_training_count ?? 0)} no-training default · ${esc(p.summary?.hermes_zdr_count ?? 0)} strict 0d ZDR)</p>
       <dl class="sub-pair">
         <div><dt>Routine</dt><dd>${slotSummary(assess.hermes_recommended_routine)}${assess.hermes_alt_routine && assess.hermes_alt_routine !== assess.hermes_recommended_routine ? `<br><small class="sub-alt">Alt: ${slotSummary(assess.hermes_alt_routine)}</small>` : ''}</dd></div>
         <div><dt>Specialist</dt><dd>${slotSummary(assess.hermes_recommended_specialist)}${assess.hermes_alt_specialist && assess.hermes_alt_specialist !== assess.hermes_recommended_specialist ? `<br><small class="sub-alt">Alt: ${slotSummary(assess.hermes_alt_specialist)}</small>` : ''}</dd></div>
@@ -429,7 +647,7 @@ function renderSubHarnesses() {
         <h3>${link(ar.harnesses?.opencode_gate_router?.url || ar.repo, 'OpenCode gate-router')} · T0–T5 ladder</h3>
         <span class="sub-pill sub-pill-muted">${esc(p.protocol_translation ? 'Unified /openai/v1' : 'Native per-vendor endpoints')}</span>
       </div>
-      <p class="sub-card-meta">Capability × allowance escalation ladder for <strong>${esc(p.label)}</strong> (downgrades automatically on window exhaustion)</p>
+      <p class="sub-card-meta">Capability × allowance escalation ladder for <strong>${esc(p.label)}</strong></p>
       ${ladderHTML}
       ${migrations}
     </article>`;
@@ -451,7 +669,7 @@ function jumpToBoardModel(modelName, ev) {
   $('#leaderboard')?.scrollIntoView?.({behavior: 'smooth', block: 'start'});
 }
 
-function subModelDetailHTML(m, p, colspan) {
+function subModelDetailHTML(m, p, econ, colspan) {
   const ev = m.evaluation || {};
   const cross = state.subs.cross_provider_models.find(item => item.canonical_key === m.canonical_key);
   const peers = (cross?.offerings || []).filter(o => o.provider_id !== state.subProvider);
@@ -462,61 +680,79 @@ function subModelDetailHTML(m, p, colspan) {
     ? `$${price.input_per_m} in / $${price.output_per_m ?? 0} out${price.cache_read_per_m != null ? ` / $${price.cache_read_per_m} cache` : ''} per 1M`
     : 'Not published';
   const flags = [
-    m.zdr ? 'ZDR (0d retention)' : 'Non-ZDR retention',
-    m.open_weights ? 'Open weights' : 'Proprietary weights',
-    m.training ? 'Prompts may train upstream' : null,
-    m.limited_regions ? 'Regional Geo-Policy restriction' : null,
-    m.global_region_required ? 'Requires Global region setting' : null,
-    m.context_limit ? `${Math.round(m.context_limit / 1000).toLocaleString('en-US')}K ctx` : null,
+    m.zdr ? '0d ZDR' : 'Standard retention',
+    m.open_weights ? 'Open weights' : 'Proprietary',
+    m.training ? 'Prompts may train upstream' : 'No prompt training',
+    m.context_limit ? `${Math.round(m.context_limit / 1000).toLocaleString('en-US')}K context` : null,
+    m.gate_tier ? `gate-router ${m.gate_tier}` : null,
+    `Hermes: ${hermesBadgeLabel[m.hermes_status] || m.hermes_status}`,
   ].filter(Boolean).join(' · ');
-  const benchItems = [
-    ev.atlas_score != null ? `Atlas ${formatValue(ev.atlas_score)} (#${ev.atlas_rank}, ${ev.atlas_evaluators} evaluators)` : 'Atlas — (fewer than 2 model evaluators)',
-    ev.aa_score != null ? `AA ${formatValue(ev.aa_score)}${ev.aa_cost_per_task != null ? ` (${money(ev.aa_cost_per_task)}/task)` : ''}` : null,
-    ev.arena_elo != null ? `Arena ${formatValue(ev.arena_elo)} Elo (#${ev.arena_rank})` : null,
-    ev.livebench_score != null ? `LiveBench ${formatValue(ev.livebench_score)} (#${ev.livebench_rank})` : null,
-    ev.terminal_bench_score != null ? `Terminal-Bench ${formatValue(ev.terminal_bench_score)}% (#${ev.terminal_bench_rank}${ev.terminal_bench_harness ? `, ${ev.terminal_bench_harness}` : ''})` : null,
-  ].filter(Boolean).join(' · ');
+  const econDetail = econ.tasksPerMonth != null
+    ? `~${fmtTasks(econ.tasksPerMonth)} tasks/mo${econ.tasksPer5h != null ? ` (~${fmtTasks(econ.tasksPer5h)} per 5h window)` : ''}${econ.effectiveCostPerTask != null ? ` · effective ${money(econ.effectiveCostPerTask)}/task at full runway` : ''}`
+    : 'AA cost/task or USD cap unavailable — task count not estimated';
   const peerText = peers.length
     ? peers.map(o => {
       const prov = state.subs.providers[o.provider_id];
       return `${o.provider_label}: ${formatAllowanceSummary({allowances: o.allowances}, prov?.plans || [])}`;
     }).join(' · ')
-    : 'No other tracked plan lists this exact canonical model';
+    : 'Unique to this plan among tracked subscriptions';
   const hasAnyScore = ev.atlas_evaluators > 0 || ev.terminal_bench_score != null;
   return `<tr class="sub-detail-row"><td colspan="${colspan}"><dl class="detail-grid">
-    <div><dt>Canonical ID &amp; API</dt><dd><code>${esc(m.canonical_id || m.id)}</code> · native <code>${esc(m.recommended_api || 'chat-completions')}</code>${m.chat_completions_translated ? ' (Chat Completions ready)' : ' (no Chat Completions translation)'}</dd></div>
-    <div><dt>Plan allowances</dt><dd>${esc(planCaps || '—')}${m.est_requests_5h_go ? ` · ~${m.est_requests_5h_go.toLocaleString('en-US')} est. req / 5h (Go)` : ''}</dd></div>
-    <div><dt>Token list rates</dt><dd>${esc(tokenRate)}</dd></div>
-    <div><dt>Privacy &amp; constraints</dt><dd>${esc(flags)}</dd></div>
-    <div><dt>Benchmark evidence</dt><dd>${esc(benchItems)}</dd></div>
-    <div><dt>Peer plans carrying this model</dt><dd>${esc(peerText)}</dd></div>
-    ${m.notes ? `<div><dt>Routing notes</dt><dd>${esc(m.notes)}</dd></div>` : ''}
+    <div><dt>API slug &amp; protocol</dt><dd><code>${esc(m.id)}</code> · <code>${esc(m.recommended_api || 'chat-completions')}</code>${m.chat_completions_translated ? ' (/openai/v1 ready)' : ' (native endpoint only)'}</dd></div>
+    <div><dt>Task economics (${esc(econ.plan.label)})</dt><dd>${esc(econDetail)}</dd></div>
+    <div><dt>All tier allowances</dt><dd>${esc(planCaps || '—')}${m.est_requests_5h_go ? ` · ~${m.est_requests_5h_go.toLocaleString('en-US')} est. req / 5h (Go)` : ''}</dd></div>
+    <div><dt>List token rates</dt><dd>${esc(tokenRate)}</dd></div>
+    <div><dt>Privacy &amp; AutoRouter</dt><dd>${esc(flags)}</dd></div>
+    <div><dt>Also available on</dt><dd>${esc(peerText)}</dd></div>
+    ${m.notes ? `<div><dt>Notes</dt><dd>${esc(m.notes)}</dd></div>` : ''}
   </dl>${hasAnyScore ? `<button type="button" class="sub-jump-btn" data-jump-model="${esc(m.name)}">Inspect in main rankings ↑</button>` : ''}</td></tr>`;
 }
 
 function renderCrossProviderTable() {
   const wrap = $('#sub-table-container');
   const q = ($('#sub-search')?.value || '').trim().toLocaleLowerCase();
-  const [sortKey, sortDir] = ($('#sub-sort')?.value || 'atlas_score:desc').split(':');
+  const [sortKey, sortDir] = ($('#sub-sort')?.value || 'smart:desc').split(':');
   const cols = [
     ['opencode_go', 'OpenCode Go ($10)'],
     ['command_code', 'Command Code ($10/$20)'],
-    ['synthetic', 'Synthetic ($9+)'],
+    ['synthetic', 'Synthetic ($9)'],
     ['ollama_cloud', 'Ollama ($20)'],
-    ['zai_coding', 'Z.ai ($18+)'],
-    ['minimax_m_plan', 'MiniMax ($22+)'],
   ];
+  const cellEcon = (item, pid) => {
+    const off = item.offerings.find(o => o.provider_id === pid);
+    const prov = state.subs.providers[pid];
+    if (!off || !prov) return null;
+    // Prefer entry API plan; if locked on GOAT ($10), surface Pro ($20) labeled clearly.
+    const entryPlan = prov.entry_api_plan || prov.plans?.[0];
+    let econ = modelPlanEconomics({id: off.model_id, name: item.name, kind: 'chat', allowances: off.allowances, evaluation: item.evaluation}, prov, entryPlan.id);
+    if (econ.isLocked) {
+      const unlockedPlan = (prov.plans || []).find(pl => pl.api_eligible !== false && typeof off.allowances?.[pl.id] === 'number');
+      if (unlockedPlan) econ = modelPlanEconomics({id: off.model_id, name: item.name, kind: 'chat', allowances: off.allowances, evaluation: item.evaluation}, prov, unlockedPlan.id);
+    }
+    return econ;
+  };
   const items = state.subs.cross_provider_models.filter(item => {
     if (!q) return true;
     const hay = [item.name, item.canonical_key, ...item.offerings.map(o => `${o.provider_label} ${o.model_id}`)].join(' ').toLocaleLowerCase();
     return hay.includes(q);
   }).sort((a, b) => {
+    const bestTasks = x => {
+      const vals = cols.map(([pid]) => cellEcon(x, pid)?.tasksPerMonth).filter(Number.isFinite);
+      return vals.length ? Math.max(...vals) : null;
+    };
     const pick = x => {
+      if (sortKey === 'tasks_per_mo') return bestTasks(x);
       if (sortKey === 'terminal_bench_score') return x.evaluation.terminal_bench_score;
       if (sortKey === 'aa_cost_per_task') return x.evaluation.aa_cost_per_task;
-      if (sortKey === 'entry_cap_usd') {
-        const nums = x.offerings.map(o => o.entry_cap_usd).filter(Number.isFinite);
-        return nums.length ? Math.max(...nums) : null;
+      if (sortKey === 'quota_usd') {
+        const vals = cols.map(([pid]) => cellEcon(x, pid)?.quotaUSD).filter(Number.isFinite);
+        return vals.length ? Math.max(...vals) : null;
+      }
+      if (sortKey === 'smart') {
+        const intel = x.evaluation.atlas_score ?? x.evaluation.aa_score;
+        const t = bestTasks(x);
+        if (intel != null && t != null) return intel * Math.log10(t + 2);
+        return intel;
       }
       return x.evaluation.atlas_score;
     };
@@ -532,25 +768,33 @@ function renderCrossProviderTable() {
   }
   const rowsHTML = items.map(item => {
     const ev = item.evaluation;
-    const byProv = new Map(item.offerings.map(o => [o.provider_id, o]));
     const cells = cols.map(([pid]) => {
-      const off = byProv.get(pid);
-      if (!off) return '<td class="zero-null">—</td>';
-      const prov = state.subs.providers[pid];
-      return `<td>${esc(formatAllowanceSummary({allowances: off.allowances}, prov?.plans || []))}</td>`;
+      const econ = cellEcon(item, pid);
+      if (!econ) return '<td class="zero-null">—</td>';
+      if (econ.isLocked) return '<td class="zero-null"><small>Locked</small></td>';
+      if (econ.isUnlimited) return '<td><strong>∞</strong> <small>free</small></td>';
+      if (econ.tasksPerMonth != null) {
+        const tierNote = econ.plan.id !== state.subs.providers[pid]?.entry_api_plan?.id ? ` · ${econ.plan.label}` : '';
+        return `<td><strong>~${esc(fmtTasks(econ.tasksPerMonth))}</strong> <small>tasks ($${econ.quotaUSD}${econ.isSharedPool ? ' pool' : ''}${esc(tierNote)})</small></td>`;
+      }
+      if (econ.quotaUSD != null) return `<td>$${econ.quotaUSD}<small>${econ.isSharedPool ? ' pool' : '/mo'}</small></td>`;
+      return `<td><small>${esc(formatCapToken(econ.rawAllowance))}</small></td>`;
     }).join('');
+    const subMetric = [
+      ev.terminal_bench_score != null ? `TB ${formatValue(ev.terminal_bench_score)}%` : null,
+      ev.atlas_score == null && ev.aa_score != null ? `AA ${formatValue(ev.aa_score)}` : null,
+    ].filter(Boolean).join(' · ');
     return `<tr class="sub-row">
-      <td class="sub-left"><strong>${esc(item.name)}</strong>${singleBoardHint(ev)}</td>
-      <td class="sub-score">${ev.atlas_score != null ? `${formatValue(ev.atlas_score)} <small>#${ev.atlas_rank}</small>` : '<span class="zero-null">—</span>'}</td>
-      <td>${ev.terminal_bench_score != null ? `${formatValue(ev.terminal_bench_score)}%` : '<span class="zero-null">—</span>'}</td>
+      <td class="sub-left"><strong>${esc(item.name)}</strong>${subMetric ? `<small class="sub-submetric">${esc(subMetric)}</small>` : ''}</td>
+      <td class="score-cell sub-intel-cell" style="--fill:${Math.max(0, Math.min(100, ev.atlas_score ?? 0))}%">${ev.atlas_score != null ? `${formatValue(ev.atlas_score)}` : '<span class="zero-null">—</span>'}</td>
       <td>${ev.aa_cost_per_task != null ? money(ev.aa_cost_per_task) : '<span class="zero-null">—</span>'}</td>
       ${cells}
     </tr>`;
   }).join('');
-  wrap.innerHTML = `<table class="sub-table"><caption class="sr-only">Cross-provider model availability and allowance comparison joined to Model Atlas and Terminal-Bench scores.</caption>
-    <thead><tr><th scope="col" class="sub-left">Canonical model</th><th scope="col">Atlas</th><th scope="col">Terminal-Bench</th><th scope="col">AA $/task</th>${cols.map(([, label]) => `<th scope="col">${esc(label)}</th>`).join('')}</tr></thead>
+  wrap.innerHTML = `<table class="sub-table"><caption class="sr-only">Cross-provider included tasks per month and USD quota comparison joined to Model Atlas intelligence and AA cost per task.</caption>
+    <thead><tr><th scope="col" class="sub-left">Model</th><th scope="col">Atlas</th><th scope="col">AA $/task</th>${cols.map(([, label]) => `<th scope="col">${esc(label)}<small>tasks ($ quota)</small></th>`).join('')}</tr></thead>
     <tbody>${rowsHTML}</tbody></table>`;
-  $('#sub-result-count').textContent = `${items.length} unique chat models compared across coding subscriptions · dashes indicate absent or single-evaluator models, never zero`;
+  $('#sub-result-count').textContent = `${items.length} chat models across USD coding plans · cells show included tasks/month = Plan USD quota ÷ AA $/task`;
 }
 
 function renderSubTable() {
@@ -559,45 +803,98 @@ function renderSubTable() {
   if (state.subProvider === 'cross') { renderCrossProviderTable(); return; }
   const p = state.subs.providers[state.subProvider];
   if (!p) return;
+  const plan = resolveProviderPlan(p, state.subPlan[state.subProvider]);
   const rows = selectSubscriptionModels(p.models, {
     query: $('#sub-search')?.value || '',
     filter: $('#sub-filter')?.value || '',
-    sort: $('#sub-sort')?.value || 'atlas_score:desc',
+    sort: $('#sub-sort')?.value || 'smart:desc',
+    provider: p,
+    planId: plan.id,
   });
-  const show5h = state.subProvider === 'opencode_go';
-  const colspan = show5h ? 8 : 7;
   if (!rows.length) {
-    wrap.innerHTML = '<p class="empty">No models in this subscription match the active search or eligibility filter.</p>';
+    wrap.innerHTML = '<p class="empty">No models in this subscription match the active search or filter.</p>';
     $('#sub-result-count').textContent = `0 of ${p.models.length} listed models`;
     return;
   }
+  const allEcon = rows.map(m => modelPlanEconomics(m, p, plan.id));
+  const maxTasks = Math.max(10, ...allEcon.map(e => e.tasksPerMonth || 0));
+  const logMax = Math.log10(maxTasks + 1);
+  const colspan = 6;
+
   const body = rows.map((m, idx) => {
     const ev = m.evaluation || {};
-    const price = m.pricing || {};
-    const statusClass = m.hermes_status === 'eligible' ? 'sub-pill-ok' : m.hermes_status === 'privacy_opt_in' ? 'sub-pill-muted' : 'sub-pill-warn';
-    const tags = [
-      m.kind !== 'chat' ? `<span class="sub-tag sub-tag-aux">${esc(m.kind.toUpperCase())}</span>` : '',
-      m.open_weights ? '<span class="sub-tag">OPEN</span>' : '',
-      m.zdr ? '<span class="sub-tag sub-tag-zdr">ZDR</span>' : '',
-      m.training ? '<span class="sub-tag sub-tag-warn">TRAINS</span>' : '',
-      m.limited_regions ? '<span class="sub-tag sub-tag-warn">GEO</span>' : '',
-    ].filter(Boolean).join('');
-    return `<tr class="sub-row" data-model-id="${esc(m.id)}">
+    const econ = allEcon[idx];
+    const subMeta = [
+      m.zdr ? '0d ZDR' : null,
+      m.training ? 'trains' : null,
+      m.kind !== 'chat' ? m.kind : null,
+    ].filter(Boolean).join(' · ');
+
+    // Intelligence column: primary Atlas score + secondary TB / single-board context.
+    const subScores = [
+      ev.terminal_bench_score != null ? `TB ${formatValue(ev.terminal_bench_score)}%` : null,
+      ev.atlas_score == null && ev.aa_score != null ? `AA ${formatValue(ev.aa_score)}` : null,
+      ev.atlas_score == null && ev.aa_score == null && ev.arena_elo != null ? `Arena ${Math.round(ev.arena_elo)}` : null,
+      ev.atlas_score == null && ev.livebench_score != null ? `LB ${formatValue(ev.livebench_score)}` : null,
+    ].filter(Boolean).join(' · ');
+    const intelHTML = ev.atlas_score != null
+      ? `<strong>${formatValue(ev.atlas_score)}</strong> <small class="sub-rank">#${ev.atlas_rank}</small>${subScores ? `<small class="sub-submetric">${esc(subScores)}</small>` : ''}`
+      : `<span class="zero-null">—</span>${subScores ? `<small class="sub-submetric">${esc(subScores)}</small>` : ''}`;
+
+    // Plan USD Quota column.
+    let quotaHTML = '<span class="zero-null">—</span>';
+    if (econ.isLocked) {
+      quotaHTML = `<span class="sub-locked-label">Locked on ${esc(plan.label)}</span>`;
+    } else if (econ.isUnlimited) {
+      quotaHTML = '<strong>Unlimited</strong><small class="sub-submetric">Zero quota burn</small>';
+    } else if (econ.quotaUSD != null) {
+      const subParts = [];
+      if (econ.quota5hUSD != null) subParts.push(`$${formatValue(econ.quota5hUSD, 'number', econ.quota5hUSD % 1 ? 1 : 0)} / 5h`);
+      if (econ.isSharedPool) subParts.push('shared pool');
+      else if (econ.quotaMultiple != null && econ.quotaMultiple >= 1) subParts.push(`${formatValue(econ.quotaMultiple, 'number', econ.quotaMultiple % 1 ? 1 : 0)}× fee`);
+      quotaHTML = `<strong>$${formatValue(econ.quotaUSD, 'number', econ.quotaUSD % 1 ? 2 : 0)}</strong><small class="sub-submetric">${esc(subParts.join(' · ') || '/mo cap')}</small>`;
+    } else if (econ.rawAllowance != null) {
+      quotaHTML = `<span>${esc(formatCapToken(econ.rawAllowance))}</span>`;
+    }
+
+    // Benchmarked Tasks in Quota column (Quota USD / AA $/task) with visual log runway bar.
+    let runwayHTML = '<span class="zero-null">—</span>';
+    if (econ.isLocked) {
+      runwayHTML = '<span class="zero-null">—</span>';
+    } else if (econ.isUnlimited && m.kind === 'chat') {
+      runwayHTML = '<div class="runway-wrap"><div class="runway-bar runway-ok" style="--runway:100%"></div><strong>∞</strong> <small>tasks</small></div>';
+    } else if (econ.tasksPerMonth != null) {
+      const pct = Math.min(100, Math.max(6, Math.round(100 * Math.log10(econ.tasksPerMonth + 1) / logMax)));
+      const tone = econ.tasksPerMonth < 10 ? 'runway-scarce' : econ.tasksPerMonth < 65 ? 'runway-mid' : 'runway-ok';
+      const sub5h = econ.tasksPer5h != null ? `~${fmtTasks(econ.tasksPer5h)} / 5h` : (econ.effectiveCostPerTask != null ? `eff. ${money(econ.effectiveCostPerTask)}/task` : '');
+      runwayHTML = `<div class="runway-wrap"><div class="runway-bar ${tone}" style="--runway:${pct}%"></div><div class="runway-nums"><strong>~${esc(fmtTasks(econ.tasksPerMonth))}</strong> <small>tasks/mo</small>${sub5h ? `<small class="sub-submetric">${esc(sub5h)}</small>` : ''}</div></div>`;
+    } else if (m.est_requests_5h_go != null && plan.id === 'go') {
+      runwayHTML = `<small class="sub-submetric">~${m.est_requests_5h_go.toLocaleString('en-US')} req / 5h</small>`;
+    }
+
+    const roleClass = econ.roleTone === 'ok' ? 'sub-pill-ok' : econ.roleTone === 'warn' ? 'sub-pill-warn' : 'sub-pill-muted';
+    return `<tr class="sub-row${econ.isLocked ? ' is-locked' : ''}" data-model-id="${esc(m.id)}">
       <td class="sub-left sub-model-cell">
         <button type="button" class="sub-model-btn" data-sub-idx="${idx}" aria-expanded="${state.subExpanded === m.id}">${esc(m.name)}<span aria-hidden="true">${state.subExpanded === m.id ? '−' : '+'}</span></button>
-        <div class="sub-slug-line"><code>${esc(m.id)}</code>${tags}</div>
+        ${subMeta ? `<small class="sub-submetric">${esc(subMeta)}</small>` : ''}
       </td>
-      <td class="sub-score">${ev.atlas_score != null ? `<strong>${formatValue(ev.atlas_score)}</strong> <small>#${ev.atlas_rank}</small>` : `<span class="zero-null">—</span>${singleBoardHint(ev)}`}</td>
-      <td>${ev.terminal_bench_score != null ? `${formatValue(ev.terminal_bench_score)}%` : '<span class="zero-null">—</span>'}</td>
-      <td>${esc(formatAllowanceSummary(m, p.plans))}</td>
-      ${show5h ? `<td>${m.est_requests_5h_go != null ? `~${m.est_requests_5h_go.toLocaleString('en-US')}` : '<span class="zero-null">—</span>'}</td>` : ''}
-      <td>${price.input_per_m != null ? `$${price.input_per_m} / $${price.output_per_m ?? 0}` : '<span class="zero-null">—</span>'}</td>
-      <td>${ev.aa_cost_per_task != null ? money(ev.aa_cost_per_task) : '<span class="zero-null">—</span>'}</td>
-      <td class="sub-left">${m.gate_tier ? `<span class="sub-tier">${esc(m.gate_tier)}</span> ` : ''}<span class="sub-pill ${statusClass}">${esc(hermesBadgeLabel[m.hermes_status] || m.hermes_status)}</span>${m.hermes_role !== 'excluded' ? ` <small class="sub-role">${esc(m.hermes_role)}</small>` : ''}</td>
-    </tr>${state.subExpanded === m.id ? subModelDetailHTML(m, p, colspan) : ''}`;
+      <td class="score-cell sub-intel-cell" style="--fill:${Math.max(0, Math.min(100, ev.atlas_score ?? 0))}%">${intelHTML}</td>
+      <td class="sub-cost-cell">${ev.aa_cost_per_task != null ? money(ev.aa_cost_per_task) : '<span class="zero-null">—</span>'}</td>
+      <td class="sub-quota-cell">${quotaHTML}</td>
+      <td class="sub-runway-cell">${runwayHTML}</td>
+      <td class="sub-left"><span class="sub-pill ${roleClass}">${esc(econ.roleLabel)}</span></td>
+    </tr>${state.subExpanded === m.id ? subModelDetailHTML(m, p, econ, colspan) : ''}`;
   }).join('');
-  wrap.innerHTML = `<table class="sub-table"><caption class="sr-only">${esc(p.label)} model catalog joined to Model Atlas and Terminal-Bench evidence.</caption>
-    <thead><tr><th scope="col" class="sub-left">Model &amp; API slug</th><th scope="col">Atlas</th><th scope="col">Terminal-Bench</th><th scope="col">Plan allowance</th>${show5h ? '<th scope="col">Est. req / 5h (Go)</th>' : ''}<th scope="col">List $/1M (in/out)</th><th scope="col">AA $/task</th><th scope="col" class="sub-left">AutoRouter (Gate · Hermes)</th></tr></thead>
+
+  wrap.innerHTML = `<table class="sub-table"><caption class="sr-only">${esc(p.label)} (${esc(plan.label)}) cost per task vs USD quota vs intelligence.</caption>
+    <thead><tr>
+      <th scope="col" class="sub-left">Model</th>
+      <th scope="col">Intelligence<small>Atlas · coding</small></th>
+      <th scope="col">Cost / task<small>AA benchmark</small></th>
+      <th scope="col">${esc(plan.label)} quota<small>USD ($${plan.monthly_usd}/mo)</small></th>
+      <th scope="col">Tasks in quota<small>Quota $ ÷ $/task</small></th>
+      <th scope="col" class="sub-left">Routing role</th>
+    </tr></thead>
     <tbody>${body}</tbody></table>`;
   wrap.querySelectorAll('button[data-sub-idx]').forEach(btn => btn.addEventListener('click', () => {
     const row = rows[Number(btn.dataset.subIdx)];
@@ -610,38 +907,46 @@ function renderSubTable() {
     const model = rows.find(r => r.name === btn.dataset.jumpModel);
     jumpToBoardModel(btn.dataset.jumpModel, model?.evaluation);
   }));
-  $('#sub-result-count').textContent = `${rows.length} of ${p.models.length} listed models shown for ${p.label} (catalog total: ${p.summary?.catalog_total ?? p.models.length}) · missing scores stay —, never zero`;
+  $('#sub-result-count').textContent = `${rows.length} of ${p.models.length} listed models on ${p.label} ${plan.label} ($${plan.monthly_usd}/mo) · tasks in quota = monthly USD allowance ÷ AA benchmark cost per task`;
 }
 
 function ensureSubscriptionsSection() {
   let section = $('#subscriptions');
   if (section) return section;
-  // Self-heal if an older browser-cached index.html predates #subscriptions.
   section = document.createElement('section');
   section.id = 'subscriptions';
   section.className = 'subscriptions-section';
   section.setAttribute('aria-labelledby', 'subscriptions-heading');
   section.hidden = true;
   section.innerHTML = `<div class="section-heading sub-heading-bar">
-      <div><h2 id="subscriptions-heading">Subscription routing</h2><p id="sub-qualification" class="sub-intro"></p></div>
-      <div class="sub-links">Observed <strong id="sub-observed">—</strong> · <a href="../output/subscriptions.json" download>Subscriptions JSON ↓</a> · <a href="../output/subscriptions.csv" download>CSV ↓</a> · <a id="autorouter-link" href="https://github.com/Nan0pk/Autorouter" target="_blank" rel="noopener">Autorouter ↗</a></div>
+      <div><h2 id="subscriptions-heading">Subscription economics &amp; routing</h2><p id="sub-qualification" class="sub-intro"></p></div>
+      <div class="sub-links">Observed <strong id="sub-observed">—</strong> · <a href="../output/subscriptions.json" download>JSON ↓</a> · <a href="../output/subscriptions.csv" download>CSV ↓</a> · <a id="autorouter-link" href="https://github.com/Nan0pk/Autorouter" target="_blank" rel="noopener">Autorouter ↗</a></div>
     </div>
-    <div id="sub-provider-matrix" class="table-container sub-matrix-wrap"></div>
-    <div id="sub-provider-tabs" class="lens-switch sub-tabs" role="group" aria-label="Subscription provider"></div>
-    <div id="sub-harnesses" class="sub-harnesses"></div>
+    <div class="sub-control-bar">
+      <div id="sub-provider-tabs" class="lens-switch sub-tabs" role="group" aria-label="Subscription provider"></div>
+      <label class="filter-label" id="sub-plan-wrap"><span>Plan tier</span><select id="sub-plan"></select></label>
+    </div>
+    <section id="sub-spotlight" class="sub-spotlight" aria-label="Subscription quota and intelligence highlights"></section>
     <div class="toolbar sub-toolbar">
-      <label class="search-box"><span aria-hidden="true">⌕</span><input id="sub-search" type="search" placeholder="Search subscription models, slugs, or tiers…" aria-label="Search subscription models"></label>
-      <label class="filter-label" id="sub-filter-wrap"><span>Eligibility</span><select id="sub-filter">
-        <option value="">All listed models</option><option value="chat">Chat / tool-capable</option><option value="hermes_eligible">Hermes AutoRouter eligible</option><option value="hermes_no_training">Hermes default (no training)</option><option value="hermes_zdr">Hermes strict 0d ZDR</option><option value="routine_high">Routine / T0–T2 workhorses</option><option value="specialist">Specialist / T4–T5 ceiling</option><option value="auxiliary">Decision &amp; embedding</option>
+      <label class="search-box"><span aria-hidden="true">⌕</span><input id="sub-search" type="search" placeholder="Search models…" aria-label="Search subscription models"></label>
+      <label class="filter-label" id="sub-filter-wrap"><span>Show</span><select id="sub-filter">
+        <option value="">All listed models</option><option value="priced">With AA $/task &amp; quota</option><option value="chat">Unlocked chat + tools</option><option value="hermes_eligible">Hermes AutoRouter eligible</option><option value="hermes_no_training">No-training default</option><option value="hermes_zdr">Strict 0d ZDR</option><option value="routine_high">Routine workhorses</option><option value="specialist">Frontier specialists</option><option value="auxiliary">Decision &amp; embedding</option>
       </select></label>
       <label class="filter-label"><span>Sort by</span><select id="sub-sort">
-        <option value="atlas_score:desc">Atlas score ↓</option><option value="terminal_bench_score:desc">Terminal-Bench % ↓</option><option value="entry_cap_usd:desc">Entry plan $ cap ↓</option><option value="est_requests_5h_go:desc">5h est. requests ↓</option><option value="aa_cost_per_task:asc">AA $/task ↑</option><option value="output_per_m:asc">Output $/1M ↑</option>
+        <option value="smart:desc">Quota × Intelligence ↓</option><option value="tasks_per_mo:desc">Tasks in quota ↓</option><option value="atlas_score:desc">Intelligence (Atlas) ↓</option><option value="aa_cost_per_task:asc">AA cost / task ↑</option><option value="quota_usd:desc">Plan USD quota ↓</option><option value="terminal_bench_score:desc">Terminal-Bench % ↓</option><option value="est_requests_5h_go:desc">5h est. requests ↓</option><option value="output_per_m:asc">Output $/1M ↑</option>
       </select></label>
     </div>
     <div id="sub-table-container" class="table-container sub-table-wrap" aria-live="polite"></div>
-    <div class="sub-footnote"><span id="sub-result-count"></span></div>`;
+    <div class="sub-footnote"><span id="sub-result-count"></span></div>
+    <details class="source-details sub-drawer"><summary>All 8 coding subscriptions &amp; inference plans compared</summary><div id="sub-provider-matrix" class="table-container sub-matrix-wrap"></div></details>
+    <details class="source-details sub-drawer"><summary>AutoRouter configuration (Hermes 2-slot &amp; OpenCode gate-router ladder)</summary><div id="sub-harnesses" class="sub-harnesses"></div></details>`;
   ($('#sources') || $('#leaderboard'))?.before?.(section);
   if (!section.isConnected) $('main')?.appendChild(section);
+  section.querySelector('#sub-plan')?.addEventListener('change', e => {
+    state.subPlan[state.subProvider] = e.target.value;
+    renderSubSpotlight();
+    renderSubTable();
+  });
   section.querySelector('#sub-search')?.addEventListener('input', () => renderSubTable());
   section.querySelector('#sub-filter')?.addEventListener('change', () => renderSubTable());
   section.querySelector('#sub-sort')?.addEventListener('change', () => renderSubTable());
@@ -663,10 +968,12 @@ function syncSubscriptions() {
   $('#sub-qualification').textContent = state.subs.qualification || '';
   const arURL = safeURL(state.subs.autorouter?.repo);
   if ($('#autorouter-link') && arURL) $('#autorouter-link').href = arURL;
-  renderSubMatrix();
   renderSubTabs();
-  renderSubHarnesses();
+  renderSubPlanPicker();
+  renderSubSpotlight();
   renderSubTable();
+  renderSubMatrix();
+  renderSubHarnesses();
   const requested = new URLSearchParams(location.search).get('board');
   if (requested === 'subscriptions' || location.hash === '#subscriptions') {
     changeBoard('subscriptions');
@@ -694,6 +1001,11 @@ $('header nav a[href="#subscriptions"]')?.addEventListener('click', event => {
     event.preventDefault();
     changeBoard('subscriptions');
   }
+});
+$('#sub-plan')?.addEventListener('change', e => {
+  state.subPlan[state.subProvider] = e.target.value;
+  renderSubSpotlight();
+  renderSubTable();
 });
 $('#sub-search')?.addEventListener('input', () => renderSubTable());
 $('#sub-filter')?.addEventListener('change', () => renderSubTable());

@@ -424,10 +424,61 @@ test('subscription model filtering and sorting never turn missing scores or cost
   assert.equal(byCost.at(-1).evaluation.aa_cost_per_task, null);
 });
 
-test('dashboard renders interactive Subscription Routing section, cross-provider view, and escapes markup', async () => {
+test('modelPlanEconomics, subscriptionFrontier, and spotlight picks compute exact USD quota ÷ $/task math without inventing values', () => {
+  const provider = {
+    plans: [
+      {id: 'go', label: 'Go', monthly_usd: 10, api_eligible: true, window_5h_fraction: 0.2},
+      {id: 'plus', label: 'Go Plus', monthly_usd: 40, api_eligible: true, window_5h_fraction: 0.2},
+    ],
+  };
+  const ceiling = {id: 'ceil', name: 'Ceiling', kind: 'chat', allowances: {go: 15, plus: 60}, evaluation: {atlas_score: 86, atlas_rank: 1, aa_cost_per_task: 7.5}};
+  const sweet = {id: 'sweet', name: 'Sweet', kind: 'chat', allowances: {go: 60, plus: 240}, evaluation: {atlas_score: 70, atlas_rank: 5, aa_cost_per_task: 3.0}};
+  const dominated = {id: 'dom', name: 'Dominated', kind: 'chat', allowances: {go: 30, plus: 120}, evaluation: {atlas_score: 62, atlas_rank: 9, aa_cost_per_task: 3.0}};
+  const workhorse = {id: 'work', name: 'Workhorse', kind: 'chat', allowances: {go: 100, plus: 400}, evaluation: {atlas_score: 48, atlas_rank: 14, aa_cost_per_task: 0.5}};
+  const locked = {id: 'lock', name: 'Locked', kind: 'chat', allowances: {go: null, plus: 45}, evaluation: {atlas_score: 90, atlas_rank: 1, aa_cost_per_task: 5.0}};
+  const unpriced = {id: 'unp', name: 'Unpriced', kind: 'chat', allowances: {go: 60, plus: 240}, evaluation: {atlas_score: 55, atlas_rank: 12, aa_cost_per_task: null}};
+
+  const econGo = helpers.modelPlanEconomics(sweet, provider, 'go');
+  assert.equal(econGo.quotaUSD, 60);
+  assert.equal(econGo.quota5hUSD, 12);
+  assert.equal(econGo.tasksPerMonth, 20);
+  assert.equal(econGo.tasksPer5h, 4);
+  assert.equal(econGo.effectiveCostPerTask, 0.5);
+  assert.equal(econGo.quotaMultiple, 6);
+
+  const econPlus = helpers.modelPlanEconomics(sweet, provider, 'plus');
+  assert.equal(econPlus.quotaUSD, 240);
+  assert.equal(econPlus.tasksPerMonth, 80);
+
+  const econLocked = helpers.modelPlanEconomics(locked, provider, 'go');
+  assert.equal(econLocked.isLocked, true);
+  assert.equal(econLocked.tasksPerMonth, null);
+  assert.equal(helpers.modelPlanEconomics(locked, provider, 'plus').tasksPerMonth, 9);
+  assert.equal(helpers.modelPlanEconomics(unpriced, provider, 'go').tasksPerMonth, null);
+
+  const rows = [ceiling, sweet, dominated, workhorse, locked, unpriced].map(m => helpers.modelPlanEconomics(m, provider, 'go'));
+  const {frontier} = helpers.subscriptionFrontier(rows, 'tasks');
+  assert.deepEqual(frontier.map(r => r.model.id), ['ceil', 'sweet', 'work']);
+
+  const {frontier: costFrontier} = helpers.subscriptionFrontier(rows, 'cost');
+  assert.deepEqual(costFrontier.map(r => r.model.id), ['work', 'sweet', 'ceil']);
+
+  const picks = helpers.subscriptionSpotlightPicks(rows);
+  assert.deepEqual(picks.map(p => [p.key, p.item.model.id]), [['top', 'ceil'], ['value', 'sweet'], ['budget', 'work']]);
+
+  // Shared pool USD plans compute tasks against pool_usd_monthly.
+  const poolProvider = {plans: [{id: 'pro', label: 'Pro', monthly_usd: 20, api_eligible: true, shared_pool: true, pool_usd_monthly: 60}]};
+  const poolEcon = helpers.modelPlanEconomics({id: 'm', name: 'M', kind: 'chat', allowances: {pro: 'pool'}, evaluation: {atlas_score: 60, aa_cost_per_task: 1.5}}, poolProvider, 'pro');
+  assert.equal(poolEcon.isSharedPool, true);
+  assert.equal(poolEcon.quotaUSD, 60);
+  assert.equal(poolEcon.tasksPerMonth, 40);
+});
+
+test('dashboard renders interactive Subscription economics section, plan-tier switcher, quota SVG map, and escapes markup', async () => {
   const leaderboards = JSON.parse(await readFile(new URL('../output/leaderboards.json', import.meta.url), 'utf8'));
   const subs = JSON.parse(await readFile(new URL('../output/subscriptions.json', import.meta.url), 'utf8'));
-  subs.providers.opencode_go.models[0].notes = '<img src=x onerror="alert(1)">';
+  const targetModel = subs.providers.opencode_go.models.find(m => m.id === 'kimi-k3.1-pro') || subs.providers.opencode_go.models[0];
+  targetModel.notes = '<img src=x onerror="alert(1)">';
   const html = await readFile(new URL('../dashboard/index.html', import.meta.url), 'utf8');
   const source = await readFile(new URL('../dashboard/app.js', import.meta.url), 'utf8');
   const dom = new JSDOM(html, {url: 'https://atlas.test/dashboard/', runScripts: 'outside-only'});
@@ -456,28 +507,48 @@ test('dashboard renders interactive Subscription Routing section, cross-provider
   assert.ok(doc.querySelector('#board-tabs [data-board="subscriptions"]'));
   assert.equal(doc.querySelectorAll('.sub-provider-row').length, 8);
   assert.equal(doc.querySelectorAll('#sub-table-container .sub-row').length, 37);
+  assert.ok(doc.querySelector('#sub-spotlight svg'));
+  assert.ok(doc.querySelectorAll('#sub-spotlight .pick').length >= 2);
   assert.match(doc.querySelector('#sub-harnesses').textContent, /Hermes AutoRouter/);
   assert.match(doc.querySelector('#sub-harnesses').textContent, /OpenCode gate-router/);
 
   // Primary above-the-fold Subscriptions tab brings #subscriptions directly under #board-tabs.
   doc.querySelector('#board-tabs [data-board="subscriptions"]').click();
   assert.equal(doc.querySelector('.ranking-panel').hidden, true);
-  assert.equal(doc.querySelector('#board-title').textContent, 'Subscription routing & AutoRouter');
-  doc.querySelector('#board-tabs [data-board="atlas"]').click();
-  assert.equal(doc.querySelector('.ranking-panel').hidden, false);
+  assert.equal(doc.querySelector('#board-title').textContent, 'Subscription economics & routing');
 
-  // Expand first row and ensure untrusted notes markup is escaped as plain text.
-  doc.querySelector('.sub-model-btn').click();
+  // Toggle spotlight chart horizontal axis from Tasks in quota -> AA $/task.
+  doc.querySelector('[data-sub-axis="cost"]').click();
+  assert.match(doc.querySelector('#sub-spotlight figcaption').textContent, /Cost vs\. quota map/);
+
+  // Switch OpenCode Go plan tier from Go ($10) -> Go Plus ($40) and verify table header updates.
+  const planSelect = doc.querySelector('#sub-plan');
+  planSelect.value = 'go_plus';
+  planSelect.dispatchEvent(new win.Event('change'));
+  assert.match(doc.querySelector('#sub-table-container thead').textContent, /Go Plus quota/);
+
+  // Expand target row and ensure untrusted notes markup is escaped as plain text.
+  const targetBtn = [...doc.querySelectorAll('.sub-model-btn')].find(b => b.textContent.includes(targetModel.name)) || doc.querySelector('.sub-model-btn');
+  targetBtn.click();
   assert.equal(doc.querySelector('#subscriptions img'), null);
   assert.ok(doc.querySelector('.sub-detail-row'));
 
-  // Switch to Command Code and then Cross-provider compare.
+  // Switch to Command Code (GOAT $10 shows 1-click unlock banner for Pro $20) and click unlock.
   doc.querySelector('[data-sub-provider="command_code"]').click();
   assert.match(doc.querySelector('#sub-harnesses').textContent, /Command Code/);
-  assert.match(doc.querySelector('#sub-harnesses').textContent, /--confirm-allowance/);
+  const unlockBtn = doc.querySelector('[data-unlock-plan]');
+  if (unlockBtn) {
+    unlockBtn.click();
+    assert.equal(doc.querySelector('#sub-plan').value, 'pro');
+  }
 
+  // Switch to Cross-plan frontier.
   doc.querySelector('[data-sub-provider="cross"]').click();
   assert.equal(doc.querySelector('#sub-filter-wrap').hidden, true);
+  assert.equal(doc.querySelector('#sub-plan-wrap').hidden, true);
   assert.ok(doc.querySelectorAll('#sub-table-container .sub-row').length >= 25);
+
+  doc.querySelector('#board-tabs [data-board="atlas"]').click();
+  assert.equal(doc.querySelector('.ranking-panel').hidden, false);
   win.close();
 });

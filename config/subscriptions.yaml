@@ -84,11 +84,15 @@ providers:
         label: "Go"
         monthly_usd: 10
         api_eligible: true
+        window_5h_fraction: 0.20
+        window_weekly_fraction: 0.50
         headline_cap: "$15–$200/mo model-equivalent (20% / 5h, 50% / wk)"
       - id: "go_plus"
         label: "Go Plus"
         monthly_usd: 40
         api_eligible: true
+        window_5h_fraction: 0.20
+        window_weekly_fraction: 0.50
         headline_cap: "$60–$400/mo model-equivalent (2–4x Go caps)"
       - id: "go_teams"
         label: "Go Teams"
@@ -96,6 +100,8 @@ providers:
         per_seat: true
         min_seats: 2
         api_eligible: true
+        window_5h_fraction: 0.20
+        window_weekly_fraction: 0.50
         headline_cap: "$20–$205/mo per seat (+$5/model over Go)"
     autorouter_assessment:
       verdict: "Native first-class target"
@@ -937,16 +943,19 @@ providers:
         label: "GOAT"
         monthly_usd: 10
         api_eligible: true
+        window_5h_cap_usd: 20
         headline_cap: "82 models · up to $100/mo ($20 / 5h, $50 / 7d)"
       - id: "pro"
         label: "Pro"
         monthly_usd: 20
         api_eligible: true
+        window_5h_cap_usd: 22
         headline_cap: "101 models · up to $110/mo ($22 / 5h, $55 / 7d) · unlocks Gemini 4 Neon/Carbon & GPT-6.2 Sol"
       - id: "max"
         label: "Max (10x / 20x)"
         monthly_usd: 100
         api_eligible: true
+        window_5h_cap_usd: 100
         headline_cap: "113 models · $100 or $200 tier · unlocks Claude Fable 5.2 & Claude Opus 5.5"
     autorouter_assessment:
       verdict: "Highest frontier ceiling ($20 Pro+), manual meter confirmation"
@@ -1323,21 +1332,33 @@ providers:
         label: "Go"
         monthly_usd: 9
         api_eligible: true
+        shared_pool: true
+        pool_usd_weekly: 22.5
+        pool_usd_monthly: 97.5
         headline_cap: "$22.50/wk credit pool (regenerates +2% / 202m)"
       - id: "standard"
         label: "Standard"
         monthly_usd: 30
         api_eligible: true
+        shared_pool: true
+        pool_usd_weekly: 75.0
+        pool_usd_monthly: 325.0
         headline_cap: "$75/wk regenerating credit pool · 5 concurrent"
       - id: "big"
         label: "Big"
         monthly_usd: 90
         api_eligible: true
+        shared_pool: true
+        pool_usd_weekly: 225.0
+        pool_usd_monthly: 975.0
         headline_cap: "$225/wk pool + Infinite zero-quota slow DeepSeek-V4.1-Flash-1017 + Fast 2x mode"
       - id: "bigger"
         label: "Bigger"
         monthly_usd: 300
         api_eligible: true
+        shared_pool: true
+        pool_usd_weekly: 750.0
+        pool_usd_monthly: 3250.0
         headline_cap: "$750/wk regenerating pool + Infinite & Fast modes"
     autorouter_assessment:
       verdict: "Best ZDR continuous-regen open pool (no 5h lockouts)"
@@ -1496,11 +1517,15 @@ providers:
         label: "Pro"
         monthly_usd: 20
         api_eligible: true
+        shared_pool: true
+        pool_usd_monthly: 60.0
         headline_cap: "$60/mo open-model usage pool (3x fee) · 3 concurrent · zero 5h/wk caps"
       - id: "max"
         label: "Max"
         monthly_usd: 100
         api_eligible: true
+        shared_pool: true
+        pool_usd_monthly: 300.0
         headline_cap: "$300/mo open-model usage pool (3x fee) · 10 concurrent · zero 5h/wk caps"
     autorouter_assessment:
       verdict: "Best burst-friendly open pool (zero 5-hour or weekly throttles)"
