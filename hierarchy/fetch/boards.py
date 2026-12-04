@@ -16,6 +16,7 @@ from urllib.parse import urljoin
 
 from ..boards import (BOARD_DIR, load_board_config, load_board_snapshots,
                       utc_today, validate_snapshot, write_board_snapshot)
+from ..prune import board_payload_digest
 from . import base
 
 FetchError = base.FetchError
@@ -634,15 +635,25 @@ def fetch_boards(cfg, directory: Path = BOARD_DIR, *, quiet: bool = False) -> tu
                     )
                 if old.get("published_at") and (snap.get("published_at") or "") < old["published_at"]:
                     raise FetchError("source publication date regressed")
-            day = snap.get("observed_at") or snap["published_at"]
-            existing_path = directory / day / f"{snap['board']}.json"
-            before_bytes = existing_path.read_bytes() if existing_path.exists() else None
-            path = write_board_snapshot(snap, directory)
-            changed_on_disk = before_bytes != path.read_bytes()
-            written.append((bid, path, len(snap["rows"])))
-            statuses[bid] = {"status": "ok", "rows": len(snap["rows"])}
-            if not quiet:
-                print(f"  ✔ {bid}: {len(snap['rows'])} source-native entries")
+            if (
+                bid in previous
+                and snap.get("published_at")
+                and board_payload_digest(snap) == board_payload_digest(previous[bid])
+            ):
+                prev_day = previous[bid].get("observed_at") or previous[bid]["published_at"]
+                statuses[bid] = {"status": "ok", "rows": len(snap["rows"])}
+                if not quiet:
+                    print(f"  ✔ {bid}: {len(snap['rows'])} source-native entries (unchanged since {prev_day})")
+            else:
+                day = snap.get("observed_at") or snap["published_at"]
+                existing_path = directory / day / f"{snap['board']}.json"
+                before_bytes = existing_path.read_bytes() if existing_path.exists() else None
+                path = write_board_snapshot(snap, directory)
+                changed_on_disk = before_bytes != path.read_bytes()
+                written.append((bid, path, len(snap["rows"])))
+                statuses[bid] = {"status": "ok", "rows": len(snap["rows"])}
+                if not quiet:
+                    print(f"  ✔ {bid}: {len(snap['rows'])} source-native entries")
         except (FetchError, ValueError, KeyError, TypeError) as exc:
             failures.append((bid, str(exc)))
             statuses[bid] = {"status": "failed", "error": str(exc)}

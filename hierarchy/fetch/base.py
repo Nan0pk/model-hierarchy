@@ -25,6 +25,8 @@ import requests
 import requests_cache
 
 from ..config import DATA_DIR, ROOT
+from ..data import load_snapshots
+from ..prune import raw_payload_digest
 
 HF_DATASET = "lmarena-ai/leaderboard-dataset"
 HF_STYLE_CONFIG = "text_style_control"   # style-controlled text leaderboard (§4 row 1)
@@ -520,8 +522,15 @@ ADAPTERS = {
 }
 
 
-def fetch_all(cfg, allow_missing: bool = True, quiet: bool = False) -> tuple[list, list]:
+def fetch_all(
+    cfg,
+    allow_missing: bool = True,
+    quiet: bool = False,
+    raw_dir: pathlib.Path | None = None,
+) -> tuple[list, list]:
     """Run all scored + enabled adapters. Returns (written, failures)."""
+    target_dir = raw_dir or (DATA_DIR / "raw")
+    previous = load_snapshots(target_dir) if target_dir.exists() else {}
     written, failures = [], []
     for sid, source in cfg.sources.get("sources", {}).items():
         role = source.get("role", "scored")
@@ -544,7 +553,12 @@ def fetch_all(cfg, allow_missing: bool = True, quiet: bool = False) -> tuple[lis
             continue
         try:
             snap = adapter(source, cfg)
-            path = write_snapshot(snap)
+            bid = snap.get("benchmark", sid)
+            if bid in previous and raw_payload_digest(snap) == raw_payload_digest(previous[bid]):
+                if not quiet:
+                    print(f"  ✔ {sid}: {len(snap['values'])} models (unchanged since {previous[bid].get('as_of')})")
+                continue
+            path = write_snapshot(snap, target_dir)
             written.append((sid, path, len(snap["values"])))
             if not quiet:
                 print(f"  ✔ {sid}: {len(snap['values'])} models -> {_rel(path)}")

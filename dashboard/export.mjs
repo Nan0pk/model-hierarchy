@@ -38,6 +38,13 @@ export function atlasCSV(report) {
 if (process.argv[1] === fileURLToPath(import.meta.url)) {
   const out = process.argv[2] || new URL('../output', import.meta.url).pathname;
   const report = atlasExport(JSON.parse(readFileSync(`${out}/leaderboards.json`, 'utf8')));
+  try {
+    const existing = JSON.parse(readFileSync(`${out}/atlas.json`, 'utf8'));
+    if (existing && typeof existing === 'object' && existing.generated_at) {
+      const strip = ({generated_at, ...rest}) => JSON.stringify(rest);
+      if (strip(existing) === strip(report)) report.generated_at = existing.generated_at;
+    }
+  } catch {}
   writeFileSync(`${out}/atlas.json`, JSON.stringify(report, null, 2) + '\n');
   writeFileSync(`${out}/atlas.csv`, atlasCSV(report));
   console.log(`wrote ${out}/atlas.json and atlas.csv: ${report.models.n_ranked} models, ${report.effort_levels.n_ranked} effort levels`);

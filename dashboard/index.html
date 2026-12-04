@@ -13,19 +13,20 @@
   <meta name="twitter:card" content="summary_large_image">
   <title>Model Atlas — AI rankings, in perspective</title>
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%23144d40'/%3E%3Ctext x='32' y='44' font-family='Georgia,serif' font-size='36' font-weight='700' fill='%23faf9f5' text-anchor='middle'%3EM%3C/text%3E%3C/svg%3E">
-  <link rel="stylesheet" href="styles.css?v=640eb00eb1">
+  <link rel="stylesheet" href="styles.css?v=e854f9308b">
   <!-- Start the data and module downloads with the HTML instead of after app.js runs. -->
   <link rel="preload" href="../output/leaderboards.json" as="fetch" crossorigin="anonymous">
+  <link rel="preload" href="../output/subscriptions.json" as="fetch" crossorigin="anonymous">
   <link rel="modulepreload" href="hierarchy.js">
   <link rel="modulepreload" href="model.js">
-  <script type="module" src="app.js?v=b6649c746a"></script>
+  <script type="module" src="app.js?v=933a9fb701"></script>
 </head>
 <body>
   <a class="skip" href="#leaderboard">Skip to rankings</a>
   <div class="shell">
     <header class="topbar">
       <a class="brand" href="./" aria-label="Model Atlas home"><span class="brand-mark" aria-hidden="true">M<span>↗</span></span> Model Atlas</a>
-      <nav aria-label="Primary"><a href="#sources">Evidence</a><a href="https://github.com/Nan0pk/model-hierarchy" target="_blank" rel="noopener">Repository ↗</a></nav>
+      <nav aria-label="Primary"><a href="#subscriptions">Subscriptions</a><a href="#sources">Evidence</a><a href="https://github.com/Nan0pk/model-hierarchy" target="_blank" rel="noopener">Repository ↗</a></nav>
     </header>
     <main>
       <section id="leaderboard" aria-labelledby="board-title">
@@ -50,6 +51,41 @@
           <div class="table-note"><span class="note-icon">i</span><p id="table-note">Rankings stay within their original benchmark. Missing results are never scored as zero.</p></div>
         </div>
       </section>
+      <section id="subscriptions" class="subscriptions-section" aria-labelledby="subscriptions-heading" hidden>
+        <div class="section-heading sub-heading-bar">
+          <div>
+            <h2 id="subscriptions-heading">Subscription routing</h2>
+            <p id="sub-qualification" class="sub-intro"></p>
+          </div>
+          <div class="sub-links">Observed <strong id="sub-observed">—</strong> · <a href="../output/subscriptions.json" download>Subscriptions JSON ↓</a> · <a href="../output/subscriptions.csv" download>CSV ↓</a> · <a id="autorouter-link" href="https://github.com/Nan0pk/Autorouter" target="_blank" rel="noopener">Autorouter ↗</a></div>
+        </div>
+        <div id="sub-provider-matrix" class="table-container sub-matrix-wrap"></div>
+        <div id="sub-provider-tabs" class="lens-switch sub-tabs" role="group" aria-label="Subscription provider"></div>
+        <div id="sub-harnesses" class="sub-harnesses"></div>
+        <div class="toolbar sub-toolbar">
+          <label class="search-box"><span aria-hidden="true">⌕</span><input id="sub-search" type="search" placeholder="Search subscription models, slugs, or tiers…" aria-label="Search subscription models"></label>
+          <label class="filter-label" id="sub-filter-wrap"><span>Eligibility</span><select id="sub-filter">
+            <option value="">All listed models</option>
+            <option value="chat">Chat / tool-capable</option>
+            <option value="hermes_eligible">Hermes AutoRouter eligible</option>
+            <option value="hermes_no_training">Hermes default (no training)</option>
+            <option value="hermes_zdr">Hermes strict 0d ZDR</option>
+            <option value="routine_high">Routine / T0–T2 workhorses</option>
+            <option value="specialist">Specialist / T4–T5 ceiling</option>
+            <option value="auxiliary">Decision &amp; embedding</option>
+          </select></label>
+          <label class="filter-label"><span>Sort by</span><select id="sub-sort">
+            <option value="atlas_score:desc">Atlas score ↓</option>
+            <option value="terminal_bench_score:desc">Terminal-Bench % ↓</option>
+            <option value="entry_cap_usd:desc">Entry plan $ cap ↓</option>
+            <option value="est_requests_5h_go:desc">5h est. requests ↓</option>
+            <option value="aa_cost_per_task:asc">AA $/task ↑</option>
+            <option value="output_per_m:asc">Output $/1M ↑</option>
+          </select></label>
+        </div>
+        <div id="sub-table-container" class="table-container sub-table-wrap" aria-live="polite"></div>
+        <div class="sub-footnote"><span id="sub-result-count"></span></div>
+      </section>
       <section id="sources" class="evidence-section" aria-labelledby="evidence-heading">
         <div class="section-heading"><h2 id="evidence-heading">Benchmark evidence</h2></div>
         <p class="evidence-summary"><strong id="entry-count">—</strong> scored entries across <span id="source-count">—</span> source boards. Atlas checks daily. Each evaluator publishes on its own schedule.</p>
@@ -58,7 +94,7 @@
         <details class="source-details"><summary>Experimental five-pillar composite audit</summary><div id="composite-audit"><p>A composite needs enough comparable evidence across capability domains. Loading the evidence audit…</p></div></details>
       </section>
     </main>
-    <footer><div class="brand footer-brand">Model Atlas</div><p>Independent explorer. Scores belong to their original evaluators.<br>Benchmark performance is evidence, not a guarantee of real-world performance.</p><div><a href="../METHODOLOGY.md">Methodology ↗</a><a href="../output/leaderboards.json" download>JSON ↓</a><a href="../output/leaderboards.csv" download>CSV ↓</a><a href="https://github.com/Nan0pk/model-hierarchy/actions/workflows/daily.yml" target="_blank" rel="noopener">Refresh workflow ↗</a></div></footer>
+    <footer><div class="brand footer-brand">Model Atlas</div><p>Independent explorer. Scores belong to their original evaluators.<br>Benchmark performance is evidence, not a guarantee of real-world performance.</p><div><a href="../METHODOLOGY.md">Methodology ↗</a><a href="../output/leaderboards.json" download>JSON ↓</a><a href="../output/leaderboards.csv" download>CSV ↓</a><a href="../output/subscriptions.json" download>Subscriptions JSON ↓</a><a href="../output/subscriptions.csv" download>Subscriptions CSV ↓</a><a href="https://github.com/Nan0pk/model-hierarchy/actions/workflows/daily.yml" target="_blank" rel="noopener">Refresh workflow ↗</a></div></footer>
   </div>
 </body>
 </html>

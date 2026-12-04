@@ -1,0 +1,142 @@
+"""Contract tests for commercial subscription routing & AutoRouter reconciliation."""
+
+from __future__ import annotations
+
+from argparse import Namespace
+import copy
+import json
+
+import pytest
+import yaml
+
+from hierarchy import cli
+from hierarchy.config import CONFIG_DIR, OUTPUT_DIR, ROOT
+from hierarchy.subscriptions import (
+    CSV_COLUMNS,
+    SUBSCRIPTION_MARKERS,
+    build_subscription_report,
+    load_subscription_config,
+    subscription_csv_rows,
+    subscription_markdown,
+    write_subscription_outputs,
+)
+
+
+def test_opencode_go_roster_has_all_37_models_and_exact_autorouter_counts():
+    cfg = load_subscription_config()
+    go = cfg["providers"]["opencode_go"]
+    models = go["models"]
+    assert len(models) == 37
+    assert sum(1 for m in models if m["kind"] == "chat") == 31
+    assert sum(1 for m in models if m["kind"] == "decision") == 3
+    assert sum(1 for m in models if m["kind"] == "embedding") == 3
+
+    report = build_subscription_report(cfg=cfg)
+    summary = report["providers"]["opencode_go"]["summary"]
+    assert summary["hermes_eligible_count"] == 29
+    assert summary["hermes_no_training_count"] == 27
+    assert summary["hermes_zdr_count"] == 22
+    opencode_only = [m["id"] for m in models if m["hermes_status"] == "opencode_only"]
+    assert opencode_only == ["beam-contributor", "iceman-contributor-free"]
+
+
+def test_subscription_reconciliation_joins_exact_identities_without_fuzzy_merges():
+    report = build_subscription_report()
+    by_id = {m["id"]: m for m in report["providers"]["opencode_go"]["models"]}
+
+    assert by_id["gemini-4-argon"]["evaluation"]["atlas_score"] == 84.8
+    assert by_id["gemini-4-argon"]["evaluation"]["atlas_rank"] == 6
+    assert by_id["qwen4-max"]["evaluation"]["atlas_score"] == 70.7
+    assert by_id["kimi-k3.1-pro"]["evaluation"]["terminal_bench_score"] == 59.7
+
+    # Single-evaluator models keep atlas_score=None rather than fabricating a composite.
+    assert by_id["glm-5.3"]["evaluation"]["atlas_score"] is None
+    assert by_id["glm-5.3"]["evaluation"]["arena_elo"] == 1481.1
+    assert by_id["glm-5.3"]["evaluation"]["terminal_bench_score"] == 41.2
+    assert by_id["minimax-m4"]["evaluation"]["atlas_score"] is None
+    assert by_id["minimax-m4"]["evaluation"]["livebench_score"] == 73.0
+
+    # GA vs Preview / Next siblings stay strictly separate.
+    assert by_id["step-5"]["evaluation"]["atlas_score"] is None
+    assert by_id["step-5"]["evaluation"]["aa_score"] == 40.0
+    assert by_id["step-5"]["evaluation"]["arena_elo"] is None  # Arena only has Step 5 Preview
+    assert by_id["qwen3.8-flash"]["evaluation"]["aa_score"] is None  # AA only has Qwen3.8-Flash-Next
+    assert by_id["longcat-2.5"]["evaluation"]["atlas_evaluators"] == 0
+
+
+def test_peer_providers_cover_command_code_open_pools_and_payg_distinction():
+    report = build_subscription_report()
+    providers = report["providers"]
+    assert set(providers) == {
+        "opencode_go",
+        "command_code",
+        "synthetic",
+        "ollama_cloud",
+        "zai_coding",
+        "minimax_m_plan",
+        "alibaba_coding",
+        "chutes_payg",
+    }
+    cc = providers["command_code"]
+    assert cc["entry_api_plan"]["id"] == "goat"
+    assert cc["entry_api_plan"]["monthly_usd"] == 10
+    assert cc["plans"][0]["id"] == "cli_go" and cc["plans"][0]["api_eligible"] is False
+    assert cc["summary"]["best_atlas"]["name"] == "Gemini 4 Neon"
+    assert cc["summary"]["best_atlas"]["atlas_score"] == 95.5
+
+    cc_models = {m["id"]: m for m in cc["models"]}
+    assert cc_models["claude-sonnet-5-5"]["hermes_status"] == "messages_only"
+    assert cc_models["claude-sonnet-5-5"]["chat_completions_translated"] is False
+
+    chutes = providers["chutes_payg"]
+    assert chutes["subscription"] is False
+    assert chutes["autorouter_assessment"]["hermes_status"] == "excluded_metered"
+
+
+def test_subscription_config_validation_fails_closed_on_bad_urls_or_counts(tmp_path, monkeypatch, capsys):
+    raw = yaml.safe_load((CONFIG_DIR / "subscriptions.yaml").read_text(encoding="utf-8"))
+
+    bad_url = copy.deepcopy(raw)
+    bad_url["providers"]["opencode_go"]["url"] = "http://insecure.example.com"
+    p1 = tmp_path / "bad_url.yaml"
+    p1.write_text(yaml.safe_dump(bad_url), encoding="utf-8")
+    with pytest.raises(ValueError, match="non-https"):
+        load_subscription_config(p1)
+
+    bad_count = copy.deepcopy(raw)
+    bad_count["providers"]["opencode_go"]["models"].pop()
+    p2 = tmp_path / "bad_count.yaml"
+    p2.write_text(yaml.safe_dump(bad_count), encoding="utf-8")
+    with pytest.raises(ValueError, match="expected catalog_counts.total=37"):
+        load_subscription_config(p2)
+
+    monkeypatch.setattr(
+        cli,
+        "load_subscription_config",
+        lambda: (_ for _ in ()).throw(ValueError("broken subscription spec")),
+    )
+    assert cli.cmd_validate(Namespace()) == 1
+    assert "subscription config ERROR: broken subscription spec" in capsys.readouterr().err
+
+
+def test_subscription_outputs_preserve_timestamp_on_noop_and_align_with_readme(tmp_path):
+    report = build_subscription_report()
+    report["generated_at"] = "2026-12-04T06:00:00Z"
+    json_path, csv_path = write_subscription_outputs(copy.deepcopy(report), tmp_path)
+
+    later = copy.deepcopy(report)
+    later["generated_at"] = "2026-12-04T12:34:56Z"
+    write_subscription_outputs(later, tmp_path)
+    saved = json.loads(json_path.read_text(encoding="utf-8"))
+    assert saved["generated_at"] == "2026-12-04T06:00:00Z"
+
+    rows = subscription_csv_rows(report)
+    assert len(rows) == sum(len(p["models"]) for p in report["providers"].values())
+    lines = csv_path.read_text(encoding="utf-8").strip().splitlines()
+    assert lines[0] == ",".join(CSV_COLUMNS)
+
+    readme = (ROOT / "README.md").read_text(encoding="utf-8")
+    assert SUBSCRIPTION_MARKERS[0] in readme and SUBSCRIPTION_MARKERS[1] in readme
+    assert "OpenCode Go" in subscription_markdown(report)
+    assert (OUTPUT_DIR / "subscriptions.json").exists()
+    assert (OUTPUT_DIR / "subscriptions.csv").exists()

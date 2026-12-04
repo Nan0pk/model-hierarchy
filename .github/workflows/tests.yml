@@ -43,4 +43,5 @@ jobs:
       - name: Offline build smoke check
         run: |
           python -m hierarchy boards
+          python -m hierarchy subscriptions
           python -m hierarchy demo --reps 200

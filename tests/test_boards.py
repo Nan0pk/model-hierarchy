@@ -93,18 +93,27 @@ def test_superseded_previous_versions_archive_cleanly_without_version_mixing(aud
 
 def test_november_24_v2_1_snapshots_are_fresh_and_complete(tmp_path):
     day = dt.date(2026, 11, 24)
-    shutil.copytree(BOARD_DIR / day.isoformat(), tmp_path / day.isoformat())
-    report = build_board_report(today=day, directory=tmp_path)
-    assert not report["validation_issues"]
-    for bid, board in report["boards"].items():
-        # AA's retained v5.0.1 snapshot is an archived previous version since the
-        # v5.0.2 pin migration; the other boards validate as available.
-        assert (board["status"] == "available" if bid != "artificial_analysis"
-                else board["status"] == "missing"), f"{bid} is {board['status']}"
+    target = tmp_path / day.isoformat() / "artificial_analysis.json"
+    target.parent.mkdir(parents=True, exist_ok=True)
+    shutil.copyfile(BOARD_DIR / day.isoformat() / "artificial_analysis.json", target)
+    archived_report = build_board_report(today=day, directory=tmp_path)
+    assert not archived_report["validation_issues"]
     # The retained v5.0.1 snapshot archived cleanly when the pin moved to v5.0.2;
     # the current-board version is now v5.0.2 and the old rows stay on disk only.
+    assert archived_report["boards"]["artificial_analysis"]["version"] == "Intelligence Index v5.0.2"
+    assert archived_report["boards"]["artificial_analysis"]["status"] == "missing"
+
+    snapshots, issues = load_board_snapshots(directory=BOARD_DIR)
+    assert not issues
+    ref_today = max(
+        dt.date.fromisoformat((snap.get("observed_at") or snap["published_at"])[:10])
+        for snap in snapshots.values()
+    )
+    report = build_board_report(today=ref_today, directory=BOARD_DIR)
+    assert not report["validation_issues"]
+    for bid, board in report["boards"].items():
+        assert board["status"] == "available", f"{bid} is {board['status']}"
     assert report["boards"]["artificial_analysis"]["version"] == "Intelligence Index v5.0.2"
-    assert report["boards"]["artificial_analysis"]["status"] == "missing"
     assert report["boards"]["arena_text"]["n_scored"] >= 420
     assert report["boards"]["livebench"]["published_at"] is not None
     assert report["boards"]["livebench"]["n_scored"] >= 40
@@ -511,8 +520,31 @@ def test_invalid_composite_snapshot_does_not_overwrite_valid_file(tmp_path):
 
 def test_per_board_freshness_matches_publisher_cadence(tmp_path):
     """LiveBench warns at 28 days; AA keeps the default 14-day window."""
-    day = dt.date(2026, 11, 26)
-    shutil.copytree(BOARD_DIR / day.isoformat(), tmp_path / day.isoformat())
+    specs = load_board_config()["boards"]
+    fixtures = [
+        ("livebench", "2026-11-11", "2026-11-26", None),
+        ("terminal_bench", "2026-11-20", "2026-11-26", "Agent X"),
+        ("artificial_analysis", None, "2026-11-26", None),
+    ]
+    for bid, published_at, observed_at, harness in fixtures:
+        spec = specs[bid]
+        rows = [
+            {"model": f"Model {i}", "score": 50.0, **({"harness": harness} if harness else {})}
+            for i in range(spec["min_rows"])
+        ]
+        write_board_snapshot(
+            {
+                "board": bid,
+                "version": spec["version"],
+                "source": spec.get("data_url") or spec["url"],
+                "published_at": published_at,
+                "observed_at": observed_at,
+                "retrieval_method": "automatic_public_source",
+                "scope": "Synthetic cadence fixture",
+                "rows": rows,
+            },
+            tmp_path,
+        )
     report = build_board_report(today=dt.date(2026, 12, 9), directory=tmp_path)
     # 2026-11-11 release is 28 days old: available under livebench's 28-day window,
     # while AA's 2026-11-24 snapshot (15 days) is stale under the default 14.
