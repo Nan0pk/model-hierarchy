@@ -206,6 +206,13 @@
       "livebench"
     ]
   },
+  "minimax m4": {
+    "model": "MiniMax-M4",
+    "boards": [
+      "artificial_analysis",
+      "livebench"
+    ]
+  },
   "gpt 6.2 astra (low)": {
     "model": "GPT-6.2 Astra (Low)",
     "boards": [
@@ -3338,12 +3345,6 @@
   },
   "claude sonnet 5.5": {
     "model": "Claude Sonnet 5.5",
-    "boards": [
-      "livebench"
-    ]
-  },
-  "minimax m4": {
-    "model": "MiniMax M4",
     "boards": [
       "livebench"
     ]

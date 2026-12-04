@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "methodology_version": "2.1.3",
-  "generated_at": "2026-12-04T19:09:30+00:00",
+  "generated_at": "2026-12-04T19:52:23+00:00",
   "default_board": "artificial_analysis",
   "config_hash": "c2845f2e95871081",
   "freshness": {
@@ -407,6 +407,17 @@
           "rank": 32
         },
         {
+          "model": "MiniMax-M4",
+          "score": 47.0,
+          "provider": "MiniMax",
+          "context": "1M",
+          "cost_per_task": 1.74,
+          "output_tps": null,
+          "open_weights": false,
+          "id": "minimax m4|",
+          "rank": 32
+        },
+        {
           "model": "GPT-6.2 Astra (Low)",
           "score": 46.0,
           "provider": "OpenAI",
@@ -415,7 +426,7 @@
           "output_tps": 34.0,
           "open_weights": false,
           "id": "gpt 6.2 astra (low)|",
-          "rank": 33
+          "rank": 34
         },
         {
           "model": "GPT-6.1 Terra (Xhigh)",
@@ -426,7 +437,7 @@
           "output_tps": 51.0,
           "open_weights": false,
           "id": "gpt 6.1 terra (xhigh)|",
-          "rank": 34
+          "rank": 35
         },
         {
           "model": "Gemini 4 Neon (Low)",
@@ -437,7 +448,7 @@
           "output_tps": 92.0,
           "open_weights": false,
           "id": "gemini 4 neon (low)|",
-          "rank": 35
+          "rank": 36
         },
         {
           "model": "Muse Wonder (Max)",
@@ -448,7 +459,7 @@
           "output_tps": 89.0,
           "open_weights": false,
           "id": "muse wonder (max)|",
-          "rank": 35
+          "rank": 36
         },
         {
           "model": "GPT-6.1 Terra (High)",
@@ -459,7 +470,7 @@
           "output_tps": 49.0,
           "open_weights": false,
           "id": "gpt 6.1 terra (high)|",
-          "rank": 37
+          "rank": 38
         },
         {
           "model": "Qwen4 Max",
@@ -470,7 +481,7 @@
           "output_tps": 90.0,
           "open_weights": false,
           "id": "qwen4 max|",
-          "rank": 37
+          "rank": 38
         },
         {
           "model": "GLM-5.4 (Max)",
@@ -481,7 +492,7 @@
           "output_tps": 83.0,
           "open_weights": false,
           "id": "glm 5.4 (max)|",
-          "rank": 39
+          "rank": 40
         },
         {
           "model": "Claude Sonnet 5.5 (High, Default Fallback)",
@@ -492,7 +503,7 @@
           "output_tps": 133.0,
           "open_weights": false,
           "id": "claude sonnet 5.5 (high, default fallback)|",
-          "rank": 40
+          "rank": 41
         },
         {
           "model": "GPT-6.2 Sol (Low)",
@@ -503,7 +514,7 @@
           "output_tps": 50.0,
           "open_weights": false,
           "id": "gpt 6.2 sol (low)|",
-          "rank": 40
+          "rank": 41
         },
         {
           "model": "Gemini 4 Hydrogen (Medium)",
@@ -514,7 +525,7 @@
           "output_tps": 165.0,
           "open_weights": false,
           "id": "gemini 4 hydrogen (medium)|",
-          "rank": 40
+          "rank": 41
         },
         {
           "model": "Muse Wonder (High)",
@@ -525,7 +536,7 @@
           "output_tps": 87.0,
           "open_weights": false,
           "id": "muse wonder (high)|",
-          "rank": 40
+          "rank": 41
         },
         {
           "model": "Step 5",
@@ -536,7 +547,7 @@
           "output_tps": 111.0,
           "open_weights": false,
           "id": "step 5|",
-          "rank": 44
+          "rank": 45
         },
         {
           "model": "Amazon Ergo",
@@ -547,7 +558,7 @@
           "output_tps": 301.0,
           "open_weights": true,
           "id": "amazon ergo|",
-          "rank": 45
+          "rank": 46
         },
         {
           "model": "GPT-6.1 Terra (Medium)",
@@ -558,7 +569,7 @@
           "output_tps": 53.0,
           "open_weights": false,
           "id": "gpt 6.1 terra (medium)|",
-          "rank": 45
+          "rank": 46
         },
         {
           "model": "Claude Haiku 5.5 (Max)",
@@ -569,7 +580,7 @@
           "output_tps": 248.0,
           "open_weights": false,
           "id": "claude haiku 5.5 (max)|",
-          "rank": 47
+          "rank": 48
         },
         {
           "model": "Muse Ember (Max)",
@@ -580,7 +591,7 @@
           "output_tps": 330.0,
           "open_weights": false,
           "id": "muse ember (max)|",
-          "rank": 48
+          "rank": 49
         },
         {
           "model": "Claude Haiku 5.5 (Xhigh)",
@@ -591,7 +602,7 @@
           "output_tps": 228.0,
           "open_weights": false,
           "id": "claude haiku 5.5 (xhigh)|",
-          "rank": 49
+          "rank": 50
         },
         {
           "model": "Claude Opus 5.5 (Low, Default Fallback)",
@@ -602,7 +613,7 @@
           "output_tps": 107.0,
           "open_weights": false,
           "id": "claude opus 5.5 (low, default fallback)|",
-          "rank": 49
+          "rank": 50
         },
         {
           "model": "Grok 4.7 (High)",
@@ -613,7 +624,7 @@
           "output_tps": 87.0,
           "open_weights": false,
           "id": "grok 4.7 (high)|",
-          "rank": 49
+          "rank": 50
         },
         {
           "model": "Grok 4.7 (Xhigh)",
@@ -624,7 +635,7 @@
           "output_tps": 84.0,
           "open_weights": false,
           "id": "grok 4.7 (xhigh)|",
-          "rank": 49
+          "rank": 50
         },
         {
           "model": "Tencent Hy4",
@@ -635,7 +646,7 @@
           "output_tps": 96.0,
           "open_weights": true,
           "id": "tencent hy4|",
-          "rank": 49
+          "rank": 50
         },
         {
           "model": "Muse Ember (Xhigh)",
@@ -646,7 +657,7 @@
           "output_tps": 322.0,
           "open_weights": false,
           "id": "muse ember (xhigh)|",
-          "rank": 54
+          "rank": 55
         },
         {
           "model": "DeepSeek V4.1 Flash 1017 (Max)",
@@ -657,7 +668,7 @@
           "output_tps": 159.0,
           "open_weights": true,
           "id": "deepseek v4.1 flash 1017 (max)|",
-          "rank": 55
+          "rank": 56
         },
         {
           "model": "Claude Sonnet 5.5 (Medium, Default Fallback)",
@@ -668,7 +679,7 @@
           "output_tps": 133.0,
           "open_weights": false,
           "id": "claude sonnet 5.5 (medium, default fallback)|",
-          "rank": 56
+          "rank": 57
         },
         {
           "model": "ERNIE 5.5 Flash Preview",
@@ -679,7 +690,7 @@
           "output_tps": 150.0,
           "open_weights": true,
           "id": "ernie 5.5 flash preview|",
-          "rank": 56
+          "rank": 57
         },
         {
           "model": "Grok 4.7 (Low)",
@@ -690,7 +701,7 @@
           "output_tps": 84.0,
           "open_weights": false,
           "id": "grok 4.7 (low)|",
-          "rank": 56
+          "rank": 57
         },
         {
           "model": "Inkling 2 Small",
@@ -701,7 +712,7 @@
           "output_tps": 106.0,
           "open_weights": true,
           "id": "inkling 2 small|",
-          "rank": 56
+          "rank": 57
         },
         {
           "model": "Claude Haiku 5.5 (High)",
@@ -712,7 +723,7 @@
           "output_tps": 217.0,
           "open_weights": false,
           "id": "claude haiku 5.5 (high)|",
-          "rank": 60
+          "rank": 61
         },
         {
           "model": "GPT-6.1 Terra (Non-reasoning)",
@@ -723,7 +734,7 @@
           "output_tps": 52.0,
           "open_weights": false,
           "id": "gpt 6.1 terra (non reasoning)|",
-          "rank": 60
+          "rank": 61
         },
         {
           "model": "Ling 3.1 Flash 1019",
@@ -734,7 +745,7 @@
           "output_tps": null,
           "open_weights": true,
           "id": "ling 3.1 flash 1019|",
-          "rank": 60
+          "rank": 61
         },
         {
           "model": "MiMo-V2.6-Pro",
@@ -745,7 +756,7 @@
           "output_tps": 47.0,
           "open_weights": true,
           "id": "mimo v2.6 pro|",
-          "rank": 60
+          "rank": 61
         },
         {
           "model": "DeepSeek V4.1 Flash 1017 (High)",
@@ -756,7 +767,7 @@
           "output_tps": 164.0,
           "open_weights": true,
           "id": "deepseek v4.1 flash 1017 (high)|",
-          "rank": 64
+          "rank": 65
         },
         {
           "model": "GPT-6.1 Terra (Low)",
@@ -767,7 +778,7 @@
           "output_tps": 50.0,
           "open_weights": false,
           "id": "gpt 6.1 terra (low)|",
-          "rank": 64
+          "rank": 65
         },
         {
           "model": "MiniMax-M3.1-Flash",
@@ -778,7 +789,7 @@
           "output_tps": 119.0,
           "open_weights": true,
           "id": "minimax m3.1 flash|",
-          "rank": 64
+          "rank": 65
         },
         {
           "model": "GLM-5.3-Flash (Max)",
@@ -789,7 +800,7 @@
           "output_tps": 53.0,
           "open_weights": true,
           "id": "glm 5.3 flash (max)|",
-          "rank": 67
+          "rank": 68
         },
         {
           "model": "GPT-6 Luna (Max)",
@@ -800,7 +811,7 @@
           "output_tps": 140.0,
           "open_weights": false,
           "id": "gpt 6 luna (max)|",
-          "rank": 67
+          "rank": 68
         },
         {
           "model": "JoyAI-VL-Preview",
@@ -811,7 +822,7 @@
           "output_tps": null,
           "open_weights": false,
           "id": "joyai vl preview|",
-          "rank": 67
+          "rank": 68
         },
         {
           "model": "Qwen3.8-Flash-Next",
@@ -822,7 +833,7 @@
           "output_tps": 85.0,
           "open_weights": true,
           "id": "qwen3.8 flash next|",
-          "rank": 67
+          "rank": 68
         },
         {
           "model": "Gemini 4 Hydrogen (Low)",
@@ -833,7 +844,7 @@
           "output_tps": 148.0,
           "open_weights": false,
           "id": "gemini 4 hydrogen (low)|",
-          "rank": 71
+          "rank": 72
         },
         {
           "model": "MiMo-V2.6-Flash",
@@ -844,7 +855,7 @@
           "output_tps": 33.0,
           "open_weights": true,
           "id": "mimo v2.6 flash|",
-          "rank": 71
+          "rank": 72
         },
         {
           "model": "Claude Sonnet 5.5 (Low, Default Fallback)",
@@ -855,7 +866,7 @@
           "output_tps": 135.0,
           "open_weights": false,
           "id": "claude sonnet 5.5 (low, default fallback)|",
-          "rank": 73
+          "rank": 74
         },
         {
           "model": "Mistral Large 4 (High)",
@@ -866,7 +877,7 @@
           "output_tps": 89.0,
           "open_weights": true,
           "id": "mistral large 4 (high)|",
-          "rank": 73
+          "rank": 74
         },
         {
           "model": "Claude Haiku 5.5 (Medium)",
@@ -877,7 +888,7 @@
           "output_tps": 211.0,
           "open_weights": false,
           "id": "claude haiku 5.5 (medium)|",
-          "rank": 75
+          "rank": 76
         },
         {
           "model": "Muse Spark Open (Xhigh)",
@@ -888,7 +899,7 @@
           "output_tps": 193.0,
           "open_weights": true,
           "id": "muse spark open (xhigh)|",
-          "rank": 75
+          "rank": 76
         },
         {
           "model": "Qwen4 35B A3B (Xhigh)",
@@ -899,7 +910,7 @@
           "output_tps": 219.0,
           "open_weights": true,
           "id": "qwen4 35b a3b (xhigh)|",
-          "rank": 75
+          "rank": 76
         },
         {
           "model": "Agnes 2.5 Pro Theta",
@@ -910,7 +921,7 @@
           "output_tps": 141.0,
           "open_weights": false,
           "id": "agnes 2.5 pro theta|",
-          "rank": 78
+          "rank": 79
         },
         {
           "model": "Tencent Hy4 Flash",
@@ -921,7 +932,7 @@
           "output_tps": 153.0,
           "open_weights": true,
           "id": "tencent hy4 flash|",
-          "rank": 78
+          "rank": 79
         },
         {
           "model": "DeepSeek V4 Pro 0813 (Max)",
@@ -932,7 +943,7 @@
           "output_tps": 74.0,
           "open_weights": true,
           "id": "deepseek v4 pro 0813 (max)|",
-          "rank": 80
+          "rank": 81
         },
         {
           "model": "GPT-6 Luna (Xhigh)",
@@ -943,7 +954,7 @@
           "output_tps": 131.0,
           "open_weights": false,
           "id": "gpt 6 luna (xhigh)|",
-          "rank": 80
+          "rank": 81
         },
         {
           "model": "Ling-3.2-air",
@@ -954,7 +965,7 @@
           "output_tps": null,
           "open_weights": true,
           "id": "ling 3.2 air|",
-          "rank": 80
+          "rank": 81
         },
         {
           "model": "Mistral Large 4 (Medium)",
@@ -965,7 +976,7 @@
           "output_tps": 86.0,
           "open_weights": true,
           "id": "mistral large 4 (medium)|",
-          "rank": 80
+          "rank": 81
         },
         {
           "model": "Quasar 1.2 358B (Max, Based on GLM-5.3)",
@@ -976,7 +987,7 @@
           "output_tps": 128.0,
           "open_weights": false,
           "id": "quasar 1.2 358b (max, based on glm 5.3)|",
-          "rank": 80
+          "rank": 81
         },
         {
           "model": "DeepSeek V4 Pro 0813 (High)",
@@ -987,7 +998,7 @@
           "output_tps": 73.0,
           "open_weights": true,
           "id": "deepseek v4 pro 0813 (high)|",
-          "rank": 85
+          "rank": 86
         },
         {
           "model": "GPT-6 Luna (High)",
@@ -998,7 +1009,7 @@
           "output_tps": 126.0,
           "open_weights": false,
           "id": "gpt 6 luna (high)|",
-          "rank": 85
+          "rank": 86
         },
         {
           "model": "Inkling 2 Mini",
@@ -1009,7 +1020,7 @@
           "output_tps": 152.0,
           "open_weights": true,
           "id": "inkling 2 mini|",
-          "rank": 87
+          "rank": 88
         },
         {
           "model": "Nanbeige4.3-33B",
@@ -1020,7 +1031,7 @@
           "output_tps": null,
           "open_weights": true,
           "id": "nanbeige4.3 33b|",
-          "rank": 87
+          "rank": 88
         },
         {
           "model": "Claude Haiku 5.5 (Low)",
@@ -1031,7 +1042,7 @@
           "output_tps": 206.0,
           "open_weights": false,
           "id": "claude haiku 5.5 (low)|",
-          "rank": 89
+          "rank": 90
         },
         {
           "model": "DeepSeek V4.1 Flash 1017 (Non-reasoning)",
@@ -1042,7 +1053,7 @@
           "output_tps": 159.0,
           "open_weights": true,
           "id": "deepseek v4.1 flash 1017 (non reasoning)|",
-          "rank": 89
+          "rank": 90
         },
         {
           "model": "JT-4.1 Flash 236B A21B",
@@ -1053,7 +1064,7 @@
           "output_tps": null,
           "open_weights": false,
           "id": "jt 4.1 flash 236b a21b|",
-          "rank": 89
+          "rank": 90
         },
         {
           "model": "MiniMax-M3",
@@ -1064,7 +1075,7 @@
           "output_tps": 92.0,
           "open_weights": true,
           "id": "minimax m3|",
-          "rank": 89
+          "rank": 90
         },
         {
           "model": "Beam 1.0",
@@ -1075,7 +1086,7 @@
           "output_tps": 362.0,
           "open_weights": true,
           "id": "beam 1.0|",
-          "rank": 93
+          "rank": 94
         },
         {
           "model": "GPT-6 Luna (Medium)",
@@ -1086,7 +1097,7 @@
           "output_tps": 126.0,
           "open_weights": false,
           "id": "gpt 6 luna (medium)|",
-          "rank": 93
+          "rank": 94
         },
         {
           "model": "K2 Horizon 375B A23B",
@@ -1097,7 +1108,7 @@
           "output_tps": 269.0,
           "open_weights": true,
           "id": "k2 horizon 375b a23b|",
-          "rank": 93
+          "rank": 94
         },
         {
           "model": "Apodex 1.1",
@@ -1108,7 +1119,7 @@
           "output_tps": 132.0,
           "open_weights": false,
           "id": "apodex 1.1|",
-          "rank": 96
+          "rank": 97
         },
         {
           "model": "K2 Horizon 32B",
@@ -1119,7 +1130,7 @@
           "output_tps": null,
           "open_weights": true,
           "id": "k2 horizon 32b|",
-          "rank": 96
+          "rank": 97
         },
         {
           "model": "K2 Horizon MoVA 36B A4B",
@@ -1130,7 +1141,7 @@
           "output_tps": null,
           "open_weights": true,
           "id": "k2 horizon mova 36b a4b|",
-          "rank": 96
+          "rank": 97
         },
         {
           "model": "Nemotron 3.5 Super VL",
@@ -1141,7 +1152,7 @@
           "output_tps": 326.0,
           "open_weights": true,
           "id": "nemotron 3.5 super vl|",
-          "rank": 96
+          "rank": 97
         },
         {
           "model": "Solar Pro 4",
@@ -1152,7 +1163,7 @@
           "output_tps": 74.0,
           "open_weights": false,
           "id": "solar pro 4|",
-          "rank": 96
+          "rank": 97
         },
         {
           "model": "DeepSeek V4 Pro 0813 (Non-reasoning)",
@@ -1163,7 +1174,7 @@
           "output_tps": 73.0,
           "open_weights": true,
           "id": "deepseek v4 pro 0813 (non reasoning)|",
-          "rank": 101
+          "rank": 102
         },
         {
           "model": "Inkling (Xhigh)",
@@ -1174,7 +1185,7 @@
           "output_tps": 104.0,
           "open_weights": true,
           "id": "inkling (xhigh)|",
-          "rank": 101
+          "rank": 102
         },
         {
           "model": "Gemini 3.5 Flash-Lite",
@@ -1185,7 +1196,7 @@
           "output_tps": 312.0,
           "open_weights": false,
           "id": "gemini 3.5 flash lite|",
-          "rank": 103
+          "rank": 104
         },
         {
           "model": "Nemotron 3 Ultra 550B A55B (Reasoning)",
@@ -1196,7 +1207,7 @@
           "output_tps": 179.0,
           "open_weights": true,
           "id": "nemotron 3 ultra 550b a55b (reasoning)|",
-          "rank": 103
+          "rank": 104
         },
         {
           "model": "Inkling (High)",
@@ -1207,7 +1218,7 @@
           "output_tps": 100.0,
           "open_weights": true,
           "id": "inkling (high)|",
-          "rank": 105
+          "rank": 106
         },
         {
           "model": "K2 Horizon 7B",
@@ -1218,7 +1229,7 @@
           "output_tps": null,
           "open_weights": true,
           "id": "k2 horizon 7b|",
-          "rank": 105
+          "rank": 106
         },
         {
           "model": "Mi:dm K 3.0 Pro",
@@ -1229,7 +1240,7 @@
           "output_tps": null,
           "open_weights": false,
           "id": "mi:dm k 3.0 pro|",
-          "rank": 105
+          "rank": 106
         },
         {
           "model": "MiniCPM5-15B-A2.5B",
@@ -1240,7 +1251,7 @@
           "output_tps": 123.0,
           "open_weights": true,
           "id": "minicpm5 15b a2.5b|",
-          "rank": 105
+          "rank": 106
         },
         {
           "model": "GPT-6 Luna (Low)",
@@ -1251,7 +1262,7 @@
           "output_tps": 111.0,
           "open_weights": false,
           "id": "gpt 6 luna (low)|",
-          "rank": 109
+          "rank": 110
         },
         {
           "model": "A.X-K2",
@@ -1262,7 +1273,7 @@
           "output_tps": null,
           "open_weights": true,
           "id": "a.x k2|",
-          "rank": 110
+          "rank": 111
         },
         {
           "model": "GPT-6 Luna (Non-reasoning)",
@@ -1273,7 +1284,7 @@
           "output_tps": 104.0,
           "open_weights": false,
           "id": "gpt 6 luna (non reasoning)|",
-          "rank": 110
+          "rank": 111
         },
         {
           "model": "K-EXAONE 2.0",
@@ -1284,7 +1295,7 @@
           "output_tps": null,
           "open_weights": true,
           "id": "k exaone 2.0|",
-          "rank": 112
+          "rank": 113
         },
         {
           "model": "K2 Horizon 3.7B",
@@ -1295,7 +1306,7 @@
           "output_tps": null,
           "open_weights": true,
           "id": "k2 horizon 3.7b|",
-          "rank": 112
+          "rank": 113
         },
         {
           "model": "Command A+",
@@ -1306,7 +1317,7 @@
           "output_tps": 189.0,
           "open_weights": true,
           "id": "command a+|",
-          "rank": 114
+          "rank": 115
         },
         {
           "model": "LFM3-1.7B",
@@ -1317,7 +1328,7 @@
           "output_tps": 310.0,
           "open_weights": true,
           "id": "lfm3 1.7b|",
-          "rank": 114
+          "rank": 115
         },
         {
           "model": "Muse Glimmer (High)",
@@ -1328,7 +1339,7 @@
           "output_tps": 94.0,
           "open_weights": true,
           "id": "muse glimmer (high)|",
-          "rank": 114
+          "rank": 115
         },
         {
           "model": "Nemotron 3.5 Lightning",
@@ -1339,7 +1350,7 @@
           "output_tps": 276.0,
           "open_weights": true,
           "id": "nemotron 3.5 lightning|",
-          "rank": 114
+          "rank": 115
         },
         {
           "model": "Gemma 4 E4B (Reasoning)",
@@ -1350,7 +1361,7 @@
           "output_tps": null,
           "open_weights": true,
           "id": "gemma 4 e4b (reasoning)|",
-          "rank": 118
+          "rank": 119
         },
         {
           "model": "Mistral Medium 3.5",
@@ -1361,7 +1372,7 @@
           "output_tps": 125.0,
           "open_weights": true,
           "id": "mistral medium 3.5|",
-          "rank": 118
+          "rank": 119
         },
         {
           "model": "Gemma 4 26B A4B (Reasoning)",
@@ -1372,7 +1383,7 @@
           "output_tps": 112.0,
           "open_weights": true,
           "id": "gemma 4 26b a4b (reasoning)|",
-          "rank": 120
+          "rank": 121
         },
         {
           "model": "Gemma 4 31B (Reasoning)",
@@ -1383,7 +1394,7 @@
           "output_tps": 36.0,
           "open_weights": true,
           "id": "gemma 4 31b (reasoning)|",
-          "rank": 120
+          "rank": 121
         },
         {
           "model": "Mistral Small 4 (Reasoning)",
@@ -1394,7 +1405,7 @@
           "output_tps": 139.0,
           "open_weights": true,
           "id": "mistral small 4 (reasoning)|",
-          "rank": 120
+          "rank": 121
         },
         {
           "model": "gpt-oss-120b (High)",
@@ -1405,7 +1416,7 @@
           "output_tps": 175.0,
           "open_weights": true,
           "id": "gpt oss 120b (high)|",
-          "rank": 120
+          "rank": 121
         },
         {
           "model": "K2 Horizon 0.9B",
@@ -1416,7 +1427,7 @@
           "output_tps": null,
           "open_weights": true,
           "id": "k2 horizon 0.9b|",
-          "rank": 124
+          "rank": 125
         },
         {
           "model": "North Mini Code",
@@ -1427,7 +1438,7 @@
           "output_tps": 256.0,
           "open_weights": true,
           "id": "north mini code|",
-          "rank": 124
+          "rank": 125
         },
         {
           "model": "LFM3-VL-2B",
@@ -1438,7 +1449,7 @@
           "output_tps": 324.0,
           "open_weights": true,
           "id": "lfm3 vl 2b|",
-          "rank": 126
+          "rank": 127
         },
         {
           "model": "NVIDIA Nemotron 3 Nano 4B",
@@ -1449,7 +1460,7 @@
           "output_tps": null,
           "open_weights": true,
           "id": "nvidia nemotron 3 nano 4b|",
-          "rank": 126
+          "rank": 127
         }
       ],
       "status": "available",
@@ -1458,8 +1469,8 @@
       ],
       "last_fetch": {
         "status": "ok",
-        "rows": 127,
-        "attempted_at": "2026-12-04T17:33:39+00:00"
+        "rows": 128,
+        "attempted_at": "2026-12-04T19:52:06+00:00"
       },
       "published_at": null,
       "observed_at": "2026-12-04",
@@ -1470,10 +1481,10 @@
       },
       "freshness_basis": "observed_at",
       "source": "https://artificialanalysis.ai/leaderboards/models",
-      "data_hash": "82a87bb4d344cc02ef83550694fd0fee50abd97b812f4960209a96ceba6e2c80",
+      "data_hash": "6033703f0c510f9f42b18130eb6b8f38c6e65712bf7dbb66099599a2390dbfac",
       "retrieval_method": "automatic_public_source",
       "scope": "Complete scored current-model roster (including grouped effort variants)",
-      "n_scored": 127
+      "n_scored": 128
     },
     "arena_text": {
       "label": "Arena",
@@ -6632,13 +6643,11 @@
         }
       ],
       "status": "available",
-      "warnings": [
-        "Last refresh failed; retaining the last valid snapshot."
-      ],
+      "warnings": [],
       "last_fetch": {
-        "status": "failed",
-        "error": "https://datasets-server.huggingface.co/filter -> ReadTimeout",
-        "attempted_at": "2026-12-04T17:34:20+00:00"
+        "status": "ok",
+        "rows": 427,
+        "attempted_at": "2026-12-04T19:52:21+00:00"
       },
       "published_at": "2026-11-22",
       "observed_at": "2026-11-23",

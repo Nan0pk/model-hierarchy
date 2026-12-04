@@ -8,6 +8,15 @@
   "scope": "Complete scored current-model roster (including grouped effort variants)",
   "rows": [
     {
+      "model": "MiniMax-M4",
+      "score": 47.0,
+      "provider": "MiniMax",
+      "context": "1M",
+      "cost_per_task": 1.74,
+      "output_tps": null,
+      "open_weights": false
+    },
+    {
       "model": "Claude Sonnet 5.5 (Medium, Default Fallback)",
       "score": 31.0,
       "provider": "Anthropic",
