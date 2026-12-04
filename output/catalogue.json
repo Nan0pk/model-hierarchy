@@ -351,14 +351,6 @@
       "terminal_bench"
     ]
   },
-  "glm 5.3 (max)": {
-    "model": "GLM-5.3 (Max)",
-    "boards": [
-      "artificial_analysis",
-      "arena_text",
-      "terminal_bench"
-    ]
-  },
   "claude sonnet 5.5 (medium, default fallback)": {
     "model": "Claude Sonnet 5.5 (Medium, Default Fallback)",
     "boards": [
@@ -518,12 +510,6 @@
     "boards": [
       "artificial_analysis",
       "terminal_bench"
-    ]
-  },
-  "glm 5.3 (low)": {
-    "model": "GLM-5.3 (Low)",
-    "boards": [
-      "artificial_analysis"
     ]
   },
   "gpt 6 luna (xhigh)": {
@@ -975,6 +961,13 @@
     "model": "GPT-5.5 (High)",
     "boards": [
       "arena_text"
+    ]
+  },
+  "glm 5.3 (max)": {
+    "model": "GLM-5.3 (Max)",
+    "boards": [
+      "arena_text",
+      "terminal_bench"
     ]
   },
   "gemini 3.5 flash (high)": {
@@ -3411,6 +3404,12 @@
   },
   "ergo 1.0": {
     "model": "Ergo 1.0",
+    "boards": [
+      "livebench"
+    ]
+  },
+  "qwen4 35b a3b": {
+    "model": "Qwen4-35B-A3B",
     "boards": [
       "livebench"
     ]

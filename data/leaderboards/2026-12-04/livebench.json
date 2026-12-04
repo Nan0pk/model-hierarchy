@@ -213,7 +213,7 @@
       "data_analysis": 72.2,
       "research": 86.0,
       "design": 74.2,
-      "open_weights": true,
+      "open_weights": false,
       "cost_per_success": 1.769,
       "provider": "Z.AI"
     },
@@ -451,7 +451,7 @@
       "data_analysis": 78.8,
       "research": 86.8,
       "design": 77.3,
-      "open_weights": true,
+      "open_weights": false,
       "cost_per_success": 0.539,
       "provider": "MiniMax"
     },
@@ -579,6 +579,20 @@
       "design": 76.6,
       "open_weights": true,
       "cost_per_success": 2.015,
+      "provider": "Alibaba"
+    },
+    {
+      "model": "Qwen4-35B-A3B",
+      "score": 61.1,
+      "agentic": 24.7,
+      "reasoning": 75.8,
+      "coding": 77.8,
+      "browser_use": 49.9,
+      "data_analysis": 74.2,
+      "research": 77.5,
+      "design": 71.1,
+      "open_weights": true,
+      "cost_per_success": 0.052,
       "provider": "Alibaba"
     },
     {
