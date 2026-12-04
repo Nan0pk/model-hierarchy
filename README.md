@@ -145,6 +145,8 @@ Source-native Intelligence Index v5.0.2 (CritPt v2 regrade across the 9-benchmar
 
 Official text_style_control dataset, overall category only. Not the raw text, coding, or agent board. Retains the full source roster, including historical models. A recent board publication does not mean every model was recently released or re-evaluated. Source 95% intervals and vote counts are preserved; adjacent ranks are not claims of statistical separation.
 
+> Last refresh failed; retaining the last valid snapshot.
+
 ### LiveBench — LiveBench 2.0
 
 [Source](https://livebench.ai/) · 45 scored entries · published: 2026-11-11 · observed: 2026-12-04 · **available**
