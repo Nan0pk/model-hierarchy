@@ -244,6 +244,13 @@
       "livebench"
     ]
   },
+  "glm 5.4 (max)": {
+    "model": "GLM-5.4 (Max)",
+    "boards": [
+      "artificial_analysis",
+      "terminal_bench"
+    ]
+  },
   "claude sonnet 5.5 (high, default fallback)": {
     "model": "Claude Sonnet 5.5 (High, Default Fallback)",
     "boards": [
@@ -488,8 +495,20 @@
       "artificial_analysis"
     ]
   },
+  "qwen4 35b a3b (xhigh)": {
+    "model": "Qwen4 35B A3B (Xhigh)",
+    "boards": [
+      "artificial_analysis"
+    ]
+  },
   "agnes 2.5 pro theta": {
     "model": "Agnes 2.5 Pro Theta",
+    "boards": [
+      "artificial_analysis"
+    ]
+  },
+  "tencent hy4 flash": {
+    "model": "Tencent Hy4 Flash",
     "boards": [
       "artificial_analysis"
     ]
@@ -557,12 +576,6 @@
       "artificial_analysis"
     ]
   },
-  "qwen3.8 27b (xhigh)": {
-    "model": "Qwen3.8 27B (Xhigh)",
-    "boards": [
-      "artificial_analysis"
-    ]
-  },
   "claude haiku 5.5 (low)": {
     "model": "Claude Haiku 5.5 (Low)",
     "boards": [
@@ -602,18 +615,6 @@
   },
   "k2 horizon 375b a23b": {
     "model": "K2 Horizon 375B A23B",
-    "boards": [
-      "artificial_analysis"
-    ]
-  },
-  "qwen3.8 27b (medium)": {
-    "model": "Qwen3.8 27B (Medium)",
-    "boards": [
-      "artificial_analysis"
-    ]
-  },
-  "qwen3.8 27b (low)": {
-    "model": "Qwen3.8 27B (Low)",
     "boards": [
       "artificial_analysis"
     ]
@@ -693,14 +694,14 @@
       "artificial_analysis"
     ]
   },
-  "gpt 6 luna (low)": {
-    "model": "GPT-6 Luna (Low)",
+  "minicpm5 15b a2.5b": {
+    "model": "MiniCPM5-15B-A2.5B",
     "boards": [
       "artificial_analysis"
     ]
   },
-  "qwen3.8 27b (non reasoning)": {
-    "model": "Qwen3.8 27B (Non-reasoning)",
+  "gpt 6 luna (low)": {
+    "model": "GPT-6 Luna (Low)",
     "boards": [
       "artificial_analysis"
     ]
@@ -3344,6 +3345,12 @@
   },
   "claude sonnet 5.5": {
     "model": "Claude Sonnet 5.5",
+    "boards": [
+      "livebench"
+    ]
+  },
+  "minimax m4": {
+    "model": "MiniMax M4",
     "boards": [
       "livebench"
     ]
