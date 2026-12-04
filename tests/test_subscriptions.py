@@ -22,6 +22,61 @@ from hierarchy.subscriptions import (
 )
 
 
+def _synthetic_evidence_fixtures() -> tuple[dict, dict]:
+    """Deterministic board + Atlas fixtures immune to daily live-leaderboard drift."""
+    leaderboards = {
+        "aliases": {"glm 5.3": "glm 5.3"},
+        "boards": {
+            "artificial_analysis": {
+                "status": "available",
+                "rows": [
+                    {"id": "gemini 4 argon|", "model": "Gemini 4 Argon (High)", "score": 52.0, "rank": 5, "cost_per_task": 0.91},
+                    {"id": "qwen4 max|", "model": "Qwen4 Max", "score": 43.0, "rank": 12, "cost_per_task": 3.27},
+                    {"id": "step 5|", "model": "Step 5", "score": 40.0, "rank": 15, "cost_per_task": 1.48},
+                    {"id": "qwen3.8 flash next|", "model": "Qwen3.8-Flash-Next", "score": 33.0, "rank": 22, "cost_per_task": 0.18},
+                    {"id": "gemini 4 neon|", "model": "Gemini 4 Neon (High)", "score": 66.0, "rank": 1, "cost_per_task": 1.85},
+                ],
+            },
+            "arena_text": {
+                "status": "available",
+                "rows": [
+                    {"id": "gemini 4 argon|", "model": "gemini-4-argon", "score": 1502.4, "rank": 4},
+                    {"id": "qwen4 max|", "model": "qwen4-max", "score": 1468.0, "rank": 11},
+                    {"id": "glm 5.3|", "model": "glm-5.3", "score": 1481.1, "rank": 9},
+                    {"id": "step 5 preview|", "model": "step-5-preview", "score": 1455.0, "rank": 16},
+                    {"id": "gemini 4 neon|", "model": "gemini-4-neon", "score": 1548.0, "rank": 1},
+                ],
+            },
+            "livebench": {
+                "status": "available",
+                "rows": [
+                    {"id": "gemini 4 argon|", "model": "Gemini 4 Argon", "score": 79.4, "rank": 6, "cost_per_success": 0.042},
+                    {"id": "minimax m4|", "model": "MiniMax-M4", "score": 73.0, "rank": 14, "cost_per_success": 0.019},
+                    {"id": "gemini 4 neon|", "model": "Gemini 4 Neon", "score": 87.4, "rank": 1, "cost_per_success": 0.065},
+                ],
+            },
+            "terminal_bench": {
+                "status": "available",
+                "rows": [
+                    {"id": "kimi k3.1 pro|Claude Code", "model": "Kimi K3.1 Pro", "harness": "Claude Code", "score": 59.7, "rank": 11},
+                    {"id": "kimi k3.1 pro|OpenHands", "model": "Kimi K3.1 Pro", "harness": "OpenHands", "score": 54.1, "rank": 18},
+                    {"id": "glm 5.3|OpenCode", "model": "GLM-5.3", "harness": "OpenCode", "score": 41.2, "rank": 29},
+                ],
+            },
+        },
+    }
+    atlas = {
+        "models": {
+            "rows": [
+                {"rank": 1, "model": "Gemini 4 Neon", "atlas_score": 95.5, "evaluators": 3, "cost_per_task": 1.85},
+                {"rank": 6, "model": "Gemini 4 Argon", "atlas_score": 84.8, "evaluators": 3, "cost_per_task": 0.91},
+                {"rank": 14, "model": "Qwen4 Max", "atlas_score": 70.7, "evaluators": 2, "cost_per_task": 3.27},
+            ]
+        }
+    }
+    return leaderboards, atlas
+
+
 def test_opencode_go_roster_has_all_37_models_and_exact_autorouter_counts():
     cfg = load_subscription_config()
     go = cfg["providers"]["opencode_go"]
@@ -31,7 +86,8 @@ def test_opencode_go_roster_has_all_37_models_and_exact_autorouter_counts():
     assert sum(1 for m in models if m["kind"] == "decision") == 3
     assert sum(1 for m in models if m["kind"] == "embedding") == 3
 
-    report = build_subscription_report(cfg=cfg)
+    leaderboards, atlas = _synthetic_evidence_fixtures()
+    report = build_subscription_report(cfg=cfg, leaderboards=leaderboards, atlas=atlas)
     summary = report["providers"]["opencode_go"]["summary"]
     assert summary["hermes_eligible_count"] == 29
     assert summary["hermes_no_training_count"] == 27
@@ -41,13 +97,16 @@ def test_opencode_go_roster_has_all_37_models_and_exact_autorouter_counts():
 
 
 def test_subscription_reconciliation_joins_exact_identities_without_fuzzy_merges():
-    report = build_subscription_report()
+    leaderboards, atlas = _synthetic_evidence_fixtures()
+    report = build_subscription_report(leaderboards=leaderboards, atlas=atlas)
     by_id = {m["id"]: m for m in report["providers"]["opencode_go"]["models"]}
 
     assert by_id["gemini-4-argon"]["evaluation"]["atlas_score"] == 84.8
     assert by_id["gemini-4-argon"]["evaluation"]["atlas_rank"] == 6
     assert by_id["qwen4-max"]["evaluation"]["atlas_score"] == 70.7
+    # Terminal-Bench selects the highest-scoring harness entry and reports its harness explicitly.
     assert by_id["kimi-k3.1-pro"]["evaluation"]["terminal_bench_score"] == 59.7
+    assert by_id["kimi-k3.1-pro"]["evaluation"]["terminal_bench_harness"] == "Claude Code"
 
     # Single-evaluator models keep atlas_score=None rather than fabricating a composite.
     assert by_id["glm-5.3"]["evaluation"]["atlas_score"] is None
@@ -59,13 +118,14 @@ def test_subscription_reconciliation_joins_exact_identities_without_fuzzy_merges
     # GA vs Preview / Next siblings stay strictly separate.
     assert by_id["step-5"]["evaluation"]["atlas_score"] is None
     assert by_id["step-5"]["evaluation"]["aa_score"] == 40.0
-    assert by_id["step-5"]["evaluation"]["arena_elo"] is None  # Arena only has Step 5 Preview
-    assert by_id["qwen3.8-flash"]["evaluation"]["aa_score"] is None  # AA only has Qwen3.8-Flash-Next
+    assert by_id["step-5"]["evaluation"]["arena_elo"] is None  # fixture only has Step 5 Preview
+    assert by_id["qwen3.8-flash"]["evaluation"]["aa_score"] is None  # fixture only has Qwen3.8-Flash-Next
     assert by_id["longcat-2.5"]["evaluation"]["atlas_evaluators"] == 0
 
 
 def test_peer_providers_cover_command_code_open_pools_and_payg_distinction():
-    report = build_subscription_report()
+    leaderboards, atlas = _synthetic_evidence_fixtures()
+    report = build_subscription_report(leaderboards=leaderboards, atlas=atlas)
     providers = report["providers"]
     assert set(providers) == {
         "opencode_go",
@@ -91,6 +151,23 @@ def test_peer_providers_cover_command_code_open_pools_and_payg_distinction():
     chutes = providers["chutes_payg"]
     assert chutes["subscription"] is False
     assert chutes["autorouter_assessment"]["hermes_status"] == "excluded_metered"
+
+
+def test_live_subscription_report_matches_published_artifacts():
+    """Verify published subscriptions.json stays dynamically reconciled with live outputs."""
+    recomputed = build_subscription_report()
+    published = json.loads((OUTPUT_DIR / "subscriptions.json").read_text(encoding="utf-8"))
+    assert {k: v for k, v in published.items() if k != "generated_at"} == {
+        k: v for k, v in recomputed.items() if k != "generated_at"
+    }
+    for provider in published["providers"].values():
+        ranked = [m for m in provider["models"] if m["evaluation"]["atlas_score"] is not None]
+        if ranked:
+            top = max(ranked, key=lambda m: m["evaluation"]["atlas_score"])
+            assert provider["summary"]["best_atlas"]["id"] == top["id"]
+            assert provider["summary"]["best_atlas"]["atlas_score"] == top["evaluation"]["atlas_score"]
+        else:
+            assert provider["summary"]["best_atlas"] is None
 
 
 def test_subscription_config_validation_fails_closed_on_bad_urls_or_counts(tmp_path, monkeypatch, capsys):
@@ -120,7 +197,8 @@ def test_subscription_config_validation_fails_closed_on_bad_urls_or_counts(tmp_p
 
 
 def test_subscription_outputs_preserve_timestamp_on_noop_and_align_with_readme(tmp_path):
-    report = build_subscription_report()
+    leaderboards, atlas = _synthetic_evidence_fixtures()
+    report = build_subscription_report(leaderboards=leaderboards, atlas=atlas)
     report["generated_at"] = "2026-12-04T06:00:00Z"
     json_path, csv_path = write_subscription_outputs(copy.deepcopy(report), tmp_path)
 
