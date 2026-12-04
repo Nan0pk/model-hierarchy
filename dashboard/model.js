@@ -164,14 +164,30 @@ export function reconcileSubscriptions(subs, data, atlasBoard, now = new Date())
         terminal_bench_rank: tb?.best_rank ?? null,
         terminal_bench_harness: tb?.harness ?? null,
       };
-      const enriched = {...m, canonical_key: keys[0] || subCanonicalKey(m.name, aliases), matched_keys: keys, evaluation};
+      const apiPlans = (p.plans || []).filter(pl => pl.api_eligible !== false);
+      const entryPlan = apiPlans.reduce((best, pl) => (!best || pl.monthly_usd < best.monthly_usd) ? pl : best, null) || p.plans?.[0] || {};
+      const rawEntry = m.allowances?.[entryPlan.id];
+      const entryQuotaUSD = typeof rawEntry === 'number' && Number.isFinite(rawEntry)
+        ? rawEntry
+        : (rawEntry != null && Number.isFinite(entryPlan.pool_usd_monthly) ? entryPlan.pool_usd_monthly : null);
+      const estTasksEntry = (entryQuotaUSD > 0 && aaCost > 0) ? Number((entryQuotaUSD / aaCost).toFixed(1)) : null;
+      const enriched = {
+        ...m,
+        canonical_key: keys[0] || subCanonicalKey(m.name, aliases),
+        matched_keys: keys,
+        entry_quota_usd: entryQuotaUSD,
+        est_tasks_entry_plan: estTasksEntry,
+        evaluation,
+      };
       if (enriched.kind === 'chat') {
         if (!crossMap.has(enriched.canonical_key)) {
           crossMap.set(enriched.canonical_key, {canonical_key: enriched.canonical_key, name: enriched.name, evaluation, offerings: []});
         }
         crossMap.get(enriched.canonical_key).offerings.push({
-          provider_id: pid, provider_label: p.label, subscription: p.subscription, model_id: enriched.id,
+          provider_id: pid, provider_label: p.label, subscription: p.subscription,
+          entry_plan_usd: entryPlan.monthly_usd ?? null, model_id: enriched.id,
           allowances: enriched.allowances, entry_cap_usd: enriched.entry_cap_usd ?? null,
+          entry_quota_usd: entryQuotaUSD, est_tasks_entry_plan: estTasksEntry,
           input_per_m: enriched.pricing?.input_per_m ?? null, output_per_m: enriched.pricing?.output_per_m ?? null,
           zdr: enriched.zdr, hermes_status: enriched.hermes_status, hermes_role: enriched.hermes_role, gate_tier: enriched.gate_tier ?? null,
         });
@@ -239,11 +255,168 @@ export function formatAllowanceSummary(model, plans = []) {
   return fallback ? `${formatCapToken(fallback[1])} (${fallback[0]})` : '—';
 }
 
-export function selectSubscriptionModels(models, {query = '', filter = '', sort = 'atlas_score:desc'} = {}) {
+export function resolveProviderPlan(provider, planId) {
+  const apiPlans = (provider?.plans || []).filter(p => p.api_eligible !== false);
+  return apiPlans.find(p => p.id === planId)
+    || provider?.plans?.find(p => p.id === planId)
+    || provider?.entry_api_plan
+    || apiPlans[0]
+    || provider?.plans?.[0]
+    || {id: 'default', label: 'Default', monthly_usd: 0};
+}
+
+// Compute exact USD quota, benchmarked task capacity (Quota $ / AA $/task), and
+// effective subscription task cost for a model on a specific plan tier.
+export function modelPlanEconomics(model, provider, planId) {
+  const plan = resolveProviderPlan(provider, planId);
+  const raw = model?.allowances?.[plan.id];
+  const ev = model?.evaluation || {};
+  const isLocked = raw === null || (raw === undefined && Object.keys(model?.allowances || {}).length > 0);
+  const isUnlimited = raw === 'unlimited' || raw === 'infinite_eligible';
+  let quotaUSD = null;
+  let isSharedPool = Boolean(plan.shared_pool);
+  if (typeof raw === 'number' && Number.isFinite(raw) && raw > 0) {
+    quotaUSD = raw;
+  } else if (!isLocked && !isUnlimited && Number.isFinite(plan.pool_usd_monthly) && plan.pool_usd_monthly > 0) {
+    quotaUSD = plan.pool_usd_monthly;
+    isSharedPool = true;
+  }
+  let quota5hUSD = null;
+  if (quotaUSD != null) {
+    if (Number.isFinite(plan.window_5h_fraction) && plan.window_5h_fraction > 0) {
+      quota5hUSD = quotaUSD * plan.window_5h_fraction;
+    } else if (Number.isFinite(plan.window_5h_cap_usd) && plan.window_5h_cap_usd > 0) {
+      quota5hUSD = Math.min(quotaUSD, plan.window_5h_cap_usd);
+    }
+  }
+  const costPerTask = Number.isFinite(ev.aa_cost_per_task) && ev.aa_cost_per_task > 0 ? ev.aa_cost_per_task : null;
+  const tasksPerMonth = (quotaUSD != null && costPerTask != null) ? quotaUSD / costPerTask : null;
+  const tasksPer5h = (quota5hUSD != null && costPerTask != null) ? quota5hUSD / costPerTask : null;
+  const effectiveCostPerTask = (tasksPerMonth != null && tasksPerMonth > 0 && Number.isFinite(plan.monthly_usd) && plan.monthly_usd > 0)
+    ? plan.monthly_usd / tasksPerMonth
+    : (isUnlimited ? 0 : null);
+  const quotaMultiple = (quotaUSD != null && Number.isFinite(plan.monthly_usd) && plan.monthly_usd > 0)
+    ? quotaUSD / plan.monthly_usd
+    : null;
+  const intelligence = Number.isFinite(ev.atlas_score) ? ev.atlas_score : null;
+  const singleAA = intelligence == null && Number.isFinite(ev.aa_score) ? ev.aa_score : null;
+
+  let roleLabel = 'Chat';
+  let roleTone = 'muted';
+  if (model?.kind !== 'chat') { roleLabel = 'Auxiliary'; roleTone = 'aux'; }
+  else if (isLocked) { roleLabel = 'Higher tier only'; roleTone = 'warn'; }
+  else if (model?.hermes_status === 'opencode_only') { roleLabel = 'Free · CLI only'; roleTone = 'muted'; }
+  else if (isUnlimited) { roleLabel = 'Zero-burn ∞'; roleTone = 'ok'; }
+  else if (raw === 'metered') { roleLabel = 'Metered PAYG'; roleTone = 'warn'; }
+  else if (tasksPerMonth != null && tasksPerMonth < 10 && ((intelligence ?? 0) >= 55 || (ev.terminal_bench_score ?? 0) >= 50)) {
+    roleLabel = 'Scarce ceiling'; roleTone = 'warn';
+  } else if (tasksPerMonth != null && tasksPerMonth >= 10 && tasksPerMonth < 65 && ((intelligence ?? 0) >= 55 || (ev.terminal_bench_score ?? 0) >= 50)) {
+    roleLabel = 'Coding specialist'; roleTone = 'ok';
+  } else if (tasksPerMonth != null && tasksPerMonth >= 65 && ((intelligence ?? 0) >= 35 || (singleAA ?? 0) >= 27)) {
+    roleLabel = 'Daily workhorse'; roleTone = 'ok';
+  } else if (tasksPerMonth != null && tasksPerMonth >= 150) {
+    roleLabel = 'High-volume fast'; roleTone = 'ok';
+  } else if ((intelligence ?? 0) >= 65 || (ev.terminal_bench_score ?? 0) >= 50) {
+    roleLabel = 'Specialist'; roleTone = 'ok';
+  }
+
+  return {
+    model,
+    plan,
+    rawAllowance: raw,
+    isLocked,
+    isUnlimited,
+    isSharedPool,
+    quotaUSD,
+    quota5hUSD,
+    costPerTask,
+    tasksPerMonth,
+    tasksPer5h,
+    effectiveCostPerTask,
+    quotaMultiple,
+    intelligence,
+    singleAA,
+    roleLabel,
+    roleTone,
+  };
+}
+
+// Pareto frontier across (tasksPerMonth, intelligence) or (costPerTask, intelligence).
+export function subscriptionFrontier(econRows, axis = 'tasks') {
+  const plottable = (econRows || []).filter(r =>
+    !r.isLocked && r.model?.kind === 'chat' && Number.isFinite(r.intelligence) && r.intelligence > 0
+    && (axis === 'cost' ? (Number.isFinite(r.costPerTask) && r.costPerTask > 0) : (Number.isFinite(r.tasksPerMonth) && r.tasksPerMonth > 0)),
+  );
+  if (axis === 'cost') {
+    const frontier = plottable
+      .filter(r => !plottable.some(o => o !== r && o.costPerTask <= r.costPerTask && o.intelligence >= r.intelligence && (o.costPerTask < r.costPerTask || o.intelligence > r.intelligence)))
+      .sort((a, b) => a.costPerTask - b.costPerTask || a.intelligence - b.intelligence);
+    return {plottable, frontier};
+  }
+  // For tasks axis: higher tasksPerMonth AND higher intelligence dominate.
+  const frontier = plottable
+    .filter(r => !plottable.some(o => o !== r && o.tasksPerMonth >= r.tasksPerMonth && o.intelligence >= r.intelligence && (o.tasksPerMonth > r.tasksPerMonth || o.intelligence > r.intelligence)))
+    .sort((a, b) => a.tasksPerMonth - b.tasksPerMonth || b.intelligence - a.intelligence);
+  return {plottable, frontier};
+}
+
+export function subscriptionSpotlightPicks(econRows) {
+  const unlocked = (econRows || []).filter(r => !r.isLocked && r.model?.kind === 'chat');
+  const picks = [];
+  const withAtlas = unlocked.filter(r => Number.isFinite(r.intelligence) && r.intelligence > 0)
+    .sort((a, b) => b.intelligence - a.intelligence || (b.tasksPerMonth ?? 0) - (a.tasksPerMonth ?? 0));
+  if (withAtlas.length) picks.push({key: 'top', label: 'Ceiling intelligence', item: withAtlas[0]});
+
+  const topItem = picks[0]?.item;
+  const topIntel = topItem?.intelligence ?? 80;
+  const topTasks = topItem?.tasksPerMonth ?? 0;
+  const minSweetIntel = Math.max(52, topIntel - 24);
+  const nonDominated = unlocked.filter(r =>
+    Number.isFinite(r.intelligence) && r.intelligence > 0
+    && Number.isFinite(r.tasksPerMonth) && r.tasksPerMonth > topTasks && r.model.id !== topItem?.model.id,
+  );
+  const sweetTiered = nonDominated.filter(r => r.intelligence >= minSweetIntel);
+  const sweetPool = sweetTiered.length ? sweetTiered : nonDominated;
+  sweetPool.sort((a, b) => (b.intelligence * Math.log10(b.tasksPerMonth + 1)) - (a.intelligence * Math.log10(a.tasksPerMonth + 1)));
+  if (sweetPool.length) picks.push({key: 'value', label: 'Best quota × intelligence', item: sweetPool[0]});
+
+  const usedIds = new Set(picks.map(p => p.item.model.id));
+  const minWorkTasks = Math.max(...picks.map(p => p.item.tasksPerMonth || 0), 0);
+  const atlasWorkhorses = unlocked.filter(r =>
+    Number.isFinite(r.tasksPerMonth) && r.tasksPerMonth > minWorkTasks && (r.intelligence ?? 0) >= 35 && !usedIds.has(r.model.id),
+  ).sort((a, b) => b.tasksPerMonth - a.tasksPerMonth || (b.intelligence ?? 0) - (a.intelligence ?? 0));
+  const fallbackWorkhorses = unlocked.filter(r =>
+    Number.isFinite(r.tasksPerMonth) && r.tasksPerMonth > minWorkTasks && ((r.intelligence ?? 0) >= 34 || (r.singleAA ?? 0) >= 24) && !usedIds.has(r.model.id),
+  ).sort((a, b) => b.tasksPerMonth - a.tasksPerMonth || (b.intelligence ?? 0) - (a.intelligence ?? 0));
+  const chosenWorkhorse = atlasWorkhorses[0] || fallbackWorkhorses[0];
+  if (chosenWorkhorse) picks.push({key: 'budget', label: 'Quota workhorse', item: chosenWorkhorse});
+  return picks;
+}
+
+export function selectSubscriptionModels(models, {query = '', filter = '', sort = 'atlas_score:desc', provider = null, planId = null} = {}) {
   const q = query.trim().toLocaleLowerCase();
   const [key, dir] = sort.split(':');
+  const econCache = new Map();
+  const econOf = m => {
+    if (!provider) return null;
+    if (!econCache.has(m)) econCache.set(m, modelPlanEconomics(m, provider, planId));
+    return econCache.get(m);
+  };
   const metricOf = m => {
     const ev = m.evaluation || {};
+    const econ = econOf(m);
+    if (key === 'tasks_per_mo') return econ ? econ.tasksPerMonth : m.est_tasks_entry_plan ?? null;
+    if (key === 'quota_usd') return econ ? econ.quotaUSD : (m.entry_quota_usd ?? m.entry_cap_usd ?? null);
+    if (key === 'smart') {
+      if (m.kind !== 'chat') return null;
+      if (econ?.isLocked) return -1;
+      const intel = ev.atlas_score ?? (ev.aa_score != null ? ev.aa_score * 0.85 : null);
+      const tasks = econ ? econ.tasksPerMonth : m.est_tasks_entry_plan;
+      if (intel != null && tasks != null && tasks > 0) return intel * Math.log10(tasks + 2);
+      if (intel != null) return intel;
+      if (ev.terminal_bench_score != null) return ev.terminal_bench_score * 0.7;
+      return null;
+    }
     if (key === 'atlas_score') return ev.atlas_score;
     if (key === 'terminal_bench_score') return ev.terminal_bench_score;
     if (key === 'aa_cost_per_task') return ev.aa_cost_per_task;
@@ -257,7 +430,9 @@ export function selectSubscriptionModels(models, {query = '', filter = '', sort 
       .filter(Boolean).join(' ').toLocaleLowerCase();
     if (q && !hay.includes(q)) return false;
     if (!filter) return true;
-    if (filter === 'chat') return m.kind === 'chat' && m.tools === true;
+    const econ = econOf(m);
+    if (filter === 'chat') return m.kind === 'chat' && m.tools === true && !econ?.isLocked;
+    if (filter === 'priced') return m.kind === 'chat' && !econ?.isLocked && m.evaluation?.aa_cost_per_task != null;
     if (filter === 'hermes_eligible') return m.hermes_status === 'eligible' || m.hermes_status === 'privacy_opt_in';
     if (filter === 'hermes_no_training') return m.hermes_status === 'eligible' && !m.training;
     if (filter === 'hermes_zdr') return m.hermes_status === 'eligible' && m.zdr === true && !m.training;
@@ -269,6 +444,7 @@ export function selectSubscriptionModels(models, {query = '', filter = '', sort 
     const av = metricOf(a), bv = metricOf(b);
     if (av == null || bv == null) {
       if (av == null && bv == null) {
+        if (a.kind !== b.kind) return a.kind === 'chat' ? -1 : 1;
         const tbA = a.evaluation?.terminal_bench_score, tbB = b.evaluation?.terminal_bench_score;
         if (tbA != null || tbB != null) return tbA == null ? 1 : tbB == null ? -1 : tbB - tbA;
         return a.name.localeCompare(b.name);

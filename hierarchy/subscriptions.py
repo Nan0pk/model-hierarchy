@@ -327,9 +327,25 @@ def build_subscription_report(
     cross_map: dict[str, dict] = {}
 
     for pid, p in cfg["providers"].items():
+        api_plans = [pl for pl in p["plans"] if pl.get("api_eligible", True)]
+        entry_plan = min(api_plans, key=lambda pl: pl["monthly_usd"]) if api_plans else p["plans"][0]
         models = [_enrich_model(m, index, aliases) for m in p["models"]]
         for m in models:
             m["entry_cap_usd"] = _primary_numeric_cap(m, p["plans"])
+            raw_entry = (m.get("allowances") or {}).get(entry_plan["id"])
+            if isinstance(raw_entry, (int, float)) and not isinstance(raw_entry, bool):
+                entry_quota_usd = float(raw_entry)
+            elif raw_entry is not None and isinstance(entry_plan.get("pool_usd_monthly"), (int, float)):
+                entry_quota_usd = float(entry_plan["pool_usd_monthly"])
+            else:
+                entry_quota_usd = None
+            m["entry_quota_usd"] = entry_quota_usd
+            aa_cost = m["evaluation"].get("aa_cost_per_task")
+            m["est_tasks_entry_plan"] = (
+                round(entry_quota_usd / aa_cost, 1)
+                if entry_quota_usd and aa_cost and aa_cost > 0
+                else None
+            )
             ck = m["canonical_key"]
             if m["kind"] == "chat":
                 entry = cross_map.setdefault(
@@ -346,9 +362,12 @@ def build_subscription_report(
                         "provider_id": pid,
                         "provider_label": p["label"],
                         "subscription": p["subscription"],
+                        "entry_plan_usd": entry_plan["monthly_usd"],
                         "model_id": m["id"],
                         "allowances": m["allowances"],
                         "entry_cap_usd": m["entry_cap_usd"],
+                        "entry_quota_usd": m["entry_quota_usd"],
+                        "est_tasks_entry_plan": m["est_tasks_entry_plan"],
                         "input_per_m": (m.get("pricing") or {}).get("input_per_m"),
                         "output_per_m": (m.get("pricing") or {}).get("output_per_m"),
                         "zdr": m.get("zdr"),
@@ -367,9 +386,6 @@ def build_subscription_report(
         ]
         best_atlas = max(atlas_ranked, key=lambda m: m["evaluation"]["atlas_score"], default=None)
         best_tb = max(tb_scored, key=lambda m: m["evaluation"]["terminal_bench_score"], default=None)
-
-        api_plans = [pl for pl in p["plans"] if pl.get("api_eligible", True)]
-        entry_plan = min(api_plans, key=lambda pl: pl["monthly_usd"]) if api_plans else p["plans"][0]
 
         enriched_providers[pid] = {
             **{k: v for k, v in p.items() if k != "models"},
@@ -452,6 +468,8 @@ CSV_COLUMNS = [
     "zdr",
     "training",
     "entry_cap_usd",
+    "entry_quota_usd",
+    "est_tasks_entry_plan",
     "allowances_json",
     "est_requests_5h_go",
     "input_per_m",
@@ -494,6 +512,8 @@ def subscription_csv_rows(report: dict) -> list[dict]:
                     "zdr": m.get("zdr"),
                     "training": m.get("training", False),
                     "entry_cap_usd": m.get("entry_cap_usd"),
+                    "entry_quota_usd": m.get("entry_quota_usd"),
+                    "est_tasks_entry_plan": m.get("est_tasks_entry_plan"),
                     "allowances_json": json.dumps(m["allowances"], separators=(",", ":"), sort_keys=True),
                     "est_requests_5h_go": m.get("est_requests_5h_go"),
                     "input_per_m": pricing.get("input_per_m"),
