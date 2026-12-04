@@ -453,10 +453,18 @@ test('dashboard renders interactive Subscription Routing section, cross-provider
   const doc = win.document;
 
   assert.equal(doc.querySelector('#subscriptions').hidden, false);
+  assert.ok(doc.querySelector('#board-tabs [data-board="subscriptions"]'));
   assert.equal(doc.querySelectorAll('.sub-provider-row').length, 8);
   assert.equal(doc.querySelectorAll('#sub-table-container .sub-row').length, 37);
   assert.match(doc.querySelector('#sub-harnesses').textContent, /Hermes AutoRouter/);
   assert.match(doc.querySelector('#sub-harnesses').textContent, /OpenCode gate-router/);
+
+  // Primary above-the-fold Subscriptions tab brings #subscriptions directly under #board-tabs.
+  doc.querySelector('#board-tabs [data-board="subscriptions"]').click();
+  assert.equal(doc.querySelector('.ranking-panel').hidden, true);
+  assert.equal(doc.querySelector('#board-title').textContent, 'Subscription routing & AutoRouter');
+  doc.querySelector('#board-tabs [data-board="atlas"]').click();
+  assert.equal(doc.querySelector('.ranking-panel').hidden, false);
 
   // Expand first row and ensure untrusted notes markup is escaped as plain text.
   doc.querySelector('.sub-model-btn').click();
