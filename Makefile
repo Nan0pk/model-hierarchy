@@ -1,10 +1,16 @@
-.PHONY: demo validate test check run fetch stamps sync-version
+.PHONY: demo validate test check run fetch prune stamps sync-version subscriptions
 
 demo:
 	python -m hierarchy demo
 
 validate:
 	python -m hierarchy validate
+
+subscriptions:
+	python -m hierarchy subscriptions
+
+prune:
+	python -m hierarchy prune
 
 test:
 	pytest -q
@@ -24,3 +30,4 @@ fetch:
 run:
 	python -m hierarchy run
 	node dashboard/export.mjs
+	python -m hierarchy subscriptions

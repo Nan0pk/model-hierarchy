@@ -42,10 +42,15 @@ jobs:
           npm ci
 
       - name: Fetch → aggregate → render (soft-fail per source)
-        run: python -m hierarchy run
+        run: |
+          python -m hierarchy prune
+          python -m hierarchy run
 
       - name: Export the Atlas rankings with the dashboard's own code
         run: node dashboard/export.mjs
+
+      - name: Reconcile coding subscriptions against Atlas & native boards
+        run: python -m hierarchy subscriptions
 
       - name: Sync dashboard cache stamps
         run: node dashboard/stamps.mjs

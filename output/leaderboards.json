@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "methodology_version": "2.1.3",
-  "generated_at": "2026-12-04T17:34:22+00:00",
+  "generated_at": "2026-12-04T19:09:30+00:00",
   "default_board": "artificial_analysis",
   "config_hash": "c2845f2e95871081",
   "freshness": {
@@ -6641,7 +6641,7 @@
         "attempted_at": "2026-12-04T17:34:20+00:00"
       },
       "published_at": "2026-11-22",
-      "observed_at": "2026-12-04",
+      "observed_at": "2026-11-23",
       "age_days": 12,
       "freshness": {
         "warn_after_days": 14,
@@ -6649,7 +6649,7 @@
       },
       "freshness_basis": "published_at",
       "source": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset",
-      "data_hash": "eb410d93878e3c27aa8a58ff3250806a1140d747e3eca0db18a3fcb2e5104686",
+      "data_hash": "93c534c2813e5a2632db63f546cf203aaf500f79f0678021b691f2bf2df88b7f",
       "retrieval_method": "automatic_public_source",
       "scope": "Complete parsed source table",
       "n_scored": 427

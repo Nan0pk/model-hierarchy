@@ -13,7 +13,15 @@ from .fetch.base import ADAPTERS
 from .fetch.boards import fetch_boards
 from .boards import load_board_config, build_board_report, write_board_outputs, board_markdown
 from .pipeline import compute, tree_text
+from .prune import prune_all
 from .render import BOARD_MARKERS, DEMO_MARKERS, README_MARKERS, markdown_table, update_readme, write_outputs
+from .subscriptions import (
+    SUBSCRIPTION_MARKERS,
+    build_subscription_report,
+    load_subscription_config,
+    subscription_markdown,
+    write_subscription_outputs,
+)
 
 
 def cmd_validate(args) -> int:
@@ -45,6 +53,13 @@ def cmd_validate(args) -> int:
             print(f"native board: {bid} — {spec['version']} ({spec['kind']})")
     except ValueError as exc:
         print(f"board config ERROR: {exc}", file=sys.stderr)
+        return 1
+    try:
+        sub_cfg = load_subscription_config()
+        print(f"subscriptions: {len(sub_cfg['providers'])} providers, "
+              f"{len(sub_cfg['providers']['opencode_go']['models'])} OpenCode Go models")
+    except ValueError as exc:
+        print(f"subscription config ERROR: {exc}", file=sys.stderr)
         return 1
     stated = methodology_version()
     if stated and stated != METHOD_VERSION:
@@ -119,8 +134,29 @@ def cmd_fetch(args) -> int:
     written += native_written
     failures += native_failures
     print(f"fetch done: {len(written)} written, {len(failures)} failed (see messages above).")
+    if written:
+        pruned = prune_all()
+        if pruned["removed"]:
+            print(
+                f"prune done: removed {len(pruned['removed'])} superseded snapshot(s) "
+                f"({pruned['bytes_freed'] / 1024:.1f} KiB freed)"
+            )
     if failures and not args.allow_missing:
         return 1
+    return 0
+
+
+def cmd_prune(args) -> int:
+    summary = prune_all(keep=args.keep, dry_run=args.dry_run)
+    prefix = "prune (dry-run)" if args.dry_run else "prune"
+    print(
+        f"{prefix}: {len(summary['removed'])} snapshot(s) and {len(summary['removed_dirs'])} "
+        f"empty director(ies) {'would be ' if args.dry_run else ''}removed "
+        f"({summary['bytes_freed'] / 1024:.1f} KiB), {summary['kept_count']} retained"
+    )
+    if args.dry_run:
+        for rel in summary["removed"]:
+            print(f"  - {rel}")
     return 0
 
 
@@ -130,10 +166,21 @@ def cmd_run(args) -> int:
     return status or result
 
 
+def cmd_subscriptions(args) -> int:
+    report = build_subscription_report()
+    json_path, csv_path = write_subscription_outputs(report, OUTPUT_DIR)
+    update_readme(ROOT / "README.md", subscription_markdown(report), SUBSCRIPTION_MARKERS)
+    total_models = sum(len(p["models"]) for p in report["providers"].values())
+    print(f"Subscription routing: {len(report['providers'])} providers, {total_models} model offerings -> "
+          f"{json_path.relative_to(ROOT)} and {csv_path.relative_to(ROOT)}")
+    return 0
+
+
 def cmd_render(args) -> int:
     cmd_boards(args)
+    cmd_subscriptions(args)
     import json
-    cfg = load_config()
+    load_config()
     path = OUTPUT_DIR / "leaderboard.json"
     if not path.exists():
         print(f"{path} does not exist — run `python -m hierarchy aggregate` first.")
@@ -154,6 +201,7 @@ def main(argv=None) -> int:
 
     sub.add_parser("validate", help="check config ↔ methodology consistency")
     sub.add_parser("boards", help="publish source-native rankings from retained snapshots (offline)")
+    sub.add_parser("subscriptions", help="join coding subscriptions to Atlas & native boards (offline)")
 
     d = sub.add_parser("demo", help="end-to-end run on bundled synthetic demo data")
     d.add_argument("--reps", type=int, default=None, help="override bootstrap reps")
@@ -173,13 +221,20 @@ def main(argv=None) -> int:
     r.add_argument("--reps", type=int, default=None, help="override bootstrap reps")
     r.add_argument("--strict", action="store_true", help="exit nonzero on any refresh failure")
 
+    pr = sub.add_parser("prune", help="compact duplicate and superseded snapshots")
+    pr.add_argument("--keep", type=int, default=1,
+                    help="distinct valid snapshots to retain per active board/benchmark (default: 1)")
+    pr.add_argument("--dry-run", action="store_true", help="preview removable snapshots without deleting")
+
     args = p.parse_args(argv)
     return {
         "validate": cmd_validate,
         "boards": cmd_boards,
+        "subscriptions": cmd_subscriptions,
         "demo": cmd_demo,
         "aggregate": cmd_aggregate,
         "fetch": cmd_fetch,
+        "prune": cmd_prune,
         "render": cmd_render,
         "run": cmd_run,
     }[args.cmd](args)

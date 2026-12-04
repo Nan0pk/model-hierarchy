@@ -1,8 +1,8 @@
 import {atlasHierarchy} from './hierarchy.js';
-import {PAGE_SIZE, escapeHTML as esc, safeURL, selectRows, formatValue, boardFreshness, otherMatches, valueFrontier, spotlightPicks} from './model.js';
+import {PAGE_SIZE, escapeHTML as esc, safeURL, selectRows, formatValue, boardFreshness, otherMatches, valueFrontier, spotlightPicks, reconcileSubscriptions, selectSubscriptionModels, formatAllowanceSummary, formatCapToken} from './model.js';
 
 const $ = selector => document.querySelector(selector);
-const state = {data: null, board: '', page: 0, expanded: null};
+const state = {data: null, board: '', page: 0, expanded: null, rawSubs: null, subs: null, subProvider: 'opencode_go', subExpanded: null};
 const friendlyDate = date => date ? new Date(date.slice(0, 10) + 'T00:00:00Z').toLocaleDateString('en-GB', {day: '2-digit', month: 'short', year: 'numeric', timeZone: 'UTC'}) : null;
 const link = (url, text) => safeURL(url) ? `<a href="${esc(safeURL(url))}" target="_blank" rel="noopener">${esc(text)} ↗</a>` : esc(text);
 
@@ -244,8 +244,10 @@ async function load(fresh = false) {
     };
     const requested = state.board || new URLSearchParams(location.search).get('board');
     changeBoard(data.boards[requested] ? requested : 'atlas');
+    syncSubscriptions();
   } catch (error) {
     state.data = null;
+    syncSubscriptions();
     $('#board-title').textContent = 'Snapshot unavailable';
     heatKey.hidden = true;
     $('#board-tabs').replaceChildren(); $('#warnings').replaceChildren(); $('#freshness').replaceChildren();
@@ -270,9 +272,363 @@ async function loadAudit() {
   }
 }
 
+const hermesBadgeLabel = {
+  eligible: 'Hermes ready',
+  privacy_opt_in: 'Training / region opt-in',
+  opencode_only: 'OpenCode CLI only',
+  non_agentic: 'Aux · no tools',
+  messages_only: '/messages only',
+  excluded_metered: 'Metered PAYG',
+};
+
+function singleBoardHint(ev) {
+  if (!ev || ev.atlas_score != null) return '';
+  const hints = [];
+  if (ev.aa_score != null) hints.push(`AA ${formatValue(ev.aa_score, 'number', 1)}`);
+  if (ev.arena_elo != null) hints.push(`Arena ${Math.round(ev.arena_elo)}`);
+  if (ev.livebench_score != null) hints.push(`LB ${formatValue(ev.livebench_score, 'number', 1)}`);
+  return hints.length ? `<small class="sub-single-board" title="Measured by one model evaluator; Atlas requires at least two">${esc(hints.join(' · '))}</small>` : '';
+}
+
+function selectSubProvider(id) {
+  if (!state.subs) return;
+  if (id !== 'cross' && !state.subs.providers[id]) return;
+  state.subProvider = id;
+  state.subExpanded = null;
+  renderSubMatrix();
+  renderSubTabs();
+  renderSubHarnesses();
+  renderSubTable();
+}
+
+function renderSubMatrix() {
+  const wrap = $('#sub-provider-matrix');
+  if (!wrap || !state.subs) return;
+  const rows = Object.entries(state.subs.providers).map(([id, p]) => {
+    const entry = p.entry_api_plan || p.plans?.[0] || {};
+    const priceText = p.subscription ? `$${entry.monthly_usd}/mo (${entry.label})` : 'PAYG ($0 base)';
+    const bestA = p.summary?.best_atlas;
+    const bestTB = p.summary?.best_terminal_bench;
+    const meterBadge = p.live_usage_api
+      ? '<span class="sub-pill sub-pill-ok">live /usage</span>'
+      : p.subscription ? '<span class="sub-pill sub-pill-muted">manual meter</span>' : '<span class="sub-pill sub-pill-warn">metered</span>';
+    const active = state.subProvider === id;
+    return `<tr class="sub-provider-row${active ? ' is-active' : ''}" data-provider="${esc(id)}">
+      <td class="sub-left"><button type="button" class="sub-provider-pick" data-provider="${esc(id)}" aria-pressed="${active}">${esc(p.label)}</button><small class="sub-vendor">${link(p.url, p.vendor || 'Pricing')}</small></td>
+      <td><strong>${esc(priceText)}</strong></td>
+      <td>${esc(formatValue(p.summary?.catalog_total ?? p.models.length, 'integer'))}<small class="sub-vendor">${esc(p.summary?.atlas_ranked_count ?? 0)} Atlas · ${esc(p.summary?.terminal_bench_count ?? 0)} TB</small></td>
+      <td class="sub-left sub-window-cell">${meterBadge} <span>${esc(p.window_policy)}</span></td>
+      <td>${bestA ? `<strong>${formatValue(bestA.atlas_score)}</strong> <small>#${bestA.atlas_rank} · ${esc(bestA.name)}</small>` : '—'}</td>
+      <td>${bestTB ? `<strong>${formatValue(bestTB.score)}%</strong> <small>#${bestTB.rank ?? '—'} · ${esc(bestTB.name)}</small>` : '—'}</td>
+      <td class="sub-left"><span class="sub-verdict">${esc(p.autorouter_assessment?.verdict || '—')}</span></td>
+    </tr>`;
+  }).join('');
+  wrap.innerHTML = `<table class="sub-matrix-table"><caption class="sr-only">Head-to-head comparison of coding subscriptions and compatible providers. Select a provider to inspect its models and AutoRouter configuration.</caption>
+    <thead><tr><th scope="col" class="sub-left">Provider</th><th scope="col">Entry API</th><th scope="col">Catalog</th><th scope="col" class="sub-left">Quota windows &amp; telemetry</th><th scope="col">Peak Atlas</th><th scope="col">Peak Terminal-Bench</th><th scope="col" class="sub-left">AutoRouter fit</th></tr></thead>
+    <tbody>${rows}</tbody></table>`;
+  wrap.querySelectorAll('button[data-provider]').forEach(btn => btn.addEventListener('click', () => selectSubProvider(btn.dataset.provider)));
+}
+
+function renderSubTabs() {
+  const bar = $('#sub-provider-tabs');
+  if (!bar || !state.subs) return;
+  const buttons = Object.entries(state.subs.providers).map(([id, p]) =>
+    `<button type="button" data-sub-provider="${esc(id)}" aria-pressed="${state.subProvider === id}">${esc(p.label)} <small>${p.models.length}</small></button>`);
+  buttons.push(`<button type="button" data-sub-provider="cross" aria-pressed="${state.subProvider === 'cross'}">Cross-provider compare <small>${state.subs.cross_provider_models.length}</small></button>`);
+  bar.innerHTML = buttons.join('');
+  bar.querySelectorAll('button').forEach(btn => btn.addEventListener('click', () => selectSubProvider(btn.dataset.subProvider)));
+  const filterWrap = $('#sub-filter-wrap');
+  if (filterWrap) filterWrap.hidden = state.subProvider === 'cross';
+}
+
+function renderSubHarnesses() {
+  const box = $('#sub-harnesses');
+  if (!box || !state.subs) return;
+  const ar = state.subs.autorouter || {};
+  const providerId = state.subProvider === 'cross' ? 'opencode_go' : state.subProvider;
+  const p = state.subs.providers[providerId];
+  if (!p) { box.replaceChildren(); return; }
+  const assess = p.autorouter_assessment || {};
+  const byId = new Map(p.models.map(m => [m.id, m]));
+  const slotSummary = slug => {
+    if (!slug) return '<em>None (metered PAYG — excluded unless opted in)</em>';
+    const m = byId.get(slug);
+    if (!m) return `<code>${esc(slug)}</code>`;
+    const ev = m.evaluation || {};
+    const stats = [
+      ev.atlas_score != null ? `Atlas ${formatValue(ev.atlas_score)} (#${ev.atlas_rank})` : null,
+      ev.terminal_bench_score != null ? `TB ${formatValue(ev.terminal_bench_score)}%` : null,
+      formatAllowanceSummary(m, p.plans),
+    ].filter(Boolean).join(' · ');
+    return `<code>${esc(m.id)}</code> <span>(${esc(m.name)} — ${esc(stats)})</span>`;
+  };
+  const meterChip = assess.hermes_status === 'native_bridge'
+    ? '<span class="sub-pill sub-pill-ok">Native bridge + live /usage</span>'
+    : assess.hermes_confirm_allowance
+      ? '<span class="sub-pill sub-pill-muted">Requires --confirm-allowance</span>'
+      : '<span class="sub-pill sub-pill-warn">Excluded by subscription-only policy</span>';
+  const ladderEntries = Object.entries(assess.gate_router_ladder || {});
+  const ladderHTML = ladderEntries.length
+    ? `<dl class="sub-ladder">${ladderEntries.map(([tier, slugs]) => {
+      const items = (slugs || []).map(slug => {
+        const m = byId.get(slug);
+        const ev = m?.evaluation;
+        const tag = ev?.atlas_score != null ? `Atlas ${formatValue(ev.atlas_score)}` : ev?.terminal_bench_score != null ? `TB ${formatValue(ev.terminal_bench_score)}%` : '';
+        const cap = m ? formatAllowanceSummary(m, p.plans.slice(0, 1)) : '';
+        return `<span class="sub-ladder-chip"><code>${esc(slug)}</code>${cap || tag ? ` <small>${esc([cap, tag].filter(Boolean).join(' · '))}</small>` : ''}</span>`;
+      }).join(' ');
+      return `<div><dt>${esc(tier)}</dt><dd>${items}</dd></div>`;
+    }).join('')}</dl>`
+    : '<p class="sub-muted">No included subscription ladder — Chutes.ai is metered per token and serves only as an optional PAYG/TEE overflow route.</p>';
+
+  const migrations = providerId === 'opencode_go' && Array.isArray(ar.opencode_catalog_migrations)
+    ? `<details class="sub-migrations"><summary>Catalog &amp; allowance updates vs earlier opencode.jsonc examples (${ar.opencode_catalog_migrations.length})</summary><ul>${ar.opencode_catalog_migrations.map(item =>
+      `<li>${item.old_id ? `<code>${esc(item.old_id)}</code> → ` : '<strong>New:</strong> '}<code>${esc(item.new_id)}</code>${item.new_id_extra ? `, <code>${esc(item.new_id_extra)}</code>` : ''} — ${esc(item.change)}</li>`).join('')}</ul></details>`
+    : '';
+
+  box.innerHTML = `<article class="sub-card">
+      <div class="sub-card-head">
+        <h3>${link(ar.harnesses?.hermes_autorouter?.url || ar.repo, 'Hermes AutoRouter')} · ${esc(p.label)}</h3>
+        ${meterChip}
+      </div>
+      <p class="sub-card-meta"><strong>${esc(p.summary?.hermes_eligible_count ?? 0)}</strong> of ${esc(p.models.length)} listed models eligible (${esc(p.summary?.hermes_no_training_count ?? 0)} no-training default · ${esc(p.summary?.hermes_zdr_count ?? 0)} strict 0d ZDR) · 2-slot Chat Completions routing</p>
+      <dl class="sub-pair">
+        <div><dt>Routine</dt><dd>${slotSummary(assess.hermes_recommended_routine)}${assess.hermes_alt_routine && assess.hermes_alt_routine !== assess.hermes_recommended_routine ? `<br><small class="sub-alt">Alt: ${slotSummary(assess.hermes_alt_routine)}</small>` : ''}</dd></div>
+        <div><dt>Specialist</dt><dd>${slotSummary(assess.hermes_recommended_specialist)}${assess.hermes_alt_specialist && assess.hermes_alt_specialist !== assess.hermes_recommended_specialist ? `<br><small class="sub-alt">Alt: ${slotSummary(assess.hermes_alt_specialist)}</small>` : ''}</dd></div>
+      </dl>
+      <ul class="sub-bullets">
+        ${(assess.strengths || []).map(s => `<li class="sub-pro">+ ${esc(s)}</li>`).join('')}
+        ${(assess.caveats || []).map(c => `<li class="sub-con">! ${esc(c)}</li>`).join('')}
+      </ul>
+    </article>
+    <article class="sub-card">
+      <div class="sub-card-head">
+        <h3>${link(ar.harnesses?.opencode_gate_router?.url || ar.repo, 'OpenCode gate-router')} · T0–T5 ladder</h3>
+        <span class="sub-pill sub-pill-muted">${esc(p.protocol_translation ? 'Unified /openai/v1' : 'Native per-vendor endpoints')}</span>
+      </div>
+      <p class="sub-card-meta">Capability × allowance escalation ladder for <strong>${esc(p.label)}</strong> (downgrades automatically on window exhaustion)</p>
+      ${ladderHTML}
+      ${migrations}
+    </article>`;
+}
+
+function jumpToBoardModel(modelName, ev) {
+  let target = 'atlas';
+  if (ev?.atlas_score == null) {
+    if (ev?.terminal_bench_score != null && state.data.boards.terminal_bench) target = 'terminal_bench';
+    else if (ev?.aa_score != null && state.data.boards.artificial_analysis) target = 'artificial_analysis';
+    else if (ev?.livebench_score != null && state.data.boards.livebench) target = 'livebench';
+    else if (ev?.arena_elo != null && state.data.boards.arena_text) target = 'arena_text';
+  }
+  changeBoard(target, false);
+  if (target === 'atlas' && ev?.atlas_score == null && $('#filter')) $('#filter').value = '';
+  $('#search').value = modelName;
+  state.page = 0;
+  renderRows();
+  $('#leaderboard')?.scrollIntoView?.({behavior: 'smooth', block: 'start'});
+}
+
+function subModelDetailHTML(m, p, colspan) {
+  const ev = m.evaluation || {};
+  const cross = state.subs.cross_provider_models.find(item => item.canonical_key === m.canonical_key);
+  const peers = (cross?.offerings || []).filter(o => o.provider_id !== state.subProvider);
+  const planCaps = (p.plans || []).filter(pl => pl.api_eligible !== false).map(pl =>
+    `${pl.label} ($${pl.monthly_usd}/mo): ${formatCapToken(m.allowances?.[pl.id])}`).join(' · ');
+  const price = m.pricing || {};
+  const tokenRate = price.input_per_m != null
+    ? `$${price.input_per_m} in / $${price.output_per_m ?? 0} out${price.cache_read_per_m != null ? ` / $${price.cache_read_per_m} cache` : ''} per 1M`
+    : 'Not published';
+  const flags = [
+    m.zdr ? 'ZDR (0d retention)' : 'Non-ZDR retention',
+    m.open_weights ? 'Open weights' : 'Proprietary weights',
+    m.training ? 'Prompts may train upstream' : null,
+    m.limited_regions ? 'Regional Geo-Policy restriction' : null,
+    m.global_region_required ? 'Requires Global region setting' : null,
+    m.context_limit ? `${Math.round(m.context_limit / 1000).toLocaleString('en-US')}K ctx` : null,
+  ].filter(Boolean).join(' · ');
+  const benchItems = [
+    ev.atlas_score != null ? `Atlas ${formatValue(ev.atlas_score)} (#${ev.atlas_rank}, ${ev.atlas_evaluators} evaluators)` : 'Atlas — (fewer than 2 model evaluators)',
+    ev.aa_score != null ? `AA ${formatValue(ev.aa_score)}${ev.aa_cost_per_task != null ? ` (${money(ev.aa_cost_per_task)}/task)` : ''}` : null,
+    ev.arena_elo != null ? `Arena ${formatValue(ev.arena_elo)} Elo (#${ev.arena_rank})` : null,
+    ev.livebench_score != null ? `LiveBench ${formatValue(ev.livebench_score)} (#${ev.livebench_rank})` : null,
+    ev.terminal_bench_score != null ? `Terminal-Bench ${formatValue(ev.terminal_bench_score)}% (#${ev.terminal_bench_rank}${ev.terminal_bench_harness ? `, ${ev.terminal_bench_harness}` : ''})` : null,
+  ].filter(Boolean).join(' · ');
+  const peerText = peers.length
+    ? peers.map(o => {
+      const prov = state.subs.providers[o.provider_id];
+      return `${o.provider_label}: ${formatAllowanceSummary({allowances: o.allowances}, prov?.plans || [])}`;
+    }).join(' · ')
+    : 'No other tracked plan lists this exact canonical model';
+  const hasAnyScore = ev.atlas_evaluators > 0 || ev.terminal_bench_score != null;
+  return `<tr class="sub-detail-row"><td colspan="${colspan}"><dl class="detail-grid">
+    <div><dt>Canonical ID &amp; API</dt><dd><code>${esc(m.canonical_id || m.id)}</code> · native <code>${esc(m.recommended_api || 'chat-completions')}</code>${m.chat_completions_translated ? ' (Chat Completions ready)' : ' (no Chat Completions translation)'}</dd></div>
+    <div><dt>Plan allowances</dt><dd>${esc(planCaps || '—')}${m.est_requests_5h_go ? ` · ~${m.est_requests_5h_go.toLocaleString('en-US')} est. req / 5h (Go)` : ''}</dd></div>
+    <div><dt>Token list rates</dt><dd>${esc(tokenRate)}</dd></div>
+    <div><dt>Privacy &amp; constraints</dt><dd>${esc(flags)}</dd></div>
+    <div><dt>Benchmark evidence</dt><dd>${esc(benchItems)}</dd></div>
+    <div><dt>Peer plans carrying this model</dt><dd>${esc(peerText)}</dd></div>
+    ${m.notes ? `<div><dt>Routing notes</dt><dd>${esc(m.notes)}</dd></div>` : ''}
+  </dl>${hasAnyScore ? `<button type="button" class="sub-jump-btn" data-jump-model="${esc(m.name)}">Inspect in main rankings ↑</button>` : ''}</td></tr>`;
+}
+
+function renderCrossProviderTable() {
+  const wrap = $('#sub-table-container');
+  const q = ($('#sub-search')?.value || '').trim().toLocaleLowerCase();
+  const [sortKey, sortDir] = ($('#sub-sort')?.value || 'atlas_score:desc').split(':');
+  const cols = [
+    ['opencode_go', 'OpenCode Go ($10)'],
+    ['command_code', 'Command Code ($10/$20)'],
+    ['synthetic', 'Synthetic ($9+)'],
+    ['ollama_cloud', 'Ollama ($20)'],
+    ['zai_coding', 'Z.ai ($18+)'],
+    ['minimax_m_plan', 'MiniMax ($22+)'],
+  ];
+  const items = state.subs.cross_provider_models.filter(item => {
+    if (!q) return true;
+    const hay = [item.name, item.canonical_key, ...item.offerings.map(o => `${o.provider_label} ${o.model_id}`)].join(' ').toLocaleLowerCase();
+    return hay.includes(q);
+  }).sort((a, b) => {
+    const pick = x => {
+      if (sortKey === 'terminal_bench_score') return x.evaluation.terminal_bench_score;
+      if (sortKey === 'aa_cost_per_task') return x.evaluation.aa_cost_per_task;
+      if (sortKey === 'entry_cap_usd') {
+        const nums = x.offerings.map(o => o.entry_cap_usd).filter(Number.isFinite);
+        return nums.length ? Math.max(...nums) : null;
+      }
+      return x.evaluation.atlas_score;
+    };
+    const av = pick(a), bv = pick(b);
+    if (av == null || bv == null) return av == null ? (bv == null ? a.name.localeCompare(b.name) : 1) : -1;
+    const delta = av - bv;
+    return (sortDir === 'asc' ? delta : -delta) || a.name.localeCompare(b.name);
+  });
+  if (!items.length) {
+    wrap.innerHTML = '<p class="empty">No cross-provider models match this search.</p>';
+    $('#sub-result-count').textContent = '0 matching models';
+    return;
+  }
+  const rowsHTML = items.map(item => {
+    const ev = item.evaluation;
+    const byProv = new Map(item.offerings.map(o => [o.provider_id, o]));
+    const cells = cols.map(([pid]) => {
+      const off = byProv.get(pid);
+      if (!off) return '<td class="zero-null">—</td>';
+      const prov = state.subs.providers[pid];
+      return `<td>${esc(formatAllowanceSummary({allowances: off.allowances}, prov?.plans || []))}</td>`;
+    }).join('');
+    return `<tr class="sub-row">
+      <td class="sub-left"><strong>${esc(item.name)}</strong>${singleBoardHint(ev)}</td>
+      <td class="sub-score">${ev.atlas_score != null ? `${formatValue(ev.atlas_score)} <small>#${ev.atlas_rank}</small>` : '<span class="zero-null">—</span>'}</td>
+      <td>${ev.terminal_bench_score != null ? `${formatValue(ev.terminal_bench_score)}%` : '<span class="zero-null">—</span>'}</td>
+      <td>${ev.aa_cost_per_task != null ? money(ev.aa_cost_per_task) : '<span class="zero-null">—</span>'}</td>
+      ${cells}
+    </tr>`;
+  }).join('');
+  wrap.innerHTML = `<table class="sub-table"><caption class="sr-only">Cross-provider model availability and allowance comparison joined to Model Atlas and Terminal-Bench scores.</caption>
+    <thead><tr><th scope="col" class="sub-left">Canonical model</th><th scope="col">Atlas</th><th scope="col">Terminal-Bench</th><th scope="col">AA $/task</th>${cols.map(([, label]) => `<th scope="col">${esc(label)}</th>`).join('')}</tr></thead>
+    <tbody>${rowsHTML}</tbody></table>`;
+  $('#sub-result-count').textContent = `${items.length} unique chat models compared across coding subscriptions · dashes indicate absent or single-evaluator models, never zero`;
+}
+
+function renderSubTable() {
+  const wrap = $('#sub-table-container');
+  if (!wrap || !state.subs) return;
+  if (state.subProvider === 'cross') { renderCrossProviderTable(); return; }
+  const p = state.subs.providers[state.subProvider];
+  if (!p) return;
+  const rows = selectSubscriptionModels(p.models, {
+    query: $('#sub-search')?.value || '',
+    filter: $('#sub-filter')?.value || '',
+    sort: $('#sub-sort')?.value || 'atlas_score:desc',
+  });
+  const show5h = state.subProvider === 'opencode_go';
+  const colspan = show5h ? 8 : 7;
+  if (!rows.length) {
+    wrap.innerHTML = '<p class="empty">No models in this subscription match the active search or eligibility filter.</p>';
+    $('#sub-result-count').textContent = `0 of ${p.models.length} listed models`;
+    return;
+  }
+  const body = rows.map((m, idx) => {
+    const ev = m.evaluation || {};
+    const price = m.pricing || {};
+    const statusClass = m.hermes_status === 'eligible' ? 'sub-pill-ok' : m.hermes_status === 'privacy_opt_in' ? 'sub-pill-muted' : 'sub-pill-warn';
+    const tags = [
+      m.kind !== 'chat' ? `<span class="sub-tag sub-tag-aux">${esc(m.kind.toUpperCase())}</span>` : '',
+      m.open_weights ? '<span class="sub-tag">OPEN</span>' : '',
+      m.zdr ? '<span class="sub-tag sub-tag-zdr">ZDR</span>' : '',
+      m.training ? '<span class="sub-tag sub-tag-warn">TRAINS</span>' : '',
+      m.limited_regions ? '<span class="sub-tag sub-tag-warn">GEO</span>' : '',
+    ].filter(Boolean).join('');
+    return `<tr class="sub-row" data-model-id="${esc(m.id)}">
+      <td class="sub-left sub-model-cell">
+        <button type="button" class="sub-model-btn" data-sub-idx="${idx}" aria-expanded="${state.subExpanded === m.id}">${esc(m.name)}<span aria-hidden="true">${state.subExpanded === m.id ? '−' : '+'}</span></button>
+        <div class="sub-slug-line"><code>${esc(m.id)}</code>${tags}</div>
+      </td>
+      <td class="sub-score">${ev.atlas_score != null ? `<strong>${formatValue(ev.atlas_score)}</strong> <small>#${ev.atlas_rank}</small>` : `<span class="zero-null">—</span>${singleBoardHint(ev)}`}</td>
+      <td>${ev.terminal_bench_score != null ? `${formatValue(ev.terminal_bench_score)}%` : '<span class="zero-null">—</span>'}</td>
+      <td>${esc(formatAllowanceSummary(m, p.plans))}</td>
+      ${show5h ? `<td>${m.est_requests_5h_go != null ? `~${m.est_requests_5h_go.toLocaleString('en-US')}` : '<span class="zero-null">—</span>'}</td>` : ''}
+      <td>${price.input_per_m != null ? `$${price.input_per_m} / $${price.output_per_m ?? 0}` : '<span class="zero-null">—</span>'}</td>
+      <td>${ev.aa_cost_per_task != null ? money(ev.aa_cost_per_task) : '<span class="zero-null">—</span>'}</td>
+      <td class="sub-left">${m.gate_tier ? `<span class="sub-tier">${esc(m.gate_tier)}</span> ` : ''}<span class="sub-pill ${statusClass}">${esc(hermesBadgeLabel[m.hermes_status] || m.hermes_status)}</span>${m.hermes_role !== 'excluded' ? ` <small class="sub-role">${esc(m.hermes_role)}</small>` : ''}</td>
+    </tr>${state.subExpanded === m.id ? subModelDetailHTML(m, p, colspan) : ''}`;
+  }).join('');
+  wrap.innerHTML = `<table class="sub-table"><caption class="sr-only">${esc(p.label)} model catalog joined to Model Atlas and Terminal-Bench evidence.</caption>
+    <thead><tr><th scope="col" class="sub-left">Model &amp; API slug</th><th scope="col">Atlas</th><th scope="col">Terminal-Bench</th><th scope="col">Plan allowance</th>${show5h ? '<th scope="col">Est. req / 5h (Go)</th>' : ''}<th scope="col">List $/1M (in/out)</th><th scope="col">AA $/task</th><th scope="col" class="sub-left">AutoRouter (Gate · Hermes)</th></tr></thead>
+    <tbody>${body}</tbody></table>`;
+  wrap.querySelectorAll('button[data-sub-idx]').forEach(btn => btn.addEventListener('click', () => {
+    const row = rows[Number(btn.dataset.subIdx)];
+    const idx = btn.dataset.subIdx;
+    state.subExpanded = state.subExpanded === row.id ? null : row.id;
+    renderSubTable();
+    wrap.querySelector(`button[data-sub-idx="${idx}"]`)?.focus({preventScroll: true});
+  }));
+  wrap.querySelectorAll('button[data-jump-model]').forEach(btn => btn.addEventListener('click', () => {
+    const model = rows.find(r => r.name === btn.dataset.jumpModel);
+    jumpToBoardModel(btn.dataset.jumpModel, model?.evaluation);
+  }));
+  $('#sub-result-count').textContent = `${rows.length} of ${p.models.length} listed models shown for ${p.label} (catalog total: ${p.summary?.catalog_total ?? p.models.length}) · missing scores stay —, never zero`;
+}
+
+function syncSubscriptions() {
+  const section = $('#subscriptions');
+  if (!section) return;
+  if (!state.rawSubs || !state.data?.boards?.atlas) {
+    section.hidden = true;
+    return;
+  }
+  state.subs = reconcileSubscriptions(state.rawSubs, state.data, state.data.boards.atlas, new Date());
+  section.hidden = false;
+  $('#sub-observed').textContent = friendlyDate(state.subs.observed_at) || state.subs.observed_at || '—';
+  $('#sub-qualification').textContent = state.subs.qualification || '';
+  const arURL = safeURL(state.subs.autorouter?.repo);
+  if ($('#autorouter-link') && arURL) $('#autorouter-link').href = arURL;
+  renderSubMatrix();
+  renderSubTabs();
+  renderSubHarnesses();
+  renderSubTable();
+}
+
+async function loadSubscriptions(fresh = false) {
+  try {
+    const response = await fetch('../output/subscriptions.json', fresh ? {cache: 'no-store'} : {});
+    if (!response.ok) throw new Error('Subscriptions unavailable');
+    const payload = await response.json();
+    if (payload?.schema_version !== 1 || !payload?.providers) throw new Error('Invalid subscription schema');
+    state.rawSubs = payload;
+    syncSubscriptions();
+  } catch {
+    state.rawSubs = null;
+    syncSubscriptions();
+  }
+}
+
+$('#sub-search')?.addEventListener('input', () => renderSubTable());
+$('#sub-filter')?.addEventListener('change', () => renderSubTable());
+$('#sub-sort')?.addEventListener('change', () => renderSubTable());
 $('#search').addEventListener('input', () => { state.page = 0; renderRows(); });
 for (const selector of ['#filter', '#sort']) $(selector).addEventListener('change', () => { state.page = 0; renderRows(); });
 $('#previous').addEventListener('click', () => { state.page--; renderRows(); });
 $('#next').addEventListener('click', () => { state.page++; renderRows(); });
-$('#reload').addEventListener('click', () => { load(true); loadAudit(); });
-load(); loadAudit();
+$('#reload').addEventListener('click', () => { load(true); loadAudit(); loadSubscriptions(true); });
+load(); loadAudit(); loadSubscriptions();

@@ -13,6 +13,7 @@ No popularity-based model exclusions. No fictional universal winner.
 [**Open the dashboard →**](https://nan0pk.github.io/model-hierarchy/dashboard/) ·
 [Methodology](METHODOLOGY.md) · [Ranking quality audit](docs/RANKING_AUDIT.md) ·
 Atlas ranking [JSON](output/atlas.json) · [CSV](output/atlas.csv) ·
+Subscriptions [JSON](output/subscriptions.json) · [CSV](output/subscriptions.csv) ·
 Source boards [JSON](output/leaderboards.json) · [CSV](output/leaderboards.csv)
 
 ## What changed in v2
@@ -63,6 +64,7 @@ python -m hierarchy run                   # best effort: fetch + publish + evide
 python -m hierarchy run --strict          # nonzero if any automatic source fails
 python -m hierarchy fetch --allow-missing # fetch only; retain last-good snapshots on failure
 python -m hierarchy boards                # publish native views only, offline
+python -m hierarchy subscriptions         # join coding subscriptions to Atlas & native boards
 ```
 
 [**Open the refresh workflow →**](https://github.com/Nan0pk/model-hierarchy/actions/workflows/daily.yml)
@@ -126,7 +128,7 @@ Source-native Intelligence Index v5.0.2 (CritPt v2 regrade across the 9-benchmar
 
 ### Arena — Text · style-controlled · overall
 
-[Source](https://arena.ai/leaderboard/text) · 427 scored entries · published: 2026-11-22 · observed: 2026-12-04 · **available**
+[Source](https://arena.ai/leaderboard/text) · 427 scored entries · published: 2026-11-22 · observed: 2026-11-23 · **available**
 
 | Rank | Model / configuration | Score |
 |---|---|---|
@@ -258,19 +260,74 @@ Tiers are a bootstrap grouping heuristic, not proof of equivalence (METHODOLOGY.
 
 </details>
 
+## Subscription routing
+
+<!-- subscriptions:start -->
+
+### Coding subscriptions & AutoRouter routing
+
+Commercial coding subscriptions joined to verified Model Atlas and Terminal-Bench 4.1 evidence (observed `2026-12-04`). Subscription caps are commercial routing overlays — never inputs to capability scores. Full 37-model OpenCode Go catalog, peer plans, and harness compatibility live in [`output/subscriptions.json`](output/subscriptions.json), [`output/subscriptions.csv`](output/subscriptions.csv), and the [**live dashboard Subscription Routing explorer**](https://nan0pk.github.io/model-hierarchy/dashboard/#subscriptions).
+
+| Provider | Entry API plan | Catalog | Quota windows | Peak Atlas model | Peak Terminal-Bench | [Autorouter](https://github.com/Nan0pk/Autorouter) fit |
+|---|---:|---:|---|---|---|---|
+| [OpenCode Go](https://opencode.ai/console/go) | $10/mo (Go) | 37 | 20% per 5h rolling · 50% per week (Mon 00:00 UTC) · shared pool across paid models (live `/usage`) | Gemini 4 Argon (**84.8**, #6) | Kimi K3.1 Pro (**59.7%**, #12) | Native first-class target |
+| [Command Code](https://commandcode.ai/pricing) | $10/mo (GOAT) | 113 | GOAT: $20/5h, $50/7d, $100/mo · Pro: $22/5h, $55/7d, $110/mo · $1 Go plan is CLI-only (excludes Provider API) (no live meter) | Gemini 4 Neon (**95.5**, #1) | Claude Fable 5.2 (**65.8%**, #2) | Highest frontier ceiling ($20 Pro+), manual meter confirmation |
+| [Synthetic](https://synthetic.new/pricing) | $9/mo (Go) | 9 | Weekly regenerating pool (+2% every 202 min — no 5-hour lockout) · Big ($90+) adds zero-quota Infinite mode (live `/usage`) | Kimi K3.1 Pro (**68.3**, #14) | Kimi K3.1 Pro (**59.7%**, #12) | Best ZDR continuous-regen open pool (no 5h lockouts) |
+| [Ollama Cloud](https://ollama.com/pricing) | $20/mo (Pro) | 26 | Monthly credit pool only ($60 on $20 Pro, $300 on $100 Max) — NO 5-hour or weekly caps · 3 / 10 concurrent (no live meter) | Kimi K3.1 Pro (**68.3**, #14) | Kimi K3.1 Pro (**59.7%**, #12) | Best burst-friendly open pool (zero 5-hour or weekly throttles) |
+| [Z.ai GLM Coding Plan](https://docs.z.ai/devpack/overview) | $18/mo (Lite) | 3 | 5h + weekly credit windows (2k/10k Lite, 12k/60k Pro, 28k/140k Max) · 50% off-peak outside Mon–Fri 14–18 UTC+8 (no live meter) | GLM-5.4 (**60.1**, #18) | GLM-5.4 (**44.2%**, #31) | Clean single-lab GLM ladder with off-peak 2x headroom |
+| [MiniMax M Plan](https://platform.minimax.io/docs/guides/pricing-token-plan) | $22/mo (Go) | 3 | MiniMax M4 uses weekly-only cap (no 5h throttle) · MiniMax M3.1 Flash uses 5h + weekly caps (no live meter) | MiniMax M3.1 Flash (**43.1**, #27) | – | Focused 2-tier MiniMax pair (weekly-only M4 specialist) |
+| [Alibaba Coding Plan](https://docs.modelstudio.console.alibabacloud.com/en/model-studio/coding-plan) | $50/mo (Pro) | 8 | Request-metered (not token-metered): 6,000 req / 5h · 45,000 / wk · 90,000 / mo (Lite plan discontinued) (no live meter) | – | – | High request quota for long contexts, but lags 1 generation on models |
+| [Chutes.ai (PAYG ref.)](https://chutes.ai/pricing) | PAYG | 40 | No monthly subscription — strictly metered pay-per-token (PAYG) + optional TEE confidential compute (no live meter) | Qwen4 Max (**70.7**, #13) | Qwen4 Max (**45.2%**, #28) | Not a subscription (excluded by AutoRouter included-only policy; useful as PAYG/TEE overflow) |
+
+#### AutoRouter harness takeaways (`Nan0pk/Autorouter`)
+
+- **Hermes AutoRouter (`routine` + `specialist` pair):** OpenCode Go is the only subscription with a native bridge (`autorouter-opencode-go`) and live percentage window telemetry (`/inference/go/v1/usage`), with **29 of 37** models eligible (**27** no-training default, **22** strict 0-day ZDR; `beam-contributor` and `iceman-contributor-free` are OpenCode-only; 6 decision/embedding models lack `tools=true`). Recommended $10 Go pair: `deepseek-v4.1-flash` (`$100` cap, ~43.3k req/5h, Atlas **54.9** #20) or `glm-5.3` (`$200` cap, TB **41.2%**) as `routine`, paired with `gemini-4-argon` (`$15` cap, Atlas **84.8** #6) or `kimi-k3.1-pro` (`$60` cap, TB **59.7%** #12) as `specialist`.
+- **Command Code (`GOAT $10` / `Pro $20`) vs OpenCode Go (`$10` / `$40`):** `$1 Go` excludes the Provider API. On `$10 GOAT`, OpenCode Go gives **3×** the Kimi K3.1 Pro cap (`$60` vs `$20`), **2.9×** GLM-5.3 (`$200` vs `$70`), **6.7×** Hy4 Flash (`$100` vs `$15`), and includes `Gemini 4 Argon` (`$0` on GOAT). Stepping up to **Command Code Pro (`$20/mo`)** unlocks true top-3 frontier specialists absent from OpenCode Go — **Gemini 4 Neon** (Atlas **95.5**, #1), **Gemini 4 Carbon** (**92.9**, #3), and **GPT-6.2 Sol** (**71.3**, #12, TB **61.5%**) — but requires `--confirm-allowance` in Hermes and keeps Claude models on `/v1/messages` only (unusable as Hermes `routine`).
+- **Window-lockout & open-weight alternatives:** **Ollama Cloud** (`$20 Pro` = `$60` pool) removes 5-hour and weekly throttles entirely for sprint workloads; **Synthetic** (`$9`/`$30`/`$90`) regenerates quota continuously (+2% every 202m) and offers zero-quota `infinite:` background `DeepSeek-V4.1-Flash-1017` on `$90 Big`; **Z.ai** (`$18+`) and **MiniMax M Plan** (`$22+`) provide single-lab ladders; **Chutes.ai** is metered PAYG (`billing=metered`), not an included subscription.
+- **OpenCode `gate-router` (`T0`–`T5` live December 2026 ladder on OpenCode Go):** `T0` `beam-contributor` / `hy4-flash` (`$100`) → `T1` `mimo-v2.6-flash` (`$60`) / `glm-5.3-flash` (`$60`) / `deepseek-v4.1-flash` (`$100`) → `T2` `glm-5.3` (`$200`) / `hy4` (`$60`) → `T3` `mimo-v2.6-pro` / `minimax-m3.1-flash` / `claude-haiku-5-5` → `T4` `kimi-k3.1-pro` (`$60`) / `qwen4-max` (`$15`, Atlas **70.7**) / `glm-5.4` (`$15`, Atlas **60.1**) → `T5` `gemini-4-argon` (`$15`, Atlas **84.8**). Note slug updates from earlier `opencode.jsonc` examples: `beam-free` → `beam-contributor`, `step-5-preview` → `step-5`, `longcat-2.0` → `longcat-2.5`.
+
+<details><summary>OpenCode Go — top scored chat models (of 37 total; full roster in dashboard & CSV)</summary>
+
+| Slug (`opencode-go/…`) | Model | Go / Plus cap | 5h est. req (Go) | Atlas | Terminal-Bench | AA $/task | Gate | Hermes |
+|---|---|---:|---:|---:|---:|---:|---|---|
+| `gemini-4-argon` | Gemini 4 Argon | $15 / $60 | ~142 | **84.8** (#6) | 55.5% | $7.84 | `T5` | specialist (eligible) |
+| `qwen4-max` | Qwen4 Max | $15 / $60 | ~463 | **70.7** (#13) | 45.2% | $3.27 | `T4` | specialist (eligible) |
+| `kimi-k3.1-pro` | Kimi K3.1 Pro | $60 / $120 | ~588 | **68.3** (#14) | 59.7% | $3.68 | `T4` | specialist (eligible) |
+| `muse-spark-1.3-contributor` | Muse Spark 1.3 Contributor | $60 / $120 | ~45,300 | **68.3** (#14) | 14.8% | – | `T2` | both (privacy_opt_in) |
+| `glm-5.4` | GLM-5.4 | $15 / $60 | ~198 | **60.1** (#18) | 44.2% | $5.08 | `T4` | specialist (eligible) |
+| `kimi-k3` | Kimi K3 | $15 / $60 | ~98 | **59.1** (#19) | 23.0% | – | `T3` | specialist (eligible) |
+| `deepseek-v4.1-flash` | DeepSeek V4.1 Flash 1017 | $100 / $200 | ~43,300 | **54.9** (#20) | 38.5% | $0.46 | `T1` | routine (eligible) |
+| `mimo-v2.6-pro` | MiMo-V2.6-Pro | $15 / $60 | ~3,260 | **53.5** (#21) | 27.0% | $0.26 | `T3` | both (eligible) |
+| `qwen3.8-max` | Qwen3.8 Max | $15 / $60 | ~162 | **51.3** (#23) | – | – | `T3` | specialist (eligible) |
+| `grok-4.7` | Grok 4.7 | $15 / $60 | ~169 | **47.3** (#25) | 38.8% | $6.18 | `T3` | specialist (eligible) |
+| `glm-5.3-flash` | GLM-5.3-Flash | $60 / $180 | ~6,320 | **43.2** (#26) | 37.0% | $0.58 | `T1` | routine (eligible) |
+| `minimax-m3.1-flash` | MiniMax M3.1 Flash | $20 / $80 | ~3,880 | **43.1** (#27) | – | $0.49 | `T3` | both (eligible) |
+| `claude-haiku-5-5` | Claude Haiku 5.5 | $15 / $60 | ~3,850 | **40.8** (#29) | 40.0% | $0.16 | `T3` | both (eligible) |
+| `mimo-v2.6-flash` | MiMo-V2.6-Flash | $60 / $120 | ~30,100 | **36.2** (#30) | 16.1% | $0.13 | `T1` | routine (eligible) |
+| `gpt-6-luna` | GPT-6 Luna | $15 / $60 | ~4,230 | **25.7** (#33) | 15.2% | $0.07 | `T2` | routine (eligible) |
+| `minimax-m3` | MiniMax-M3 | $60 / $180 | ~3,210 | **20.2** (#37) | 7.6% | $1.29 | `T1` | routine (eligible) |
+
+</details>
+
+<!-- subscriptions:end -->
+
 ## Repository map
 
 ```text
 config/leaderboards.yaml        source-native metric versions, adapters, qualifications
+config/subscriptions.yaml       commercial coding subscriptions & AutoRouter harness metadata
 config/weights.yaml             experimental composite weights and publication gates
 config/models.yaml              reviewed exact identity aliases (not family merging)
 hierarchy/boards.py             native snapshots, integrity, ranks, provenance, export
+hierarchy/prune.py              snapshot deduplication and retention pruning
+hierarchy/subscriptions.py      subscription reconciliation against Atlas & native boards
 hierarchy/fetch/boards.py        version-pinned public source adapters + refresh health
 hierarchy/pipeline.py            composite, sparse-cohort gates, evidence diagnostics
 data/leaderboards/               retained dated native snapshots + fetch status
 data/evidence/                   dated source transcriptions and capture notes
 data/raw/, data/manual/          legacy composite observations
 output/atlas.{json,csv}           Atlas model and effort rankings (node dashboard/export.mjs)
+output/subscriptions.{json,csv}   coding subscriptions joined to Atlas & Terminal-Bench
 output/leaderboards.{json,csv}    main native-board publication (plural)
 output/catalogue.json             cross-board name discovery index (not used for scoring)
 output/leaderboard.{json,csv}     experimental composite and evidence audit (singular)
@@ -281,7 +338,8 @@ docs/RANKING_AUDIT.md             findings and repairs
 
 ## Automation
 
-The daily workflow (`.github/workflows/daily.yml`) fetches, validates, publishes, runs both Python
+The daily workflow (`.github/workflows/daily.yml`) fetches, deduplicates unchanged upstream releases,
+prunes superseded snapshots (`python -m hierarchy prune`), validates, publishes, runs both Python
 (`pytest`, `ruff`) and dashboard (`npm test`) suites, and commits only when meaningful data or
 status changes occur (suppressing timestamp-only commits). Pull requests and pushes to `main` are
 verified offline by `.github/workflows/tests.yml`.

@@ -1,0 +1,1974 @@
+# Commercial coding subscriptions & compatible inference plans — routing overlay.
+# Subscriptions are never capability inputs to Model Atlas or the experimental composite:
+# capability evidence comes strictly from output/leaderboards.json & output/atlas.json.
+# Missing benchmark scores remain null (never zero); unquantified credit pools remain
+# typed strings/metadata (never fabricated dollar caps).
+
+schema_version: 1
+observed_at: "2026-12-04"
+qualification: >-
+  Subscription catalogs and quota rules are commercial routing overlays observed on
+  2026-12-04 from each provider's public documentation and /models endpoints. Included
+  dollar figures are provider-published list-price usage equivalents under rolling
+  window caps (typically 20% per 5 hours and 50% per week), not withdrawable cash.
+  Models absent from an evaluator keep a dash (—), never a synthetic score.
+
+autorouter:
+  repo: "https://github.com/Nan0pk/Autorouter"
+  harnesses:
+    hermes_autorouter:
+      label: "Hermes AutoRouter"
+      url: "https://github.com/Nan0pk/Autorouter"
+      topology: "2-slot pair (routine + specialist)"
+      requirements:
+        - "routine slot requires OpenAI Chat Completions (/v1/chat/completions) and tool calling (tools=true)"
+        - "billing must be included or free (pure PAYG metered routes excluded unless explicitly opted in)"
+        - "external Hermes bridge excludes zero-price OpenCode-only contributor chat models"
+        - "custom OpenAI-compatible subscriptions without a native usage API require --confirm-allowance <provider>"
+    opencode_gate_router:
+      label: "OpenCode gate-router"
+      url: "https://github.com/Nan0pk/Autorouter/tree/main/examples/opencode"
+      topology: "6-tier ladder (T0–T5) with automatic quota/429 downgrade"
+      tiers:
+        T0: "Triage / zero-burn contributor or ultra-cheap flash"
+        T1: "Fast routine (high 5h request headroom, >=$60 Go cap)"
+        T2: "Coding workhorse (strong agentic coding with >=$60 Go cap)"
+        T3: "Balanced multi-evaluator reasoning & coding"
+        T4: "Frontier coding specialist (top agentic coding & LiveBench/AA)"
+        T5: "Apex escalation (highest-capability reasoning anchor in plan)"
+  opencode_catalog_migrations:
+    - old_id: "opencode-go/beam-free"
+      new_id: "opencode-go/beam-contributor"
+      change: "Renamed free contributor slug (free inside OpenCode; blocked on external Hermes bridge)"
+    - old_id: "opencode-go/step-5-preview"
+      new_id: "opencode-go/step-5"
+      change: "Promoted from preview to GA Step 5 ($15 Go / $60 Go Plus)"
+    - old_id: "opencode-go/longcat-2.0"
+      new_id: "opencode-go/longcat-2.5"
+      change: "Upgraded to LongCat-2.5 ($60 Go / $240 Go Plus; requires Global region if restricted)"
+    - old_id: "opencode-go/glm-5.3"
+      new_id: "opencode-go/glm-5.3"
+      change: "Allowance raised from $15 to $200/mo on Go ($400 Go Plus); GLM-5.4 added at $15 Go"
+    - old_id: "opencode-go/kimi-k3.1-pro"
+      new_id: "opencode-go/kimi-k3.1-pro"
+      change: "Allowance raised from $15 to $60/mo on Go ($120 Go Plus) — 3x Command Code GOAT ($20)"
+    - old_id: null
+      new_id: "opencode-go/hy4-flash"
+      change: "Added at $100 Go / $200 Go Plus ($0.07/$0.281 per 1M, ~60.7k req/5h) — premier T0/T1 flash"
+    - old_id: null
+      new_id: "opencode-go/qwen4-max"
+      new_id_extra: "opencode-go/minimax-m4"
+      change: "Added Qwen4 Max (Atlas 70.7, #13) and MiniMax M4 (LiveBench 73.0) at $15 Go / $60 Go Plus"
+
+providers:
+  opencode_go:
+    label: "OpenCode Go"
+    vendor: "Anomaly / OpenCode"
+    subscription: true
+    url: "https://opencode.ai/console/go"
+    docs_url: "https://opencode.ai/docs/console/go/"
+    models_endpoint: "https://opencode.ai/inference/go/v1/models"
+    api_base: "https://opencode.ai/inference/go/openai/v1"
+    protocols: ["openai_chat", "openai_responses", "anthropic_messages", "google_interactions", "systemone"]
+    protocol_translation: true
+    live_usage_api: "https://opencode.ai/inference/go/v1/usage"
+    window_policy: "20% per 5h rolling · 50% per week (Mon 00:00 UTC) · shared pool across paid models"
+    privacy_summary: "22 of 31 chat models strict 0d ZDR; 5 US frontier models retain 30–55d (no training); 4 contributor models train"
+    catalog_counts:
+      total: 37
+      chat: 31
+      decision: 3
+      embedding: 3
+    plans:
+      - id: "go"
+        label: "Go"
+        monthly_usd: 10
+        api_eligible: true
+        headline_cap: "$15–$200/mo model-equivalent (20% / 5h, 50% / wk)"
+      - id: "go_plus"
+        label: "Go Plus"
+        monthly_usd: 40
+        api_eligible: true
+        headline_cap: "$60–$400/mo model-equivalent (2–4x Go caps)"
+      - id: "go_teams"
+        label: "Go Teams"
+        monthly_usd: 20
+        per_seat: true
+        min_seats: 2
+        api_eligible: true
+        headline_cap: "$20–$205/mo per seat (+$5/model over Go)"
+    autorouter_assessment:
+      verdict: "Native first-class target"
+      hermes_status: "native_bridge"
+      hermes_confirm_allowance: false
+      hermes_eligible_count: 29
+      hermes_no_training_count: 27
+      hermes_zdr_count: 22
+      hermes_recommended_routine: "deepseek-v4.1-flash"
+      hermes_alt_routine: "glm-5.3"
+      hermes_recommended_specialist: "gemini-4-argon"
+      hermes_alt_specialist: "kimi-k3.1-pro"
+      gate_router_ladder:
+        T0: ["beam-contributor", "hy4-flash"]
+        T1: ["mimo-v2.6-flash", "glm-5.3-flash", "deepseek-v4.1-flash"]
+        T2: ["glm-5.3", "hy4", "qwen3.7-plus"]
+        T3: ["mimo-v2.6-pro", "minimax-m3.1-flash", "claude-haiku-5-5"]
+        T4: ["kimi-k3.1-pro", "qwen4-max", "glm-5.4"]
+        T5: ["gemini-4-argon"]
+      strengths:
+        - "Only subscription with native AutoRouter bridge + live percentage meter (/inference/go/v1/usage)"
+        - "Console translates all 31 chat models (including Gemini 4 Argon & Claude Haiku 5.5) onto /openai/v1/chat/completions"
+        - "Includes Gemini 4 Argon (Atlas #6, 84.8) on the $10 base plan; Command Code gates Argon to $20 Pro"
+        - "3x higher Kimi K3.1 Pro allowance ($60 vs $20 on GOAT), ~2.9x GLM-5.3 ($200 vs $70), 6.7x Hy4 Flash ($100 vs $15)"
+      caveats:
+        - "2 zero-price contributor models (beam-contributor, iceman-contributor-free) work only inside OpenCode, not external Hermes"
+        - "Muse Spark 1.2/1.3 Contributor train on prompts and enforce Meta regional restrictions (HTTP 403 in unsupported regions)"
+        - "DeepSeek V4.1 Flash, DeepSeek V4 Pro, and LongCat-2.5 require Global region enabled if workspace restricts to US/EU"
+        - "No top-3 frontier models above Gemini 4 Argon (no Gemini 4 Neon/Carbon, Claude Sonnet/Opus 5.5, or GPT-6.2 Sol)"
+    models:
+      - id: "glm-5.3"
+        name: "GLM-5.3"
+        canonical_id: "zhipuai/glm-5.3"
+        kind: "chat"
+        tools: true
+        reasoning: true
+        context_limit: 1000000
+        open_weights: true
+        zdr: true
+        training: false
+        limited_regions: false
+        global_region_required: false
+        recommended_api: "chat-completions"
+        chat_completions_translated: true
+        pricing: {input_per_m: 1.40, output_per_m: 4.40, cache_read_per_m: 0.26}
+        allowances: {go: 200, go_plus: 400, go_teams: 205}
+        est_requests_5h_go: 2640
+        hermes_status: "eligible"
+        hermes_role: "both"
+        gate_tier: "T2"
+        notes: "Highest monthly dollar cap in OpenCode Go ($200 Go / $400 Plus); strong Claude Code Terminal-Bench workhorse."
+      - id: "deepseek-v4.1-flash"
+        name: "DeepSeek V4.1 Flash 1017"
+        canonical_id: "deepseek/deepseek-v4.1-flash-1017"
+        kind: "chat"
+        tools: true
+        reasoning: true
+        context_limit: 1000000
+        open_weights: true
+        zdr: true
+        training: false
+        limited_regions: false
+        global_region_required: true
+        recommended_api: "chat-completions"
+        chat_completions_translated: true
+        pricing: {input_per_m: 0.15, output_per_m: 0.60, cache_read_per_m: 0.003}
+        allowances: {go: 100, go_plus: 200, go_teams: 105}
+        est_requests_5h_go: 43300
+        hermes_status: "eligible"
+        hermes_role: "routine"
+        gate_tier: "T1"
+        notes: "2x peak token rate Mon–Fri 01:00–04:00 & 06:00–10:00 UTC ($0.30/$1.20); requires Global region if restricted."
+      - id: "hy4-flash"
+        name: "Hy4 flash"
+        canonical_id: "tencent/hy4-flash"
+        match_keys: ["hy4 flash", "tencent hy4 flash"]
+        kind: "chat"
+        tools: true
+        reasoning: true
+        context_limit: 1048576
+        open_weights: true
+        zdr: true
+        training: false
+        limited_regions: false
+        global_region_required: false
+        recommended_api: "chat-completions"
+        chat_completions_translated: true
+        pricing: {input_per_m: 0.07, output_per_m: 0.281, cache_read_per_m: 0.003}
+        allowances: {go: 100, go_plus: 200, go_teams: 105}
+        est_requests_5h_go: 60700
+        hermes_status: "eligible"
+        hermes_role: "routine"
+        gate_tier: "T0"
+        notes: "Highest 5h request headroom (~60.7k req/5h on Go) and lowest AA task price ($0.06/task)."
+      - id: "hy4"
+        name: "Hy4"
+        canonical_id: "tencent/hy4"
+        match_keys: ["hy4", "tencent hy4"]
+        kind: "chat"
+        tools: true
+        reasoning: true
+        context_limit: 1048576
+        open_weights: true
+        zdr: true
+        training: false
+        limited_regions: false
+        global_region_required: false
+        recommended_api: "chat-completions"
+        chat_completions_translated: true
+        pricing: {input_per_m: 0.834, output_per_m: 2.501, cache_read_per_m: 0.042}
+        allowances: {go: 60, go_plus: 240, go_teams: 65}
+        est_requests_5h_go: 2710
+        hermes_status: "eligible"
+        hermes_role: "both"
+        gate_tier: "T2"
+        notes: "4x boost on Go Plus ($240/mo); 37.9% on Terminal-Bench (Claude Code)."
+      - id: "hy3"
+        name: "Hy3"
+        canonical_id: "tencent/hy3"
+        kind: "chat"
+        tools: true
+        reasoning: true
+        context_limit: 256000
+        open_weights: true
+        zdr: true
+        training: false
+        limited_regions: false
+        global_region_required: false
+        recommended_api: "chat-completions"
+        chat_completions_translated: true
+        pricing: {input_per_m: 0.14, output_per_m: 0.58, cache_read_per_m: 0.035}
+        allowances: {go: 60, go_plus: 240, go_teams: 65}
+        est_requests_5h_go: 4300
+        hermes_status: "eligible"
+        hermes_role: "routine"
+        gate_tier: "T1"
+        notes: "256K context previous-gen Tencent workhorse with $60/$240 allowance."
+      - id: "longcat-2.5"
+        name: "LongCat-2.5"
+        canonical_id: "meituan/longcat-2.5"
+        kind: "chat"
+        tools: true
+        reasoning: true
+        context_limit: 1000000
+        open_weights: true
+        zdr: true
+        training: false
+        limited_regions: false
+        global_region_required: true
+        recommended_api: "chat-completions"
+        chat_completions_translated: true
+        pricing: {input_per_m: 0.30, output_per_m: 1.20, cache_read_per_m: 0.006}
+        allowances: {go: 60, go_plus: 240, go_teams: 65}
+        est_requests_5h_go: 11400
+        hermes_status: "eligible"
+        hermes_role: "routine"
+        gate_tier: "T1"
+        notes: "Replaces longcat-2.0; unscored on current native boards; requires Global region if restricted."
+      - id: "glm-5.3-flash"
+        name: "GLM-5.3-Flash"
+        canonical_id: "zhipuai/glm-5.3-flash"
+        kind: "chat"
+        tools: true
+        reasoning: true
+        context_limit: 1000000
+        open_weights: true
+        zdr: true
+        training: false
+        limited_regions: false
+        global_region_required: false
+        recommended_api: "chat-completions"
+        chat_completions_translated: true
+        pricing: {input_per_m: 0.15, output_per_m: 0.50, cache_read_per_m: 0.03}
+        allowances: {go: 60, go_plus: 180, go_teams: 65}
+        est_requests_5h_go: 6320
+        hermes_status: "eligible"
+        hermes_role: "routine"
+        gate_tier: "T1"
+        notes: "Scored across all 3 model evaluators + 37.0% Terminal-Bench; reliable fast routine model."
+      - id: "minimax-m3"
+        name: "MiniMax-M3"
+        canonical_id: "minimax/MiniMax-M3"
+        kind: "chat"
+        tools: true
+        reasoning: true
+        context_limit: 1000000
+        open_weights: true
+        zdr: true
+        training: false
+        limited_regions: false
+        global_region_required: false
+        recommended_api: "messages"
+        chat_completions_translated: true
+        pricing: {input_per_m: 0.30, output_per_m: 1.20, cache_read_per_m: 0.06}
+        allowances: {go: 60, go_plus: 180, go_teams: 65}
+        est_requests_5h_go: 3210
+        hermes_status: "eligible"
+        hermes_role: "routine"
+        gate_tier: "T1"
+        notes: "Superseded on capability by MiniMax M3.1 Flash and M4, but carries 3x higher Go cap ($60)."
+      - id: "qwen3.7-plus"
+        name: "Qwen3.7 Plus"
+        canonical_id: "alibaba/qwen3.7-plus"
+        kind: "chat"
+        tools: true
+        reasoning: true
+        context_limit: 1000000
+        open_weights: false
+        zdr: true
+        training: false
+        limited_regions: false
+        global_region_required: false
+        recommended_api: "messages"
+        chat_completions_translated: true
+        pricing: {input_per_m: 0.40, output_per_m: 1.60, cache_read_per_m: 0.04}
+        allowances: {go: 60, go_plus: 180, go_teams: 65}
+        est_requests_5h_go: 4310
+        hermes_status: "eligible"
+        hermes_role: "both"
+        gate_tier: "T2"
+        notes: "High-allowance ($60/$180) 1M-context Alibaba workhorse."
+      - id: "kimi-k3.1-pro"
+        name: "Kimi K3.1 Pro"
+        canonical_id: "moonshotai/kimi-k3.1-pro"
+        kind: "chat"
+        tools: true
+        reasoning: true
+        context_limit: 1048576
+        open_weights: true
+        zdr: true
+        training: false
+        limited_regions: false
+        global_region_required: false
+        recommended_api: "chat-completions"
+        chat_completions_translated: true
+        pricing: {input_per_m: 2.00, output_per_m: 10.00, cache_read_per_m: 0.20}
+        allowances: {go: 60, go_plus: 120, go_teams: 65}
+        est_requests_5h_go: 588
+        hermes_status: "eligible"
+        hermes_role: "specialist"
+        gate_tier: "T4"
+        notes: "Standout agentic coding value: 59.7% Terminal-Bench (#12 overall, #1 open-weight) with $60 Go allowance."
+      - id: "mimo-v2.6-flash"
+        name: "MiMo-V2.6-Flash"
+        canonical_id: "xiaomi/mimo-v2.6-flash"
+        kind: "chat"
+        tools: true
+        reasoning: true
+        context_limit: 1048576
+        open_weights: true
+        zdr: true
+        training: false
+        limited_regions: false
+        global_region_required: false
+        recommended_api: "chat-completions"
+        chat_completions_translated: true
+        pricing: {input_per_m: 0.14, output_per_m: 0.28, cache_read_per_m: 0.0028}
+        allowances: {go: 60, go_plus: 120, go_teams: 65}
+        est_requests_5h_go: 30100
+        hermes_status: "eligible"
+        hermes_role: "routine"
+        gate_tier: "T1"
+        notes: "Ultra-cheap ($0.13 AA $/task, ~30.1k req/5h) routine model with 3-evaluator coverage."
+      - id: "muse-spark-1.3-contributor"
+        name: "Muse Spark 1.3 Contributor"
+        canonical_id: "meta/muse-spark-1.3"
+        kind: "chat"
+        tools: true
+        reasoning: true
+        context_limit: 1048576
+        open_weights: false
+        zdr: false
+        training: true
+        limited_regions: true
+        global_region_required: false
+        recommended_api: "responses"
+        chat_completions_translated: true
+        pricing: {input_per_m: 0.10, output_per_m: 0.20, cache_read_per_m: 0.002}
+        allowances: {go: 60, go_plus: 120, go_teams: 65}
+        est_requests_5h_go: 45300
+        hermes_status: "privacy_opt_in"
+        hermes_role: "both"
+        gate_tier: "T2"
+        notes: "Atlas 68.3 (#14), but prompts may be used for training and Meta Geographic Use Policy blocks unsupported regions."
+      - id: "muse-spark-1.2-contributor"
+        name: "Muse Spark 1.2 Contributor"
+        canonical_id: "meta/muse-spark-1.2"
+        kind: "chat"
+        tools: true
+        reasoning: true
+        context_limit: 1048576
+        open_weights: false
+        zdr: false
+        training: true
+        limited_regions: true
+        global_region_required: false
+        recommended_api: "responses"
+        chat_completions_translated: true
+        pricing: {input_per_m: 0.10, output_per_m: 0.20, cache_read_per_m: 0.002}
+        allowances: {go: 60, go_plus: 120, go_teams: 65}
+        est_requests_5h_go: 45300
+        hermes_status: "privacy_opt_in"
+        hermes_role: "routine"
+        gate_tier: "T1"
+        notes: "Prior Muse Spark contributor point release; training=true and limited_regions=true."
+      - id: "hy4-preview"
+        name: "Hy4 preview"
+        canonical_id: "tencent/hy4-preview"
+        kind: "chat"
+        tools: true
+        reasoning: true
+        context_limit: 1048576
+        open_weights: true
+        zdr: true
+        training: false
+        limited_regions: false
+        global_region_required: false
+        recommended_api: "chat-completions"
+        chat_completions_translated: true
+        pricing: {input_per_m: 0.834, output_per_m: 2.501, cache_read_per_m: 0.042}
+        allowances: {go: 30, go_plus: 120, go_teams: 35}
+        est_requests_5h_go: 1350
+        hermes_status: "eligible"
+        hermes_role: "routine"
+        gate_tier: "T2"
+        notes: "Strictly dominated by GA hy4 (same price, half Go allowance, 19.1% vs 37.9% Terminal-Bench)."
+      - id: "qwen3.8-flash"
+        name: "Qwen3.8 Flash"
+        canonical_id: "alibaba/qwen3.8-flash"
+        kind: "chat"
+        tools: true
+        reasoning: true
+        context_limit: 1000000
+        open_weights: false
+        zdr: true
+        training: false
+        limited_regions: false
+        global_region_required: false
+        recommended_api: "messages"
+        chat_completions_translated: true
+        pricing: {input_per_m: 0.15, output_per_m: 0.47, cache_read_per_m: 0.016}
+        allowances: {go: 30, go_plus: 90, go_teams: 35}
+        est_requests_5h_go: 5400
+        hermes_status: "eligible"
+        hermes_role: "routine"
+        gate_tier: "T1"
+        notes: "Kept separate from AA's Qwen3.8-Flash-Next per exact-identity rule."
+      - id: "minimax-m3.1-flash"
+        name: "MiniMax M3.1 Flash"
+        canonical_id: "minimax/MiniMax-M3.1-Flash"
+        kind: "chat"
+        tools: true
+        reasoning: true
+        context_limit: 1000000
+        open_weights: true
+        zdr: true
+        training: false
+        limited_regions: false
+        global_region_required: false
+        recommended_api: "chat-completions"
+        chat_completions_translated: true
+        pricing: {input_per_m: 0.15, output_per_m: 0.60, cache_read_per_m: 0.015}
+        allowances: {go: 20, go_plus: 80, go_teams: 25}
+        est_requests_5h_go: 3880
+        hermes_status: "eligible"
+        hermes_role: "both"
+        gate_tier: "T3"
+        notes: "Atlas 43.1 (#27) at $0.49 AA $/task; strong mid-tier reasoning flash."
+      - id: "gemini-4-argon"
+        name: "Gemini 4 Argon"
+        canonical_id: "google/gemini-4-argon"
+        kind: "chat"
+        tools: true
+        reasoning: true
+        context_limit: 1048576
+        open_weights: false
+        zdr: false
+        training: false
+        limited_regions: false
+        global_region_required: false
+        recommended_api: "interactions"
+        chat_completions_translated: true
+        pricing: {input_per_m: 4.00, output_per_m: 20.00, cache_read_per_m: 0.20}
+        allowances: {go: 15, go_plus: 60, go_teams: 20}
+        est_requests_5h_go: 142
+        hermes_status: "eligible"
+        hermes_role: "specialist"
+        gate_tier: "T5"
+        notes: "Highest-capability model in OpenCode Go (Atlas 84.8 #6, Arena #2); reserve for T5/specialist (~142 req/5h on Go; 55d retention)."
+      - id: "qwen4-max"
+        name: "Qwen4 Max"
+        canonical_id: "alibaba/qwen4-max"
+        kind: "chat"
+        tools: true
+        reasoning: true
+        context_limit: 1000000
+        open_weights: false
+        zdr: true
+        training: false
+        limited_regions: false
+        global_region_required: false
+        recommended_api: "messages"
+        chat_completions_translated: true
+        pricing: {input_per_m: 1.50, output_per_m: 4.50, cache_read_per_m: 0.075}
+        allowances: {go: 15, go_plus: 60, go_teams: 20}
+        est_requests_5h_go: 463
+        hermes_status: "eligible"
+        hermes_role: "specialist"
+        gate_tier: "T4"
+        notes: "#2 Atlas model in OpenCode Go (70.7, #13) and #1 ZDR reasoning ceiling; 3.3x more 5h calls than Gemini 4 Argon."
+      - id: "glm-5.4"
+        name: "GLM-5.4"
+        canonical_id: "zhipuai/glm-5.4"
+        kind: "chat"
+        tools: true
+        reasoning: true
+        context_limit: 1000000
+        open_weights: false
+        zdr: true
+        training: false
+        limited_regions: false
+        global_region_required: false
+        recommended_api: "chat-completions"
+        chat_completions_translated: true
+        pricing: {input_per_m: 1.40, output_per_m: 4.40, cache_read_per_m: 0.26}
+        allowances: {go: 15, go_plus: 60, go_teams: 20}
+        est_requests_5h_go: 198
+        hermes_status: "eligible"
+        hermes_role: "specialist"
+        gate_tier: "T4"
+        notes: "Atlas 60.1 (#18) and 44.2% Terminal-Bench; pair with $200 GLM-5.3 workhorse."
+      - id: "claude-haiku-5-5"
+        name: "Claude Haiku 5.5"
+        canonical_id: "anthropic/claude-haiku-5-5"
+        match_keys: ["claude haiku 5.5", "haiku 5.5"]
+        kind: "chat"
+        tools: true
+        reasoning: true
+        context_limit: 1000000
+        open_weights: false
+        zdr: false
+        training: false
+        limited_regions: false
+        global_region_required: false
+        recommended_api: "messages"
+        chat_completions_translated: true
+        pricing: {input_per_m: 0.10, output_per_m: 0.50, cache_read_per_m: 0.01}
+        allowances: {go: 15, go_plus: 60, go_teams: 20}
+        est_requests_5h_go: 3850
+        hermes_status: "eligible"
+        hermes_role: "both"
+        gate_tier: "T3"
+        notes: "Translated to /chat/completions on Go (unlike Command Code); 5x rate above 100K context; 30d retention."
+      - id: "grok-4.7"
+        name: "Grok 4.7"
+        canonical_id: "xai/grok-4.7"
+        kind: "chat"
+        tools: true
+        reasoning: true
+        context_limit: 500000
+        open_weights: false
+        zdr: false
+        training: false
+        limited_regions: false
+        global_region_required: false
+        recommended_api: "responses"
+        chat_completions_translated: true
+        pricing: {input_per_m: 2.00, output_per_m: 6.00, cache_read_per_m: 0.50}
+        allowances: {go: 15, go_plus: 60, go_teams: 20}
+        est_requests_5h_go: 169
+        hermes_status: "eligible"
+        hermes_role: "specialist"
+        gate_tier: "T3"
+        notes: "3-evaluator coverage (Atlas 47.3 #25, TB 38.8%); 2x pricing above 200K context; 30d retention."
+      - id: "mimo-v2.6-pro"
+        name: "MiMo-V2.6-Pro"
+        canonical_id: "xiaomi/mimo-v2.6-pro"
+        kind: "chat"
+        tools: true
+        reasoning: true
+        context_limit: 1048576
+        open_weights: true
+        zdr: true
+        training: false
+        limited_regions: false
+        global_region_required: false
+        recommended_api: "chat-completions"
+        chat_completions_translated: true
+        pricing: {input_per_m: 0.435, output_per_m: 0.87, cache_read_per_m: 0.003625}
+        allowances: {go: 15, go_plus: 60, go_teams: 20}
+        est_requests_5h_go: 3260
+        hermes_status: "eligible"
+        hermes_role: "both"
+        gate_tier: "T3"
+        notes: "Frugal 3-evaluator reasoning model (Atlas 53.5 #21, $0.26 AA $/task, ~3,260 req/5h on Go)."
+      - id: "kimi-k3"
+        name: "Kimi K3"
+        canonical_id: "moonshotai/kimi-k3"
+        kind: "chat"
+        tools: true
+        reasoning: true
+        context_limit: 1048576
+        open_weights: true
+        zdr: true
+        training: false
+        limited_regions: false
+        global_region_required: false
+        recommended_api: "chat-completions"
+        chat_completions_translated: true
+        pricing: {input_per_m: 3.00, output_per_m: 15.00, cache_read_per_m: 0.30}
+        allowances: {go: 15, go_plus: 60, go_teams: 20}
+        est_requests_5h_go: 98
+        hermes_status: "eligible"
+        hermes_role: "specialist"
+        gate_tier: "T3"
+        notes: "Dominated inside OpenCode Go by Kimi K3.1 Pro (higher TB 59.7% vs 23.0%, 4x Go cap, lower token cost)."
+      - id: "qwen3.8-max"
+        name: "Qwen3.8 Max"
+        canonical_id: "alibaba/qwen3.8-max"
+        match_keys: ["qwen3.8 max", "qwen 3.8 max"]
+        kind: "chat"
+        tools: true
+        reasoning: true
+        context_limit: 1000000
+        open_weights: false
+        zdr: true
+        training: false
+        limited_regions: false
+        global_region_required: false
+        recommended_api: "messages"
+        chat_completions_translated: true
+        pricing: {input_per_m: 2.00, output_per_m: 6.00, cache_read_per_m: 0.25}
+        allowances: {go: 15, go_plus: 60, go_teams: 20}
+        est_requests_5h_go: 162
+        hermes_status: "eligible"
+        hermes_role: "specialist"
+        gate_tier: "T3"
+        notes: "Dominated by Qwen4 Max (higher LiveBench 73.1 vs 60.9 and cheaper $1.50/$4.50 rate at same $15 Go cap)."
+      - id: "minimax-m4"
+        name: "MiniMax M4"
+        canonical_id: "minimax/MiniMax-M4"
+        kind: "chat"
+        tools: true
+        reasoning: true
+        context_limit: 1000000
+        open_weights: false
+        zdr: true
+        training: false
+        limited_regions: false
+        global_region_required: false
+        recommended_api: "chat-completions"
+        chat_completions_translated: true
+        pricing: {input_per_m: 0.80, output_per_m: 3.10, cache_read_per_m: 0.05}
+        allowances: {go: 15, go_plus: 60, go_teams: 20}
+        est_requests_5h_go: 790
+        hermes_status: "eligible"
+        hermes_role: "specialist"
+        gate_tier: "T4"
+        notes: "Single-evaluator LiveBench #15 (73.0 — tied with Qwen4 Max range) at $0.80/$3.10."
+      - id: "step-5"
+        name: "Step 5"
+        canonical_id: "stepfun/step-5"
+        kind: "chat"
+        tools: true
+        reasoning: true
+        context_limit: 1000000
+        open_weights: false
+        zdr: true
+        training: false
+        limited_regions: false
+        global_region_required: false
+        recommended_api: "chat-completions"
+        chat_completions_translated: true
+        pricing: {input_per_m: 1.00, output_per_m: 2.70, cache_read_per_m: 0.10}
+        allowances: {go: 15, go_plus: 60, go_teams: 20}
+        est_requests_5h_go: 426
+        hermes_status: "eligible"
+        hermes_role: "specialist"
+        gate_tier: "T3"
+        notes: "GA Step 5 (AA #44, score 40.0, $1.48/task); kept distinct from Step 5 Preview."
+      - id: "deepseek-v4-pro"
+        name: "DeepSeek V4 Pro"
+        canonical_id: "deepseek/deepseek-v4-pro"
+        kind: "chat"
+        tools: true
+        reasoning: true
+        context_limit: 1000000
+        open_weights: true
+        zdr: true
+        training: false
+        limited_regions: false
+        global_region_required: true
+        recommended_api: "chat-completions"
+        chat_completions_translated: true
+        pricing: {input_per_m: 0.66, output_per_m: 1.98, cache_read_per_m: 0.022}
+        allowances: {go: 15, go_plus: 60, go_teams: 20}
+        est_requests_5h_go: 1040
+        hermes_status: "eligible"
+        hermes_role: "specialist"
+        gate_tier: "T3"
+        notes: "Undated slug (Arena 1458 Elo; dated 0813 sibling scores 31.1 on Atlas); 2x peak multiplier; Global region required if restricted."
+      - id: "gpt-6-luna"
+        name: "GPT-6 Luna"
+        canonical_id: "openai/gpt-6-luna"
+        kind: "chat"
+        tools: true
+        reasoning: true
+        context_limit: 1050000
+        open_weights: false
+        zdr: false
+        training: false
+        limited_regions: false
+        global_region_required: false
+        recommended_api: "responses"
+        chat_completions_translated: true
+        pricing: {input_per_m: 0.10, output_per_m: 0.50, cache_read_per_m: 0.01}
+        allowances: {go: 15, go_plus: 60, go_teams: 20}
+        est_requests_5h_go: 4230
+        hermes_status: "eligible"
+        hermes_role: "routine"
+        gate_tier: "T2"
+        notes: "Fast lightweight OpenAI tier (Atlas 25.7 #33, $0.07 AA $/task, ~4,230 req/5h on Go; 2x >272K ctx; 30d retention)."
+      - id: "gpt-5.6-luna"
+        name: "GPT-5.6 Luna"
+        canonical_id: "openai/gpt-5.6-luna"
+        kind: "chat"
+        tools: true
+        reasoning: true
+        context_limit: 1050000
+        open_weights: false
+        zdr: false
+        training: false
+        limited_regions: false
+        global_region_required: false
+        recommended_api: "responses"
+        chat_completions_translated: true
+        pricing: {input_per_m: 0.20, output_per_m: 1.20, cache_read_per_m: 0.02}
+        allowances: {go: 15, go_plus: 60, go_teams: 20}
+        est_requests_5h_go: 2050
+        hermes_status: "eligible"
+        hermes_role: "routine"
+        gate_tier: "T2"
+        notes: "Prior-gen Luna (Arena 1453 Elo, TB 17.6%); half the request headroom of GPT-6 Luna at same $15 Go cap."
+      - id: "beam-contributor"
+        name: "Beam Contributor"
+        canonical_id: "reflection/beam-1.0-501b-a23b"
+        match_keys: ["beam 1.0", "beam 1.0 501b a23b"]
+        kind: "chat"
+        tools: true
+        reasoning: true
+        context_limit: 1048576
+        open_weights: true
+        zdr: false
+        training: true
+        limited_regions: true
+        global_region_required: false
+        recommended_api: "chat-completions"
+        chat_completions_translated: true
+        pricing: {input_per_m: 0, output_per_m: 0, cache_read_per_m: 0}
+        allowances: {go: "unlimited", go_plus: "unlimited", go_teams: "unlimited"}
+        est_requests_5h_go: null
+        hermes_status: "opencode_only"
+        hermes_role: "excluded"
+        gate_tier: "T0"
+        notes: "Zero-burn inside OpenCode CLI (replaces beam-free), but blocked on external Hermes bridge; training=true."
+      - id: "iceman-contributor-free"
+        name: "Iceman Contributor Free"
+        canonical_id: "opencode/iceman-contributor-free"
+        kind: "chat"
+        tools: true
+        reasoning: true
+        context_limit: 262144
+        open_weights: false
+        zdr: false
+        training: true
+        limited_regions: false
+        global_region_required: false
+        recommended_api: "chat-completions"
+        chat_completions_translated: true
+        pricing: {input_per_m: 0, output_per_m: 0, cache_read_per_m: 0}
+        allowances: {go: "unlimited", go_plus: "unlimited", go_teams: "unlimited"}
+        est_requests_5h_go: null
+        hermes_status: "opencode_only"
+        hermes_role: "excluded"
+        gate_tier: "T0"
+        notes: "Unscored stealth contributor model; zero quota burn inside OpenCode only; training=true."
+      - id: "jev-1.14"
+        name: "Jev 1.14"
+        canonical_id: "typesafe/jev-1.14.0"
+        kind: "decision"
+        tools: false
+        reasoning: false
+        context_limit: 32768
+        open_weights: false
+        zdr: true
+        training: false
+        limited_regions: false
+        global_region_required: false
+        recommended_api: "systemone"
+        chat_completions_translated: false
+        pricing: {input_per_m: 0.042, output_per_m: 0, cache_read_per_m: 0}
+        allowances: {go: 10, go_plus: 40, go_teams: 15}
+        est_requests_5h_go: null
+        hermes_status: "non_agentic"
+        hermes_role: "excluded"
+        gate_tier: null
+        notes: "SystemOne single-token binary classifier (/systemone/v1); tools=false so excluded from chat routing."
+      - id: "gemini-decision-1"
+        name: "Gemini Decision 1"
+        canonical_id: "google/gemini-decision-1"
+        kind: "decision"
+        tools: false
+        reasoning: false
+        context_limit: 1048576
+        open_weights: false
+        zdr: false
+        training: false
+        limited_regions: false
+        global_region_required: false
+        recommended_api: "systemone"
+        chat_completions_translated: false
+        pricing: {input_per_m: 0.10, output_per_m: 0, cache_read_per_m: 0}
+        allowances: {go: 10, go_plus: 40, go_teams: 15}
+        est_requests_5h_go: null
+        hermes_status: "non_agentic"
+        hermes_role: "excluded"
+        gate_tier: null
+        notes: "Binary routing/guardrail decision endpoint (/systemone/v1); excluded from chat routing."
+      - id: "gpt-6-luna-decision"
+        name: "GPT-6 Luna Decision"
+        canonical_id: "openai/gpt-6-luna-decision"
+        kind: "decision"
+        tools: false
+        reasoning: false
+        context_limit: 1050000
+        open_weights: false
+        zdr: false
+        training: false
+        limited_regions: false
+        global_region_required: false
+        recommended_api: "systemone"
+        chat_completions_translated: false
+        pricing: {input_per_m: 0.10, output_per_m: 0, cache_read_per_m: 0}
+        allowances: {go: 10, go_plus: 40, go_teams: 15}
+        est_requests_5h_go: null
+        hermes_status: "non_agentic"
+        hermes_role: "excluded"
+        gate_tier: null
+        notes: "Binary decision endpoint (/systemone/v1); excluded from chat routing."
+      - id: "text-embedding-3-small"
+        name: "text-embedding-3-small"
+        canonical_id: "openai/text-embedding-3-small"
+        kind: "embedding"
+        tools: false
+        reasoning: false
+        context_limit: 8192
+        open_weights: false
+        zdr: false
+        training: false
+        limited_regions: false
+        global_region_required: false
+        recommended_api: "embeddings"
+        chat_completions_translated: false
+        pricing: {input_per_m: 0.02, output_per_m: 0, cache_read_per_m: 0}
+        allowances: {go: 10, go_plus: 40, go_teams: 15}
+        est_requests_5h_go: null
+        hermes_status: "non_agentic"
+        hermes_role: "excluded"
+        gate_tier: null
+        notes: "OpenAI embedding model (/openai/v1/embeddings); usable for local RAG indexing."
+      - id: "qwen3-embedding-8b"
+        name: "Qwen3 Embedding 8B"
+        canonical_id: "alibaba/qwen3-embedding-8b"
+        kind: "embedding"
+        tools: false
+        reasoning: false
+        context_limit: 32768
+        open_weights: true
+        zdr: true
+        training: false
+        limited_regions: false
+        global_region_required: false
+        recommended_api: "embeddings"
+        chat_completions_translated: false
+        pricing: {input_per_m: 0.01, output_per_m: 0, cache_read_per_m: 0}
+        allowances: {go: 10, go_plus: 40, go_teams: 15}
+        est_requests_5h_go: null
+        hermes_status: "non_agentic"
+        hermes_role: "excluded"
+        gate_tier: null
+        notes: "ZDR open-weight 32K embedding model (/openai/v1/embeddings)."
+      - id: "gemini-embedding-2"
+        name: "Gemini Embedding 2"
+        canonical_id: "google/gemini-embedding-2"
+        kind: "embedding"
+        tools: false
+        reasoning: false
+        context_limit: 8192
+        open_weights: false
+        zdr: false
+        training: false
+        limited_regions: false
+        global_region_required: false
+        recommended_api: "embeddings"
+        chat_completions_translated: false
+        pricing: {input_per_m: 0.20, output_per_m: 0, cache_read_per_m: 0}
+        allowances: {go: 10, go_plus: 40, go_teams: 15}
+        est_requests_5h_go: null
+        hermes_status: "non_agentic"
+        hermes_role: "excluded"
+        gate_tier: null
+        notes: "Multimodal Google embedding model (/openai/v1/embeddings)."
+
+  command_code:
+    label: "Command Code"
+    vendor: "Command Code"
+    subscription: true
+    url: "https://commandcode.ai/pricing"
+    docs_url: "https://commandcode.ai/docs/provider"
+    models_endpoint: "https://api.commandcode.ai/provider/v1/models"
+    api_base: "https://api.commandcode.ai/provider/v1"
+    protocols: ["openai_chat", "openai_responses", "anthropic_messages", "systemone"]
+    protocol_translation: false
+    live_usage_api: null
+    window_policy: "GOAT: $20/5h, $50/7d, $100/mo · Pro: $22/5h, $55/7d, $110/mo · $1 Go plan is CLI-only (excludes Provider API)"
+    privacy_summary: "Optional x-cmd-zdr: 1 header fails closed (HTTP 422) when no ZDR upstream exists; 3 :free models share prompts"
+    catalog_counts:
+      total: 113
+      goat: 82
+      pro: 101
+      max: 113
+    plans:
+      - id: "cli_go"
+        label: "Go (CLI only)"
+        monthly_usd: 1
+        api_eligible: false
+        headline_cap: "$10/mo inside Command Code CLI only — Provider API excluded"
+      - id: "goat"
+        label: "GOAT"
+        monthly_usd: 10
+        api_eligible: true
+        headline_cap: "82 models · up to $100/mo ($20 / 5h, $50 / 7d)"
+      - id: "pro"
+        label: "Pro"
+        monthly_usd: 20
+        api_eligible: true
+        headline_cap: "101 models · up to $110/mo ($22 / 5h, $55 / 7d) · unlocks Gemini 4 Neon/Carbon & GPT-6.2 Sol"
+      - id: "max"
+        label: "Max (10x / 20x)"
+        monthly_usd: 100
+        api_eligible: true
+        headline_cap: "113 models · $100 or $200 tier · unlocks Claude Fable 5.2 & Claude Opus 5.5"
+    autorouter_assessment:
+      verdict: "Highest frontier ceiling ($20 Pro+), manual meter confirmation"
+      hermes_status: "confirm_allowance"
+      hermes_confirm_allowance: true
+      hermes_recommended_routine: "deepseek/deepseek-v4.1-flash"
+      hermes_alt_routine: "z-ai/glm-5.3-flash"
+      hermes_recommended_specialist: "google/gemini-4-neon"
+      hermes_alt_specialist: "gpt-6.2-sol"
+      gate_router_ladder:
+        T0: ["reflection/beam-contributor:free", "tencent/hy4-flash"]
+        T1: ["deepseek/deepseek-v4.1-flash", "z-ai/glm-5.3-flash", "inclusionai/ling-3.1-flash-1019"]
+        T2: ["z-ai/glm-5.3", "google/gemini-3.8-flash", "qwen/qwen3.8-27b"]
+        T3: ["gpt-6.1-terra", "claude-sonnet-5-5", "thinkingmachines/inkling-2-small"]
+        T4: ["gpt-6.2-sol", "moonshotai/Kimi-K3.1-Pro", "google/gemini-4-argon"]
+        T5: ["google/gemini-4-neon", "google/gemini-4-carbon"]
+      strengths:
+        - "Pro ($20/mo) unlocks #1 Gemini 4 Neon (Atlas 95.5), #3 Gemini 4 Carbon (92.9), #12 GPT-6.2 Sol (71.3, TB 61.5%), and #16 GPT-6.1 Terra (65.5)"
+        - "GOAT ($10/mo) spans 82 models including Claude Sonnet 5.5 ($10 cap), Gemini 3.8 Flash ($40), GLM-5.3-Flash ($100), and Ling 3.1 Flash 1019 ($100)"
+        - "3 :free models (beam-contributor:free, flint-v1.1:free, glyph-cluster:free) work over external API up to 1,000 req/day"
+      caveats:
+        - "$1/mo Go plan does NOT cover Provider API calls (requires $10 GOAT+ or prepaid credits)"
+        - "Claude models (Sonnet 5.5, Haiku 5.5, Opus 5.5, Fable 5.2) are /v1/messages-only — cannot fill Hermes routine slot"
+        - "No public /usage percentage endpoint and /v1/models omits token prices; Hermes needs --confirm-allowance and explicit model selection"
+        - "On $10 GOAT, Kimi K3.1 Pro ($20 vs $60), GLM-5.3 ($70 vs $200), Hy4 Flash ($15 vs $100), and Gemini 4 Argon ($0 vs $15) trail OpenCode Go"
+    models:
+      - id: "google/gemini-4-neon"
+        name: "Gemini 4 Neon"
+        canonical_id: "google/gemini-4-neon"
+        kind: "chat"
+        tools: true
+        reasoning: true
+        open_weights: false
+        zdr: false
+        recommended_api: "chat-completions"
+        chat_completions_translated: true
+        pricing: {input_per_m: 3.00, output_per_m: 15.00}
+        allowances: {goat: null, pro: 20, max: 200}
+        hermes_status: "eligible"
+        hermes_role: "specialist"
+        gate_tier: "T5"
+        notes: "Atlas #1 overall (95.5); unlocked on Pro ($20/mo) over /v1/chat/completions."
+      - id: "google/gemini-4-carbon"
+        name: "Gemini 4 Carbon"
+        canonical_id: "google/gemini-4-carbon"
+        kind: "chat"
+        tools: true
+        reasoning: true
+        open_weights: false
+        zdr: false
+        recommended_api: "chat-completions"
+        chat_completions_translated: true
+        pricing: {input_per_m: 2.00, output_per_m: 12.00}
+        allowances: {goat: null, pro: 30, max: 300}
+        hermes_status: "eligible"
+        hermes_role: "specialist"
+        gate_tier: "T5"
+        notes: "Atlas #3 overall (92.9) and Terminal-Bench #4 (64.5%); $30/mo cap on Pro."
+      - id: "claude-fable-5-2"
+        name: "Claude Fable 5.2"
+        canonical_id: "anthropic/claude-fable-5-2"
+        match_keys: ["claude fable 5.2", "fable 5.2"]
+        kind: "chat"
+        tools: true
+        reasoning: true
+        open_weights: false
+        zdr: false
+        recommended_api: "messages"
+        chat_completions_translated: false
+        pricing: {input_per_m: 10.00, output_per_m: 50.00}
+        allowances: {goat: null, pro: null, max: 100}
+        hermes_status: "messages_only"
+        hermes_role: "specialist"
+        gate_tier: "T5"
+        notes: "Atlas #2 overall (94.4) and Terminal-Bench #2 (65.8%); Max-only ($100+ plan) and /v1/messages-only."
+      - id: "claude-opus-5-5"
+        name: "Claude Opus 5.5"
+        canonical_id: "anthropic/claude-opus-5-5"
+        match_keys: ["claude opus 5.5", "opus 5.5"]
+        kind: "chat"
+        tools: true
+        reasoning: true
+        open_weights: false
+        zdr: false
+        recommended_api: "messages"
+        chat_completions_translated: false
+        pricing: {input_per_m: 5.00, output_per_m: 25.00}
+        allowances: {goat: null, pro: null, max: 100}
+        hermes_status: "messages_only"
+        hermes_role: "specialist"
+        gate_tier: "T5"
+        notes: "Atlas #5 overall (87.6) and Terminal-Bench #2 (65.8%); Max-only and /v1/messages-only."
+      - id: "google/gemini-4-argon"
+        name: "Gemini 4 Argon"
+        canonical_id: "google/gemini-4-argon"
+        kind: "chat"
+        tools: true
+        reasoning: true
+        open_weights: false
+        zdr: false
+        recommended_api: "chat-completions"
+        chat_completions_translated: true
+        pricing: {input_per_m: 2.00, output_per_m: 10.00}
+        allowances: {goat: null, pro: 20, max: 200}
+        hermes_status: "eligible"
+        hermes_role: "specialist"
+        gate_tier: "T4"
+        notes: "Requires $20 Pro on Command Code (included on $10 OpenCode Go), but billed at half Go's list rate ($2/$10 vs $4/$20)."
+      - id: "gpt-6.2-sol"
+        name: "GPT-6.2 Sol"
+        canonical_id: "openai/gpt-6.2-sol"
+        kind: "chat"
+        tools: true
+        reasoning: true
+        open_weights: false
+        zdr: false
+        recommended_api: "chat-completions"
+        chat_completions_translated: true
+        pricing: {input_per_m: 1.75, output_per_m: 14.00}
+        allowances: {goat: null, pro: 20, max: 200}
+        hermes_status: "eligible"
+        hermes_role: "specialist"
+        gate_tier: "T4"
+        notes: "Atlas 71.3 (#12), Terminal-Bench 61.5% (#7), and $0.56 AA $/task — standout Pro ($20) coding specialist."
+      - id: "gpt-6.1-terra"
+        name: "GPT-6.1 Terra"
+        canonical_id: "openai/gpt-6.1-terra"
+        kind: "chat"
+        tools: true
+        reasoning: true
+        open_weights: false
+        zdr: false
+        recommended_api: "chat-completions"
+        chat_completions_translated: true
+        pricing: {input_per_m: 0.75, output_per_m: 4.50}
+        allowances: {goat: null, pro: 20, max: 200}
+        hermes_status: "eligible"
+        hermes_role: "both"
+        gate_tier: "T3"
+        notes: "Atlas Value Frontier pick (65.5 #16, TB 53.3%, $0.25 AA $/task) unlocked on Pro."
+      - id: "claude-sonnet-5-5"
+        name: "Claude Sonnet 5.5"
+        canonical_id: "anthropic/claude-sonnet-5-5"
+        match_keys: ["claude sonnet 5.5", "sonnet 5.5"]
+        kind: "chat"
+        tools: true
+        reasoning: true
+        open_weights: false
+        zdr: false
+        recommended_api: "messages"
+        chat_completions_translated: false
+        pricing: {input_per_m: 3.00, output_per_m: 15.00}
+        allowances: {goat: 10, pro: 20, max: 200}
+        hermes_status: "messages_only"
+        hermes_role: "specialist"
+        gate_tier: "T4"
+        notes: "Terminal-Bench #5 (63.9%) and Atlas 63.0 (#17); included even on $10 GOAT ($10 cap), /v1/messages-only."
+      - id: "moonshotai/Kimi-K3.1-Pro"
+        name: "Kimi K3.1 Pro"
+        canonical_id: "moonshotai/kimi-k3.1-pro"
+        kind: "chat"
+        tools: true
+        reasoning: true
+        open_weights: true
+        zdr: true
+        recommended_api: "chat-completions"
+        chat_completions_translated: true
+        pricing: {input_per_m: 2.00, output_per_m: 10.00}
+        allowances: {goat: 20, pro: 30, max: 200}
+        hermes_status: "eligible"
+        hermes_role: "specialist"
+        gate_tier: "T4"
+        notes: "$20 cap on GOAT ($30 Pro) vs $60 on OpenCode Go."
+      - id: "alibaba/qwen4-max"
+        name: "Qwen4 Max"
+        canonical_id: "alibaba/qwen4-max"
+        kind: "chat"
+        tools: true
+        reasoning: true
+        open_weights: false
+        zdr: true
+        recommended_api: "chat-completions"
+        chat_completions_translated: true
+        pricing: {input_per_m: 1.50, output_per_m: 4.50}
+        allowances: {goat: 15, pro: 25, max: 200}
+        hermes_status: "eligible"
+        hermes_role: "specialist"
+        gate_tier: "T4"
+        notes: "Matches OpenCode Go's $15 cap on GOAT ($25 on Pro)."
+      - id: "z-ai/glm-5.4"
+        name: "GLM-5.4"
+        canonical_id: "zhipuai/glm-5.4"
+        kind: "chat"
+        tools: true
+        reasoning: true
+        open_weights: false
+        zdr: true
+        recommended_api: "chat-completions"
+        chat_completions_translated: true
+        pricing: {input_per_m: 1.40, output_per_m: 4.40}
+        allowances: {goat: 15, pro: 25, max: 200}
+        hermes_status: "eligible"
+        hermes_role: "specialist"
+        gate_tier: "T4"
+        notes: "$15 cap on GOAT ($25 Pro)."
+      - id: "deepseek/deepseek-v4.1-flash"
+        name: "DeepSeek V4.1 Flash 1017"
+        canonical_id: "deepseek/deepseek-v4.1-flash-1017"
+        kind: "chat"
+        tools: true
+        reasoning: true
+        open_weights: true
+        zdr: true
+        recommended_api: "chat-completions"
+        chat_completions_translated: true
+        pricing: {input_per_m: 0.30, output_per_m: 1.20}
+        allowances: {goat: 100, pro: 110, max: 400}
+        hermes_status: "eligible"
+        hermes_role: "routine"
+        gate_tier: "T1"
+        notes: "Matches OpenCode Go's $100 cap on GOAT ($110 on Pro)."
+      - id: "z-ai/glm-5.3-flash"
+        name: "GLM-5.3-Flash"
+        canonical_id: "zhipuai/glm-5.3-flash"
+        kind: "chat"
+        tools: true
+        reasoning: true
+        open_weights: true
+        zdr: true
+        recommended_api: "chat-completions"
+        chat_completions_translated: true
+        pricing: {input_per_m: 0.15, output_per_m: 0.50}
+        allowances: {goat: 100, pro: 110, max: 400}
+        hermes_status: "eligible"
+        hermes_role: "routine"
+        gate_tier: "T1"
+        notes: "67% higher allowance on GOAT ($100) than on OpenCode Go ($60)."
+      - id: "inclusionai/ling-3.1-flash-1019"
+        name: "Ling 3.1 Flash 1019"
+        canonical_id: "inclusionai/ling-3.1-flash-1019"
+        kind: "chat"
+        tools: true
+        reasoning: true
+        open_weights: true
+        zdr: true
+        recommended_api: "chat-completions"
+        chat_completions_translated: true
+        pricing: {input_per_m: 0.20, output_per_m: 0.80}
+        allowances: {goat: 100, pro: 110, max: 400}
+        hermes_status: "eligible"
+        hermes_role: "routine"
+        gate_tier: "T1"
+        notes: "Command Code exclusive vs Go ($100 GOAT cap; AA score 30.0)."
+      - id: "z-ai/glm-5.3"
+        name: "GLM-5.3"
+        canonical_id: "zhipuai/glm-5.3"
+        kind: "chat"
+        tools: true
+        reasoning: true
+        open_weights: true
+        zdr: true
+        recommended_api: "chat-completions"
+        chat_completions_translated: true
+        pricing: {input_per_m: 1.40, output_per_m: 4.40}
+        allowances: {goat: 70, pro: 80, max: 300}
+        hermes_status: "eligible"
+        hermes_role: "both"
+        gate_tier: "T2"
+        notes: "$70 cap on GOAT ($80 Pro) vs $200 on OpenCode Go."
+      - id: "google/gemini-3.8-flash"
+        name: "Gemini 3.8 Flash"
+        canonical_id: "google/gemini-3.8-flash"
+        kind: "chat"
+        tools: true
+        reasoning: true
+        open_weights: false
+        zdr: false
+        recommended_api: "chat-completions"
+        chat_completions_translated: true
+        pricing: {input_per_m: 0.50, output_per_m: 3.00}
+        allowances: {goat: 40, pro: 50, max: 200}
+        hermes_status: "eligible"
+        hermes_role: "both"
+        gate_tier: "T2"
+        notes: "Atlas 52.4 (#22, TB 18.2%); included on $10 GOAT ($40 cap), absent from OpenCode Go."
+      - id: "thinkingmachines/inkling-2-small"
+        name: "Inkling 2 Small"
+        canonical_id: "thinkingmachines/inkling-2-small"
+        match_keys: ["inkling 2 small", "inkling small 2"]
+        kind: "chat"
+        tools: true
+        reasoning: true
+        open_weights: true
+        zdr: true
+        recommended_api: "chat-completions"
+        chat_completions_translated: true
+        pricing: {input_per_m: 0.30, output_per_m: 0.90}
+        allowances: {goat: 20, pro: 30, max: 200}
+        hermes_status: "eligible"
+        hermes_role: "both"
+        gate_tier: "T3"
+        notes: "3-evaluator coverage (Atlas 32.5 #32, LiveBench 62.8) absent from OpenCode Go."
+      - id: "mistralai/mistral-large-4"
+        name: "Mistral Large 4"
+        canonical_id: "mistralai/mistral-large-4"
+        kind: "chat"
+        tools: true
+        reasoning: true
+        open_weights: true
+        zdr: true
+        recommended_api: "chat-completions"
+        chat_completions_translated: true
+        pricing: {input_per_m: 0.80, output_per_m: 2.40}
+        allowances: {goat: 20, pro: 30, max: 200}
+        hermes_status: "eligible"
+        hermes_role: "both"
+        gate_tier: "T3"
+        notes: "Atlas 16.3 (#39) and 27.6% Terminal-Bench; absent from OpenCode Go."
+      - id: "tencent/hy4-flash"
+        name: "Hy4 flash"
+        canonical_id: "tencent/hy4-flash"
+        match_keys: ["hy4 flash", "tencent hy4 flash"]
+        kind: "chat"
+        tools: true
+        reasoning: true
+        open_weights: true
+        zdr: true
+        recommended_api: "chat-completions"
+        chat_completions_translated: true
+        pricing: {input_per_m: 0.07, output_per_m: 0.281}
+        allowances: {goat: 15, pro: 25, max: 200}
+        hermes_status: "eligible"
+        hermes_role: "routine"
+        gate_tier: "T0"
+        notes: "Only $15 cap on GOAT vs $100 on OpenCode Go."
+      - id: "reflection/beam-contributor:free"
+        name: "Beam Contributor (:free)"
+        canonical_id: "reflection/beam-1.0-501b-a23b"
+        match_keys: ["beam 1.0", "beam 1.0 501b a23b"]
+        kind: "chat"
+        tools: true
+        reasoning: true
+        open_weights: true
+        zdr: false
+        training: true
+        recommended_api: "chat-completions"
+        chat_completions_translated: true
+        pricing: {input_per_m: 0, output_per_m: 0}
+        allowances: {goat: "unlimited", pro: "unlimited", max: "unlimited"}
+        hermes_status: "privacy_opt_in"
+        hermes_role: "routine"
+        gate_tier: "T0"
+        notes: "Works over external Provider API up to 1,000 req/day (unlike OpenCode Go's CLI-only zero-price models); shares prompts."
+
+  synthetic:
+    label: "Synthetic"
+    vendor: "Synthetic (synthetic.new)"
+    subscription: true
+    url: "https://synthetic.new/pricing"
+    docs_url: "https://dev.synthetic.new/docs/api/models"
+    models_endpoint: "https://api.synthetic.new/v1/models"
+    api_base: "https://api.synthetic.new/v1"
+    protocols: ["openai_chat", "anthropic_messages"]
+    protocol_translation: true
+    live_usage_api: "https://api.synthetic.new/v1/quotas"
+    window_policy: "Weekly regenerating pool (+2% every 202 min — no 5-hour lockout) · Big ($90+) adds zero-quota Infinite mode"
+    privacy_summary: "Strict private-datacenter ZDR (never trains or logs prompts); unquantized open weights"
+    catalog_counts:
+      total: 9
+      chat: 8
+      embedding: 1
+    plans:
+      - id: "go"
+        label: "Go"
+        monthly_usd: 9
+        api_eligible: true
+        headline_cap: "$22.50/wk credit pool (regenerates +2% / 202m)"
+      - id: "standard"
+        label: "Standard"
+        monthly_usd: 30
+        api_eligible: true
+        headline_cap: "$75/wk regenerating credit pool · 5 concurrent"
+      - id: "big"
+        label: "Big"
+        monthly_usd: 90
+        api_eligible: true
+        headline_cap: "$225/wk pool + Infinite zero-quota slow DeepSeek-V4.1-Flash-1017 + Fast 2x mode"
+      - id: "bigger"
+        label: "Bigger"
+        monthly_usd: 300
+        api_eligible: true
+        headline_cap: "$750/wk regenerating pool + Infinite & Fast modes"
+    autorouter_assessment:
+      verdict: "Best ZDR continuous-regen open pool (no 5h lockouts)"
+      hermes_status: "confirm_allowance"
+      hermes_confirm_allowance: true
+      hermes_recommended_routine: "hf:deepseek-ai/DeepSeek-V4.1-Flash-1017"
+      hermes_alt_routine: "hf:zai-org/GLM-5.3-Flash"
+      hermes_recommended_specialist: "hf:moonshotai/Kimi-K3.1-Pro"
+      hermes_alt_specialist: "hf:zai-org/GLM-5.3"
+      gate_router_ladder:
+        T0: ["hf:thinkingmachines/Inkling-2-Mini"]
+        T1: ["hf:zai-org/GLM-5.3-Flash", "hf:deepseek-ai/DeepSeek-V4.1-Flash-1017"]
+        T2: ["hf:Qwen/Qwen3.8-27B"]
+        T3: ["hf:zai-org/GLM-5.3"]
+        T4: ["hf:moonshotai/Kimi-K3.1-Pro"]
+        T5: ["hf:moonshotai/Kimi-K3.1-Pro"]
+      strengths:
+        - "Continuous +2% / 202m weekly quota regeneration avoids 5-hour hard lockouts during long coding sessions"
+        - "Big ($90) Infinite mode runs DeepSeek-V4.1-Flash-1017 at zero quota cost for background routine tasks"
+        - "Explicitly welcomes OpenCode, Hermes, and custom scripts with strict private-datacenter ZDR"
+      caveats:
+        - "Small 8-model chat roster; capability ceiling stops at Kimi K3.1 Pro (Atlas 68.3, no Gemini 4 / Claude / GPT-6)"
+        - "Pinned hf: model IDs can return 404 when Synthetic rotates hardware; syn:small:text / syn:large:text aliases hedge rotation"
+    models:
+      - id: "hf:moonshotai/Kimi-K3.1-Pro"
+        name: "Kimi K3.1 Pro"
+        canonical_id: "moonshotai/kimi-k3.1-pro"
+        kind: "chat"
+        tools: true
+        reasoning: true
+        open_weights: true
+        zdr: true
+        recommended_api: "chat-completions"
+        chat_completions_translated: true
+        pricing: {input_per_m: 1.20, output_per_m: 4.00}
+        allowances: {go: "shared_weekly", standard: "shared_weekly", big: "shared_weekly"}
+        hermes_status: "eligible"
+        hermes_role: "specialist"
+        gate_tier: "T4"
+        notes: "Top specialist in Synthetic (Atlas 68.3, Terminal-Bench 59.7%)."
+      - id: "hf:zai-org/GLM-5.3"
+        name: "GLM-5.3"
+        canonical_id: "zhipuai/glm-5.3"
+        kind: "chat"
+        tools: true
+        reasoning: true
+        open_weights: true
+        zdr: true
+        recommended_api: "chat-completions"
+        chat_completions_translated: true
+        pricing: {input_per_m: 0.90, output_per_m: 2.70}
+        allowances: {go: "shared_weekly", standard: "shared_weekly", big: "shared_weekly"}
+        hermes_status: "eligible"
+        hermes_role: "both"
+        gate_tier: "T3"
+        notes: "Unquantized ZDR GLM-5.3 (41.2% Terminal-Bench, 1481 Arena Elo)."
+      - id: "hf:deepseek-ai/DeepSeek-V4.1-Flash-1017"
+        name: "DeepSeek V4.1 Flash 1017"
+        canonical_id: "deepseek/deepseek-v4.1-flash-1017"
+        kind: "chat"
+        tools: true
+        reasoning: true
+        open_weights: true
+        zdr: true
+        recommended_api: "chat-completions"
+        chat_completions_translated: true
+        pricing: {input_per_m: 0.30, output_per_m: 0.90}
+        allowances: {go: "shared_weekly", standard: "shared_weekly", big: "infinite_eligible"}
+        hermes_status: "eligible"
+        hermes_role: "routine"
+        gate_tier: "T1"
+        notes: "Supports zero-quota infinite: prefix on Big ($90+) with streaming enabled."
+      - id: "hf:zai-org/GLM-5.3-Flash"
+        name: "GLM-5.3-Flash"
+        canonical_id: "zhipuai/glm-5.3-flash"
+        kind: "chat"
+        tools: true
+        reasoning: true
+        open_weights: true
+        zdr: true
+        recommended_api: "chat-completions"
+        chat_completions_translated: true
+        pricing: {input_per_m: 0.15, output_per_m: 0.50}
+        allowances: {go: "shared_weekly", standard: "shared_weekly", big: "shared_weekly"}
+        hermes_status: "eligible"
+        hermes_role: "routine"
+        gate_tier: "T1"
+        notes: "Low-burn routine model on Synthetic Go ($9)."
+      - id: "hf:Qwen/Qwen3.8-27B"
+        name: "Qwen3.8-27B"
+        canonical_id: "alibaba/qwen3.8-27b"
+        kind: "chat"
+        tools: true
+        reasoning: true
+        open_weights: true
+        zdr: true
+        recommended_api: "chat-completions"
+        chat_completions_translated: true
+        pricing: {input_per_m: 0.25, output_per_m: 0.75}
+        allowances: {go: "shared_weekly", standard: "shared_weekly", big: "shared_weekly"}
+        hermes_status: "eligible"
+        hermes_role: "routine"
+        gate_tier: "T2"
+        notes: "Dense 27B open model (Atlas 20.3 #36)."
+      - id: "hf:thinkingmachines/Inkling-2-Mini"
+        name: "Inkling 2 Mini"
+        canonical_id: "thinkingmachines/inkling-2-mini"
+        kind: "chat"
+        tools: true
+        reasoning: true
+        open_weights: true
+        zdr: true
+        recommended_api: "chat-completions"
+        chat_completions_translated: true
+        pricing: {input_per_m: 0.10, output_per_m: 0.30}
+        allowances: {go: "shared_weekly", standard: "shared_weekly", big: "shared_weekly"}
+        hermes_status: "eligible"
+        hermes_role: "routine"
+        gate_tier: "T0"
+        notes: "3-evaluator compact model (Atlas 16.3 #39, LiveBench 54.9)."
+      - id: "hf:openai/gpt-oss-120b"
+        name: "gpt-oss-120b"
+        canonical_id: "openai/gpt-oss-120b"
+        kind: "chat"
+        tools: true
+        reasoning: true
+        open_weights: true
+        zdr: true
+        recommended_api: "chat-completions"
+        chat_completions_translated: true
+        pricing: {input_per_m: 0.15, output_per_m: 0.60}
+        allowances: {go: "shared_weekly", standard: "shared_weekly", big: "shared_weekly"}
+        hermes_status: "eligible"
+        hermes_role: "routine"
+        gate_tier: "T0"
+        notes: "Legacy open-weight baseline (Atlas -1.2 #47)."
+
+  ollama_cloud:
+    label: "Ollama Cloud"
+    vendor: "Ollama"
+    subscription: true
+    url: "https://ollama.com/pricing"
+    docs_url: "https://ollama.com/blog/transparent-pricing"
+    models_endpoint: "https://ollama.com/api/tags"
+    api_base: "https://ollama.com/v1"
+    protocols: ["openai_chat", "anthropic_messages"]
+    protocol_translation: true
+    live_usage_api: null
+    window_policy: "Monthly credit pool only ($60 on $20 Pro, $300 on $100 Max) — NO 5-hour or weekly caps · 3 / 10 concurrent"
+    privacy_summary: "US/EU NVIDIA Cloud Providers with contractual no-logging, no-training ZDR"
+    catalog_counts:
+      total: 26
+      chat: 26
+    plans:
+      - id: "pro"
+        label: "Pro"
+        monthly_usd: 20
+        api_eligible: true
+        headline_cap: "$60/mo open-model usage pool (3x fee) · 3 concurrent · zero 5h/wk caps"
+      - id: "max"
+        label: "Max"
+        monthly_usd: 100
+        api_eligible: true
+        headline_cap: "$300/mo open-model usage pool (3x fee) · 10 concurrent · zero 5h/wk caps"
+    autorouter_assessment:
+      verdict: "Best burst-friendly open pool (zero 5-hour or weekly throttles)"
+      hermes_status: "confirm_allowance"
+      hermes_confirm_allowance: true
+      hermes_recommended_routine: "mimo-v2.6-flash"
+      hermes_alt_routine: "deepseek-v4.1-flash"
+      hermes_recommended_specialist: "kimi-k3.1-pro"
+      hermes_alt_specialist: "glm-5.4"
+      gate_router_ladder:
+        T0: ["beam", "mimo-v2.6-flash"]
+        T1: ["glm-5.3-flash", "deepseek-v4.1-flash"]
+        T2: ["minimax-m3.1-flash", "hy4"]
+        T3: ["mimo-v2.6-pro", "inkling-2-small"]
+        T4: ["glm-5.4", "glm-5.3"]
+        T5: ["kimi-k3.1-pro"]
+      strengths:
+        - "Eliminates 5-hour and weekly lockouts completely — all $60/$300 monthly credits can be burned in a single sprint"
+        - "50% off-peak token discount on DeepSeek models outside 12:00–18:00 UTC weekdays"
+        - "Built-in `ollama launch opencode` and `ollama launch hermes` wiring with US/EU ZDR"
+      caveats:
+        - "Flat 3x monthly pool ($60 on $20 Pro) offers less total volume than OpenCode Go's boosted $100–$200 model allowances"
+        - "Open-weight models only (peaks at Kimi K3.1 Pro, Atlas 68.3) and 3-request concurrency cap on Pro"
+    models:
+      - id: "kimi-k3.1-pro"
+        name: "Kimi K3.1 Pro"
+        canonical_id: "moonshotai/kimi-k3.1-pro"
+        kind: "chat"
+        tools: true
+        reasoning: true
+        open_weights: true
+        zdr: true
+        recommended_api: "chat-completions"
+        chat_completions_translated: true
+        pricing: {input_per_m: 2.00, output_per_m: 10.00}
+        allowances: {pro: 60, max: 300}
+        hermes_status: "eligible"
+        hermes_role: "specialist"
+        gate_tier: "T5"
+        notes: "Shares the $60/$300 monthly pool with no 5h cap."
+      - id: "glm-5.4"
+        name: "GLM-5.4"
+        canonical_id: "zhipuai/glm-5.4"
+        kind: "chat"
+        tools: true
+        reasoning: true
+        open_weights: false
+        zdr: true
+        recommended_api: "chat-completions"
+        chat_completions_translated: true
+        pricing: {input_per_m: 1.40, output_per_m: 4.40}
+        allowances: {pro: 60, max: 300}
+        hermes_status: "eligible"
+        hermes_role: "specialist"
+        gate_tier: "T4"
+        notes: "Up to $60/mo usable on GLM-5.4 in a single sprint (vs $15 cap on $10 Go)."
+      - id: "deepseek-v4.1-flash"
+        name: "DeepSeek V4.1 Flash 1017"
+        canonical_id: "deepseek/deepseek-v4.1-flash-1017"
+        kind: "chat"
+        tools: true
+        reasoning: true
+        open_weights: true
+        zdr: true
+        recommended_api: "chat-completions"
+        chat_completions_translated: true
+        pricing: {input_per_m: 0.15, output_per_m: 0.60}
+        allowances: {pro: 60, max: 300}
+        hermes_status: "eligible"
+        hermes_role: "routine"
+        gate_tier: "T1"
+        notes: "50% off-peak discount outside 12:00–18:00 UTC weekdays."
+      - id: "mimo-v2.6-pro"
+        name: "MiMo-V2.6-Pro"
+        canonical_id: "xiaomi/mimo-v2.6-pro"
+        kind: "chat"
+        tools: true
+        reasoning: true
+        open_weights: true
+        zdr: true
+        recommended_api: "chat-completions"
+        chat_completions_translated: true
+        pricing: {input_per_m: 0.435, output_per_m: 0.87}
+        allowances: {pro: 60, max: 300}
+        hermes_status: "eligible"
+        hermes_role: "both"
+        gate_tier: "T3"
+        notes: "High-efficiency mid-tier reasoning inside Ollama's unthrottled monthly pool."
+      - id: "mimo-v2.6-flash"
+        name: "MiMo-V2.6-Flash"
+        canonical_id: "xiaomi/mimo-v2.6-flash"
+        kind: "chat"
+        tools: true
+        reasoning: true
+        open_weights: true
+        zdr: true
+        recommended_api: "chat-completions"
+        chat_completions_translated: true
+        pricing: {input_per_m: 0.14, output_per_m: 0.28}
+        allowances: {pro: 60, max: 300}
+        hermes_status: "eligible"
+        hermes_role: "routine"
+        gate_tier: "T0"
+        notes: "Ideal low-burn Hermes routine slot on Ollama Cloud."
+
+  zai_coding:
+    label: "Z.ai GLM Coding Plan"
+    vendor: "Z.ai (Zhipu)"
+    subscription: true
+    url: "https://docs.z.ai/devpack/overview"
+    docs_url: "https://docs.z.ai/devpack/faq"
+    models_endpoint: "https://api.z.ai/api/coding/paas/v4/models"
+    api_base: "https://api.z.ai/api/coding/paas/v4"
+    protocols: ["openai_chat", "anthropic_messages"]
+    protocol_translation: true
+    live_usage_api: null
+    window_policy: "5h + weekly credit windows (2k/10k Lite, 12k/60k Pro, 28k/140k Max) · 50% off-peak outside Mon–Fri 14–18 UTC+8"
+    privacy_summary: "Dedicated coding-plan endpoints; hard stop on quota exhaustion (never charges cash balance)"
+    catalog_counts:
+      total: 3
+      chat: 3
+    plans:
+      - id: "lite"
+        label: "Lite"
+        monthly_usd: 18
+        api_eligible: true
+        headline_cap: "2,000 credits / 5h · 10,000 / wk ($12.60/mo billed yearly)"
+      - id: "pro"
+        label: "Pro"
+        monthly_usd: 80
+        api_eligible: true
+        headline_cap: "12,000 credits / 5h · 60,000 / wk + Vision/Search/Reader MCPs"
+      - id: "max"
+        label: "Max"
+        monthly_usd: 168
+        api_eligible: true
+        headline_cap: "28,000 credits / 5h · 140,000 / wk (14x Lite)"
+    autorouter_assessment:
+      verdict: "Clean single-lab GLM ladder with off-peak 2x headroom"
+      hermes_status: "confirm_allowance"
+      hermes_confirm_allowance: true
+      hermes_recommended_routine: "glm-5.3-flash"
+      hermes_alt_routine: "glm-5.3"
+      hermes_recommended_specialist: "glm-5.4"
+      hermes_alt_specialist: "glm-5.3"
+      gate_router_ladder:
+        T0: ["glm-5.3-flash"]
+        T1: ["glm-5.3-flash"]
+        T2: ["glm-5.3"]
+        T3: ["glm-5.3"]
+        T4: ["glm-5.4"]
+        T5: ["glm-5.4"]
+      strengths:
+        - "GLM-5.4 burns ~33% fewer plan credits than GLM-5.3, and off-peak hours cut credit burn by 50%"
+        - "Zero overage risk (hard pause when window empties) + bundled Search/Reader/Vision MCP quotas"
+      caveats:
+        - "Single-vendor 3-model catalog peaking at GLM-5.4 (Atlas 60.1, TB 44.2%)"
+        - "ToS restricts endpoints to interactive coding harnesses (OpenCode, Claude Code, Codex, Cline) — no SaaS/bot backends"
+    models:
+      - id: "glm-5.4"
+        name: "GLM-5.4"
+        canonical_id: "zhipuai/glm-5.4"
+        kind: "chat"
+        tools: true
+        reasoning: true
+        open_weights: false
+        zdr: true
+        recommended_api: "chat-completions"
+        chat_completions_translated: true
+        pricing: {input_per_m: 1.40, output_per_m: 4.40}
+        allowances: {lite: "1.5x_glm53_pool", pro: "1.5x_glm53_pool", max: "1.5x_glm53_pool"}
+        hermes_status: "eligible"
+        hermes_role: "specialist"
+        gate_tier: "T5"
+        notes: "Flagship GLM specialist (~1.5x more requests per credit than GLM-5.3)."
+      - id: "glm-5.3"
+        name: "GLM-5.3"
+        canonical_id: "zhipuai/glm-5.3"
+        kind: "chat"
+        tools: true
+        reasoning: true
+        open_weights: true
+        zdr: true
+        recommended_api: "chat-completions"
+        chat_completions_translated: true
+        pricing: {input_per_m: 1.40, output_per_m: 4.40}
+        allowances: {lite: "base_pool", pro: "base_pool", max: "base_pool"}
+        hermes_status: "eligible"
+        hermes_role: "both"
+        gate_tier: "T3"
+        notes: "Baseline credit multiplier on Z.ai Coding Plan."
+      - id: "glm-5.3-flash"
+        name: "GLM-5.3-Flash"
+        canonical_id: "zhipuai/glm-5.3-flash"
+        kind: "chat"
+        tools: true
+        reasoning: true
+        open_weights: true
+        zdr: true
+        recommended_api: "chat-completions"
+        chat_completions_translated: true
+        pricing: {input_per_m: 0.15, output_per_m: 0.50}
+        allowances: {lite: "3x_glm53_pool", pro: "3x_glm53_pool", max: "3x_glm53_pool"}
+        hermes_status: "eligible"
+        hermes_role: "routine"
+        gate_tier: "T1"
+        notes: "~3x credit headroom relative to GLM-5.3; ideal routine slot."
+
+  minimax_m_plan:
+    label: "MiniMax M Plan"
+    vendor: "MiniMax"
+    subscription: true
+    url: "https://platform.minimax.io/docs/guides/pricing-token-plan"
+    docs_url: "https://platform.minimax.io/docs/m-plan/faq"
+    models_endpoint: "https://api.minimax.io/v1/models"
+    api_base: "https://api.minimax.io/v1"
+    protocols: ["openai_chat", "anthropic_messages"]
+    protocol_translation: true
+    live_usage_api: null
+    window_policy: "MiniMax M4 uses weekly-only cap (no 5h throttle) · MiniMax M3.1 Flash uses 5h + weekly caps"
+    privacy_summary: "Dedicated M Plan Subscription Key works directly in OpenCode, Claude Code, and Codex"
+    catalog_counts:
+      total: 3
+      chat: 2
+    plans:
+      - id: "go"
+        label: "Go"
+        monthly_usd: 22
+        api_eligible: true
+        headline_cap: "Base weekly M4 + 5h/weekly M3.1 Flash token windows"
+      - id: "explore"
+        label: "Explore"
+        monthly_usd: 55
+        api_eligible: true
+        headline_cap: "3x Go token windows + multimodal H3 quotas"
+      - id: "build"
+        label: "Build"
+        monthly_usd: 132
+        api_eligible: true
+        headline_cap: "7.5x Go token windows"
+    autorouter_assessment:
+      verdict: "Focused 2-tier MiniMax pair (weekly-only M4 specialist)"
+      hermes_status: "confirm_allowance"
+      hermes_confirm_allowance: true
+      hermes_recommended_routine: "MiniMax-M3.1-Flash"
+      hermes_alt_routine: "MiniMax-M3.1-Flash"
+      hermes_recommended_specialist: "MiniMax-M4"
+      hermes_alt_specialist: "MiniMax-M4"
+      gate_router_ladder:
+        T0: ["MiniMax-M3.1-Flash"]
+        T1: ["MiniMax-M3.1-Flash"]
+        T2: ["MiniMax-M3.1-Flash"]
+        T3: ["MiniMax-M3.1-Flash"]
+        T4: ["MiniMax-M4"]
+        T5: ["MiniMax-M4"]
+      strengths:
+        - "MiniMax M4 (LiveBench 73.0, #15) has NO 5-hour rolling cap — governed only by weekly quota"
+        - "Clean 2-model routine/specialist split (M3.1 Flash Atlas 43.1 -> M4 LiveBench 73.0)"
+      caveats:
+        - "Narrow single-vendor roster ($22 entry vs $10 multi-vendor OpenCode Go / Command Code GOAT)"
+    models:
+      - id: "MiniMax-M4"
+        name: "MiniMax M4"
+        canonical_id: "minimax/MiniMax-M4"
+        kind: "chat"
+        tools: true
+        reasoning: true
+        open_weights: false
+        zdr: true
+        recommended_api: "chat-completions"
+        chat_completions_translated: true
+        pricing: {input_per_m: 0.80, output_per_m: 3.10}
+        allowances: {go: "weekly_pool", explore: "3x_weekly", build: "7.5x_weekly"}
+        hermes_status: "eligible"
+        hermes_role: "specialist"
+        gate_tier: "T5"
+        notes: "Weekly-only quota window (no 5-hour throttle); LiveBench 73.0 (#15)."
+      - id: "MiniMax-M3.1-Flash"
+        name: "MiniMax M3.1 Flash"
+        canonical_id: "minimax/MiniMax-M3.1-Flash"
+        kind: "chat"
+        tools: true
+        reasoning: true
+        open_weights: true
+        zdr: true
+        recommended_api: "chat-completions"
+        chat_completions_translated: true
+        pricing: {input_per_m: 0.15, output_per_m: 0.60}
+        allowances: {go: "5h_and_weekly", explore: "3x_pool", build: "7.5x_pool"}
+        hermes_status: "eligible"
+        hermes_role: "routine"
+        gate_tier: "T1"
+        notes: "Atlas 43.1 (#27) routine tier."
+
+  alibaba_coding:
+    label: "Alibaba Coding Plan"
+    vendor: "Alibaba Cloud Model Studio"
+    subscription: true
+    url: "https://docs.modelstudio.console.alibabacloud.com/en/model-studio/coding-plan"
+    docs_url: "https://docs.modelstudio.console.alibabacloud.com/en/model-studio/coding-plan"
+    models_endpoint: "https://coding-intl.dashscope.aliyuncs.com/v1/models"
+    api_base: "https://coding-intl.dashscope.aliyuncs.com/v1"
+    protocols: ["openai_chat", "anthropic_messages"]
+    protocol_translation: true
+    live_usage_api: null
+    window_policy: "Request-metered (not token-metered): 6,000 req / 5h · 45,000 / wk · 90,000 / mo (Lite plan discontinued)"
+    privacy_summary: "Dedicated coding-intl.dashscope endpoint; interactive CLI/IDE harnesses only (account ban risk for automation)"
+    catalog_counts:
+      total: 8
+      chat: 8
+    plans:
+      - id: "pro"
+        label: "Pro"
+        monthly_usd: 50
+        api_eligible: true
+        headline_cap: "6,000 req / 5h · 45,000 req / wk · 90,000 req / mo"
+    autorouter_assessment:
+      verdict: "High request quota for long contexts, but lags 1 generation on models"
+      hermes_status: "confirm_allowance"
+      hermes_confirm_allowance: true
+      hermes_recommended_routine: "qwen3.6-plus"
+      hermes_alt_routine: "MiniMax-M2.5"
+      hermes_recommended_specialist: "qwen3.7-plus"
+      hermes_alt_specialist: "glm-5"
+      gate_router_ladder:
+        T0: ["qwen3.5-plus"]
+        T1: ["MiniMax-M2.5"]
+        T2: ["qwen3.6-plus"]
+        T3: ["kimi-k2.5", "glm-5"]
+        T4: ["qwen3.7-plus"]
+        T5: ["qwen3.7-plus"]
+      strengths:
+        - "Per-request metering (90k req/mo) favors huge 1M-context repo prompts that would burn dollar-metered plans fast"
+        - "Explicitly documents Hermes Agent and OpenCode configuration"
+      caveats:
+        - "Lineup trails OpenCode Go by a full generation (no Qwen4 Max, Qwen3.8 Max, Kimi K3.1 Pro, or GLM-5.3/5.4)"
+        - "$50/mo entry price (Lite closed to new users) and strict interactive-only anti-automation enforcement"
+    models:
+      - id: "qwen3.7-plus"
+        name: "Qwen3.7 Plus"
+        canonical_id: "alibaba/qwen3.7-plus"
+        kind: "chat"
+        tools: true
+        reasoning: true
+        open_weights: false
+        zdr: true
+        recommended_api: "chat-completions"
+        chat_completions_translated: true
+        pricing: {input_per_m: 0.40, output_per_m: 1.60}
+        allowances: {pro: "90k_req_mo"}
+        hermes_status: "eligible"
+        hermes_role: "specialist"
+        gate_tier: "T4"
+        notes: "Top model in Alibaba Coding Plan (Arena 1455 Elo); already included at $60 cap on $10 OpenCode Go."
+      - id: "glm-5"
+        name: "GLM-5"
+        canonical_id: "zhipuai/glm-5"
+        kind: "chat"
+        tools: true
+        reasoning: true
+        open_weights: true
+        zdr: true
+        recommended_api: "chat-completions"
+        chat_completions_translated: true
+        pricing: {input_per_m: 1.00, output_per_m: 3.20}
+        allowances: {pro: "90k_req_mo"}
+        hermes_status: "eligible"
+        hermes_role: "both"
+        gate_tier: "T3"
+        notes: "Older GLM-5 generation (Arena 1457 Elo vs GLM-5.4 Atlas 60.1)."
+      - id: "kimi-k2.5"
+        name: "Kimi K2.5"
+        canonical_id: "moonshotai/kimi-k2.5"
+        kind: "chat"
+        tools: true
+        reasoning: true
+        open_weights: true
+        zdr: true
+        recommended_api: "chat-completions"
+        chat_completions_translated: true
+        pricing: {input_per_m: 0.60, output_per_m: 3.00}
+        allowances: {pro: "90k_req_mo"}
+        hermes_status: "eligible"
+        hermes_role: "both"
+        gate_tier: "T3"
+        notes: "Prior Moonshot generation (Arena 1440 Elo vs Kimi K3.1 Pro Atlas 68.3 #14)."
+      - id: "MiniMax-M2.5"
+        name: "MiniMax M2.5"
+        canonical_id: "minimax/MiniMax-M2.5"
+        kind: "chat"
+        tools: true
+        reasoning: true
+        open_weights: true
+        zdr: true
+        recommended_api: "chat-completions"
+        chat_completions_translated: true
+        pricing: {input_per_m: 0.30, output_per_m: 1.20}
+        allowances: {pro: "90k_req_mo"}
+        hermes_status: "eligible"
+        hermes_role: "routine"
+        gate_tier: "T1"
+        notes: "Prior MiniMax generation (Arena 1391 Elo vs M3.1 Flash Atlas 43.1 & M4 LiveBench 73.0)."
+
+  chutes_payg:
+    label: "Chutes.ai (PAYG ref.)"
+    vendor: "Chutes (Bittensor SN64)"
+    subscription: false
+    url: "https://chutes.ai/pricing"
+    docs_url: "https://chutes.ai/pricing"
+    models_endpoint: "https://llm.chutes.ai/v1/models"
+    api_base: "https://llm.chutes.ai/v1"
+    protocols: ["openai_chat"]
+    protocol_translation: false
+    live_usage_api: null
+    window_policy: "No monthly subscription — strictly metered pay-per-token (PAYG) + optional TEE confidential compute"
+    privacy_summary: "Decentralized open-weight miners; TEE-attested chutes available for confidential workloads"
+    catalog_counts:
+      total: 40
+      chat: 35
+    plans:
+      - id: "payg"
+        label: "Pay-As-You-Go"
+        monthly_usd: 0
+        api_eligible: true
+        headline_cap: "Metered $/1M tokens only — excluded by AutoRouter subscription-only policy"
+    autorouter_assessment:
+      verdict: "Not a subscription (excluded by AutoRouter included-only policy; useful as PAYG/TEE overflow)"
+      hermes_status: "excluded_metered"
+      hermes_confirm_allowance: false
+      hermes_recommended_routine: null
+      hermes_alt_routine: null
+      hermes_recommended_specialist: null
+      hermes_alt_specialist: null
+      gate_router_ladder: {}
+      strengths:
+        - "Zero fixed monthly commitment, low per-token open-weight rates (e.g., Qwen4-Max, GLM-5.3, DeepSeek V4.1 Flash), and TEE compute"
+      caveats:
+        - "Billing is purely metered (`billing=metered`), so Autorouter's `policy.py` rightly blocks it from included-subscription routing"
+    models:
+      - id: "Qwen/Qwen4-Max-TEE"
+        name: "Qwen4 Max"
+        canonical_id: "alibaba/qwen4-max"
+        kind: "chat"
+        tools: true
+        reasoning: true
+        open_weights: false
+        zdr: true
+        recommended_api: "chat-completions"
+        chat_completions_translated: true
+        pricing: {input_per_m: 1.20, output_per_m: 3.80}
+        allowances: {payg: "metered"}
+        hermes_status: "excluded_metered"
+        hermes_role: "excluded"
+        gate_tier: null
+        notes: "Metered PAYG TEE reference rate; excluded by subscription-only router policy."
+      - id: "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+        name: "DeepSeek V4.1 Flash 1017"
+        canonical_id: "deepseek/deepseek-v4.1-flash-1017"
+        kind: "chat"
+        tools: true
+        reasoning: true
+        open_weights: true
+        zdr: true
+        recommended_api: "chat-completions"
+        chat_completions_translated: true
+        pricing: {input_per_m: 0.14, output_per_m: 0.55}
+        allowances: {payg: "metered"}
+        hermes_status: "excluded_metered"
+        hermes_role: "excluded"
+        gate_tier: null
+        notes: "Metered PAYG overflow reference."

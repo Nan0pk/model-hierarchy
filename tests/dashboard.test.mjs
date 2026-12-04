@@ -374,3 +374,91 @@ test('per-board freshness windows match each publisher cadence', () => {
   assert.equal(boardFreshness({...board, freshness: undefined}, policy, now), 'stale');
   assert.equal(boardFreshness({...board, freshness: {warn_after_days: 3, expire_after_days: 10}}, policy, now), 'expired');
 });
+
+test('published subscriptions.json matches live client reconcileSubscriptions and clears expired boards', async () => {
+  const leaderboards = JSON.parse(await readFile(new URL('../output/leaderboards.json', import.meta.url), 'utf8'));
+  const published = JSON.parse(await readFile(new URL('../output/subscriptions.json', import.meta.url), 'utf8'));
+  const now = new Date('2026-12-04T12:00:00Z');
+  const atlas = atlasHierarchy(leaderboards.boards, leaderboards.freshness, false, now, leaderboards.aliases || {});
+  const live = helpers.reconcileSubscriptions(published, leaderboards, atlas, now);
+  for (const [pid, p] of Object.entries(published.providers)) {
+    const liveModels = live.providers[pid].models;
+    assert.equal(liveModels.length, p.models.length);
+    for (let i = 0; i < p.models.length; i++) {
+      const a = p.models[i].evaluation, b = liveModels[i].evaluation;
+      assert.deepEqual(
+        [b.atlas_rank, b.atlas_score, b.aa_score, b.aa_cost_per_task, b.arena_elo, b.livebench_score, b.terminal_bench_score],
+        [a.atlas_rank, a.atlas_score, a.aa_score, a.aa_cost_per_task, a.arena_elo, a.livebench_score, a.terminal_bench_score],
+        `mismatch for ${pid}:${p.models[i].id}`,
+      );
+    }
+  }
+  // When snapshots expire in the future without a rebuild, subscription scores clear rather than staying frozen.
+  const future = new Date('2028-01-01T00:00:00Z');
+  const expiredAtlas = atlasHierarchy(leaderboards.boards, leaderboards.freshness, false, future, leaderboards.aliases || {});
+  const expiredLive = helpers.reconcileSubscriptions(published, leaderboards, expiredAtlas, future);
+  assert.equal(expiredLive.providers.opencode_go.models.find(m => m.id === 'gemini-4-argon').evaluation.atlas_score, null);
+  assert.equal(expiredLive.providers.opencode_go.models.find(m => m.id === 'kimi-k3.1-pro').evaluation.terminal_bench_score, null);
+});
+
+test('subscription model filtering and sorting never turn missing scores or costs into zero', async () => {
+  const published = JSON.parse(await readFile(new URL('../output/subscriptions.json', import.meta.url), 'utf8'));
+  const goModels = published.providers.opencode_go.models;
+  assert.equal(goModels.length, 37);
+  assert.equal(helpers.selectSubscriptionModels(goModels, {filter: 'hermes_eligible'}).length, 29);
+  assert.equal(helpers.selectSubscriptionModels(goModels, {filter: 'hermes_no_training'}).length, 27);
+  assert.equal(helpers.selectSubscriptionModels(goModels, {filter: 'hermes_zdr'}).length, 22);
+  assert.equal(helpers.selectSubscriptionModels(goModels, {filter: 'auxiliary'}).length, 6);
+  const byCost = helpers.selectSubscriptionModels(goModels, {sort: 'aa_cost_per_task:asc'});
+  assert.equal(byCost[0].id, 'hy4-flash');
+  assert.equal(byCost.at(-1).evaluation.aa_cost_per_task, null);
+});
+
+test('dashboard renders interactive Subscription Routing section, cross-provider view, and escapes markup', async () => {
+  const leaderboards = JSON.parse(await readFile(new URL('../output/leaderboards.json', import.meta.url), 'utf8'));
+  const subs = JSON.parse(await readFile(new URL('../output/subscriptions.json', import.meta.url), 'utf8'));
+  subs.providers.opencode_go.models[0].notes = '<img src=x onerror="alert(1)">';
+  const html = await readFile(new URL('../dashboard/index.html', import.meta.url), 'utf8');
+  const source = await readFile(new URL('../dashboard/app.js', import.meta.url), 'utf8');
+  const dom = new JSDOM(html, {url: 'https://atlas.test/dashboard/', runScripts: 'outside-only'});
+  const win = dom.window;
+  const RealDate = Date;
+  win.Date = class extends RealDate {
+    constructor(...args) { super(...(args.length ? args : ['2026-12-04T12:00:00Z'])); }
+    static UTC(...args) { return RealDate.UTC(...args); }
+    static parse(...args) { return RealDate.parse(...args); }
+  };
+  Object.assign(win, helpers, {esc: helpers.escapeHTML, atlasHierarchy});
+  win.fetch = async url => ({
+    ok: true,
+    json: async () => url.endsWith('leaderboards.json')
+      ? structuredClone(leaderboards)
+      : url.endsWith('subscriptions.json')
+        ? structuredClone(subs)
+        : {quality: {status: 'withheld', roster_size: 8, blockers: ['Math evidence is absent.']}, cohort_size: 3},
+  });
+  win.eval(source.replace(/^import .*;$/gm, ''));
+  await new Promise(resolve => setImmediate(resolve));
+  const doc = win.document;
+
+  assert.equal(doc.querySelector('#subscriptions').hidden, false);
+  assert.equal(doc.querySelectorAll('.sub-provider-row').length, 8);
+  assert.equal(doc.querySelectorAll('#sub-table-container .sub-row').length, 37);
+  assert.match(doc.querySelector('#sub-harnesses').textContent, /Hermes AutoRouter/);
+  assert.match(doc.querySelector('#sub-harnesses').textContent, /OpenCode gate-router/);
+
+  // Expand first row and ensure untrusted notes markup is escaped as plain text.
+  doc.querySelector('.sub-model-btn').click();
+  assert.equal(doc.querySelector('#subscriptions img'), null);
+  assert.ok(doc.querySelector('.sub-detail-row'));
+
+  // Switch to Command Code and then Cross-provider compare.
+  doc.querySelector('[data-sub-provider="command_code"]').click();
+  assert.match(doc.querySelector('#sub-harnesses').textContent, /Command Code/);
+  assert.match(doc.querySelector('#sub-harnesses').textContent, /--confirm-allowance/);
+
+  doc.querySelector('[data-sub-provider="cross"]').click();
+  assert.equal(doc.querySelector('#sub-filter-wrap').hidden, true);
+  assert.ok(doc.querySelectorAll('#sub-table-container .sub-row').length >= 25);
+  win.close();
+});
