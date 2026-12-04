@@ -6,10 +6,14 @@ const state = {data: null, board: '', page: 0, expanded: null, rawSubs: null, su
 const friendlyDate = date => date ? new Date(date.slice(0, 10) + 'T00:00:00Z').toLocaleDateString('en-GB', {day: '2-digit', month: 'short', year: 'numeric', timeZone: 'UTC'}) : null;
 const link = (url, text) => safeURL(url) ? `<a href="${esc(safeURL(url))}" target="_blank" rel="noopener">${esc(text)} ↗</a>` : esc(text);
 
+const DEFAULT_TAGLINE = 'One fair ranking from three independent evaluators, with the price of each task beside it.';
+const SUBS_TAGLINE = 'Commercial coding plans, quota windows, and model catalogs joined to verified Model Atlas & Terminal-Bench evidence.';
+
 function changeBoard(id, keepQuery = true) {
-  if (!state.data.boards[id]) return;
+  const isSubs = id === 'subscriptions' && Boolean(state.subs || state.rawSubs);
+  if (!isSubs && !state.data?.boards?.[id]) return;
   state.board = id; state.page = 0; state.expanded = null;
-  if (!keepQuery) $('#search').value = '';
+  if (!keepQuery && $('#search')) $('#search').value = '';
   const url = new URL(location.href); url.searchParams.set('board', id); history.replaceState({}, '', url);
   renderBoard();
 }
@@ -18,6 +22,10 @@ function renderTabs() {
   const entries = Object.entries(state.data.boards);
   const buttons = entries.filter(([, b]) => b.derived).map(([id, b]) =>
     `<button type="button" data-board="${esc(id)}" aria-pressed="${id === state.board}">${esc(b.label)} <small>${b.n_scored}</small></button>`);
+  if (state.subs?.providers) {
+    const providerCount = Object.keys(state.subs.providers).length;
+    buttons.push(`<button type="button" data-board="subscriptions" aria-pressed="${state.board === 'subscriptions'}">Subscriptions <small>${providerCount}</small></button>`);
+  }
   const options = entries.filter(([, b]) => !b.derived).map(([id, b]) =>
     `<option value="${esc(id)}" ${state.board === id ? 'selected' : ''}>${esc(b.label)}</option>`);
   $('#board-tabs').innerHTML = buttons.join('') + `<label>Original boards <select id="source-choice"><option value="">Select source…</option>${options.join('')}</select></label>`;
@@ -26,6 +34,21 @@ function renderTabs() {
 }
 
 function renderBoard() {
+  const subsSec = $('#subscriptions');
+  if (state.board === 'subscriptions' && state.subs) {
+    renderTabs();
+    $('.ranking-panel').hidden = true;
+    $('#board-title').textContent = 'Subscription routing & AutoRouter';
+    if ($('.tagline')) $('.tagline').textContent = SUBS_TAGLINE;
+    if (subsSec) {
+      subsSec.hidden = false;
+      subsSec.classList.add('is-primary-view');
+    }
+    return;
+  }
+  $('.ranking-panel').hidden = false;
+  if ($('.tagline')) $('.tagline').textContent = DEFAULT_TAGLINE;
+  if (subsSec) subsSec.classList.remove('is-primary-view');
   const board = state.data.boards[state.board];
   $('.ranking-panel').dataset.source = state.board;
   renderTabs();
@@ -590,11 +613,48 @@ function renderSubTable() {
   $('#sub-result-count').textContent = `${rows.length} of ${p.models.length} listed models shown for ${p.label} (catalog total: ${p.summary?.catalog_total ?? p.models.length}) · missing scores stay —, never zero`;
 }
 
+function ensureSubscriptionsSection() {
+  let section = $('#subscriptions');
+  if (section) return section;
+  // Self-heal if an older browser-cached index.html predates #subscriptions.
+  section = document.createElement('section');
+  section.id = 'subscriptions';
+  section.className = 'subscriptions-section';
+  section.setAttribute('aria-labelledby', 'subscriptions-heading');
+  section.hidden = true;
+  section.innerHTML = `<div class="section-heading sub-heading-bar">
+      <div><h2 id="subscriptions-heading">Subscription routing</h2><p id="sub-qualification" class="sub-intro"></p></div>
+      <div class="sub-links">Observed <strong id="sub-observed">—</strong> · <a href="../output/subscriptions.json" download>Subscriptions JSON ↓</a> · <a href="../output/subscriptions.csv" download>CSV ↓</a> · <a id="autorouter-link" href="https://github.com/Nan0pk/Autorouter" target="_blank" rel="noopener">Autorouter ↗</a></div>
+    </div>
+    <div id="sub-provider-matrix" class="table-container sub-matrix-wrap"></div>
+    <div id="sub-provider-tabs" class="lens-switch sub-tabs" role="group" aria-label="Subscription provider"></div>
+    <div id="sub-harnesses" class="sub-harnesses"></div>
+    <div class="toolbar sub-toolbar">
+      <label class="search-box"><span aria-hidden="true">⌕</span><input id="sub-search" type="search" placeholder="Search subscription models, slugs, or tiers…" aria-label="Search subscription models"></label>
+      <label class="filter-label" id="sub-filter-wrap"><span>Eligibility</span><select id="sub-filter">
+        <option value="">All listed models</option><option value="chat">Chat / tool-capable</option><option value="hermes_eligible">Hermes AutoRouter eligible</option><option value="hermes_no_training">Hermes default (no training)</option><option value="hermes_zdr">Hermes strict 0d ZDR</option><option value="routine_high">Routine / T0–T2 workhorses</option><option value="specialist">Specialist / T4–T5 ceiling</option><option value="auxiliary">Decision &amp; embedding</option>
+      </select></label>
+      <label class="filter-label"><span>Sort by</span><select id="sub-sort">
+        <option value="atlas_score:desc">Atlas score ↓</option><option value="terminal_bench_score:desc">Terminal-Bench % ↓</option><option value="entry_cap_usd:desc">Entry plan $ cap ↓</option><option value="est_requests_5h_go:desc">5h est. requests ↓</option><option value="aa_cost_per_task:asc">AA $/task ↑</option><option value="output_per_m:asc">Output $/1M ↑</option>
+      </select></label>
+    </div>
+    <div id="sub-table-container" class="table-container sub-table-wrap" aria-live="polite"></div>
+    <div class="sub-footnote"><span id="sub-result-count"></span></div>`;
+  ($('#sources') || $('#leaderboard'))?.before?.(section);
+  if (!section.isConnected) $('main')?.appendChild(section);
+  section.querySelector('#sub-search')?.addEventListener('input', () => renderSubTable());
+  section.querySelector('#sub-filter')?.addEventListener('change', () => renderSubTable());
+  section.querySelector('#sub-sort')?.addEventListener('change', () => renderSubTable());
+  return section;
+}
+
 function syncSubscriptions() {
-  const section = $('#subscriptions');
-  if (!section) return;
+  const section = ensureSubscriptionsSection();
   if (!state.rawSubs || !state.data?.boards?.atlas) {
+    state.subs = null;
     section.hidden = true;
+    if (state.board === 'subscriptions' && state.data?.boards?.atlas) changeBoard('atlas');
+    else if (state.data?.boards) renderTabs();
     return;
   }
   state.subs = reconcileSubscriptions(state.rawSubs, state.data, state.data.boards.atlas, new Date());
@@ -607,6 +667,12 @@ function syncSubscriptions() {
   renderSubTabs();
   renderSubHarnesses();
   renderSubTable();
+  const requested = new URLSearchParams(location.search).get('board');
+  if (requested === 'subscriptions' || location.hash === '#subscriptions') {
+    changeBoard('subscriptions');
+  } else {
+    renderTabs();
+  }
 }
 
 async function loadSubscriptions(fresh = false) {
@@ -623,6 +689,12 @@ async function loadSubscriptions(fresh = false) {
   }
 }
 
+$('header nav a[href="#subscriptions"]')?.addEventListener('click', event => {
+  if (state.subs) {
+    event.preventDefault();
+    changeBoard('subscriptions');
+  }
+});
 $('#sub-search')?.addEventListener('input', () => renderSubTable());
 $('#sub-filter')?.addEventListener('change', () => renderSubTable());
 $('#sub-sort')?.addEventListener('change', () => renderSubTable());
