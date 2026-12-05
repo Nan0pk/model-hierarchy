@@ -2,8 +2,8 @@
   "board": "terminal_bench",
   "version": "Terminal-Bench 4.1",
   "source": "https://www.tbench.ai/",
-  "observed_at": "2026-12-04",
-  "published_at": "2026-12-03",
+  "observed_at": "2026-12-05",
+  "published_at": "2026-12-05",
   "retrieval_method": "automatic_public_source",
   "scope": "Complete official display roster (all evaluated model + agent systems)",
   "rows": [
@@ -334,6 +334,14 @@
       "margin": 3.9,
       "release_date": "2026-07-24",
       "provider": "Anthropic"
+    },
+    {
+      "model": "Amazon Ergo 1.0 (max)",
+      "harness": "mini-swe-agent",
+      "score": 33.9,
+      "margin": 3.8,
+      "release_date": "2026-12-01",
+      "provider": "Amazon"
     },
     {
       "model": "Muse Ember (xhigh)",

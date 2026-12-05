@@ -2,7 +2,7 @@
   "board": "livebench",
   "version": "LiveBench 2.0",
   "source": "https://livebench.ai/",
-  "observed_at": "2026-12-04",
+  "observed_at": "2026-12-05",
   "published_at": "2026-11-11",
   "retrieval_method": "automatic_public_source",
   "scope": "Complete official LiveBench 2.0 release (20261106)",
@@ -451,7 +451,7 @@
       "data_analysis": 78.8,
       "research": 86.8,
       "design": 77.3,
-      "open_weights": false,
+      "open_weights": true,
       "cost_per_success": 0.539,
       "provider": "MiniMax"
     },

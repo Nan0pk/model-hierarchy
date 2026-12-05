@@ -587,13 +587,6 @@
       "artificial_analysis"
     ]
   },
-  "minimax m3": {
-    "model": "MiniMax-M3",
-    "boards": [
-      "artificial_analysis",
-      "arena_text"
-    ]
-  },
   "beam 1.0": {
     "model": "Beam 1.0",
     "boards": [
@@ -1424,6 +1417,12 @@
   },
   "qwen3 max preview": {
     "model": "Qwen3-Max-Preview",
+    "boards": [
+      "arena_text"
+    ]
+  },
+  "minimax m3": {
+    "model": "MiniMax-M3",
     "boards": [
       "arena_text"
     ]
@@ -3603,6 +3602,12 @@
   },
   "opus 5 (low)": {
     "model": "Opus 5 (low)",
+    "boards": [
+      "terminal_bench"
+    ]
+  },
+  "amazon ergo 1.0 (max)": {
+    "model": "Amazon Ergo 1.0 (max)",
     "boards": [
       "terminal_bench"
     ]
