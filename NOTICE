@@ -1,0 +1,6 @@
+Data attribution
+
+benchmark scores and Elo ratings processed by this pipeline belong to their
+respective publishers (LMArena, OpenRouter, Scale AI, LiveBench, and the operators of each
+benchmark) and are used under their public terms. Committed snapshots exist for
+reproducibility; remove data/raw/ if redistribution terms require it.
