@@ -493,6 +493,54 @@ def test_truncated_arena_pagination_fails_instead_of_publishing_first_page(monke
         base._hf_rows(load_config(), "text_style_control", "latest")
 
 
+def test_arena_filter_failure_fetches_every_unfiltered_page(monkeypatch):
+    from hierarchy.fetch import base
+    calls = []
+    data = [{"category": "overall" if i % 2 == 0 else "coding", "model_name": f"M{i}",
+             "rating": 1000, "leaderboard_publish_date": "2026-11-22"} for i in range(205)]
+
+    def source(url, sources, params):
+        calls.append((url, params.copy(), sources["defaults"].copy()))
+        if url.endswith("/filter"):
+            raise FetchError("filter HTTP 500")
+        offset = params["offset"]
+        return SimpleNamespace(json=lambda: {"rows": [{"row": row} for row in data[offset:offset + 100]],
+                                             "num_rows_total": len(data)})
+
+    monkeypatch.setattr(base, "_get", source)
+    rows = base._hf_rows(load_config(), base.HF_STYLE_CONFIG, "latest", where=base._OVERALL_WHERE)
+    values, date = base._arena_values_from_rows(rows)
+    assert len(rows) == 205 and len(values) == 103 and date == "2026-11-22"
+    assert [call[1]["offset"] for call in calls] == [0, 0, 100, 200]
+    assert calls[0][2]["timeout_seconds"] == 5 and calls[0][2]["retries"] == 1
+    assert all("where" not in call[1] for call in calls[1:])
+
+
+def test_arena_fallback_rejects_incomplete_rows(monkeypatch):
+    from hierarchy.fetch import base
+    def source(url, sources, params):
+        if url.endswith("/filter"):
+            raise FetchError("filter timeout")
+        return SimpleNamespace(json=lambda: {"rows": ([{"row": {"category": "overall"}}]
+                                                       if params["offset"] == 0 else []),
+                                             "num_rows_total": 2})
+    monkeypatch.setattr(base, "_get", source)
+    with pytest.raises(FetchError, match="complete roster"):
+        base._hf_rows(load_config(), base.HF_STYLE_CONFIG, "latest", where=base._OVERALL_WHERE)
+
+
+def test_arena_fallback_rejects_roster_change(monkeypatch):
+    from hierarchy.fetch import base
+    def source(url, sources, params):
+        if url.endswith("/filter"):
+            raise FetchError("filter unavailable")
+        total = 2 if params["offset"] == 0 else 1
+        return SimpleNamespace(json=lambda: {"rows": [{"row": {}}], "num_rows_total": total})
+    monkeypatch.setattr(base, "_get", source)
+    with pytest.raises(FetchError, match="roster changed"):
+        base._hf_rows(load_config(), base.HF_STYLE_CONFIG, "latest", where=base._OVERALL_WHERE)
+
+
 def test_large_roster_shrink_preserves_last_good_board(monkeypatch, tmp_path):
     snap = json.loads((BOARD_DIR / "2026-11-03/livebench.json").read_text())
     write_board_snapshot(snap, tmp_path)

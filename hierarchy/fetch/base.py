@@ -131,30 +131,51 @@ _OVERALL_WHERE = '"category"=\'overall\''
 
 
 def _hf_rows(cfg, config: str, split: str, where: str | None = None) -> list:
-    """Paginate the datasets-server rows/filter API, yielding row dicts."""
-    endpoint = "filter" if where else "rows"
-    out: list[dict] = []
-    offset, length = 0, 100
-    while True:
-        params = {"dataset": HF_DATASET, "config": config, "split": split,
-                  "offset": offset, "length": length}
-        if where:
-            params["where"] = where
-        r = _get(f"{DATASETS_SERVER}/{endpoint}", cfg.sources, params=params)
-        d = r.json()
-        rows = d.get("rows", [])
-        total = int(d.get("num_rows_total", 0))
-        if not rows:
-            if offset < total or not out:
+    """Fetch a complete official roster, falling back only for the overall filter."""
+    def paginate(endpoint: str, predicate: str | None) -> list:
+        out: list[dict] = []
+        offset, length, expected_total = 0, 100, None
+        while True:
+            params = {"dataset": HF_DATASET, "config": config, "split": split,
+                      "offset": offset, "length": length}
+            if predicate:
+                params["where"] = predicate
+            sources = cfg.sources
+            if endpoint == "filter":
+                # Bound a struggling filter independently of the normal source timeout.
+                defaults = {**sources.get("defaults", {}), "timeout_seconds": 5, "retries": 1}
+                sources = {**sources, "defaults": defaults}
+            r = _get(f"{DATASETS_SERVER}/{endpoint}", sources, params=params)
+            d = r.json()
+            rows = d.get("rows", [])
+            try:
+                total = int(d.get("num_rows_total", 0))
+            except (ValueError, TypeError) as exc:
+                raise FetchError("Arena pagination metadata invalid") from exc
+            if total <= 0:
+                raise FetchError("Arena pagination metadata missing")
+            if expected_total is None:
+                expected_total = total
+            if total != expected_total or offset + len(rows) > total:
+                raise FetchError("Arena pagination roster changed during retrieval")
+            if not rows:
                 raise FetchError("Arena pagination ended before the complete roster was received")
-            break
-        out.extend(w.get("row", {}) for w in rows)
-        offset += len(rows)
-        if not total:
-            raise FetchError("Arena pagination metadata missing")
-        if offset >= total:
-            break
-    return out
+            out.extend(w.get("row", {}) for w in rows)
+            offset += len(rows)
+            if offset == total:
+                return out
+
+    if where != _OVERALL_WHERE:
+        return paginate("filter" if where else "rows", where)
+    try:
+        return paginate("filter", where)
+    except FetchError:
+        # Discard partial filtered results, then page the complete *same dataset*.
+        # Consumers select overall rows only after this complete retrieval succeeds.
+        rows = paginate("rows", None)
+        if any(not isinstance(row, dict) or not row.get("category") for row in rows):
+            raise FetchError("Arena fallback rows missing category; refusing an ambiguous roster")
+        return rows
 
 
 def _arena_values_from_rows(rows: list) -> tuple[dict, str]:
