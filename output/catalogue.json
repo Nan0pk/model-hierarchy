@@ -351,6 +351,12 @@
       "terminal_bench"
     ]
   },
+  "ling 3.2 flash": {
+    "model": "Ling 3.2 Flash",
+    "boards": [
+      "artificial_analysis"
+    ]
+  },
   "deepseek v4.1 flash 1017 (max)": {
     "model": "DeepSeek V4.1 Flash 1017 (Max)",
     "boards": [
