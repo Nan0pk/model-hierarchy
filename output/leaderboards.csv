@@ -1,132 +1,132 @@
 board,version,rank,model,score,harness,published_at,observed_at,source
-artificial_analysis,Intelligence Index v5.0.2,1,"Claude Fable 5.2 (Max, Default Fallback)",65.0,,,2026-12-07,https://artificialanalysis.ai/leaderboards/models
-artificial_analysis,Intelligence Index v5.0.2,2,"Claude Fable 5.2 (High, Default Fallback)",62.0,,,2026-12-07,https://artificialanalysis.ai/leaderboards/models
-artificial_analysis,Intelligence Index v5.0.2,2,"Claude Fable 5.2 (Xhigh, Default Fallback)",62.0,,,2026-12-07,https://artificialanalysis.ai/leaderboards/models
-artificial_analysis,Intelligence Index v5.0.2,2,GPT-6.2 Astra (Max),62.0,,,2026-12-07,https://artificialanalysis.ai/leaderboards/models
-artificial_analysis,Intelligence Index v5.0.2,2,GPT-6.2 Astra (Xhigh),62.0,,,2026-12-07,https://artificialanalysis.ai/leaderboards/models
-artificial_analysis,Intelligence Index v5.0.2,2,Gemini 4 Neon (Xhigh),62.0,,,2026-12-07,https://artificialanalysis.ai/leaderboards/models
-artificial_analysis,Intelligence Index v5.0.2,7,GPT-6.2 Astra (High),60.0,,,2026-12-07,https://artificialanalysis.ai/leaderboards/models
-artificial_analysis,Intelligence Index v5.0.2,7,Gemini 4 Carbon (High),60.0,,,2026-12-07,https://artificialanalysis.ai/leaderboards/models
-artificial_analysis,Intelligence Index v5.0.2,7,Gemini 4 Neon (High),60.0,,,2026-12-07,https://artificialanalysis.ai/leaderboards/models
-artificial_analysis,Intelligence Index v5.0.2,10,"Claude Opus 5.5 (Max, Default Fallback)",59.0,,,2026-12-07,https://artificialanalysis.ai/leaderboards/models
-artificial_analysis,Intelligence Index v5.0.2,11,"Claude Opus 5.5 (Xhigh, Default Fallback)",58.0,,,2026-12-07,https://artificialanalysis.ai/leaderboards/models
-artificial_analysis,Intelligence Index v5.0.2,11,Gemini 4 Carbon (Medium),58.0,,,2026-12-07,https://artificialanalysis.ai/leaderboards/models
-artificial_analysis,Intelligence Index v5.0.2,13,GPT-6.2 Astra (Medium),57.0,,,2026-12-07,https://artificialanalysis.ai/leaderboards/models
-artificial_analysis,Intelligence Index v5.0.2,13,GPT-6.2 Sol (Max),57.0,,,2026-12-07,https://artificialanalysis.ai/leaderboards/models
-artificial_analysis,Intelligence Index v5.0.2,15,"Claude Fable 5.2 (Medium, Default Fallback)",56.0,,,2026-12-07,https://artificialanalysis.ai/leaderboards/models
-artificial_analysis,Intelligence Index v5.0.2,15,GPT-6.2 Sol (Xhigh),56.0,,,2026-12-07,https://artificialanalysis.ai/leaderboards/models
-artificial_analysis,Intelligence Index v5.0.2,17,"Claude Sonnet 5.5 (Max, Default Fallback)",55.0,,,2026-12-07,https://artificialanalysis.ai/leaderboards/models
-artificial_analysis,Intelligence Index v5.0.2,17,GPT-6.2 Sol (High),55.0,,,2026-12-07,https://artificialanalysis.ai/leaderboards/models
-artificial_analysis,Intelligence Index v5.0.2,17,Gemini 4 Neon (Medium),55.0,,,2026-12-07,https://artificialanalysis.ai/leaderboards/models
-artificial_analysis,Intelligence Index v5.0.2,20,"Claude Fable 5.2 (Low, Default Fallback)",54.0,,,2026-12-07,https://artificialanalysis.ai/leaderboards/models
-artificial_analysis,Intelligence Index v5.0.2,20,Gemini 4 Carbon (Low),54.0,,,2026-12-07,https://artificialanalysis.ai/leaderboards/models
-artificial_analysis,Intelligence Index v5.0.2,20,Gemini 4 Hydrogen (Xhigh),54.0,,,2026-12-07,https://artificialanalysis.ai/leaderboards/models
-artificial_analysis,Intelligence Index v5.0.2,23,"Claude Opus 5.5 (High, Default Fallback)",52.0,,,2026-12-07,https://artificialanalysis.ai/leaderboards/models
-artificial_analysis,Intelligence Index v5.0.2,23,GPT-6.2 Sol (Medium),52.0,,,2026-12-07,https://artificialanalysis.ai/leaderboards/models
-artificial_analysis,Intelligence Index v5.0.2,25,GPT-6.1 Terra (Max),51.0,,,2026-12-07,https://artificialanalysis.ai/leaderboards/models
-artificial_analysis,Intelligence Index v5.0.2,25,Gemini 4 Argon (High),51.0,,,2026-12-07,https://artificialanalysis.ai/leaderboards/models
-artificial_analysis,Intelligence Index v5.0.2,25,Gemini 4 Hydrogen (High),51.0,,,2026-12-07,https://artificialanalysis.ai/leaderboards/models
-artificial_analysis,Intelligence Index v5.0.2,28,"Claude Sonnet 5.5 (Xhigh, Default Fallback)",50.0,,,2026-12-07,https://artificialanalysis.ai/leaderboards/models
-artificial_analysis,Intelligence Index v5.0.2,28,Muse Wonder Full (Max),50.0,,,2026-12-07,https://artificialanalysis.ai/leaderboards/models
-artificial_analysis,Intelligence Index v5.0.2,30,"Claude Opus 5.5 (Medium, Default Fallback)",48.0,,,2026-12-07,https://artificialanalysis.ai/leaderboards/models
-artificial_analysis,Intelligence Index v5.0.2,30,Gemini 4 Argon (Medium),48.0,,,2026-12-07,https://artificialanalysis.ai/leaderboards/models
-artificial_analysis,Intelligence Index v5.0.2,32,Kimi K3.1 Pro,47.0,,,2026-12-07,https://artificialanalysis.ai/leaderboards/models
-artificial_analysis,Intelligence Index v5.0.2,32,MiniMax-M4,47.0,,,2026-12-07,https://artificialanalysis.ai/leaderboards/models
-artificial_analysis,Intelligence Index v5.0.2,34,GPT-6.2 Astra (Low),46.0,,,2026-12-07,https://artificialanalysis.ai/leaderboards/models
-artificial_analysis,Intelligence Index v5.0.2,35,GPT-6.1 Terra (Xhigh),45.0,,,2026-12-07,https://artificialanalysis.ai/leaderboards/models
-artificial_analysis,Intelligence Index v5.0.2,36,Gemini 4 Neon (Low),44.0,,,2026-12-07,https://artificialanalysis.ai/leaderboards/models
-artificial_analysis,Intelligence Index v5.0.2,36,Muse Wonder (Max),44.0,,,2026-12-07,https://artificialanalysis.ai/leaderboards/models
-artificial_analysis,Intelligence Index v5.0.2,38,GPT-6.1 Terra (High),43.0,,,2026-12-07,https://artificialanalysis.ai/leaderboards/models
-artificial_analysis,Intelligence Index v5.0.2,38,Qwen4 Max,43.0,,,2026-12-07,https://artificialanalysis.ai/leaderboards/models
-artificial_analysis,Intelligence Index v5.0.2,40,GLM-5.4 (Max),42.0,,,2026-12-07,https://artificialanalysis.ai/leaderboards/models
-artificial_analysis,Intelligence Index v5.0.2,41,"Claude Sonnet 5.5 (High, Default Fallback)",41.0,,,2026-12-07,https://artificialanalysis.ai/leaderboards/models
-artificial_analysis,Intelligence Index v5.0.2,41,GPT-6.2 Sol (Low),41.0,,,2026-12-07,https://artificialanalysis.ai/leaderboards/models
-artificial_analysis,Intelligence Index v5.0.2,41,Gemini 4 Hydrogen (Medium),41.0,,,2026-12-07,https://artificialanalysis.ai/leaderboards/models
-artificial_analysis,Intelligence Index v5.0.2,41,Muse Wonder (High),41.0,,,2026-12-07,https://artificialanalysis.ai/leaderboards/models
-artificial_analysis,Intelligence Index v5.0.2,45,Step 5,40.0,,,2026-12-07,https://artificialanalysis.ai/leaderboards/models
-artificial_analysis,Intelligence Index v5.0.2,46,Amazon Ergo,38.0,,,2026-12-07,https://artificialanalysis.ai/leaderboards/models
-artificial_analysis,Intelligence Index v5.0.2,46,GPT-6.1 Terra (Medium),38.0,,,2026-12-07,https://artificialanalysis.ai/leaderboards/models
-artificial_analysis,Intelligence Index v5.0.2,48,Claude Haiku 5.5 (Max),37.0,,,2026-12-07,https://artificialanalysis.ai/leaderboards/models
-artificial_analysis,Intelligence Index v5.0.2,49,Muse Ember (Max),36.0,,,2026-12-07,https://artificialanalysis.ai/leaderboards/models
-artificial_analysis,Intelligence Index v5.0.2,50,Claude Haiku 5.5 (Xhigh),35.0,,,2026-12-07,https://artificialanalysis.ai/leaderboards/models
-artificial_analysis,Intelligence Index v5.0.2,50,"Claude Opus 5.5 (Low, Default Fallback)",35.0,,,2026-12-07,https://artificialanalysis.ai/leaderboards/models
-artificial_analysis,Intelligence Index v5.0.2,50,Grok 4.7 (High),35.0,,,2026-12-07,https://artificialanalysis.ai/leaderboards/models
-artificial_analysis,Intelligence Index v5.0.2,50,Grok 4.7 (Xhigh),35.0,,,2026-12-07,https://artificialanalysis.ai/leaderboards/models
-artificial_analysis,Intelligence Index v5.0.2,50,Tencent Hy4,35.0,,,2026-12-07,https://artificialanalysis.ai/leaderboards/models
-artificial_analysis,Intelligence Index v5.0.2,55,Muse Ember (Xhigh),34.0,,,2026-12-07,https://artificialanalysis.ai/leaderboards/models
-artificial_analysis,Intelligence Index v5.0.2,56,Ling 3.2 Flash,33.0,,,2026-12-07,https://artificialanalysis.ai/leaderboards/models
-artificial_analysis,Intelligence Index v5.0.2,57,DeepSeek V4.1 Flash 1017 (Max),32.0,,,2026-12-07,https://artificialanalysis.ai/leaderboards/models
-artificial_analysis,Intelligence Index v5.0.2,58,"Claude Sonnet 5.5 (Medium, Default Fallback)",31.0,,,2026-12-07,https://artificialanalysis.ai/leaderboards/models
-artificial_analysis,Intelligence Index v5.0.2,58,ERNIE 5.5 Flash Preview,31.0,,,2026-12-07,https://artificialanalysis.ai/leaderboards/models
-artificial_analysis,Intelligence Index v5.0.2,58,Grok 4.7 (Low),31.0,,,2026-12-07,https://artificialanalysis.ai/leaderboards/models
-artificial_analysis,Intelligence Index v5.0.2,58,Inkling 2 Small,31.0,,,2026-12-07,https://artificialanalysis.ai/leaderboards/models
-artificial_analysis,Intelligence Index v5.0.2,62,Claude Haiku 5.5 (High),30.0,,,2026-12-07,https://artificialanalysis.ai/leaderboards/models
-artificial_analysis,Intelligence Index v5.0.2,62,GPT-6.1 Terra (Non-reasoning),30.0,,,2026-12-07,https://artificialanalysis.ai/leaderboards/models
-artificial_analysis,Intelligence Index v5.0.2,62,Ling 3.1 Flash 1019,30.0,,,2026-12-07,https://artificialanalysis.ai/leaderboards/models
-artificial_analysis,Intelligence Index v5.0.2,62,MiMo-V2.6-Pro,30.0,,,2026-12-07,https://artificialanalysis.ai/leaderboards/models
-artificial_analysis,Intelligence Index v5.0.2,66,DeepSeek V4.1 Flash 1017 (High),29.0,,,2026-12-07,https://artificialanalysis.ai/leaderboards/models
-artificial_analysis,Intelligence Index v5.0.2,66,GPT-6.1 Terra (Low),29.0,,,2026-12-07,https://artificialanalysis.ai/leaderboards/models
-artificial_analysis,Intelligence Index v5.0.2,66,MiniMax-M3.1-Flash,29.0,,,2026-12-07,https://artificialanalysis.ai/leaderboards/models
-artificial_analysis,Intelligence Index v5.0.2,69,GLM-5.3-Flash (Max),28.0,,,2026-12-07,https://artificialanalysis.ai/leaderboards/models
-artificial_analysis,Intelligence Index v5.0.2,69,GPT-6 Luna (Max),28.0,,,2026-12-07,https://artificialanalysis.ai/leaderboards/models
-artificial_analysis,Intelligence Index v5.0.2,69,JoyAI-VL-Preview,28.0,,,2026-12-07,https://artificialanalysis.ai/leaderboards/models
-artificial_analysis,Intelligence Index v5.0.2,69,Qwen3.8-Flash-Next,28.0,,,2026-12-07,https://artificialanalysis.ai/leaderboards/models
-artificial_analysis,Intelligence Index v5.0.2,73,Gemini 4 Hydrogen (Low),27.0,,,2026-12-07,https://artificialanalysis.ai/leaderboards/models
-artificial_analysis,Intelligence Index v5.0.2,73,MiMo-V2.6-Flash,27.0,,,2026-12-07,https://artificialanalysis.ai/leaderboards/models
-artificial_analysis,Intelligence Index v5.0.2,75,"Claude Sonnet 5.5 (Low, Default Fallback)",26.0,,,2026-12-07,https://artificialanalysis.ai/leaderboards/models
-artificial_analysis,Intelligence Index v5.0.2,75,Mistral Large 4 (High),26.0,,,2026-12-07,https://artificialanalysis.ai/leaderboards/models
-artificial_analysis,Intelligence Index v5.0.2,77,Claude Haiku 5.5 (Medium),25.0,,,2026-12-07,https://artificialanalysis.ai/leaderboards/models
-artificial_analysis,Intelligence Index v5.0.2,77,Muse Spark Open (Xhigh),25.0,,,2026-12-07,https://artificialanalysis.ai/leaderboards/models
-artificial_analysis,Intelligence Index v5.0.2,77,Qwen4 35B A3B (Xhigh),25.0,,,2026-12-07,https://artificialanalysis.ai/leaderboards/models
-artificial_analysis,Intelligence Index v5.0.2,80,Agnes 2.5 Pro Theta,24.0,,,2026-12-07,https://artificialanalysis.ai/leaderboards/models
-artificial_analysis,Intelligence Index v5.0.2,80,Tencent Hy4 Flash,24.0,,,2026-12-07,https://artificialanalysis.ai/leaderboards/models
-artificial_analysis,Intelligence Index v5.0.2,82,DeepSeek V4 Pro 0813 (Max),23.0,,,2026-12-07,https://artificialanalysis.ai/leaderboards/models
-artificial_analysis,Intelligence Index v5.0.2,82,GPT-6 Luna (Xhigh),23.0,,,2026-12-07,https://artificialanalysis.ai/leaderboards/models
-artificial_analysis,Intelligence Index v5.0.2,82,Ling-3.2-air,23.0,,,2026-12-07,https://artificialanalysis.ai/leaderboards/models
-artificial_analysis,Intelligence Index v5.0.2,82,Mistral Large 4 (Medium),23.0,,,2026-12-07,https://artificialanalysis.ai/leaderboards/models
-artificial_analysis,Intelligence Index v5.0.2,82,"Quasar 1.2 358B (Max, Based on GLM-5.3)",23.0,,,2026-12-07,https://artificialanalysis.ai/leaderboards/models
-artificial_analysis,Intelligence Index v5.0.2,87,DeepSeek V4 Pro 0813 (High),21.0,,,2026-12-07,https://artificialanalysis.ai/leaderboards/models
-artificial_analysis,Intelligence Index v5.0.2,87,GPT-6 Luna (High),21.0,,,2026-12-07,https://artificialanalysis.ai/leaderboards/models
-artificial_analysis,Intelligence Index v5.0.2,89,Inkling 2 Mini,20.0,,,2026-12-07,https://artificialanalysis.ai/leaderboards/models
-artificial_analysis,Intelligence Index v5.0.2,89,Nanbeige4.3-33B,20.0,,,2026-12-07,https://artificialanalysis.ai/leaderboards/models
-artificial_analysis,Intelligence Index v5.0.2,91,Claude Haiku 5.5 (Low),19.0,,,2026-12-07,https://artificialanalysis.ai/leaderboards/models
-artificial_analysis,Intelligence Index v5.0.2,91,DeepSeek V4.1 Flash 1017 (Non-reasoning),19.0,,,2026-12-07,https://artificialanalysis.ai/leaderboards/models
-artificial_analysis,Intelligence Index v5.0.2,91,JT-4.1 Flash 236B A21B,19.0,,,2026-12-07,https://artificialanalysis.ai/leaderboards/models
-artificial_analysis,Intelligence Index v5.0.2,94,Beam 1.0,18.0,,,2026-12-07,https://artificialanalysis.ai/leaderboards/models
-artificial_analysis,Intelligence Index v5.0.2,94,GPT-6 Luna (Medium),18.0,,,2026-12-07,https://artificialanalysis.ai/leaderboards/models
-artificial_analysis,Intelligence Index v5.0.2,94,K2 Horizon 375B A23B,18.0,,,2026-12-07,https://artificialanalysis.ai/leaderboards/models
-artificial_analysis,Intelligence Index v5.0.2,97,Apodex 1.1,14.0,,,2026-12-07,https://artificialanalysis.ai/leaderboards/models
-artificial_analysis,Intelligence Index v5.0.2,97,K2 Horizon 32B,14.0,,,2026-12-07,https://artificialanalysis.ai/leaderboards/models
-artificial_analysis,Intelligence Index v5.0.2,97,K2 Horizon MoVA 36B A4B,14.0,,,2026-12-07,https://artificialanalysis.ai/leaderboards/models
-artificial_analysis,Intelligence Index v5.0.2,97,Nemotron 3.5 Super VL,14.0,,,2026-12-07,https://artificialanalysis.ai/leaderboards/models
-artificial_analysis,Intelligence Index v5.0.2,97,Solar Pro 4,14.0,,,2026-12-07,https://artificialanalysis.ai/leaderboards/models
-artificial_analysis,Intelligence Index v5.0.2,102,DeepSeek V4 Pro 0813 (Non-reasoning),13.0,,,2026-12-07,https://artificialanalysis.ai/leaderboards/models
-artificial_analysis,Intelligence Index v5.0.2,102,Inkling (Xhigh),13.0,,,2026-12-07,https://artificialanalysis.ai/leaderboards/models
-artificial_analysis,Intelligence Index v5.0.2,104,Gemini 3.5 Flash-Lite,12.0,,,2026-12-07,https://artificialanalysis.ai/leaderboards/models
-artificial_analysis,Intelligence Index v5.0.2,104,Nemotron 3 Ultra 550B A55B (Reasoning),12.0,,,2026-12-07,https://artificialanalysis.ai/leaderboards/models
-artificial_analysis,Intelligence Index v5.0.2,106,Inkling (High),11.0,,,2026-12-07,https://artificialanalysis.ai/leaderboards/models
-artificial_analysis,Intelligence Index v5.0.2,106,K2 Horizon 7B,11.0,,,2026-12-07,https://artificialanalysis.ai/leaderboards/models
-artificial_analysis,Intelligence Index v5.0.2,106,Mi:dm K 3.0 Pro,11.0,,,2026-12-07,https://artificialanalysis.ai/leaderboards/models
-artificial_analysis,Intelligence Index v5.0.2,106,MiniCPM5-15B-A2.5B,11.0,,,2026-12-07,https://artificialanalysis.ai/leaderboards/models
-artificial_analysis,Intelligence Index v5.0.2,110,GPT-6 Luna (Low),10.0,,,2026-12-07,https://artificialanalysis.ai/leaderboards/models
-artificial_analysis,Intelligence Index v5.0.2,111,A.X-K2,9.0,,,2026-12-07,https://artificialanalysis.ai/leaderboards/models
-artificial_analysis,Intelligence Index v5.0.2,111,GPT-6 Luna (Non-reasoning),9.0,,,2026-12-07,https://artificialanalysis.ai/leaderboards/models
-artificial_analysis,Intelligence Index v5.0.2,113,K-EXAONE 2.0,8.0,,,2026-12-07,https://artificialanalysis.ai/leaderboards/models
-artificial_analysis,Intelligence Index v5.0.2,113,K2 Horizon 3.7B,8.0,,,2026-12-07,https://artificialanalysis.ai/leaderboards/models
-artificial_analysis,Intelligence Index v5.0.2,115,Command A+,6.0,,,2026-12-07,https://artificialanalysis.ai/leaderboards/models
-artificial_analysis,Intelligence Index v5.0.2,115,LFM3-1.7B,6.0,,,2026-12-07,https://artificialanalysis.ai/leaderboards/models
-artificial_analysis,Intelligence Index v5.0.2,115,Muse Glimmer (High),6.0,,,2026-12-07,https://artificialanalysis.ai/leaderboards/models
-artificial_analysis,Intelligence Index v5.0.2,115,Nemotron 3.5 Lightning,6.0,,,2026-12-07,https://artificialanalysis.ai/leaderboards/models
-artificial_analysis,Intelligence Index v5.0.2,119,Gemma 4 E4B (Reasoning),5.0,,,2026-12-07,https://artificialanalysis.ai/leaderboards/models
-artificial_analysis,Intelligence Index v5.0.2,119,Mistral Medium 3.5,5.0,,,2026-12-07,https://artificialanalysis.ai/leaderboards/models
-artificial_analysis,Intelligence Index v5.0.2,121,Gemma 4 26B A4B (Reasoning),4.0,,,2026-12-07,https://artificialanalysis.ai/leaderboards/models
-artificial_analysis,Intelligence Index v5.0.2,121,Gemma 4 31B (Reasoning),4.0,,,2026-12-07,https://artificialanalysis.ai/leaderboards/models
-artificial_analysis,Intelligence Index v5.0.2,121,Mistral Small 4 (Reasoning),4.0,,,2026-12-07,https://artificialanalysis.ai/leaderboards/models
-artificial_analysis,Intelligence Index v5.0.2,121,gpt-oss-120b (High),4.0,,,2026-12-07,https://artificialanalysis.ai/leaderboards/models
-artificial_analysis,Intelligence Index v5.0.2,125,K2 Horizon 0.9B,3.0,,,2026-12-07,https://artificialanalysis.ai/leaderboards/models
-artificial_analysis,Intelligence Index v5.0.2,125,North Mini Code,3.0,,,2026-12-07,https://artificialanalysis.ai/leaderboards/models
-artificial_analysis,Intelligence Index v5.0.2,127,LFM3-VL-2B,2.0,,,2026-12-07,https://artificialanalysis.ai/leaderboards/models
-artificial_analysis,Intelligence Index v5.0.2,127,NVIDIA Nemotron 3 Nano 4B,2.0,,,2026-12-07,https://artificialanalysis.ai/leaderboards/models
+artificial_analysis,Intelligence Index v5.0.2,1,"Claude Fable 5.2 (Max, Default Fallback)",65.0,,,2026-12-08,https://artificialanalysis.ai/leaderboards/models
+artificial_analysis,Intelligence Index v5.0.2,2,"Claude Fable 5.2 (High, Default Fallback)",62.0,,,2026-12-08,https://artificialanalysis.ai/leaderboards/models
+artificial_analysis,Intelligence Index v5.0.2,2,"Claude Fable 5.2 (Xhigh, Default Fallback)",62.0,,,2026-12-08,https://artificialanalysis.ai/leaderboards/models
+artificial_analysis,Intelligence Index v5.0.2,2,GPT-6.2 Astra (Max),62.0,,,2026-12-08,https://artificialanalysis.ai/leaderboards/models
+artificial_analysis,Intelligence Index v5.0.2,2,GPT-6.2 Astra (Xhigh),62.0,,,2026-12-08,https://artificialanalysis.ai/leaderboards/models
+artificial_analysis,Intelligence Index v5.0.2,2,Gemini 4 Neon (Xhigh),62.0,,,2026-12-08,https://artificialanalysis.ai/leaderboards/models
+artificial_analysis,Intelligence Index v5.0.2,7,GPT-6.2 Astra (High),60.0,,,2026-12-08,https://artificialanalysis.ai/leaderboards/models
+artificial_analysis,Intelligence Index v5.0.2,7,Gemini 4 Carbon (High),60.0,,,2026-12-08,https://artificialanalysis.ai/leaderboards/models
+artificial_analysis,Intelligence Index v5.0.2,7,Gemini 4 Neon (High),60.0,,,2026-12-08,https://artificialanalysis.ai/leaderboards/models
+artificial_analysis,Intelligence Index v5.0.2,10,"Claude Opus 5.5 (Max, Default Fallback)",59.0,,,2026-12-08,https://artificialanalysis.ai/leaderboards/models
+artificial_analysis,Intelligence Index v5.0.2,11,"Claude Opus 5.5 (Xhigh, Default Fallback)",58.0,,,2026-12-08,https://artificialanalysis.ai/leaderboards/models
+artificial_analysis,Intelligence Index v5.0.2,11,Gemini 4 Carbon (Medium),58.0,,,2026-12-08,https://artificialanalysis.ai/leaderboards/models
+artificial_analysis,Intelligence Index v5.0.2,13,GPT-6.2 Astra (Medium),57.0,,,2026-12-08,https://artificialanalysis.ai/leaderboards/models
+artificial_analysis,Intelligence Index v5.0.2,13,GPT-6.2 Sol (Max),57.0,,,2026-12-08,https://artificialanalysis.ai/leaderboards/models
+artificial_analysis,Intelligence Index v5.0.2,15,"Claude Fable 5.2 (Medium, Default Fallback)",56.0,,,2026-12-08,https://artificialanalysis.ai/leaderboards/models
+artificial_analysis,Intelligence Index v5.0.2,15,GPT-6.2 Sol (Xhigh),56.0,,,2026-12-08,https://artificialanalysis.ai/leaderboards/models
+artificial_analysis,Intelligence Index v5.0.2,17,"Claude Sonnet 5.5 (Max, Default Fallback)",55.0,,,2026-12-08,https://artificialanalysis.ai/leaderboards/models
+artificial_analysis,Intelligence Index v5.0.2,17,GPT-6.2 Sol (High),55.0,,,2026-12-08,https://artificialanalysis.ai/leaderboards/models
+artificial_analysis,Intelligence Index v5.0.2,17,Gemini 4 Neon (Medium),55.0,,,2026-12-08,https://artificialanalysis.ai/leaderboards/models
+artificial_analysis,Intelligence Index v5.0.2,20,"Claude Fable 5.2 (Low, Default Fallback)",54.0,,,2026-12-08,https://artificialanalysis.ai/leaderboards/models
+artificial_analysis,Intelligence Index v5.0.2,20,Gemini 4 Carbon (Low),54.0,,,2026-12-08,https://artificialanalysis.ai/leaderboards/models
+artificial_analysis,Intelligence Index v5.0.2,20,Gemini 4 Hydrogen (Xhigh),54.0,,,2026-12-08,https://artificialanalysis.ai/leaderboards/models
+artificial_analysis,Intelligence Index v5.0.2,23,"Claude Opus 5.5 (High, Default Fallback)",52.0,,,2026-12-08,https://artificialanalysis.ai/leaderboards/models
+artificial_analysis,Intelligence Index v5.0.2,23,GPT-6.2 Sol (Medium),52.0,,,2026-12-08,https://artificialanalysis.ai/leaderboards/models
+artificial_analysis,Intelligence Index v5.0.2,25,GPT-6.1 Terra (Max),51.0,,,2026-12-08,https://artificialanalysis.ai/leaderboards/models
+artificial_analysis,Intelligence Index v5.0.2,25,Gemini 4 Argon (High),51.0,,,2026-12-08,https://artificialanalysis.ai/leaderboards/models
+artificial_analysis,Intelligence Index v5.0.2,25,Gemini 4 Hydrogen (High),51.0,,,2026-12-08,https://artificialanalysis.ai/leaderboards/models
+artificial_analysis,Intelligence Index v5.0.2,28,"Claude Sonnet 5.5 (Xhigh, Default Fallback)",50.0,,,2026-12-08,https://artificialanalysis.ai/leaderboards/models
+artificial_analysis,Intelligence Index v5.0.2,28,Muse Wonder Full (Max),50.0,,,2026-12-08,https://artificialanalysis.ai/leaderboards/models
+artificial_analysis,Intelligence Index v5.0.2,30,"Claude Opus 5.5 (Medium, Default Fallback)",48.0,,,2026-12-08,https://artificialanalysis.ai/leaderboards/models
+artificial_analysis,Intelligence Index v5.0.2,30,Gemini 4 Argon (Medium),48.0,,,2026-12-08,https://artificialanalysis.ai/leaderboards/models
+artificial_analysis,Intelligence Index v5.0.2,32,Kimi K3.1 Pro,47.0,,,2026-12-08,https://artificialanalysis.ai/leaderboards/models
+artificial_analysis,Intelligence Index v5.0.2,32,MiniMax-M4 (Max),47.0,,,2026-12-08,https://artificialanalysis.ai/leaderboards/models
+artificial_analysis,Intelligence Index v5.0.2,34,GPT-6.2 Astra (Low),46.0,,,2026-12-08,https://artificialanalysis.ai/leaderboards/models
+artificial_analysis,Intelligence Index v5.0.2,35,GPT-6.1 Terra (Xhigh),45.0,,,2026-12-08,https://artificialanalysis.ai/leaderboards/models
+artificial_analysis,Intelligence Index v5.0.2,36,Gemini 4 Neon (Low),44.0,,,2026-12-08,https://artificialanalysis.ai/leaderboards/models
+artificial_analysis,Intelligence Index v5.0.2,36,Muse Wonder (Max),44.0,,,2026-12-08,https://artificialanalysis.ai/leaderboards/models
+artificial_analysis,Intelligence Index v5.0.2,38,GPT-6.1 Terra (High),43.0,,,2026-12-08,https://artificialanalysis.ai/leaderboards/models
+artificial_analysis,Intelligence Index v5.0.2,38,Qwen4 Max,43.0,,,2026-12-08,https://artificialanalysis.ai/leaderboards/models
+artificial_analysis,Intelligence Index v5.0.2,40,GLM-5.4 (Max),42.0,,,2026-12-08,https://artificialanalysis.ai/leaderboards/models
+artificial_analysis,Intelligence Index v5.0.2,41,"Claude Sonnet 5.5 (High, Default Fallback)",41.0,,,2026-12-08,https://artificialanalysis.ai/leaderboards/models
+artificial_analysis,Intelligence Index v5.0.2,41,GPT-6.2 Sol (Low),41.0,,,2026-12-08,https://artificialanalysis.ai/leaderboards/models
+artificial_analysis,Intelligence Index v5.0.2,41,Gemini 4 Hydrogen (Medium),41.0,,,2026-12-08,https://artificialanalysis.ai/leaderboards/models
+artificial_analysis,Intelligence Index v5.0.2,41,Muse Ember 1.1 (Max),41.0,,,2026-12-08,https://artificialanalysis.ai/leaderboards/models
+artificial_analysis,Intelligence Index v5.0.2,41,Muse Wonder (High),41.0,,,2026-12-08,https://artificialanalysis.ai/leaderboards/models
+artificial_analysis,Intelligence Index v5.0.2,46,Step 5,40.0,,,2026-12-08,https://artificialanalysis.ai/leaderboards/models
+artificial_analysis,Intelligence Index v5.0.2,47,Amazon Ergo,38.0,,,2026-12-08,https://artificialanalysis.ai/leaderboards/models
+artificial_analysis,Intelligence Index v5.0.2,47,GPT-6.1 Terra (Medium),38.0,,,2026-12-08,https://artificialanalysis.ai/leaderboards/models
+artificial_analysis,Intelligence Index v5.0.2,49,Claude Haiku 5.5 (Max),37.0,,,2026-12-08,https://artificialanalysis.ai/leaderboards/models
+artificial_analysis,Intelligence Index v5.0.2,50,GLM-5.4 (High),36.0,,,2026-12-08,https://artificialanalysis.ai/leaderboards/models
+artificial_analysis,Intelligence Index v5.0.2,51,Claude Haiku 5.5 (Xhigh),35.0,,,2026-12-08,https://artificialanalysis.ai/leaderboards/models
+artificial_analysis,Intelligence Index v5.0.2,51,"Claude Opus 5.5 (Low, Default Fallback)",35.0,,,2026-12-08,https://artificialanalysis.ai/leaderboards/models
+artificial_analysis,Intelligence Index v5.0.2,51,Grok 4.7 (High),35.0,,,2026-12-08,https://artificialanalysis.ai/leaderboards/models
+artificial_analysis,Intelligence Index v5.0.2,51,Grok 4.7 (Xhigh),35.0,,,2026-12-08,https://artificialanalysis.ai/leaderboards/models
+artificial_analysis,Intelligence Index v5.0.2,51,Tencent Hy4,35.0,,,2026-12-08,https://artificialanalysis.ai/leaderboards/models
+artificial_analysis,Intelligence Index v5.0.2,56,Ling 3.2 Flash,33.0,,,2026-12-08,https://artificialanalysis.ai/leaderboards/models
+artificial_analysis,Intelligence Index v5.0.2,57,DeepSeek V4.1 Flash 1017 (Max),32.0,,,2026-12-08,https://artificialanalysis.ai/leaderboards/models
+artificial_analysis,Intelligence Index v5.0.2,58,"Claude Sonnet 5.5 (Medium, Default Fallback)",31.0,,,2026-12-08,https://artificialanalysis.ai/leaderboards/models
+artificial_analysis,Intelligence Index v5.0.2,58,ERNIE 5.5 Flash Preview,31.0,,,2026-12-08,https://artificialanalysis.ai/leaderboards/models
+artificial_analysis,Intelligence Index v5.0.2,58,GLM-5.4 (Low),31.0,,,2026-12-08,https://artificialanalysis.ai/leaderboards/models
+artificial_analysis,Intelligence Index v5.0.2,58,Grok 4.7 (Low),31.0,,,2026-12-08,https://artificialanalysis.ai/leaderboards/models
+artificial_analysis,Intelligence Index v5.0.2,58,Inkling 2 Small,31.0,,,2026-12-08,https://artificialanalysis.ai/leaderboards/models
+artificial_analysis,Intelligence Index v5.0.2,63,Claude Haiku 5.5 (High),30.0,,,2026-12-08,https://artificialanalysis.ai/leaderboards/models
+artificial_analysis,Intelligence Index v5.0.2,63,GPT-6.1 Terra (Non-reasoning),30.0,,,2026-12-08,https://artificialanalysis.ai/leaderboards/models
+artificial_analysis,Intelligence Index v5.0.2,63,MiMo-V2.6-Pro,30.0,,,2026-12-08,https://artificialanalysis.ai/leaderboards/models
+artificial_analysis,Intelligence Index v5.0.2,66,DeepSeek V4.1 Flash 1017 (High),29.0,,,2026-12-08,https://artificialanalysis.ai/leaderboards/models
+artificial_analysis,Intelligence Index v5.0.2,66,GPT-6.1 Terra (Low),29.0,,,2026-12-08,https://artificialanalysis.ai/leaderboards/models
+artificial_analysis,Intelligence Index v5.0.2,66,MiniMax-M3.1-Flash,29.0,,,2026-12-08,https://artificialanalysis.ai/leaderboards/models
+artificial_analysis,Intelligence Index v5.0.2,69,GLM-5.3-Flash (Max),28.0,,,2026-12-08,https://artificialanalysis.ai/leaderboards/models
+artificial_analysis,Intelligence Index v5.0.2,69,GPT-6 Luna (Max),28.0,,,2026-12-08,https://artificialanalysis.ai/leaderboards/models
+artificial_analysis,Intelligence Index v5.0.2,69,JoyAI-VL-Preview,28.0,,,2026-12-08,https://artificialanalysis.ai/leaderboards/models
+artificial_analysis,Intelligence Index v5.0.2,69,Qwen3.8-Flash-Next,28.0,,,2026-12-08,https://artificialanalysis.ai/leaderboards/models
+artificial_analysis,Intelligence Index v5.0.2,73,Gemini 4 Hydrogen (Low),27.0,,,2026-12-08,https://artificialanalysis.ai/leaderboards/models
+artificial_analysis,Intelligence Index v5.0.2,73,MiMo-V2.6-Flash,27.0,,,2026-12-08,https://artificialanalysis.ai/leaderboards/models
+artificial_analysis,Intelligence Index v5.0.2,75,"Claude Sonnet 5.5 (Low, Default Fallback)",26.0,,,2026-12-08,https://artificialanalysis.ai/leaderboards/models
+artificial_analysis,Intelligence Index v5.0.2,75,Mistral Large 4 (High),26.0,,,2026-12-08,https://artificialanalysis.ai/leaderboards/models
+artificial_analysis,Intelligence Index v5.0.2,77,Claude Haiku 5.5 (Medium),25.0,,,2026-12-08,https://artificialanalysis.ai/leaderboards/models
+artificial_analysis,Intelligence Index v5.0.2,77,Muse Spark Open (Xhigh),25.0,,,2026-12-08,https://artificialanalysis.ai/leaderboards/models
+artificial_analysis,Intelligence Index v5.0.2,77,Qwen4 35B A3B (Xhigh),25.0,,,2026-12-08,https://artificialanalysis.ai/leaderboards/models
+artificial_analysis,Intelligence Index v5.0.2,80,Agnes 2.5 Pro Theta,24.0,,,2026-12-08,https://artificialanalysis.ai/leaderboards/models
+artificial_analysis,Intelligence Index v5.0.2,80,Tencent Hy4 Flash,24.0,,,2026-12-08,https://artificialanalysis.ai/leaderboards/models
+artificial_analysis,Intelligence Index v5.0.2,82,DeepSeek V4 Pro 0813 (Max),23.0,,,2026-12-08,https://artificialanalysis.ai/leaderboards/models
+artificial_analysis,Intelligence Index v5.0.2,82,GPT-6 Luna (Xhigh),23.0,,,2026-12-08,https://artificialanalysis.ai/leaderboards/models
+artificial_analysis,Intelligence Index v5.0.2,82,Ling-3.2-air,23.0,,,2026-12-08,https://artificialanalysis.ai/leaderboards/models
+artificial_analysis,Intelligence Index v5.0.2,82,Mistral Large 4 (Medium),23.0,,,2026-12-08,https://artificialanalysis.ai/leaderboards/models
+artificial_analysis,Intelligence Index v5.0.2,82,"Quasar 1.2 358B (Max, Based on GLM-5.3)",23.0,,,2026-12-08,https://artificialanalysis.ai/leaderboards/models
+artificial_analysis,Intelligence Index v5.0.2,87,DeepSeek V4 Pro 0813 (High),21.0,,,2026-12-08,https://artificialanalysis.ai/leaderboards/models
+artificial_analysis,Intelligence Index v5.0.2,87,GPT-6 Luna (High),21.0,,,2026-12-08,https://artificialanalysis.ai/leaderboards/models
+artificial_analysis,Intelligence Index v5.0.2,89,Inkling 2 Mini,20.0,,,2026-12-08,https://artificialanalysis.ai/leaderboards/models
+artificial_analysis,Intelligence Index v5.0.2,89,Nanbeige4.3-33B,20.0,,,2026-12-08,https://artificialanalysis.ai/leaderboards/models
+artificial_analysis,Intelligence Index v5.0.2,91,Claude Haiku 5.5 (Low),19.0,,,2026-12-08,https://artificialanalysis.ai/leaderboards/models
+artificial_analysis,Intelligence Index v5.0.2,91,DeepSeek V4.1 Flash 1017 (Non-reasoning),19.0,,,2026-12-08,https://artificialanalysis.ai/leaderboards/models
+artificial_analysis,Intelligence Index v5.0.2,91,JT-4.1 Flash 236B A21B,19.0,,,2026-12-08,https://artificialanalysis.ai/leaderboards/models
+artificial_analysis,Intelligence Index v5.0.2,94,Beam 1.0,18.0,,,2026-12-08,https://artificialanalysis.ai/leaderboards/models
+artificial_analysis,Intelligence Index v5.0.2,94,GPT-6 Luna (Medium),18.0,,,2026-12-08,https://artificialanalysis.ai/leaderboards/models
+artificial_analysis,Intelligence Index v5.0.2,94,K2 Horizon 375B A23B,18.0,,,2026-12-08,https://artificialanalysis.ai/leaderboards/models
+artificial_analysis,Intelligence Index v5.0.2,97,Apodex 1.1,14.0,,,2026-12-08,https://artificialanalysis.ai/leaderboards/models
+artificial_analysis,Intelligence Index v5.0.2,97,K2 Horizon 32B,14.0,,,2026-12-08,https://artificialanalysis.ai/leaderboards/models
+artificial_analysis,Intelligence Index v5.0.2,97,K2 Horizon MoVA 36B A4B,14.0,,,2026-12-08,https://artificialanalysis.ai/leaderboards/models
+artificial_analysis,Intelligence Index v5.0.2,97,Nemotron 3.5 Super VL,14.0,,,2026-12-08,https://artificialanalysis.ai/leaderboards/models
+artificial_analysis,Intelligence Index v5.0.2,97,Solar Pro 4,14.0,,,2026-12-08,https://artificialanalysis.ai/leaderboards/models
+artificial_analysis,Intelligence Index v5.0.2,102,DeepSeek V4 Pro 0813 (Non-reasoning),13.0,,,2026-12-08,https://artificialanalysis.ai/leaderboards/models
+artificial_analysis,Intelligence Index v5.0.2,102,Inkling (Xhigh),13.0,,,2026-12-08,https://artificialanalysis.ai/leaderboards/models
+artificial_analysis,Intelligence Index v5.0.2,104,Gemini 3.5 Flash-Lite,12.0,,,2026-12-08,https://artificialanalysis.ai/leaderboards/models
+artificial_analysis,Intelligence Index v5.0.2,104,Nemotron 3 Ultra 550B A55B (Reasoning),12.0,,,2026-12-08,https://artificialanalysis.ai/leaderboards/models
+artificial_analysis,Intelligence Index v5.0.2,106,Inkling (High),11.0,,,2026-12-08,https://artificialanalysis.ai/leaderboards/models
+artificial_analysis,Intelligence Index v5.0.2,106,K2 Horizon 7B,11.0,,,2026-12-08,https://artificialanalysis.ai/leaderboards/models
+artificial_analysis,Intelligence Index v5.0.2,106,Mi:dm K 3.0 Pro,11.0,,,2026-12-08,https://artificialanalysis.ai/leaderboards/models
+artificial_analysis,Intelligence Index v5.0.2,106,MiniCPM5-15B-A2.5B,11.0,,,2026-12-08,https://artificialanalysis.ai/leaderboards/models
+artificial_analysis,Intelligence Index v5.0.2,110,GPT-6 Luna (Low),10.0,,,2026-12-08,https://artificialanalysis.ai/leaderboards/models
+artificial_analysis,Intelligence Index v5.0.2,111,A.X-K2,9.0,,,2026-12-08,https://artificialanalysis.ai/leaderboards/models
+artificial_analysis,Intelligence Index v5.0.2,111,GPT-6 Luna (Non-reasoning),9.0,,,2026-12-08,https://artificialanalysis.ai/leaderboards/models
+artificial_analysis,Intelligence Index v5.0.2,113,K-EXAONE 2.0,8.0,,,2026-12-08,https://artificialanalysis.ai/leaderboards/models
+artificial_analysis,Intelligence Index v5.0.2,113,K2 Horizon 3.7B,8.0,,,2026-12-08,https://artificialanalysis.ai/leaderboards/models
+artificial_analysis,Intelligence Index v5.0.2,115,Command A+,6.0,,,2026-12-08,https://artificialanalysis.ai/leaderboards/models
+artificial_analysis,Intelligence Index v5.0.2,115,LFM3-1.7B,6.0,,,2026-12-08,https://artificialanalysis.ai/leaderboards/models
+artificial_analysis,Intelligence Index v5.0.2,115,Muse Glimmer (High),6.0,,,2026-12-08,https://artificialanalysis.ai/leaderboards/models
+artificial_analysis,Intelligence Index v5.0.2,115,Nemotron 3.5 Lightning,6.0,,,2026-12-08,https://artificialanalysis.ai/leaderboards/models
+artificial_analysis,Intelligence Index v5.0.2,119,Gemma 4 E4B (Reasoning),5.0,,,2026-12-08,https://artificialanalysis.ai/leaderboards/models
+artificial_analysis,Intelligence Index v5.0.2,119,Mistral Medium 3.5,5.0,,,2026-12-08,https://artificialanalysis.ai/leaderboards/models
+artificial_analysis,Intelligence Index v5.0.2,121,Gemma 4 26B A4B (Reasoning),4.0,,,2026-12-08,https://artificialanalysis.ai/leaderboards/models
+artificial_analysis,Intelligence Index v5.0.2,121,Gemma 4 31B (Reasoning),4.0,,,2026-12-08,https://artificialanalysis.ai/leaderboards/models
+artificial_analysis,Intelligence Index v5.0.2,121,Mistral Small 4 (Reasoning),4.0,,,2026-12-08,https://artificialanalysis.ai/leaderboards/models
+artificial_analysis,Intelligence Index v5.0.2,121,gpt-oss-120b (High),4.0,,,2026-12-08,https://artificialanalysis.ai/leaderboards/models
+artificial_analysis,Intelligence Index v5.0.2,125,K2 Horizon 0.9B,3.0,,,2026-12-08,https://artificialanalysis.ai/leaderboards/models
+artificial_analysis,Intelligence Index v5.0.2,125,North Mini Code,3.0,,,2026-12-08,https://artificialanalysis.ai/leaderboards/models
+artificial_analysis,Intelligence Index v5.0.2,127,LFM3-VL-2B,2.0,,,2026-12-08,https://artificialanalysis.ai/leaderboards/models
+artificial_analysis,Intelligence Index v5.0.2,127,NVIDIA Nemotron 3 Nano 4B,2.0,,,2026-12-08,https://artificialanalysis.ai/leaderboards/models
 arena_text,Text · style-controlled · overall,1,Gemini 4 Carbon (High),1526.543936260111,,2026-11-22,2026-11-23,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
 arena_text,Text · style-controlled · overall,2,Gemini 4 Argon (High),1519.8114468595227,,2026-11-22,2026-11-23,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
 arena_text,Text · style-controlled · overall,3,Gemini 4 Neon (High),1512.226938554825,,2026-11-22,2026-11-23,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset

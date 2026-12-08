@@ -206,11 +206,10 @@
       "livebench"
     ]
   },
-  "minimax m4": {
-    "model": "MiniMax-M4",
+  "minimax m4 (max)": {
+    "model": "MiniMax-M4 (Max)",
     "boards": [
-      "artificial_analysis",
-      "livebench"
+      "artificial_analysis"
     ]
   },
   "gpt 6.2 astra (low)": {
@@ -276,6 +275,12 @@
       "artificial_analysis"
     ]
   },
+  "muse ember 1.1 (max)": {
+    "model": "Muse Ember 1.1 (Max)",
+    "boards": [
+      "artificial_analysis"
+    ]
+  },
   "muse wonder (high)": {
     "model": "Muse Wonder (High)",
     "boards": [
@@ -306,8 +311,8 @@
       "artificial_analysis"
     ]
   },
-  "muse ember (max)": {
-    "model": "Muse Ember (Max)",
+  "glm 5.4 (high)": {
+    "model": "GLM-5.4 (High)",
     "boards": [
       "artificial_analysis"
     ]
@@ -344,13 +349,6 @@
       "artificial_analysis"
     ]
   },
-  "muse ember (xhigh)": {
-    "model": "Muse Ember (Xhigh)",
-    "boards": [
-      "artificial_analysis",
-      "terminal_bench"
-    ]
-  },
   "ling 3.2 flash": {
     "model": "Ling 3.2 Flash",
     "boards": [
@@ -372,6 +370,12 @@
   },
   "ernie 5.5 flash preview": {
     "model": "ERNIE 5.5 Flash Preview",
+    "boards": [
+      "artificial_analysis"
+    ]
+  },
+  "glm 5.4 (low)": {
+    "model": "GLM-5.4 (Low)",
     "boards": [
       "artificial_analysis"
     ]
@@ -399,12 +403,6 @@
   },
   "gpt 6.1 terra (non reasoning)": {
     "model": "GPT-6.1 Terra (Non-reasoning)",
-    "boards": [
-      "artificial_analysis"
-    ]
-  },
-  "ling 3.1 flash 1019": {
-    "model": "Ling 3.1 Flash 1019",
     "boards": [
       "artificial_analysis"
     ]
@@ -3354,6 +3352,12 @@
       "livebench"
     ]
   },
+  "minimax m4": {
+    "model": "MiniMax M4",
+    "boards": [
+      "livebench"
+    ]
+  },
   "muse wonder": {
     "model": "Muse Wonder 1.0",
     "boards": [
@@ -3614,6 +3618,12 @@
   },
   "amazon ergo 1.0 (max)": {
     "model": "Amazon Ergo 1.0 (max)",
+    "boards": [
+      "terminal_bench"
+    ]
+  },
+  "muse ember (xhigh)": {
+    "model": "Muse Ember (xhigh)",
     "boards": [
       "terminal_bench"
     ]
