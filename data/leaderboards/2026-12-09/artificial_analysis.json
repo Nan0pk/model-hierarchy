@@ -2,7 +2,7 @@
   "board": "artificial_analysis",
   "version": "Intelligence Index v5.0.2",
   "source": "https://artificialanalysis.ai/leaderboards/models",
-  "observed_at": "2026-12-08",
+  "observed_at": "2026-12-09",
   "published_at": null,
   "retrieval_method": "automatic_public_source",
   "scope": "Complete scored current-model roster (including grouped effort variants)",
@@ -13,7 +13,7 @@
       "provider": "MiniMax",
       "context": "1M",
       "cost_per_task": 1.74,
-      "output_tps": 127.0,
+      "output_tps": 114.0,
       "open_weights": false
     },
     {
@@ -22,7 +22,7 @@
       "provider": "Anthropic",
       "context": "1M",
       "cost_per_task": 0.78,
-      "output_tps": 136.0,
+      "output_tps": 139.0,
       "open_weights": false
     },
     {
@@ -31,7 +31,7 @@
       "provider": "Apodex",
       "context": "256k",
       "cost_per_task": 0.76,
-      "output_tps": 141.0,
+      "output_tps": 138.0,
       "open_weights": false
     },
     {
@@ -40,7 +40,7 @@
       "provider": "Google",
       "context": "1M",
       "cost_per_task": 0.69,
-      "output_tps": 333.0,
+      "output_tps": 344.0,
       "open_weights": false
     },
     {
@@ -49,7 +49,7 @@
       "provider": "Google",
       "context": "1M",
       "cost_per_task": 0.88,
-      "output_tps": 97.0,
+      "output_tps": 104.0,
       "open_weights": false
     },
     {
@@ -58,7 +58,7 @@
       "provider": "Anthropic",
       "context": "1M",
       "cost_per_task": 3.8,
-      "output_tps": 108.0,
+      "output_tps": 109.0,
       "open_weights": false
     },
     {
@@ -67,7 +67,7 @@
       "provider": "Baidu",
       "context": "1M",
       "cost_per_task": 1.14,
-      "output_tps": 172.0,
+      "output_tps": 182.0,
       "open_weights": true
     },
     {
@@ -85,7 +85,7 @@
       "provider": "Google",
       "context": "1M",
       "cost_per_task": 6.59,
-      "output_tps": 61.0,
+      "output_tps": 63.0,
       "open_weights": false
     },
     {
@@ -94,7 +94,7 @@
       "provider": "Thinking Machines",
       "context": "1M",
       "cost_per_task": 1.35,
-      "output_tps": 84.0,
+      "output_tps": 82.0,
       "open_weights": true
     },
     {
@@ -112,7 +112,7 @@
       "provider": "Xiaomi",
       "context": "1M",
       "cost_per_task": 0.13,
-      "output_tps": 36.0,
+      "output_tps": 37.0,
       "open_weights": true
     },
     {
@@ -121,7 +121,7 @@
       "provider": "Upstage",
       "context": "512k",
       "cost_per_task": 1.33,
-      "output_tps": 151.0,
+      "output_tps": 165.0,
       "open_weights": false
     },
     {
@@ -130,7 +130,7 @@
       "provider": "StepFun",
       "context": "1M",
       "cost_per_task": 1.48,
-      "output_tps": 115.0,
+      "output_tps": 119.0,
       "open_weights": false
     },
     {
@@ -139,7 +139,7 @@
       "provider": "Multiverse Computing",
       "context": "1M",
       "cost_per_task": 0.13,
-      "output_tps": 132.0,
+      "output_tps": 140.0,
       "open_weights": false
     },
     {
@@ -157,7 +157,7 @@
       "provider": "Z AI",
       "context": "1M",
       "cost_per_task": 0.58,
-      "output_tps": 58.0,
+      "output_tps": 60.0,
       "open_weights": true
     },
     {
@@ -175,7 +175,7 @@
       "provider": "Cohere",
       "context": "256k",
       "cost_per_task": 0.0,
-      "output_tps": 266.0,
+      "output_tps": 252.0,
       "open_weights": true
     },
     {
@@ -184,7 +184,7 @@
       "provider": "Anthropic",
       "context": "1M",
       "cost_per_task": 0.16,
-      "output_tps": 224.0,
+      "output_tps": 225.0,
       "open_weights": false
     },
     {
@@ -193,7 +193,7 @@
       "provider": "SpaceXAI",
       "context": "500k",
       "cost_per_task": 2.92,
-      "output_tps": 84.0,
+      "output_tps": 89.0,
       "open_weights": false
     },
     {
@@ -202,7 +202,7 @@
       "provider": "Xiaomi",
       "context": "1M",
       "cost_per_task": 0.26,
-      "output_tps": 55.0,
+      "output_tps": 54.0,
       "open_weights": true
     },
     {
@@ -211,7 +211,7 @@
       "provider": "Anthropic",
       "context": "1M",
       "cost_per_task": 1.64,
-      "output_tps": 137.0,
+      "output_tps": 139.0,
       "open_weights": false
     },
     {
@@ -220,7 +220,7 @@
       "provider": "SpaceXAI",
       "context": "500k",
       "cost_per_task": 6.18,
-      "output_tps": 88.0,
+      "output_tps": 90.0,
       "open_weights": false
     },
     {
@@ -229,7 +229,7 @@
       "provider": "Mistral",
       "context": "1M",
       "cost_per_task": 1.41,
-      "output_tps": 107.0,
+      "output_tps": 101.0,
       "open_weights": true
     },
     {
@@ -247,7 +247,7 @@
       "provider": "NVIDIA",
       "context": "1M",
       "cost_per_task": 0.24,
-      "output_tps": 245.0,
+      "output_tps": 238.0,
       "open_weights": true
     },
     {
@@ -256,7 +256,7 @@
       "provider": "Z AI",
       "context": "1M",
       "cost_per_task": 2.71,
-      "output_tps": 73.0,
+      "output_tps": 77.0,
       "open_weights": false
     },
     {
@@ -265,7 +265,7 @@
       "provider": "Liquid AI",
       "context": "128k",
       "cost_per_task": 0.12,
-      "output_tps": 317.0,
+      "output_tps": 315.0,
       "open_weights": true
     },
     {
@@ -274,7 +274,7 @@
       "provider": "Google",
       "context": "1M",
       "cost_per_task": 1.9,
-      "output_tps": 101.0,
+      "output_tps": 107.0,
       "open_weights": false
     },
     {
@@ -283,7 +283,7 @@
       "provider": "Cohere",
       "context": "192k",
       "cost_per_task": 0.0,
-      "output_tps": 169.0,
+      "output_tps": 150.0,
       "open_weights": true
     },
     {
@@ -292,7 +292,7 @@
       "provider": "Anthropic",
       "context": "1M",
       "cost_per_task": 10.04,
-      "output_tps": 117.0,
+      "output_tps": 118.0,
       "open_weights": false
     },
     {
@@ -310,7 +310,7 @@
       "provider": "Meta",
       "context": "1M",
       "cost_per_task": 1.77,
-      "output_tps": 215.0,
+      "output_tps": 216.0,
       "open_weights": true
     },
     {
@@ -319,7 +319,7 @@
       "provider": "OpenAI",
       "context": "1M",
       "cost_per_task": 0.04,
-      "output_tps": 133.0,
+      "output_tps": 137.0,
       "open_weights": false
     },
     {
@@ -328,7 +328,7 @@
       "provider": "Meta",
       "context": "1M",
       "cost_per_task": 4.56,
-      "output_tps": 84.0,
+      "output_tps": 89.0,
       "open_weights": false
     },
     {
@@ -337,7 +337,7 @@
       "provider": "Mistral",
       "context": "256k",
       "cost_per_task": 0.04,
-      "output_tps": 134.0,
+      "output_tps": 128.0,
       "open_weights": true
     },
     {
@@ -346,7 +346,7 @@
       "provider": "Anthropic",
       "context": "1M",
       "cost_per_task": 0.25,
-      "output_tps": 236.0,
+      "output_tps": 237.0,
       "open_weights": false
     },
     {
@@ -355,7 +355,7 @@
       "provider": "Anthropic",
       "context": "1M",
       "cost_per_task": 0.04,
-      "output_tps": 216.0,
+      "output_tps": 215.0,
       "open_weights": false
     },
     {
@@ -364,7 +364,7 @@
       "provider": "Anthropic",
       "context": "1M",
       "cost_per_task": 0.98,
-      "output_tps": 107.0,
+      "output_tps": 109.0,
       "open_weights": false
     },
     {
@@ -373,7 +373,7 @@
       "provider": "Google",
       "context": "1M",
       "cost_per_task": 8.63,
-      "output_tps": 59.0,
+      "output_tps": 54.0,
       "open_weights": false
     },
     {
@@ -400,7 +400,7 @@
       "provider": "DeepSeek",
       "context": "1M",
       "cost_per_task": 0.43,
-      "output_tps": 201.0,
+      "output_tps": 217.0,
       "open_weights": true
     },
     {
@@ -418,7 +418,7 @@
       "provider": "OpenAI",
       "context": "1M",
       "cost_per_task": 2.52,
-      "output_tps": 37.0,
+      "output_tps": 38.0,
       "open_weights": false
     },
     {
@@ -427,7 +427,7 @@
       "provider": "Anthropic",
       "context": "1M",
       "cost_per_task": 26.54,
-      "output_tps": 110.0,
+      "output_tps": 111.0,
       "open_weights": false
     },
     {
@@ -436,7 +436,7 @@
       "provider": "SpaceXAI",
       "context": "500k",
       "cost_per_task": 7.77,
-      "output_tps": 87.0,
+      "output_tps": 93.0,
       "open_weights": false
     },
     {
@@ -445,7 +445,7 @@
       "provider": "NVIDIA",
       "context": "262k",
       "cost_per_task": 2.5,
-      "output_tps": 169.0,
+      "output_tps": 161.0,
       "open_weights": true
     },
     {
@@ -458,12 +458,21 @@
       "open_weights": false
     },
     {
+      "model": "Nanbeige4.3-3B",
+      "score": 15.0,
+      "provider": "Nanbeige",
+      "context": "524k",
+      "cost_per_task": null,
+      "output_tps": null,
+      "open_weights": true
+    },
+    {
       "model": "GPT-6 Luna (Non-reasoning)",
       "score": 9.0,
       "provider": "OpenAI",
       "context": "1M",
       "cost_per_task": 0.07,
-      "output_tps": 112.0,
+      "output_tps": 110.0,
       "open_weights": false
     },
     {
@@ -481,7 +490,7 @@
       "provider": "Reflection",
       "context": "1M",
       "cost_per_task": 0.28,
-      "output_tps": 369.0,
+      "output_tps": 390.0,
       "open_weights": true
     },
     {
@@ -490,7 +499,7 @@
       "provider": "Google",
       "context": "256k",
       "cost_per_task": 0.16,
-      "output_tps": 124.0,
+      "output_tps": 120.0,
       "open_weights": true
     },
     {
@@ -499,7 +508,7 @@
       "provider": "OpenAI",
       "context": "1M",
       "cost_per_task": 0.15,
-      "output_tps": 156.0,
+      "output_tps": 157.0,
       "open_weights": false
     },
     {
@@ -508,7 +517,7 @@
       "provider": "OpenAI",
       "context": "1M",
       "cost_per_task": 4.0,
-      "output_tps": 38.0,
+      "output_tps": 39.0,
       "open_weights": false
     },
     {
@@ -517,7 +526,7 @@
       "provider": "InclusionAI",
       "context": "1M",
       "cost_per_task": 0.76,
-      "output_tps": 111.0,
+      "output_tps": 112.0,
       "open_weights": true
     },
     {
@@ -526,7 +535,7 @@
       "provider": "Anthropic",
       "context": "1M",
       "cost_per_task": 14.83,
-      "output_tps": 110.0,
+      "output_tps": 111.0,
       "open_weights": false
     },
     {
@@ -535,7 +544,7 @@
       "provider": "Meta",
       "context": "1M",
       "cost_per_task": 0.08,
-      "output_tps": null,
+      "output_tps": 333.0,
       "open_weights": false
     },
     {
@@ -544,7 +553,7 @@
       "provider": "Google",
       "context": "1M",
       "cost_per_task": 6.44,
-      "output_tps": 90.0,
+      "output_tps": 97.0,
       "open_weights": false
     },
     {
@@ -553,7 +562,7 @@
       "provider": "Anthropic",
       "context": "1M",
       "cost_per_task": 0.41,
-      "output_tps": 254.0,
+      "output_tps": 257.0,
       "open_weights": false
     },
     {
@@ -562,7 +571,7 @@
       "provider": "OpenAI",
       "context": "1M",
       "cost_per_task": 0.07,
-      "output_tps": 140.0,
+      "output_tps": 141.0,
       "open_weights": false
     },
     {
@@ -589,7 +598,7 @@
       "provider": "DeepSeek",
       "context": "1M",
       "cost_per_task": 1.77,
-      "output_tps": 94.0,
+      "output_tps": 101.0,
       "open_weights": true
     },
     {
@@ -607,7 +616,7 @@
       "provider": "Google",
       "context": "1M",
       "cost_per_task": 0.37,
-      "output_tps": 156.0,
+      "output_tps": 169.0,
       "open_weights": false
     },
     {
@@ -625,7 +634,7 @@
       "provider": "OpenBMB",
       "context": "524k",
       "cost_per_task": 0.0,
-      "output_tps": 122.0,
+      "output_tps": 116.0,
       "open_weights": true
     },
     {
@@ -643,7 +652,7 @@
       "provider": "Google",
       "context": "1M",
       "cost_per_task": 7.76,
-      "output_tps": 62.0,
+      "output_tps": 68.0,
       "open_weights": false
     },
     {
@@ -652,7 +661,7 @@
       "provider": "Anthropic",
       "context": "1M",
       "cost_per_task": 4.09,
-      "output_tps": 135.0,
+      "output_tps": 138.0,
       "open_weights": false
     },
     {
@@ -661,7 +670,7 @@
       "provider": "Alibaba",
       "context": "256k",
       "cost_per_task": 0.57,
-      "output_tps": 95.0,
+      "output_tps": 98.0,
       "open_weights": true
     },
     {
@@ -670,7 +679,7 @@
       "provider": "Google",
       "context": "1M",
       "cost_per_task": 3.74,
-      "output_tps": 98.0,
+      "output_tps": 104.0,
       "open_weights": false
     },
     {
@@ -706,7 +715,7 @@
       "provider": "Tencent",
       "context": "1M",
       "cost_per_task": 0.06,
-      "output_tps": 152.0,
+      "output_tps": 149.0,
       "open_weights": true
     },
     {
@@ -724,7 +733,7 @@
       "provider": "Anthropic",
       "context": "1M",
       "cost_per_task": 0.09,
-      "output_tps": 216.0,
+      "output_tps": 214.0,
       "open_weights": false
     },
     {
@@ -733,7 +742,7 @@
       "provider": "OpenAI",
       "context": "1M",
       "cost_per_task": 0.96,
-      "output_tps": 62.0,
+      "output_tps": 65.0,
       "open_weights": false
     },
     {
@@ -742,7 +751,7 @@
       "provider": "Anthropic",
       "context": "1M",
       "cost_per_task": 10.02,
-      "output_tps": 145.0,
+      "output_tps": 141.0,
       "open_weights": false
     },
     {
@@ -760,7 +769,7 @@
       "provider": "Google",
       "context": "1M",
       "cost_per_task": 7.19,
-      "output_tps": 60.0,
+      "output_tps": 61.0,
       "open_weights": false
     },
     {
@@ -769,7 +778,7 @@
       "provider": "Thinking Machines",
       "context": "1M",
       "cost_per_task": 0.62,
-      "output_tps": 98.0,
+      "output_tps": 86.0,
       "open_weights": true
     },
     {
@@ -778,7 +787,7 @@
       "provider": "Institute of Foundation Models",
       "context": "524k",
       "cost_per_task": 0.0,
-      "output_tps": 280.0,
+      "output_tps": 303.0,
       "open_weights": true
     },
     {
@@ -787,7 +796,7 @@
       "provider": "Anthropic",
       "context": "1M",
       "cost_per_task": 0.51,
-      "output_tps": 137.0,
+      "output_tps": 140.0,
       "open_weights": false
     },
     {
@@ -805,7 +814,7 @@
       "provider": "DeepSeek",
       "context": "1M",
       "cost_per_task": 0.46,
-      "output_tps": 211.0,
+      "output_tps": 222.0,
       "open_weights": true
     },
     {
@@ -814,7 +823,16 @@
       "provider": "OpenAI",
       "context": "1M",
       "cost_per_task": 0.17,
-      "output_tps": 62.0,
+      "output_tps": 63.0,
+      "open_weights": false
+    },
+    {
+      "model": "Solar Mini 4.5",
+      "score": 24.0,
+      "provider": "Upstage",
+      "context": "524k",
+      "cost_per_task": 1.02,
+      "output_tps": 271.0,
       "open_weights": false
     },
     {
@@ -823,7 +841,7 @@
       "provider": "Liquid AI",
       "context": "262k",
       "cost_per_task": 0.17,
-      "output_tps": 319.0,
+      "output_tps": 314.0,
       "open_weights": true
     },
     {
@@ -832,7 +850,7 @@
       "provider": "OpenAI",
       "context": "1M",
       "cost_per_task": 0.07,
-      "output_tps": 60.0,
+      "output_tps": 61.0,
       "open_weights": false
     },
     {
@@ -841,7 +859,7 @@
       "provider": "OpenAI",
       "context": "1M",
       "cost_per_task": 0.66,
-      "output_tps": 36.0,
+      "output_tps": 38.0,
       "open_weights": false
     },
     {
@@ -859,7 +877,7 @@
       "provider": "OpenAI",
       "context": "1M",
       "cost_per_task": 0.56,
-      "output_tps": 62.0,
+      "output_tps": 59.0,
       "open_weights": false
     },
     {
@@ -868,7 +886,7 @@
       "provider": "Anthropic",
       "context": "1M",
       "cost_per_task": 3.1,
-      "output_tps": 109.0,
+      "output_tps": 111.0,
       "open_weights": false
     },
     {
@@ -877,7 +895,7 @@
       "provider": "Amazon",
       "context": "1M",
       "cost_per_task": 1.67,
-      "output_tps": 336.0,
+      "output_tps": 345.0,
       "open_weights": true
     },
     {
@@ -895,7 +913,7 @@
       "provider": "Google",
       "context": "1M",
       "cost_per_task": 7.06,
-      "output_tps": 63.0,
+      "output_tps": 60.0,
       "open_weights": false
     },
     {
@@ -904,7 +922,7 @@
       "provider": "MiniMax",
       "context": "1M",
       "cost_per_task": 0.49,
-      "output_tps": 139.0,
+      "output_tps": 135.0,
       "open_weights": true
     },
     {
@@ -913,7 +931,7 @@
       "provider": "Sapiens AI",
       "context": "1M",
       "cost_per_task": 0.45,
-      "output_tps": 150.0,
+      "output_tps": 147.0,
       "open_weights": false
     },
     {
@@ -922,7 +940,7 @@
       "provider": "DeepSeek",
       "context": "1M",
       "cost_per_task": 0.98,
-      "output_tps": 95.0,
+      "output_tps": 98.0,
       "open_weights": true
     },
     {
@@ -940,7 +958,7 @@
       "provider": "Thinking Machines",
       "context": "1M",
       "cost_per_task": 0.59,
-      "output_tps": 169.0,
+      "output_tps": 156.0,
       "open_weights": true
     },
     {
@@ -949,7 +967,7 @@
       "provider": "Google",
       "context": "1M",
       "cost_per_task": 3.16,
-      "output_tps": 173.0,
+      "output_tps": 184.0,
       "open_weights": false
     },
     {
@@ -958,7 +976,7 @@
       "provider": "Google",
       "context": "1M",
       "cost_per_task": 1.87,
-      "output_tps": 164.0,
+      "output_tps": 175.0,
       "open_weights": false
     },
     {
@@ -967,7 +985,7 @@
       "provider": "Mistral",
       "context": "256k",
       "cost_per_task": 1.04,
-      "output_tps": 140.0,
+      "output_tps": 143.0,
       "open_weights": true
     },
     {
@@ -976,7 +994,7 @@
       "provider": "Alibaba",
       "context": "984k",
       "cost_per_task": 0.55,
-      "output_tps": 201.0,
+      "output_tps": 175.0,
       "open_weights": true
     },
     {
@@ -985,7 +1003,7 @@
       "provider": "Anthropic",
       "context": "1M",
       "cost_per_task": 6.05,
-      "output_tps": 111.0,
+      "output_tps": 112.0,
       "open_weights": false
     },
     {
@@ -994,7 +1012,7 @@
       "provider": "NVIDIA",
       "context": "1M",
       "cost_per_task": 0.51,
-      "output_tps": 331.0,
+      "output_tps": 339.0,
       "open_weights": true
     },
     {
@@ -1003,7 +1021,7 @@
       "provider": "Thinking Machines",
       "context": "1M",
       "cost_per_task": 1.18,
-      "output_tps": 121.0,
+      "output_tps": 128.0,
       "open_weights": true
     },
     {
@@ -1012,7 +1030,7 @@
       "provider": "OpenAI",
       "context": "1M",
       "cost_per_task": 0.4,
-      "output_tps": 62.0,
+      "output_tps": 63.0,
       "open_weights": false
     },
     {
@@ -1039,7 +1057,7 @@
       "provider": "OpenAI",
       "context": "1M",
       "cost_per_task": 0.26,
-      "output_tps": 61.0,
+      "output_tps": 62.0,
       "open_weights": false
     },
     {
@@ -1048,7 +1066,7 @@
       "provider": "Mistral",
       "context": "1M",
       "cost_per_task": 2.06,
-      "output_tps": 108.0,
+      "output_tps": 86.0,
       "open_weights": true
     },
     {
@@ -1057,7 +1075,7 @@
       "provider": "Anthropic",
       "context": "1M",
       "cost_per_task": 2.45,
-      "output_tps": 111.0,
+      "output_tps": 112.0,
       "open_weights": false
     },
     {
@@ -1066,7 +1084,7 @@
       "provider": "OpenAI",
       "context": "131k",
       "cost_per_task": 0.35,
-      "output_tps": 204.0,
+      "output_tps": 222.0,
       "open_weights": true
     },
     {
@@ -1075,7 +1093,7 @@
       "provider": "Google",
       "context": "1M",
       "cost_per_task": 0.8,
-      "output_tps": 169.0,
+      "output_tps": 172.0,
       "open_weights": false
     },
     {
@@ -1084,7 +1102,7 @@
       "provider": "DeepSeek",
       "context": "1M",
       "cost_per_task": 0.6,
-      "output_tps": 206.0,
+      "output_tps": 219.0,
       "open_weights": true
     },
     {
@@ -1102,7 +1120,7 @@
       "provider": "Z AI",
       "context": "1M",
       "cost_per_task": 3.3,
-      "output_tps": 82.0,
+      "output_tps": 86.0,
       "open_weights": false
     },
     {
@@ -1111,7 +1129,7 @@
       "provider": "Anthropic",
       "context": "1M",
       "cost_per_task": 3.46,
-      "output_tps": 110.0,
+      "output_tps": 111.0,
       "open_weights": false
     },
     {
@@ -1120,7 +1138,7 @@
       "provider": "Z AI",
       "context": "1M",
       "cost_per_task": 5.08,
-      "output_tps": 95.0,
+      "output_tps": 98.0,
       "open_weights": false
     },
     {
@@ -1129,7 +1147,7 @@
       "provider": "Anthropic",
       "context": "1M",
       "cost_per_task": 9.08,
-      "output_tps": 107.0,
+      "output_tps": 109.0,
       "open_weights": false
     },
     {
@@ -1138,7 +1156,7 @@
       "provider": "OpenAI",
       "context": "1M",
       "cost_per_task": 2.07,
-      "output_tps": 38.0,
+      "output_tps": 37.0,
       "open_weights": false
     },
     {
@@ -1147,7 +1165,7 @@
       "provider": "Alibaba",
       "context": "984k",
       "cost_per_task": 3.27,
-      "output_tps": 91.0,
+      "output_tps": 92.0,
       "open_weights": false
     },
     {
@@ -1156,7 +1174,7 @@
       "provider": "Meta",
       "context": "1M",
       "cost_per_task": 6.95,
-      "output_tps": 85.0,
+      "output_tps": 87.0,
       "open_weights": false
     }
   ]

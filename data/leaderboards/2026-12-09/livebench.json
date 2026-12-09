@@ -2,7 +2,7 @@
   "board": "livebench",
   "version": "LiveBench 2.0",
   "source": "https://livebench.ai/",
-  "observed_at": "2026-12-05",
+  "observed_at": "2026-12-09",
   "published_at": "2026-11-11",
   "retrieval_method": "automatic_public_source",
   "scope": "Complete official LiveBench 2.0 release (20261106)",
@@ -482,6 +482,20 @@
       "open_weights": false,
       "cost_per_success": 1.04,
       "provider": "Mistral AI"
+    },
+    {
+      "model": "Muse Ember 1.1",
+      "score": 69.9,
+      "agentic": 40.1,
+      "reasoning": 90.6,
+      "coding": 78.2,
+      "browser_use": 63.7,
+      "data_analysis": 80.0,
+      "research": 90.9,
+      "design": 70.8,
+      "open_weights": false,
+      "cost_per_success": 0.036,
+      "provider": "Meta"
     },
     {
       "model": "Muse Spark 1.3",

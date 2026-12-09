@@ -510,6 +510,12 @@
       "artificial_analysis"
     ]
   },
+  "solar mini 4.5": {
+    "model": "Solar Mini 4.5",
+    "boards": [
+      "artificial_analysis"
+    ]
+  },
   "tencent hy4 flash": {
     "model": "Tencent Hy4 Flash",
     "boards": [
@@ -605,6 +611,12 @@
   },
   "k2 horizon 375b a23b": {
     "model": "K2 Horizon 375B A23B",
+    "boards": [
+      "artificial_analysis"
+    ]
+  },
+  "nanbeige4.3 3b": {
+    "model": "Nanbeige4.3-3B",
     "boards": [
       "artificial_analysis"
     ]
@@ -3366,6 +3378,12 @@
   },
   "deepseek v4.1 flash 1017": {
     "model": "DeepSeek V4.1 Flash 1017",
+    "boards": [
+      "livebench"
+    ]
+  },
+  "muse ember 1.1": {
+    "model": "Muse Ember 1.1",
     "boards": [
       "livebench"
     ]
