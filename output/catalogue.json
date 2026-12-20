@@ -3490,6 +3490,12 @@
       "terminal_bench"
     ]
   },
+  "gpt 6.3 astra (max)": {
+    "model": "GPT-6.3 Astra (max)",
+    "boards": [
+      "terminal_bench"
+    ]
+  },
   "fable 5.2 (max)": {
     "model": "Fable 5.2 (max)",
     "boards": [
@@ -3504,6 +3510,12 @@
   },
   "sonnet 5.5 (max)": {
     "model": "Sonnet 5.5 (max)",
+    "boards": [
+      "terminal_bench"
+    ]
+  },
+  "gemini helium (xhigh)": {
+    "model": "Gemini Helium (xhigh)",
     "boards": [
       "terminal_bench"
     ]
@@ -3528,6 +3540,12 @@
   },
   "fable 5.1 (max)": {
     "model": "Fable 5.1 (max)",
+    "boards": [
+      "terminal_bench"
+    ]
+  },
+  "deepseek v4.1 flash 1214 (max)": {
+    "model": "DeepSeek V4.1 Flash 1214 (max)",
     "boards": [
       "terminal_bench"
     ]
@@ -3570,6 +3588,12 @@
   },
   "opus 5 (high)": {
     "model": "Opus 5 (high)",
+    "boards": [
+      "terminal_bench"
+    ]
+  },
+  "muse ember 1.1 (xhigh)": {
+    "model": "Muse Ember 1.1 (xhigh)",
     "boards": [
       "terminal_bench"
     ]

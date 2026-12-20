@@ -2,8 +2,8 @@
   "board": "terminal_bench",
   "version": "Terminal-Bench 4.1",
   "source": "https://www.tbench.ai/",
-  "observed_at": "2026-12-05",
-  "published_at": "2026-12-05",
+  "observed_at": "2026-12-20",
+  "published_at": "2026-12-20",
   "retrieval_method": "automatic_public_source",
   "scope": "Complete official display roster (all evaluated model + agent systems)",
   "rows": [
@@ -14,6 +14,14 @@
       "margin": 2.9,
       "release_date": "2026-11-17",
       "provider": "GitHub"
+    },
+    {
+      "model": "GPT-6.3 Astra (max)",
+      "harness": "Codex",
+      "score": 68.2,
+      "margin": 2.1,
+      "release_date": "2026-12-11",
+      "provider": "OpenAI"
     },
     {
       "model": "Opus 5.5 (max)",
@@ -80,6 +88,14 @@
       "provider": "OpenAI"
     },
     {
+      "model": "Gemini Helium (xhigh)",
+      "harness": "Antigravity CLI",
+      "score": 60.6,
+      "margin": 3.4,
+      "release_date": "2026-12-18",
+      "provider": "Google"
+    },
+    {
       "model": "GPT-6 Astra (max)",
       "harness": "Codex",
       "score": 60.3,
@@ -126,6 +142,14 @@
       "margin": 3.8,
       "release_date": "2026-09-01",
       "provider": "Anthropic"
+    },
+    {
+      "model": "DeepSeek V4.1 Flash 1214 (max)",
+      "harness": "Claude Code",
+      "score": 57.0,
+      "margin": 3.6,
+      "release_date": "2026-12-14",
+      "provider": "DeepSeek"
     },
     {
       "model": "Gemini 4 Hydrogen (high)",
@@ -214,6 +238,14 @@
       "margin": 3.7,
       "release_date": "2026-07-24",
       "provider": "Anthropic"
+    },
+    {
+      "model": "Muse Ember 1.1 (xhigh)",
+      "harness": "Muse Code",
+      "score": 47.3,
+      "margin": 3.6,
+      "release_date": "2026-12-07",
+      "provider": "Meta"
     },
     {
       "model": "Muse Wonder (xhigh)",
