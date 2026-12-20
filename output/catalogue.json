@@ -5,10 +5,12 @@
       "artificial_analysis"
     ]
   },
-  "claude fable 5.2 (high, default fallback)": {
-    "model": "Claude Fable 5.2 (High, Default Fallback)",
+  "gpt 6.3 astra (max)": {
+    "model": "GPT-6.3 Astra (Max)",
     "boards": [
-      "artificial_analysis"
+      "artificial_analysis",
+      "arena_text",
+      "terminal_bench"
     ]
   },
   "claude fable 5.2 (xhigh, default fallback)": {
@@ -17,16 +19,8 @@
       "artificial_analysis"
     ]
   },
-  "gpt 6.2 astra (max)": {
-    "model": "GPT-6.2 Astra (Max)",
-    "boards": [
-      "artificial_analysis",
-      "arena_text",
-      "terminal_bench"
-    ]
-  },
-  "gpt 6.2 astra (xhigh)": {
-    "model": "GPT-6.2 Astra (Xhigh)",
+  "gpt 6.3 astra (xhigh)": {
+    "model": "GPT-6.3 Astra (Xhigh)",
     "boards": [
       "artificial_analysis"
     ]
@@ -35,11 +29,30 @@
     "model": "Gemini 4 Neon (Xhigh)",
     "boards": [
       "artificial_analysis",
+      "arena_text",
       "terminal_bench"
     ]
   },
-  "gpt 6.2 astra (high)": {
-    "model": "GPT-6.2 Astra (High)",
+  "claude fable 5.2 (high, default fallback)": {
+    "model": "Claude Fable 5.2 (High, Default Fallback)",
+    "boards": [
+      "artificial_analysis"
+    ]
+  },
+  "gpt 6.3 astra (high)": {
+    "model": "GPT-6.3 Astra (High)",
+    "boards": [
+      "artificial_analysis"
+    ]
+  },
+  "gemini 4 neon (high)": {
+    "model": "Gemini 4 Neon (High)",
+    "boards": [
+      "artificial_analysis"
+    ]
+  },
+  "claude opus 5.5 (max, default fallback)": {
+    "model": "Claude Opus 5.5 (Max, Default Fallback)",
     "boards": [
       "artificial_analysis"
     ]
@@ -52,39 +65,8 @@
       "terminal_bench"
     ]
   },
-  "gemini 4 neon (high)": {
-    "model": "Gemini 4 Neon (High)",
-    "boards": [
-      "artificial_analysis",
-      "arena_text"
-    ]
-  },
-  "claude opus 5.5 (max, default fallback)": {
-    "model": "Claude Opus 5.5 (Max, Default Fallback)",
-    "boards": [
-      "artificial_analysis"
-    ]
-  },
-  "claude opus 5.5 (xhigh, default fallback)": {
-    "model": "Claude Opus 5.5 (Xhigh, Default Fallback)",
-    "boards": [
-      "artificial_analysis"
-    ]
-  },
-  "gemini 4 carbon (medium)": {
-    "model": "Gemini 4 Carbon (Medium)",
-    "boards": [
-      "artificial_analysis"
-    ]
-  },
-  "gpt 6.2 astra (medium)": {
-    "model": "GPT-6.2 Astra (Medium)",
-    "boards": [
-      "artificial_analysis"
-    ]
-  },
-  "gpt 6.2 sol (max)": {
-    "model": "GPT-6.2 Sol (Max)",
+  "gemini helium (xhigh)": {
+    "model": "Gemini Helium (Xhigh)",
     "boards": [
       "artificial_analysis",
       "arena_text",
@@ -97,14 +79,46 @@
       "artificial_analysis"
     ]
   },
-  "gpt 6.2 sol (xhigh)": {
-    "model": "GPT-6.2 Sol (Xhigh)",
+  "claude opus 5.5 (xhigh, default fallback)": {
+    "model": "Claude Opus 5.5 (Xhigh, Default Fallback)",
+    "boards": [
+      "artificial_analysis"
+    ]
+  },
+  "gpt 6.2 sol (max)": {
+    "model": "GPT-6.2 Sol (Max)",
+    "boards": [
+      "artificial_analysis",
+      "arena_text",
+      "terminal_bench"
+    ]
+  },
+  "gpt 6.3 astra (medium)": {
+    "model": "GPT-6.3 Astra (Medium)",
+    "boards": [
+      "artificial_analysis"
+    ]
+  },
+  "gemini 4 carbon (medium)": {
+    "model": "Gemini 4 Carbon (Medium)",
     "boards": [
       "artificial_analysis"
     ]
   },
   "claude sonnet 5.5 (max, default fallback)": {
     "model": "Claude Sonnet 5.5 (Max, Default Fallback)",
+    "boards": [
+      "artificial_analysis"
+    ]
+  },
+  "gpt 6.2 sol (xhigh)": {
+    "model": "GPT-6.2 Sol (Xhigh)",
+    "boards": [
+      "artificial_analysis"
+    ]
+  },
+  "claude fable 5.2 (low, default fallback)": {
+    "model": "Claude Fable 5.2 (Low, Default Fallback)",
     "boards": [
       "artificial_analysis"
     ]
@@ -121,12 +135,6 @@
       "artificial_analysis"
     ]
   },
-  "claude fable 5.2 (low, default fallback)": {
-    "model": "Claude Fable 5.2 (Low, Default Fallback)",
-    "boards": [
-      "artificial_analysis"
-    ]
-  },
   "gemini 4 carbon (low)": {
     "model": "Gemini 4 Carbon (Low)",
     "boards": [
@@ -135,6 +143,13 @@
   },
   "gemini 4 hydrogen (xhigh)": {
     "model": "Gemini 4 Hydrogen (Xhigh)",
+    "boards": [
+      "artificial_analysis",
+      "arena_text"
+    ]
+  },
+  "gemini helium (high)": {
+    "model": "Gemini Helium (High)",
     "boards": [
       "artificial_analysis"
     ]
@@ -159,19 +174,10 @@
       "terminal_bench"
     ]
   },
-  "gemini 4 argon (high)": {
-    "model": "Gemini 4 Argon (High)",
-    "boards": [
-      "artificial_analysis",
-      "arena_text",
-      "terminal_bench"
-    ]
-  },
   "gemini 4 hydrogen (high)": {
     "model": "Gemini 4 Hydrogen (High)",
     "boards": [
       "artificial_analysis",
-      "arena_text",
       "terminal_bench"
     ]
   },
@@ -193,12 +199,6 @@
       "artificial_analysis"
     ]
   },
-  "gemini 4 argon (medium)": {
-    "model": "Gemini 4 Argon (Medium)",
-    "boards": [
-      "artificial_analysis"
-    ]
-  },
   "kimi k3.1 pro": {
     "model": "Kimi K3.1 Pro",
     "boards": [
@@ -212,20 +212,14 @@
       "artificial_analysis"
     ]
   },
-  "gpt 6.2 astra (low)": {
-    "model": "GPT-6.2 Astra (Low)",
-    "boards": [
-      "artificial_analysis"
-    ]
-  },
   "gpt 6.1 terra (xhigh)": {
     "model": "GPT-6.1 Terra (Xhigh)",
     "boards": [
       "artificial_analysis"
     ]
   },
-  "gemini 4 neon (low)": {
-    "model": "Gemini 4 Neon (Low)",
+  "gemini helium (medium)": {
+    "model": "Gemini Helium (Medium)",
     "boards": [
       "artificial_analysis"
     ]
@@ -237,8 +231,14 @@
       "arena_text"
     ]
   },
-  "gpt 6.1 terra (high)": {
-    "model": "GPT-6.1 Terra (High)",
+  "gpt 6.3 astra (low)": {
+    "model": "GPT-6.3 Astra (Low)",
+    "boards": [
+      "artificial_analysis"
+    ]
+  },
+  "gemini 4 neon (low)": {
+    "model": "Gemini 4 Neon (Low)",
     "boards": [
       "artificial_analysis"
     ]
@@ -250,6 +250,25 @@
       "livebench"
     ]
   },
+  "claude sonnet 5.5 (high, default fallback)": {
+    "model": "Claude Sonnet 5.5 (High, Default Fallback)",
+    "boards": [
+      "artificial_analysis"
+    ]
+  },
+  "deepseek v4.1 flash 1214 (max)": {
+    "model": "DeepSeek V4.1 Flash 1214 (Max)",
+    "boards": [
+      "artificial_analysis",
+      "terminal_bench"
+    ]
+  },
+  "gpt 6.1 terra (high)": {
+    "model": "GPT-6.1 Terra (High)",
+    "boards": [
+      "artificial_analysis"
+    ]
+  },
   "glm 5.4 (max)": {
     "model": "GLM-5.4 (Max)",
     "boards": [
@@ -257,8 +276,26 @@
       "terminal_bench"
     ]
   },
-  "claude sonnet 5.5 (high, default fallback)": {
-    "model": "Claude Sonnet 5.5 (High, Default Fallback)",
+  "minimax m4 (low)": {
+    "model": "MiniMax-M4 (Low)",
+    "boards": [
+      "artificial_analysis"
+    ]
+  },
+  "mistral 5 flash (max)": {
+    "model": "Mistral 5 Flash (Max)",
+    "boards": [
+      "artificial_analysis"
+    ]
+  },
+  "muse ember 1.1 (max)": {
+    "model": "Muse Ember 1.1 (Max)",
+    "boards": [
+      "artificial_analysis"
+    ]
+  },
+  "deepseek v4.1 flash 1214 (high)": {
+    "model": "DeepSeek V4.1 Flash 1214 (High)",
     "boards": [
       "artificial_analysis"
     ]
@@ -271,12 +308,6 @@
   },
   "gemini 4 hydrogen (medium)": {
     "model": "Gemini 4 Hydrogen (Medium)",
-    "boards": [
-      "artificial_analysis"
-    ]
-  },
-  "muse ember 1.1 (max)": {
-    "model": "Muse Ember 1.1 (Max)",
     "boards": [
       "artificial_analysis"
     ]
@@ -299,38 +330,14 @@
       "artificial_analysis"
     ]
   },
-  "gpt 6.1 terra (medium)": {
-    "model": "GPT-6.1 Terra (Medium)",
-    "boards": [
-      "artificial_analysis"
-    ]
-  },
   "claude haiku 5.5 (max)": {
     "model": "Claude Haiku 5.5 (Max)",
     "boards": [
       "artificial_analysis"
     ]
   },
-  "glm 5.4 (high)": {
-    "model": "GLM-5.4 (High)",
-    "boards": [
-      "artificial_analysis"
-    ]
-  },
-  "claude haiku 5.5 (xhigh)": {
-    "model": "Claude Haiku 5.5 (Xhigh)",
-    "boards": [
-      "artificial_analysis"
-    ]
-  },
-  "claude opus 5.5 (low, default fallback)": {
-    "model": "Claude Opus 5.5 (Low, Default Fallback)",
-    "boards": [
-      "artificial_analysis"
-    ]
-  },
-  "grok 4.7 (high)": {
-    "model": "Grok 4.7 (High)",
+  "gpt 6.1 terra (medium)": {
+    "model": "GPT-6.1 Terra (Medium)",
     "boards": [
       "artificial_analysis"
     ]
@@ -343,27 +350,38 @@
       "terminal_bench"
     ]
   },
+  "grok 4.7 (high)": {
+    "model": "Grok 4.7 (High)",
+    "boards": [
+      "artificial_analysis"
+    ]
+  },
+  "mistral 5 nano (max)": {
+    "model": "Mistral 5 Nano (Max)",
+    "boards": [
+      "artificial_analysis"
+    ]
+  },
+  "claude opus 5.5 (low, default fallback)": {
+    "model": "Claude Opus 5.5 (Low, Default Fallback)",
+    "boards": [
+      "artificial_analysis"
+    ]
+  },
   "tencent hy4": {
     "model": "Tencent Hy4",
     "boards": [
       "artificial_analysis"
     ]
   },
-  "ling 3.2 flash": {
-    "model": "Ling 3.2 Flash",
+  "claude haiku 5.5 (xhigh)": {
+    "model": "Claude Haiku 5.5 (Xhigh)",
     "boards": [
       "artificial_analysis"
     ]
   },
-  "deepseek v4.1 flash 1017 (max)": {
-    "model": "DeepSeek V4.1 Flash 1017 (Max)",
-    "boards": [
-      "artificial_analysis",
-      "terminal_bench"
-    ]
-  },
-  "claude sonnet 5.5 (medium, default fallback)": {
-    "model": "Claude Sonnet 5.5 (Medium, Default Fallback)",
+  "muse glimmer 1.5 (xhigh)": {
+    "model": "Muse Glimmer 1.5 (Xhigh)",
     "boards": [
       "artificial_analysis"
     ]
@@ -374,8 +392,20 @@
       "artificial_analysis"
     ]
   },
-  "glm 5.4 (low)": {
-    "model": "GLM-5.4 (Low)",
+  "ling 3.2 flash": {
+    "model": "Ling 3.2 Flash",
+    "boards": [
+      "artificial_analysis"
+    ]
+  },
+  "claude sonnet 5.5 (medium, default fallback)": {
+    "model": "Claude Sonnet 5.5 (Medium, Default Fallback)",
+    "boards": [
+      "artificial_analysis"
+    ]
+  },
+  "gpt 6.1 terra (non reasoning)": {
+    "model": "GPT-6.1 Terra (Non-reasoning)",
     "boards": [
       "artificial_analysis"
     ]
@@ -394,15 +424,8 @@
       "livebench"
     ]
   },
-  "claude haiku 5.5 (high)": {
-    "model": "Claude Haiku 5.5 (High)",
-    "boards": [
-      "artificial_analysis",
-      "arena_text"
-    ]
-  },
-  "gpt 6.1 terra (non reasoning)": {
-    "model": "GPT-6.1 Terra (Non-reasoning)",
+  "glm 5.4 (low)": {
+    "model": "GLM-5.4 (Low)",
     "boards": [
       "artificial_analysis"
     ]
@@ -415,10 +438,18 @@
       "livebench"
     ]
   },
-  "deepseek v4.1 flash 1017 (high)": {
-    "model": "DeepSeek V4.1 Flash 1017 (High)",
+  "claude haiku 5.5 (high)": {
+    "model": "Claude Haiku 5.5 (High)",
     "boards": [
-      "artificial_analysis"
+      "artificial_analysis",
+      "arena_text"
+    ]
+  },
+  "glm 5.3 flash (max)": {
+    "model": "GLM-5.3-Flash (Max)",
+    "boards": [
+      "artificial_analysis",
+      "terminal_bench"
     ]
   },
   "gpt 6.1 terra (low)": {
@@ -427,18 +458,10 @@
       "artificial_analysis"
     ]
   },
-  "minimax m3.1 flash": {
-    "model": "MiniMax-M3.1-Flash",
+  "gemini helium (low)": {
+    "model": "Gemini Helium (Low)",
     "boards": [
-      "artificial_analysis",
-      "livebench"
-    ]
-  },
-  "glm 5.3 flash (max)": {
-    "model": "GLM-5.3-Flash (Max)",
-    "boards": [
-      "artificial_analysis",
-      "terminal_bench"
+      "artificial_analysis"
     ]
   },
   "gpt 6 luna (max)": {
@@ -449,51 +472,8 @@
       "terminal_bench"
     ]
   },
-  "joyai vl preview": {
-    "model": "JoyAI-VL-Preview",
-    "boards": [
-      "artificial_analysis"
-    ]
-  },
-  "qwen3.8 flash next": {
-    "model": "Qwen3.8-Flash-Next",
-    "boards": [
-      "artificial_analysis"
-    ]
-  },
-  "gemini 4 hydrogen (low)": {
-    "model": "Gemini 4 Hydrogen (Low)",
-    "boards": [
-      "artificial_analysis"
-    ]
-  },
-  "mimo v2.6 flash": {
-    "model": "MiMo-V2.6-Flash",
-    "boards": [
-      "artificial_analysis",
-      "arena_text"
-    ]
-  },
-  "claude sonnet 5.5 (low, default fallback)": {
-    "model": "Claude Sonnet 5.5 (Low, Default Fallback)",
-    "boards": [
-      "artificial_analysis"
-    ]
-  },
   "mistral large 4 (high)": {
     "model": "Mistral Large 4 (High)",
-    "boards": [
-      "artificial_analysis"
-    ]
-  },
-  "claude haiku 5.5 (medium)": {
-    "model": "Claude Haiku 5.5 (Medium)",
-    "boards": [
-      "artificial_analysis"
-    ]
-  },
-  "muse spark open (xhigh)": {
-    "model": "Muse Spark Open (Xhigh)",
     "boards": [
       "artificial_analysis"
     ]
@@ -504,8 +484,8 @@
       "artificial_analysis"
     ]
   },
-  "agnes 2.5 pro theta": {
-    "model": "Agnes 2.5 Pro Theta",
+  "claude sonnet 5.5 (low, default fallback)": {
+    "model": "Claude Sonnet 5.5 (Low, Default Fallback)",
     "boards": [
       "artificial_analysis"
     ]
@@ -516,17 +496,22 @@
       "artificial_analysis"
     ]
   },
-  "tencent hy4 flash": {
-    "model": "Tencent Hy4 Flash",
+  "claude haiku 5.5 (medium)": {
+    "model": "Claude Haiku 5.5 (Medium)",
     "boards": [
       "artificial_analysis"
     ]
   },
-  "deepseek v4 pro 0813 (max)": {
-    "model": "DeepSeek V4 Pro 0813 (Max)",
+  "gemini 4 hydrogen (low)": {
+    "model": "Gemini 4 Hydrogen (Low)",
     "boards": [
-      "artificial_analysis",
-      "terminal_bench"
+      "artificial_analysis"
+    ]
+  },
+  "tencent hy4 flash": {
+    "model": "Tencent Hy4 Flash",
+    "boards": [
+      "artificial_analysis"
     ]
   },
   "gpt 6 luna (xhigh)": {
@@ -535,26 +520,8 @@
       "artificial_analysis"
     ]
   },
-  "ling 3.2 air": {
-    "model": "Ling-3.2-air",
-    "boards": [
-      "artificial_analysis"
-    ]
-  },
-  "mistral large 4 (medium)": {
-    "model": "Mistral Large 4 (Medium)",
-    "boards": [
-      "artificial_analysis"
-    ]
-  },
-  "quasar 1.2 358b (max, based on glm 5.3)": {
-    "model": "Quasar 1.2 358B (Max, Based on GLM-5.3)",
-    "boards": [
-      "artificial_analysis"
-    ]
-  },
-  "deepseek v4 pro 0813 (high)": {
-    "model": "DeepSeek V4 Pro 0813 (High)",
+  "gemini helium (minimal)": {
+    "model": "Gemini Helium (Minimal)",
     "boards": [
       "artificial_analysis"
     ]
@@ -573,32 +540,8 @@
       "livebench"
     ]
   },
-  "nanbeige4.3 33b": {
-    "model": "Nanbeige4.3-33B",
-    "boards": [
-      "artificial_analysis"
-    ]
-  },
   "claude haiku 5.5 (low)": {
     "model": "Claude Haiku 5.5 (Low)",
-    "boards": [
-      "artificial_analysis"
-    ]
-  },
-  "deepseek v4.1 flash 1017 (non reasoning)": {
-    "model": "DeepSeek V4.1 Flash 1017 (Non-reasoning)",
-    "boards": [
-      "artificial_analysis"
-    ]
-  },
-  "jt 4.1 flash 236b a21b": {
-    "model": "JT-4.1 Flash 236B A21B",
-    "boards": [
-      "artificial_analysis"
-    ]
-  },
-  "beam 1.0": {
-    "model": "Beam 1.0",
     "boards": [
       "artificial_analysis"
     ]
@@ -609,32 +552,14 @@
       "artificial_analysis"
     ]
   },
-  "k2 horizon 375b a23b": {
-    "model": "K2 Horizon 375B A23B",
+  "beam 1.0": {
+    "model": "Beam 1.0",
     "boards": [
       "artificial_analysis"
     ]
   },
-  "nanbeige4.3 3b": {
-    "model": "Nanbeige4.3-3B",
-    "boards": [
-      "artificial_analysis"
-    ]
-  },
-  "apodex 1.1": {
-    "model": "Apodex 1.1",
-    "boards": [
-      "artificial_analysis"
-    ]
-  },
-  "k2 horizon 32b": {
-    "model": "K2 Horizon 32B",
-    "boards": [
-      "artificial_analysis"
-    ]
-  },
-  "k2 horizon mova 36b a4b": {
-    "model": "K2 Horizon MoVA 36B A4B",
+  "qwen4 35b a3b (non reasoning)": {
+    "model": "Qwen4 35B A3B (Non-reasoning)",
     "boards": [
       "artificial_analysis"
     ]
@@ -646,70 +571,8 @@
       "livebench"
     ]
   },
-  "solar pro 4": {
-    "model": "Solar Pro 4",
-    "boards": [
-      "artificial_analysis",
-      "arena_text"
-    ]
-  },
-  "deepseek v4 pro 0813 (non reasoning)": {
-    "model": "DeepSeek V4 Pro 0813 (Non-reasoning)",
-    "boards": [
-      "artificial_analysis"
-    ]
-  },
-  "inkling (xhigh)": {
-    "model": "Inkling (Xhigh)",
-    "boards": [
-      "artificial_analysis"
-    ]
-  },
-  "gemini 3.5 flash lite": {
-    "model": "Gemini 3.5 Flash-Lite",
-    "boards": [
-      "artificial_analysis",
-      "arena_text"
-    ]
-  },
-  "nemotron 3 ultra 550b a55b (reasoning)": {
-    "model": "Nemotron 3 Ultra 550B A55B (Reasoning)",
-    "boards": [
-      "artificial_analysis"
-    ]
-  },
-  "inkling (high)": {
-    "model": "Inkling (High)",
-    "boards": [
-      "artificial_analysis"
-    ]
-  },
-  "k2 horizon 7b": {
-    "model": "K2 Horizon 7B",
-    "boards": [
-      "artificial_analysis"
-    ]
-  },
-  "mi:dm k 3.0 pro": {
-    "model": "Mi:dm K 3.0 Pro",
-    "boards": [
-      "artificial_analysis"
-    ]
-  },
-  "minicpm5 15b a2.5b": {
-    "model": "MiniCPM5-15B-A2.5B",
-    "boards": [
-      "artificial_analysis"
-    ]
-  },
   "gpt 6 luna (low)": {
     "model": "GPT-6 Luna (Low)",
-    "boards": [
-      "artificial_analysis"
-    ]
-  },
-  "a.x k2": {
-    "model": "A.X-K2",
     "boards": [
       "artificial_analysis"
     ]
@@ -720,81 +583,8 @@
       "artificial_analysis"
     ]
   },
-  "k exaone 2.0": {
-    "model": "K-EXAONE 2.0",
-    "boards": [
-      "artificial_analysis"
-    ]
-  },
-  "k2 horizon 3.7b": {
-    "model": "K2 Horizon 3.7B",
-    "boards": [
-      "artificial_analysis"
-    ]
-  },
   "command a+": {
     "model": "Command A+",
-    "boards": [
-      "artificial_analysis"
-    ]
-  },
-  "lfm3 1.7b": {
-    "model": "LFM3-1.7B",
-    "boards": [
-      "artificial_analysis"
-    ]
-  },
-  "muse glimmer (high)": {
-    "model": "Muse Glimmer (High)",
-    "boards": [
-      "artificial_analysis"
-    ]
-  },
-  "nemotron 3.5 lightning": {
-    "model": "Nemotron 3.5 Lightning",
-    "boards": [
-      "artificial_analysis"
-    ]
-  },
-  "gemma 4 e4b (reasoning)": {
-    "model": "Gemma 4 E4B (Reasoning)",
-    "boards": [
-      "artificial_analysis"
-    ]
-  },
-  "mistral medium 3.5": {
-    "model": "Mistral Medium 3.5",
-    "boards": [
-      "artificial_analysis",
-      "arena_text"
-    ]
-  },
-  "gemma 4 26b a4b (reasoning)": {
-    "model": "Gemma 4 26B A4B (Reasoning)",
-    "boards": [
-      "artificial_analysis"
-    ]
-  },
-  "gemma 4 31b (reasoning)": {
-    "model": "Gemma 4 31B (Reasoning)",
-    "boards": [
-      "artificial_analysis"
-    ]
-  },
-  "mistral small 4 (reasoning)": {
-    "model": "Mistral Small 4 (Reasoning)",
-    "boards": [
-      "artificial_analysis"
-    ]
-  },
-  "gpt oss 120b (high)": {
-    "model": "gpt-oss-120b (High)",
-    "boards": [
-      "artificial_analysis"
-    ]
-  },
-  "k2 horizon 0.9b": {
-    "model": "K2 Horizon 0.9B",
     "boards": [
       "artificial_analysis"
     ]
@@ -805,20 +595,15 @@
       "artificial_analysis"
     ]
   },
-  "lfm3 vl 2b": {
-    "model": "LFM3-VL-2B",
+  "gemini 4 argon (high)": {
+    "model": "Gemini 4 Argon (High)",
     "boards": [
-      "artificial_analysis"
+      "arena_text",
+      "terminal_bench"
     ]
   },
-  "nvidia nemotron 3 nano 4b": {
-    "model": "NVIDIA Nemotron 3 Nano 4B",
-    "boards": [
-      "artificial_analysis"
-    ]
-  },
-  "claude opus 5.5 (high)": {
-    "model": "Claude Opus 5.5 (High)",
+  "claude fable 5.2 (max)": {
+    "model": "Claude Fable 5.2 (Max)",
     "boards": [
       "arena_text"
     ]
@@ -829,20 +614,14 @@
       "arena_text"
     ]
   },
+  "claude opus 5.5 (high)": {
+    "model": "Claude Opus 5.5 (High)",
+    "boards": [
+      "arena_text"
+    ]
+  },
   "claude opus 4.6 (high)": {
     "model": "Claude Opus 4.6 (High)",
-    "boards": [
-      "arena_text"
-    ]
-  },
-  "claude fable 5.2 (max)": {
-    "model": "Claude Fable 5.2 (Max)",
-    "boards": [
-      "arena_text"
-    ]
-  },
-  "claude fable 5.1 (max)": {
-    "model": "Claude Fable 5.1 (Max)",
     "boards": [
       "arena_text"
     ]
@@ -853,11 +632,10 @@
       "arena_text"
     ]
   },
-  "gemini 3.8 flash (high)": {
-    "model": "Gemini 3.8 Flash (High)",
+  "claude fable 5.1 (max)": {
+    "model": "Claude Fable 5.1 (Max)",
     "boards": [
-      "arena_text",
-      "terminal_bench"
+      "arena_text"
     ]
   },
   "muse spark 1.3 (max)": {
@@ -870,6 +648,13 @@
     "model": "Claude Opus 4.6",
     "boards": [
       "arena_text"
+    ]
+  },
+  "gemini 3.8 flash (high)": {
+    "model": "Gemini 3.8 Flash (High)",
+    "boards": [
+      "arena_text",
+      "terminal_bench"
     ]
   },
   "claude opus 4.7": {
@@ -897,14 +682,14 @@
       "terminal_bench"
     ]
   },
-  "claude opus 5 (high)": {
-    "model": "Claude Opus 5 (High)",
+  "muse spark": {
+    "model": "Muse Spark",
     "boards": [
       "arena_text"
     ]
   },
-  "muse spark": {
-    "model": "Muse Spark",
+  "claude opus 5 (high)": {
+    "model": "Claude Opus 5 (High)",
     "boards": [
       "arena_text"
     ]
@@ -940,13 +725,6 @@
       "arena_text"
     ]
   },
-  "qwen3.8 max": {
-    "model": "Qwen3.8-Max",
-    "boards": [
-      "arena_text",
-      "livebench"
-    ]
-  },
   "kimi k3.1 pro (max)": {
     "model": "Kimi K3.1 Pro (Max)",
     "boards": [
@@ -954,27 +732,14 @@
       "terminal_bench"
     ]
   },
+  "qwen3.8 max": {
+    "model": "Qwen3.8-Max",
+    "boards": [
+      "arena_text"
+    ]
+  },
   "gemini 3.6 flash (high)": {
     "model": "Gemini 3.6 Flash (High)",
-    "boards": [
-      "arena_text"
-    ]
-  },
-  "gpt 6.1 sol (max)": {
-    "model": "GPT-6.1 Sol (Max)",
-    "boards": [
-      "arena_text",
-      "terminal_bench"
-    ]
-  },
-  "claude opus 4.8 (high)": {
-    "model": "Claude Opus 4.8 (High)",
-    "boards": [
-      "arena_text"
-    ]
-  },
-  "gpt 5.5 (high)": {
-    "model": "GPT-5.5 (High)",
     "boards": [
       "arena_text"
     ]
@@ -986,10 +751,36 @@
       "terminal_bench"
     ]
   },
+  "claude opus 4.8 (high)": {
+    "model": "Claude Opus 4.8 (High)",
+    "boards": [
+      "arena_text"
+    ]
+  },
+  "gpt 6.1 sol (max)": {
+    "model": "GPT-6.1 Sol (Max)",
+    "boards": [
+      "arena_text",
+      "terminal_bench"
+    ]
+  },
+  "gpt 5.5 (high)": {
+    "model": "GPT-5.5 (High)",
+    "boards": [
+      "arena_text"
+    ]
+  },
   "gemini 3.5 flash (high)": {
     "model": "Gemini 3.5 Flash (High)",
     "boards": [
       "arena_text"
+    ]
+  },
+  "gpt 6 astra (max)": {
+    "model": "GPT-6 Astra (Max)",
+    "boards": [
+      "arena_text",
+      "terminal_bench"
     ]
   },
   "gpt 5.5": {
@@ -1004,18 +795,10 @@
       "arena_text"
     ]
   },
-  "glm 5.3 flash": {
-    "model": "GLM-5.3-Flash",
+  "muse ember 1.0 (max)": {
+    "model": "Muse Ember 1.0 (Max)",
     "boards": [
-      "arena_text",
-      "livebench"
-    ]
-  },
-  "gpt 6 astra (max)": {
-    "model": "GPT-6 Astra (Max)",
-    "boards": [
-      "arena_text",
-      "terminal_bench"
+      "arena_text"
     ]
   },
   "gpt 5.2 chat (20260210)": {
@@ -1042,16 +825,17 @@
       "arena_text"
     ]
   },
-  "deepseek v4.1 flash 20260910 (max)": {
-    "model": "DeepSeek-V4.1-Flash-20260910 (Max)",
-    "boards": [
-      "arena_text"
-    ]
-  },
   "claude opus 4.8": {
     "model": "Claude Opus 4.8",
     "boards": [
       "arena_text"
+    ]
+  },
+  "glm 5.3 flash": {
+    "model": "GLM-5.3-Flash",
+    "boards": [
+      "arena_text",
+      "livebench"
     ]
   },
   "qwen3.7 max preview": {
@@ -1060,14 +844,14 @@
       "arena_text"
     ]
   },
-  "claude opus 4.5 (high, 32k, 20251101)": {
-    "model": "Claude Opus 4.5 (High, 32K, 20251101)",
+  "gpt 5.5 instant": {
+    "model": "GPT-5.5 Instant",
     "boards": [
       "arena_text"
     ]
   },
-  "gpt 5.5 instant": {
-    "model": "GPT-5.5 Instant",
+  "claude opus 4.5 (high, 32k, 20251101)": {
+    "model": "Claude Opus 4.5 (High, 32K, 20251101)",
     "boards": [
       "arena_text"
     ]
@@ -1144,14 +928,14 @@
       "arena_text"
     ]
   },
-  "gpt 5.4": {
-    "model": "GPT-5.4",
+  "glm 5.1": {
+    "model": "GLM-5.1",
     "boards": [
       "arena_text"
     ]
   },
-  "glm 5.1": {
-    "model": "GLM-5.1",
+  "gpt 5.4": {
+    "model": "GPT-5.4",
     "boards": [
       "arena_text"
     ]
@@ -1174,26 +958,15 @@
       "arena_text"
     ]
   },
+  "gpt 6.2 astra (max)": {
+    "model": "GPT-6.2 Astra (Max)",
+    "boards": [
+      "arena_text",
+      "terminal_bench"
+    ]
+  },
   "qwen3.6 max preview": {
     "model": "Qwen3.6-Max-Preview",
-    "boards": [
-      "arena_text"
-    ]
-  },
-  "grok 4.1": {
-    "model": "Grok 4.1",
-    "boards": [
-      "arena_text"
-    ]
-  },
-  "gemini 3 flash (minimal)": {
-    "model": "Gemini 3 Flash (Minimal)",
-    "boards": [
-      "arena_text"
-    ]
-  },
-  "deepseek v4 pro": {
-    "model": "DeepSeek-V4-Pro",
     "boards": [
       "arena_text"
     ]
@@ -1205,8 +978,45 @@
       "terminal_bench"
     ]
   },
+  "grok 4.1": {
+    "model": "Grok 4.1",
+    "boards": [
+      "arena_text"
+    ]
+  },
+  "deepseek v4 pro": {
+    "model": "DeepSeek-V4-Pro",
+    "boards": [
+      "arena_text"
+    ]
+  },
+  "gemini 3 flash (minimal)": {
+    "model": "Gemini 3 Flash (Minimal)",
+    "boards": [
+      "arena_text"
+    ]
+  },
+  "minimax m4": {
+    "model": "MiniMax-M4",
+    "boards": [
+      "arena_text",
+      "livebench"
+    ]
+  },
   "glm 5": {
     "model": "GLM-5",
+    "boards": [
+      "arena_text"
+    ]
+  },
+  "hy3": {
+    "model": "Hy3",
+    "boards": [
+      "arena_text"
+    ]
+  },
+  "dola seed 2.0 pro": {
+    "model": "Dola Seed 2.0 Pro",
     "boards": [
       "arena_text"
     ]
@@ -1218,26 +1028,8 @@
       "terminal_bench"
     ]
   },
-  "dola seed 2.0 pro": {
-    "model": "Dola Seed 2.0 Pro",
-    "boards": [
-      "arena_text"
-    ]
-  },
   "claude sonnet 4.5 (high, 32k, 20250929)": {
     "model": "Claude Sonnet 4.5 (High, 32K, 20250929)",
-    "boards": [
-      "arena_text"
-    ]
-  },
-  "hy3": {
-    "model": "Hy3",
-    "boards": [
-      "arena_text"
-    ]
-  },
-  "qwen3.7 plus": {
-    "model": "Qwen3.7-Plus",
     "boards": [
       "arena_text"
     ]
@@ -1248,14 +1040,26 @@
       "arena_text"
     ]
   },
-  "claude sonnet 4.5 (20250929)": {
-    "model": "Claude Sonnet 4.5 (20250929)",
+  "gemini 3.5 flash lite": {
+    "model": "Gemini 3.5 Flash-Lite",
+    "boards": [
+      "arena_text"
+    ]
+  },
+  "qwen3.7 plus": {
+    "model": "Qwen3.7-Plus",
     "boards": [
       "arena_text"
     ]
   },
   "deepseek v4 pro preview (high)": {
     "model": "DeepSeek-V4-Pro Preview (High)",
+    "boards": [
+      "arena_text"
+    ]
+  },
+  "claude sonnet 4.5 (20250929)": {
+    "model": "Claude Sonnet 4.5 (20250929)",
     "boards": [
       "arena_text"
     ]
@@ -1269,8 +1073,7 @@
   "gemma 4 31b": {
     "model": "Gemma 4 31B",
     "boards": [
-      "arena_text",
-      "livebench"
+      "arena_text"
     ]
   },
   "gpt 5.3 chat": {
@@ -1285,14 +1088,14 @@
       "arena_text"
     ]
   },
-  "kimi k2.5 (thinking)": {
-    "model": "Kimi K2.5 (Thinking)",
+  "mimo v2.6 flash": {
+    "model": "MiMo-V2.6-Flash",
     "boards": [
       "arena_text"
     ]
   },
-  "step 5 preview": {
-    "model": "Step 5 Preview",
+  "kimi k2.5 (thinking)": {
+    "model": "Kimi K2.5 (Thinking)",
     "boards": [
       "arena_text"
     ]
@@ -1311,6 +1114,12 @@
   },
   "claude opus 4.1 (20250805)": {
     "model": "Claude Opus 4.1 (20250805)",
+    "boards": [
+      "arena_text"
+    ]
+  },
+  "step 5 preview": {
+    "model": "Step 5 Preview",
     "boards": [
       "arena_text"
     ]
@@ -1339,13 +1148,6 @@
       "arena_text"
     ]
   },
-  "inkling": {
-    "model": "Inkling",
-    "boards": [
-      "arena_text",
-      "livebench"
-    ]
-  },
   "qwen3.6 plus": {
     "model": "Qwen3.6-Plus",
     "boards": [
@@ -1358,20 +1160,26 @@
       "arena_text"
     ]
   },
+  "inkling": {
+    "model": "Inkling",
+    "boards": [
+      "arena_text"
+    ]
+  },
   "grok 4.3": {
     "model": "Grok 4.3",
     "boards": [
       "arena_text"
     ]
   },
-  "qwen3.5 397b a17b": {
-    "model": "Qwen3.5-397B-A17B",
+  "glm 4.7": {
+    "model": "GLM-4.7",
     "boards": [
       "arena_text"
     ]
   },
-  "glm 4.7": {
-    "model": "GLM-4.7",
+  "qwen3.5 397b a17b": {
+    "model": "Qwen3.5-397B-A17B",
     "boards": [
       "arena_text"
     ]
@@ -1418,13 +1226,6 @@
       "arena_text"
     ]
   },
-  "qwen3.8 27b": {
-    "model": "Qwen3.8-27B",
-    "boards": [
-      "arena_text",
-      "livebench"
-    ]
-  },
   "gpt 5 (high)": {
     "model": "GPT-5 (High)",
     "boards": [
@@ -1437,14 +1238,14 @@
       "arena_text"
     ]
   },
-  "minimax m3": {
-    "model": "MiniMax-M3",
+  "mimo v2.5": {
+    "model": "MiMo-V2.5",
     "boards": [
       "arena_text"
     ]
   },
-  "mimo v2.5": {
-    "model": "MiMo-V2.5",
+  "gemini 3.1 flash lite preview": {
+    "model": "Gemini 3.1 Flash-Lite Preview",
     "boards": [
       "arena_text"
     ]
@@ -1455,8 +1256,8 @@
       "arena_text"
     ]
   },
-  "gemini 3.1 flash lite preview": {
-    "model": "Gemini 3.1 Flash-Lite Preview",
+  "minimax m3": {
+    "model": "MiniMax-M3",
     "boards": [
       "arena_text"
     ]
@@ -1509,6 +1310,12 @@
       "arena_text"
     ]
   },
+  "mistral medium 3.5": {
+    "model": "Mistral Medium 3.5",
+    "boards": [
+      "arena_text"
+    ]
+  },
   "claude opus 4 (thinking 16k, 20250514)": {
     "model": "Claude Opus 4 (Thinking 16K, 20250514)",
     "boards": [
@@ -1539,13 +1346,6 @@
       "arena_text"
     ]
   },
-  "mistral large 4": {
-    "model": "Mistral Large 4",
-    "boards": [
-      "arena_text",
-      "livebench"
-    ]
-  },
   "qwen3 max (2025 09 23)": {
     "model": "Qwen3-Max (2025-09-23)",
     "boards": [
@@ -1554,6 +1354,12 @@
   },
   "deepseek v3.2 (thinking)": {
     "model": "DeepSeek-V3.2 (Thinking)",
+    "boards": [
+      "arena_text"
+    ]
+  },
+  "mistral large 4": {
+    "model": "Mistral Large 4",
     "boards": [
       "arena_text"
     ]
@@ -1624,12 +1430,6 @@
       "arena_text"
     ]
   },
-  "deepseek v3.1 terminus": {
-    "model": "DeepSeek-V3.1-Terminus",
-    "boards": [
-      "arena_text"
-    ]
-  },
   "nvidia nemotron 3.5 super vl 120b a12b (nvfp4)": {
     "model": "NVIDIA-Nemotron-3.5-Super-VL-120B-A12B (NVFP4)",
     "boards": [
@@ -1642,14 +1442,20 @@
       "arena_text"
     ]
   },
+  "gpt 4.1 (2025 04 14)": {
+    "model": "GPT-4.1 (2025-04-14)",
+    "boards": [
+      "arena_text"
+    ]
+  },
   "mistral large 3": {
     "model": "Mistral Large 3",
     "boards": [
       "arena_text"
     ]
   },
-  "gpt 4.1 (2025 04 14)": {
-    "model": "GPT-4.1 (2025-04-14)",
+  "deepseek v3.1 terminus": {
+    "model": "DeepSeek-V3.1-Terminus",
     "boards": [
       "arena_text"
     ]
@@ -1672,14 +1478,14 @@
       "arena_text"
     ]
   },
-  "amazon nova experimental chat (26 01 10)": {
-    "model": "amazon-nova-experimental-chat (26-01-10)",
+  "grok 3 preview (02 24)": {
+    "model": "Grok 3 Preview (02-24)",
     "boards": [
       "arena_text"
     ]
   },
-  "grok 3 preview (02 24)": {
-    "model": "Grok 3 Preview (02-24)",
+  "amazon nova experimental chat (26 01 10)": {
+    "model": "amazon-nova-experimental-chat (26-01-10)",
     "boards": [
       "arena_text"
     ]
@@ -1702,14 +1508,14 @@
       "arena_text"
     ]
   },
-  "hy3 preview": {
-    "model": "Hy3 preview",
+  "qwen3.5 27b": {
+    "model": "Qwen3.5-27B",
     "boards": [
       "arena_text"
     ]
   },
-  "qwen3.5 27b": {
-    "model": "Qwen3.5-27B",
+  "hy3 preview": {
+    "model": "Hy3 preview",
     "boards": [
       "arena_text"
     ]
@@ -1720,14 +1526,14 @@
       "arena_text"
     ]
   },
-  "grok 4 fast (reasoning)": {
-    "model": "Grok 4 Fast (Reasoning)",
+  "inkling small": {
+    "model": "Inkling-Small",
     "boards": [
       "arena_text"
     ]
   },
-  "inkling small": {
-    "model": "Inkling-Small",
+  "grok 4 fast (reasoning)": {
+    "model": "Grok 4 Fast (Reasoning)",
     "boards": [
       "arena_text"
     ]
@@ -1744,14 +1550,14 @@
       "arena_text"
     ]
   },
-  "claude sonnet 4 (thinking 32k, 20250514)": {
-    "model": "Claude Sonnet 4 (Thinking 32K, 20250514)",
+  "qwen3 235b a22b (non thinking)": {
+    "model": "Qwen3-235B-A22B (Non-Thinking)",
     "boards": [
       "arena_text"
     ]
   },
-  "qwen3 235b a22b (non thinking)": {
-    "model": "Qwen3-235B-A22B (Non-Thinking)",
+  "claude sonnet 4 (thinking 32k, 20250514)": {
+    "model": "Claude Sonnet 4 (Thinking 32K, 20250514)",
     "boards": [
       "arena_text"
     ]
@@ -1816,14 +1622,14 @@
       "arena_text"
     ]
   },
-  "step 3.5 flash": {
-    "model": "Step-3.5-Flash",
+  "amazon nova experimental chat (12 10)": {
+    "model": "amazon-nova-experimental-chat (12-10)",
     "boards": [
       "arena_text"
     ]
   },
-  "amazon nova experimental chat (12 10)": {
-    "model": "amazon-nova-experimental-chat (12-10)",
+  "step 3.5 flash": {
+    "model": "Step-3.5-Flash",
     "boards": [
       "arena_text"
     ]
@@ -1834,8 +1640,8 @@
       "arena_text"
     ]
   },
-  "minimax m2.5": {
-    "model": "MiniMax-M2.5",
+  "claude sonnet 4 (20250514)": {
+    "model": "Claude Sonnet 4 (20250514)",
     "boards": [
       "arena_text"
     ]
@@ -1846,8 +1652,8 @@
       "arena_text"
     ]
   },
-  "claude sonnet 4 (20250514)": {
-    "model": "Claude Sonnet 4 (20250514)",
+  "minimax m2.5": {
+    "model": "MiniMax-M2.5",
     "boards": [
       "arena_text"
     ]
@@ -1870,20 +1676,26 @@
       "arena_text"
     ]
   },
-  "qwen3 coder 480b a35b instruct": {
-    "model": "Qwen3-Coder-480B-A35B-Instruct",
-    "boards": [
-      "arena_text"
-    ]
-  },
   "hunyuan t1 (20250711)": {
     "model": "Hunyuan T1 (20250711)",
     "boards": [
       "arena_text"
     ]
   },
+  "qwen3 coder 480b a35b instruct": {
+    "model": "Qwen3-Coder-480B-A35B-Instruct",
+    "boards": [
+      "arena_text"
+    ]
+  },
   "mistral medium 3 (2505)": {
     "model": "Mistral Medium 3 (2505)",
+    "boards": [
+      "arena_text"
+    ]
+  },
+  "solar pro 4": {
+    "model": "Solar Pro 4",
     "boards": [
       "arena_text"
     ]
@@ -2002,14 +1814,14 @@
       "arena_text"
     ]
   },
-  "minimax m1": {
-    "model": "MiniMax-M1",
+  "o3 mini (high)": {
+    "model": "o3-mini (High)",
     "boards": [
       "arena_text"
     ]
   },
-  "o3 mini (high)": {
-    "model": "o3-mini (High)",
+  "minimax m1": {
+    "model": "MiniMax-M1",
     "boards": [
       "arena_text"
     ]
@@ -2056,26 +1868,20 @@
       "arena_text"
     ]
   },
-  "gemini 2.0 flash lite preview (02 05)": {
-    "model": "Gemini 2.0 Flash-Lite Preview (02-05)",
-    "boards": [
-      "arena_text"
-    ]
-  },
   "command a (03 2025)": {
     "model": "Command A (03-2025)",
     "boards": [
       "arena_text"
     ]
   },
-  "glm 4.5v": {
-    "model": "GLM-4.5V",
+  "gemini 2.0 flash lite preview (02 05)": {
+    "model": "Gemini 2.0 Flash-Lite Preview (02-05)",
     "boards": [
       "arena_text"
     ]
   },
-  "nvidia nemotron 3.5 lightning 30b a3b (nvfp4)": {
-    "model": "NVIDIA-Nemotron-3.5-Lightning-30B-A3B (NVFP4)",
+  "glm 4.5v": {
+    "model": "GLM-4.5V",
     "boards": [
       "arena_text"
     ]
@@ -2088,6 +1894,12 @@
   },
   "gemini 1.5 pro (002)": {
     "model": "Gemini 1.5 Pro (002)",
+    "boards": [
+      "arena_text"
+    ]
+  },
+  "nvidia nemotron 3.5 lightning 30b a3b (nvfp4)": {
+    "model": "NVIDIA-Nemotron-3.5-Lightning-30B-A3B (NVFP4)",
     "boards": [
       "arena_text"
     ]
@@ -2170,14 +1982,14 @@
       "arena_text"
     ]
   },
-  "mercury 2": {
-    "model": "Mercury 2",
+  "glm 4 plus (0111)": {
+    "model": "GLM-4-Plus (0111)",
     "boards": [
       "arena_text"
     ]
   },
-  "glm 4 plus (0111)": {
-    "model": "GLM-4-Plus (0111)",
+  "mercury 2": {
+    "model": "Mercury 2",
     "boards": [
       "arena_text"
     ]
@@ -2530,18 +2342,6 @@
       "arena_text"
     ]
   },
-  "gemma 2 27b it": {
-    "model": "Gemma 2 27B IT",
-    "boards": [
-      "arena_text"
-    ]
-  },
-  "jamba 1.5 large": {
-    "model": "Jamba 1.5 Large",
-    "boards": [
-      "arena_text"
-    ]
-  },
   "granite 4.2 8b": {
     "model": "Granite 4.2 8B",
     "boards": [
@@ -2550,6 +2350,18 @@
   },
   "granite 4.2 3b": {
     "model": "Granite 4.2 3B",
+    "boards": [
+      "arena_text"
+    ]
+  },
+  "gemma 2 27b it": {
+    "model": "Gemma 2 27B IT",
+    "boards": [
+      "arena_text"
+    ]
+  },
+  "jamba 1.5 large": {
+    "model": "Jamba 1.5 Large",
     "boards": [
       "arena_text"
     ]
@@ -3298,20 +3110,8 @@
       "livebench"
     ]
   },
-  "gpt 6.2 astra": {
-    "model": "GPT-6.2 Astra",
-    "boards": [
-      "livebench"
-    ]
-  },
-  "gpt 6 astra": {
-    "model": "GPT-6 Astra",
-    "boards": [
-      "livebench"
-    ]
-  },
-  "claude fable 5.1": {
-    "model": "Claude Fable 5.1",
+  "gpt 6.3 astra": {
+    "model": "GPT-6.3 Astra",
     "boards": [
       "livebench"
     ]
@@ -3328,8 +3128,8 @@
       "livebench"
     ]
   },
-  "gpt 6.1 sol": {
-    "model": "GPT-6.1 Sol",
+  "gemini helium": {
+    "model": "Gemini Helium",
     "boards": [
       "livebench"
     ]
@@ -3346,8 +3146,8 @@
       "livebench"
     ]
   },
-  "gemini 4 argon": {
-    "model": "Gemini 4 Argon",
+  "claude sonnet 5.5": {
+    "model": "Claude Sonnet 5.5",
     "boards": [
       "livebench"
     ]
@@ -3358,14 +3158,14 @@
       "livebench"
     ]
   },
-  "claude sonnet 5.5": {
-    "model": "Claude Sonnet 5.5",
+  "deepseek v4.1 flash 1214": {
+    "model": "DeepSeek V4.1 Flash 1214",
     "boards": [
       "livebench"
     ]
   },
-  "minimax m4": {
-    "model": "MiniMax M4",
+  "mistral 5 flash (preview)": {
+    "model": "Mistral 5 Flash (Preview)",
     "boards": [
       "livebench"
     ]
@@ -3382,20 +3182,14 @@
       "livebench"
     ]
   },
-  "muse ember 1.1": {
-    "model": "Muse Ember 1.1",
-    "boards": [
-      "livebench"
-    ]
-  },
   "claude haiku 5.5": {
     "model": "Claude Haiku 5.5",
     "boards": [
       "livebench"
     ]
   },
-  "muse spark 1.3": {
-    "model": "Muse Spark 1.3",
+  "muse ember 1.1": {
+    "model": "Muse Ember 1.1",
     "boards": [
       "livebench"
     ]
@@ -3406,26 +3200,26 @@
       "livebench"
     ]
   },
+  "muse spark 1.3": {
+    "model": "Muse Spark 1.3",
+    "boards": [
+      "livebench"
+    ]
+  },
+  "mistral 5 nano (preview)": {
+    "model": "Mistral 5 Nano (Preview)",
+    "boards": [
+      "livebench"
+    ]
+  },
   "grok 4.7": {
     "model": "Grok 4.7",
     "boards": [
       "livebench"
     ]
   },
-  "gpt 5.6 terra": {
-    "model": "GPT-5.6 Terra",
-    "boards": [
-      "livebench"
-    ]
-  },
-  "kimi k3": {
-    "model": "Kimi K3",
-    "boards": [
-      "livebench"
-    ]
-  },
-  "grok 4.6 xhigh": {
-    "model": "Grok 4.6 xHigh",
+  "minimax m3.1 flash": {
+    "model": "MiniMax M3.1 Flash",
     "boards": [
       "livebench"
     ]
@@ -3436,44 +3230,20 @@
       "livebench"
     ]
   },
-  "qwen4 35b a3b": {
-    "model": "Qwen4-35B-A3B",
-    "boards": [
-      "livebench"
-    ]
-  },
   "gpt 6 luna": {
     "model": "GPT-6 Luna",
     "boards": [
       "livebench"
     ]
   },
+  "qwen4 35b a3b": {
+    "model": "Qwen4-35B-A3B",
+    "boards": [
+      "livebench"
+    ]
+  },
   "mistral large 4 1029": {
     "model": "Mistral Large 4 1029",
-    "boards": [
-      "livebench"
-    ]
-  },
-  "gemini 3.8 flash": {
-    "model": "Gemini 3.8 Flash",
-    "boards": [
-      "livebench"
-    ]
-  },
-  "step 5 (preview)": {
-    "model": "Step 5 (Preview)",
-    "boards": [
-      "livebench"
-    ]
-  },
-  "muse spark open": {
-    "model": "Muse Spark Open",
-    "boards": [
-      "livebench"
-    ]
-  },
-  "smaug nemotron 3.5 nvfp4": {
-    "model": "Smaug-Nemotron-3.5-NVFP4",
     "boards": [
       "livebench"
     ]
@@ -3486,12 +3256,6 @@
   },
   "copilot fusion (max)": {
     "model": "Copilot Fusion (max)",
-    "boards": [
-      "terminal_bench"
-    ]
-  },
-  "gpt 6.3 astra (max)": {
-    "model": "GPT-6.3 Astra (max)",
     "boards": [
       "terminal_bench"
     ]
@@ -3510,12 +3274,6 @@
   },
   "sonnet 5.5 (max)": {
     "model": "Sonnet 5.5 (max)",
-    "boards": [
-      "terminal_bench"
-    ]
-  },
-  "gemini helium (xhigh)": {
-    "model": "Gemini Helium (xhigh)",
     "boards": [
       "terminal_bench"
     ]
@@ -3540,12 +3298,6 @@
   },
   "fable 5.1 (max)": {
     "model": "Fable 5.1 (max)",
-    "boards": [
-      "terminal_bench"
-    ]
-  },
-  "deepseek v4.1 flash 1214 (max)": {
-    "model": "DeepSeek V4.1 Flash 1214 (max)",
     "boards": [
       "terminal_bench"
     ]
@@ -3630,6 +3382,12 @@
   },
   "haiku 5.5 (max)": {
     "model": "Haiku 5.5 (max)",
+    "boards": [
+      "terminal_bench"
+    ]
+  },
+  "deepseek v4.1 flash 1017 (max)": {
+    "model": "DeepSeek V4.1 Flash 1017 (max)",
     "boards": [
       "terminal_bench"
     ]
@@ -3756,6 +3514,12 @@
   },
   "minimax m3 (none)": {
     "model": "MiniMax M3 (none)",
+    "boards": [
+      "terminal_bench"
+    ]
+  },
+  "deepseek v4 pro 0813 (max)": {
+    "model": "DeepSeek V4 Pro 0813 (max)",
     "boards": [
       "terminal_bench"
     ]

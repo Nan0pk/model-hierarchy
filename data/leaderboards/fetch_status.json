@@ -1,18 +1,18 @@
 {
   "artificial_analysis": {
-    "status": "failed",
-    "error": "Artificial Analysis current index is not v5.0.2; methodology mentions ['v4.3', 'v5.0.1', 'v5.0.2', 'v5.1'] \u2014 review the metric version",
-    "attempted_at": "2026-12-20T08:57:42+00:00"
+    "status": "ok",
+    "rows": 94,
+    "attempted_at": "2026-12-20T09:48:48+00:00"
   },
   "arena_text": {
-    "status": "failed",
-    "error": "Arena duplicate model row: Qwen3.8-27B",
-    "attempted_at": "2026-12-20T08:57:42+00:00"
+    "status": "ok",
+    "rows": 429,
+    "attempted_at": "2026-12-20T09:48:48+00:00"
   },
   "livebench": {
-    "status": "failed",
-    "error": "scored roster shrank from 46 to 34; review before publishing",
-    "attempted_at": "2026-12-20T08:57:42+00:00"
+    "status": "ok",
+    "rows": 34,
+    "attempted_at": "2026-12-20T09:48:49+00:00"
   },
   "terminal_bench": {
     "status": "ok",

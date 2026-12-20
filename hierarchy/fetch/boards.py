@@ -14,7 +14,7 @@ import re
 from pathlib import Path
 from urllib.parse import urljoin
 
-from ..boards import (BOARD_DIR, load_board_config, load_board_snapshots,
+from ..boards import (BOARD_DIR, digest, load_board_config, load_board_snapshots,
                       utc_today, validate_snapshot, write_board_snapshot)
 from ..prune import board_payload_digest
 from . import base
@@ -519,6 +519,9 @@ def fetch_native_board(bid: str, spec: dict, cfg) -> dict:
         # Canonical dataset only. No mirror of raw Elo in a style-control slot,
         # no first-100-rows fallback masquerading as the complete leaderboard.
         rows = base._hf_rows(cfg, base.HF_STYLE_CONFIG, "latest", where=base._OVERALL_WHERE)
+        rows, warning = base._review_arena_rows(rows)
+        if warning:
+            snap.update(notes=warning, scope="Overall roster excluding flagged conflicts")
         values, published = base._arena_values_from_rows(rows)
         if not published:
             raise FetchError("Arena publication date missing")
@@ -594,6 +597,7 @@ def fetch_native_board(bid: str, spec: dict, cfg) -> dict:
             snap.update(
                 rows=rows,
                 published_at=published_at,
+                release_id=release_id,
                 scope=f"Complete official LiveBench 2.0 release ({release_id})",
             )
     elif spec["kind"] == "terminal_bench_v4":
@@ -606,6 +610,18 @@ def fetch_native_board(bid: str, spec: dict, cfg) -> dict:
     else:
         raise FetchError(f"No native board adapter: {spec['kind']}")
     return snap
+
+
+def _reviewed_roster(snap: dict, spec: dict) -> bool:
+    review = spec.get("reviewed_rosters", {}).get(snap.get("release_id"))
+    if not review:
+        return False
+    names = sorted(r["model"] for r in snap["rows"] if r.get("score") is not None)
+    if len(names) == review["scored"] and digest(names) != review["digest"]:
+        raise FetchError("Unexpected identities in reviewed release")
+    if len(names) < review["scored"]:
+        raise FetchError("Incomplete scored roster for reviewed release")
+    return len(names) == review["scored"]
 
 
 def fetch_boards(cfg, directory: Path = BOARD_DIR, *, quiet: bool = False) -> tuple[list, list]:
@@ -625,11 +641,12 @@ def fetch_boards(cfg, directory: Path = BOARD_DIR, *, quiet: bool = False) -> tu
         try:
             snap = fetch_native_board(bid, spec, cfg)
             validate_snapshot(snap, bid, spec)
+            reviewed = _reviewed_roster(snap, spec)
             if bid in previous:
                 old = previous[bid]
                 old_count = sum(r.get("score") is not None for r in old["rows"])
                 new_count = sum(r.get("score") is not None for r in snap["rows"])
-                if new_count < old_count * 0.8:
+                if new_count < old_count * 0.8 and not (reviewed and old_count == 46):
                     raise FetchError(
                         f"scored roster shrank from {old_count} to {new_count}; review before publishing"
                     )

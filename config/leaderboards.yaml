@@ -12,8 +12,10 @@ boards:
     kind: artificial_analysis
     url: https://artificialanalysis.ai/leaderboards/models
     methodology_url: https://artificialanalysis.ai/methodology/intelligence-benchmarking
-    version: "Intelligence Index v5.0.2"
+    # The v5.1 suite replaces CritPt v2. Keep prior observations archived.
+    version: "Intelligence Index v5.1"
     previous_versions:
+      - "Intelligence Index v5.0.2"
       - "Intelligence Index v5.0.1"
       - "Intelligence Index v5.0"
     metric: Intelligence Index
@@ -22,8 +24,8 @@ boards:
     min_rows: 40
     score_range: [0, 100]
     qualification: >-
-      Source-native Intelligence Index v5.0.2 (CritPt v2 regrade across the 9-benchmark
-      v5 suite), not a Model Atlas aggregate. Reasoning effort and fallback settings are
+      Source-native Intelligence Index v5.1 (nine evaluations including FrontierPhysics
+      and Terminal-Bench-Science), not a Model Atlas aggregate. Reasoning effort and fallback settings are
       distinct entries, including configurations collapsed under release groups on the
       source page. Public table scores are rounded integers; equal displayed scores share
       a rank here. No confidence intervals are published in this table. Cost per task is
@@ -37,6 +39,7 @@ boards:
   arena_text:
     label: Arena
     subtitle: Human preference
+    # Quarantine only the reviewed conflicting pair with a visible warning.
     kind: arena_hf
     url: https://arena.ai/leaderboard/text
     data_url: https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
@@ -49,8 +52,8 @@ boards:
     score_range: [0, 3000]
     qualification: >-
       Official text_style_control dataset, overall category only. Not the raw text,
-      coding, or agent board. Retains the full source roster, including historical
-      models. A recent board publication does not mean every model was recently
+      coding, or agent board. Includes historical models. Reviewed ambiguous
+      identities are excluded with a warning. A recent board publication does not mean every model was recently
       released or re-evaluated. Source 95% intervals and vote counts are preserved;
       adjacent ranks are not claims of statistical separation.
     columns:
@@ -67,6 +70,9 @@ boards:
     unit: points
     decimals: 1
     min_rows: 15
+    # Both official CSVs list the same 34 IDs. Pin sorted parsed names for this release.
+    reviewed_rosters:
+      "20261216": {scored: 34, digest: "2c7d7759826ce0ed5e90adedd540f9021316582342a2bd71a546198385f7f93b"}
     score_range: [0, 100]
     # LiveBench releases on a roughly biweekly cadence; the default 14-day warn
     # window flags every healthy interval between releases as stale.

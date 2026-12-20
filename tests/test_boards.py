@@ -98,9 +98,9 @@ def test_november_24_v2_1_snapshots_are_fresh_and_complete(tmp_path):
     shutil.copyfile(BOARD_DIR / day.isoformat() / "artificial_analysis.json", target)
     archived_report = build_board_report(today=day, directory=tmp_path)
     assert not archived_report["validation_issues"]
-    # The retained v5.0.1 snapshot archived cleanly when the pin moved to v5.0.2;
-    # the current-board version is now v5.0.2 and the old rows stay on disk only.
-    assert archived_report["boards"]["artificial_analysis"]["version"] == "Intelligence Index v5.0.2"
+    # The retained v5.0.1 snapshot archived cleanly when the pin moved to v5.1;
+    # the current-board version is now v5.1 and the old rows stay on disk only.
+    assert archived_report["boards"]["artificial_analysis"]["version"] == "Intelligence Index v5.1"
     assert archived_report["boards"]["artificial_analysis"]["status"] == "missing"
 
     snapshots, issues = load_board_snapshots(directory=BOARD_DIR)
@@ -116,10 +116,10 @@ def test_november_24_v2_1_snapshots_are_fresh_and_complete(tmp_path):
         # daily refreshes while retaining its last valid snapshot; it must never
         # be missing or corrupt.
         assert board["status"] in {"available", "stale"}, f"{bid} is {board['status']}"
-    assert report["boards"]["artificial_analysis"]["version"] == "Intelligence Index v5.0.2"
+    assert report["boards"]["artificial_analysis"]["version"] == "Intelligence Index v5.1"
     assert report["boards"]["arena_text"]["n_scored"] >= 420
     assert report["boards"]["livebench"]["published_at"] is not None
-    assert report["boards"]["livebench"]["n_scored"] >= 40
+    assert report["boards"]["livebench"]["n_scored"] >= 34
     assert report["boards"]["terminal_bench"]["version"] == "Terminal-Bench 4.1"
     assert report["boards"]["terminal_bench"]["published_at"] is not None
     assert report["boards"]["terminal_bench"]["n_scored"] >= 60
@@ -450,9 +450,9 @@ def test_aa_version_check_reads_the_newest_mention_not_the_first_string(monkeypa
 def test_aa_version_check_lists_the_versions_it_saw_on_a_bump(monkeypatch):
     spec = load_board_config()["boards"]["artificial_analysis"]
     monkeypatch.setattr(fetch.base, "_get", lambda url, *a, **k: SimpleNamespace(
-        text=("<h2>Artificial Analysis Intelligence Index v5.1</h2>"
+        text=("<h2>Artificial Analysis Intelligence Index v5.2</h2>"
               if "methodology" in url else AA_MINIMAL_TABLE)))
-    with pytest.raises(FetchError, match=f"not {re.escape(_pinned_version())}.*v5\\.1"):
+    with pytest.raises(FetchError, match=f"not {re.escape(_pinned_version())}.*v5\\.2"):
         fetch.fetch_native_board("artificial_analysis", spec, load_config())
 
 
@@ -619,3 +619,44 @@ def test_invalid_per_board_freshness_window_is_rejected(monkeypatch, tmp_path):
     monkeypatch.setattr(boards_module, "CONFIG_DIR", tmp_path)
     with pytest.raises(ValueError, match="freshness window"):
         load_board_config()
+
+
+def test_reviewed_arena_conflict_is_visible_and_order_independent(monkeypatch):
+    common = dict(category="overall", leaderboard_publish_date="2026-12-18")
+    a = dict(common, model_name="Qwen3.8-27B", rank=112, vote_count=563,
+             rating=1436.7242653196174, rating_lower=1412.0448097435076,
+             rating_upper=1461.4037208957272)
+    b = dict(common, model_name="Qwen3.8-27B", rank=117, vote_count=41080,
+             rating=1434.815483973895, rating_lower=1430.5114804632651,
+             rating_upper=1439.1194874845248)
+    rows = [b, dict(common, model_name="Other", rating=1400), a]
+    monkeypatch.setattr(fetch.base, "_hf_rows", lambda *args, **kwargs: rows)
+    spec = load_board_config()["boards"]["arena_text"]
+    snap = fetch.fetch_native_board("arena_text", spec, load_config())
+    assert [r["model"] for r in snap["rows"]] == ["Other"]
+    rows.reverse()
+    raw = fetch.base.fetch_lm_arena({}, load_config())
+    assert list(raw["values"]) == ["Other"]
+    assert snap["notes"] in raw["qualification"]
+    assert "563 votes" in snap["notes"] and "41080 votes" in snap["notes"]
+    a["rating"] += 1
+    with pytest.raises(FetchError, match="duplicate"):
+        fetch.base.fetch_lm_arena({}, load_config())
+    rows.remove(a)
+    assert "Qwen3.8-27B" in fetch.base.fetch_lm_arena({}, load_config())["values"]
+
+
+def test_reviewed_livebench_roster_requires_release_and_scored_identities():
+    from hierarchy.boards import digest
+
+    spec = {"reviewed_rosters": {"20261216": {"scored": 2, "digest": digest(["A", "B"])}}}
+    snap = {"release_id": "20261216", "rows": [{"model": "B", "score": 4},
+                                               {"model": "A", "score": 0}]}
+    assert fetch._reviewed_roster(snap, spec)
+    assert not fetch._reviewed_roster(dict(snap, release_id="20261217"), spec)
+    snap["rows"][0]["model"] = "C"
+    with pytest.raises(FetchError, match="identities"):
+        fetch._reviewed_roster(snap, spec)
+    snap["rows"][0]["score"] = None
+    with pytest.raises(FetchError, match="Incomplete"):
+        fetch._reviewed_roster(snap, spec)
