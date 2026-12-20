@@ -507,8 +507,18 @@ test('dashboard renders interactive Subscription economics section, plan-tier sw
   assert.ok(doc.querySelector('#board-tabs [data-board="subscriptions"]'));
   assert.equal(doc.querySelectorAll('.sub-provider-row').length, 8);
   assert.equal(doc.querySelectorAll('#sub-table-container .sub-row').length, 37);
-  assert.ok(doc.querySelector('#sub-spotlight svg'));
-  assert.ok(doc.querySelectorAll('#sub-spotlight .pick').length >= 2);
+  // Published data is not always healthy: when fewer than two evaluator boards are
+  // inside their freshness window the Atlas has no current intelligence to plot, and
+  // the spotlight must render its designed withheld-map fallback instead of going blank.
+  const spotlightMap = doc.querySelector('#sub-spotlight svg');
+  if (spotlightMap) {
+    assert.ok(doc.querySelectorAll('#sub-spotlight .pick').length >= 2);
+  } else {
+    assert.ok(doc.querySelector('#sub-spotlight .sub-empty-map'));
+    const fallback = doc.querySelector('#sub-spotlight .sub-map-fallback');
+    assert.ok(fallback && fallback.textContent.trim().length > 0);
+    assert.ok(doc.querySelectorAll('#sub-spotlight .pick').length >= 1);
+  }
   assert.match(doc.querySelector('#sub-harnesses').textContent, /Hermes AutoRouter/);
   assert.match(doc.querySelector('#sub-harnesses').textContent, /OpenCode gate-router/);
 
@@ -518,8 +528,10 @@ test('dashboard renders interactive Subscription economics section, plan-tier sw
   assert.equal(doc.querySelector('#board-title').textContent, 'Subscription economics & routing');
 
   // Toggle spotlight chart horizontal axis from Tasks in quota -> AA $/task.
-  doc.querySelector('[data-sub-axis="cost"]').click();
-  assert.match(doc.querySelector('#sub-spotlight figcaption').textContent, /Cost vs\. quota map/);
+  if (spotlightMap) {
+    doc.querySelector('[data-sub-axis="cost"]').click();
+    assert.match(doc.querySelector('#sub-spotlight figcaption').textContent, /Cost vs\. quota map/);
+  }
 
   // Switch OpenCode Go plan tier from Go ($10) -> Go Plus ($40) and verify table header updates.
   const planSelect = doc.querySelector('#sub-plan');

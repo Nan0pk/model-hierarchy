@@ -87,7 +87,7 @@ def _run_matrix(raw, sigma, as_of, cfg, demo: bool, reps=None, name_map=None, so
     readme = ROOT / "README.md"
     markers = DEMO_MARKERS if demo else README_MARKERS
     if update_readme(readme, table, markers):
-        print(f"README.md section updated")
+        print("README.md section updated")
     print(tree_text(result))
     print(f"\nwrote {json_path.relative_to(ROOT)} and {csv_path.relative_to(ROOT)}")
     return 0
