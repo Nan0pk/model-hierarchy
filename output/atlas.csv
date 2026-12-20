@@ -1,1 +1,43 @@
-view,rank
+view,rank,model,atlas_score,evaluators,artificial_analysis_percentile,arena_text_percentile,livebench_percentile,cost_per_task
+models,1,GPT-6.3 Astra,96.8,3,98.1,100,92.3,2.39
+models,2,Gemini 4 Neon,94.3,3,92.3,90.5,100,3.285
+models,3,Claude Fable 5.2,91.7,3,98.1,81,96.2,11
+models,4,Gemini 4 Carbon,89.4,3,88.5,95.2,84.6,8.01
+models,5,Claude Opus 5.5,81.8,3,80.8,76.2,88.5,4.17
+models,6,Gemini Helium,71.6,3,67.3,66.7,80.8,0.91
+models,7,Gemini 4 Hydrogen,67.4,3,73.1,61.9,67.3,1.535
+models,8,GPT-6.2 Sol,65,3,84.6,33.3,76.9,0.65
+models,9,Muse Wonder,63.8,3,55.8,85.7,50,6.52
+models,10,Kimi K3.1 Pro,58.2,3,76.9,57.1,40.4,4.59
+models,11,Qwen4 Max,56.4,2,61.5,,53.8,3.72
+models,12,GPT-6.1 Terra,54.3,3,42.3,47.6,73.1,0.29
+models,13,Claude Sonnet 5.5,53.7,3,55.8,38.1,67.3,1.98
+models,14,DeepSeek V4.1 Flash 1214,53.5,2,48.1,,61.5,0.965
+models,15,Muse Spark 1.3,52.1,2,,71.4,30.8,
+models,16,MiniMax-M4,51.2,3,67.3,28.6,57.7,1.7
+models,17,Muse Ember 1.1,42.9,2,48.1,,40.4,0.09
+models,18,MiMo-V2.6-Pro,34.1,3,26.9,52.4,23.1,0.32
+models,19,GLM-5.4,33.3,2,34.6,,34.6,5.045
+models,20,Grok 4.7,29.7,3,38.5,23.8,26.9,11.31
+models,21,GLM-5.3-Flash,26.5,3,21.2,42.9,15.4,0.81
+models,22,Claude Haiku 5.5,25.6,3,21.2,9.5,46.2,0.84
+models,23,Inkling 2 Small,18.3,3,30.8,4.8,19.2,1.37
+models,24,Mistral Large 4,15.1,2,15.4,14.3,,2.77
+models,25,GPT-6 Luna,11.5,3,3.8,19,11.5,0.135
+models,26,Qwen4 35B A3B,7.4,2,9.6,,7.7,0.825
+models,27,Inkling 2 Mini,4.5,3,9.6,0,3.8,0.71
+models,28,Nemotron 3.5 Super VL,-1.3,2,0,,0,0.87
+effort_levels,1,GPT-6.3 Astra (Max),96.4,2,92.9,100,,8.06
+effort_levels,2,"Claude Fable 5.2 (Max, Default Fallback)",84.6,2,100,69.2,,32.63
+effort_levels,3,Gemini 4 Neon (Xhigh),83.4,2,82.1,84.6,,7.52
+effort_levels,4,Gemini 4 Carbon (High),80.1,2,67.9,92.3,,8.8
+effort_levels,5,Gemini Helium (Xhigh),60.9,2,67.9,53.8,,3.8
+effort_levels,6,"Claude Opus 5.5 (High, Default Fallback)",52.2,2,42.9,61.5,,4.17
+effort_levels,7,Muse Wonder (Max),49.2,2,21.4,76.9,,7.83
+effort_levels,8,Gemini 4 Hydrogen (Xhigh),48.1,2,50,46.2,,3.61
+effort_levels,9,GPT-6.2 Sol (Max),40.1,2,57.1,23.1,,1.14
+effort_levels,10,GPT-6.1 Terra (Max),37.1,2,35.7,38.5,,1.08
+effort_levels,11,"Claude Sonnet 5.5 (Xhigh, Default Fallback)",29.7,2,28.6,30.8,,4.96
+effort_levels,12,Grok 4.7 (Xhigh),14.8,2,14.3,15.4,,14.89
+effort_levels,13,GPT-6 Luna (Max),3.8,2,0,7.7,,0.27
+effort_levels,14,Claude Haiku 5.5 (High),3.6,2,7.1,0,,0.84

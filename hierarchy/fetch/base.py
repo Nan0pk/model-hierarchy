@@ -178,6 +178,32 @@ def _hf_rows(cfg, config: str, split: str, where: str | None = None) -> list:
         return rows
 
 
+def _review_arena_rows(rows: list) -> tuple[list, str]:
+    """Quarantine only the two conflicting observations audited on 2026-12-20."""
+    name = "Qwen3.8-27B"
+    conflicts = [r for r in rows if r.get("model_name") == name
+                 and str(r.get("category", "overall")).lower() == "overall"]
+    expected = [
+        (1436.7242653196174, 1412.0448097435076, 1461.4037208957272, 563.0, 112),
+        (1434.815483973895, 1430.5114804632651, 1439.1194874845248, 41080.0, 117),
+    ]
+    if len(conflicts) != 2 or any(
+        r.get("leaderboard_publish_date") != "2026-12-18" for r in conflicts
+    ):
+        return rows, ""
+    fields = ("rating", "rating_lower", "rating_upper", "vote_count", "rank")
+    actual = [tuple(r.get(k) for k in fields) for r in conflicts]
+    if actual != expected and actual != expected[::-1]:
+        return rows, ""
+    evidence = " and ".join(
+        f"rank {rank}, {rating} [{lo}, {hi}] ({votes:g} votes)"
+        for rating, lo, hi, votes, rank in expected
+    )
+    return [r for r in rows if r not in conflicts], (
+        f"Excluded {name} due to conflicting Arena results on 2026-12-18: {evidence}."
+    )
+
+
 def _arena_values_from_rows(rows: list) -> tuple[dict, str]:
     values: dict[str, dict] = {}
     as_of = ""
@@ -207,12 +233,14 @@ def _arena_values_from_rows(rows: list) -> tuple[dict, str]:
 
 def fetch_lm_arena(source: dict, cfg) -> dict:
     rows = _hf_rows(cfg, HF_STYLE_CONFIG, "latest", where=_OVERALL_WHERE)
+    rows, warning = _review_arena_rows(rows)
     values, as_of = _arena_values_from_rows(rows)
     if not values or not as_of:
         raise FetchError("Arena: complete style-controlled rows and publication date required")
     return {"benchmark": "lm_arena_elo", "as_of": as_of, "values": values,
             "source": "https://huggingface.co/datasets/" + HF_DATASET,
-            "qualification": "text_style_control / latest / overall; complete paginated dataset"}
+            "qualification": "text_style_control / latest / overall; complete paginated dataset"
+                             + (f". {warning}" if warning else "")}
 
 
 # --------------------------------------------------------------------------

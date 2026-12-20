@@ -36,7 +36,7 @@ export function atlasCSV(report) {
 }
 
 if (process.argv[1] === fileURLToPath(import.meta.url)) {
-  const out = process.argv[2] || new URL('../output', import.meta.url).pathname;
+  const out = process.argv[2] || fileURLToPath(new URL('../output', import.meta.url));
   const report = atlasExport(JSON.parse(readFileSync(`${out}/leaderboards.json`, 'utf8')));
   try {
     const existing = JSON.parse(readFileSync(`${out}/atlas.json`, 'utf8'));

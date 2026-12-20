@@ -84,11 +84,11 @@ The retained Arena snapshot keeps its original source date. See the
 
 ## Read the ranks correctly
 
-- **Artificial Analysis:** current-model Intelligence Index **v5.0.2**; rounded raw scores, exact
+- **Artificial Analysis:** current-model Intelligence Index **v5.1**; rounded raw scores, exact
   effort and fallback settings (including grouped release variants). Equal displayed scores share
   a rank. No invented CIs.
-- **Arena:** complete official **style-controlled text / overall** roster, not raw text or agent
-  rankings. Includes historical models; vote counts and source 95% intervals are retained.
+- **Arena:** official **style-controlled text / overall** roster, not raw text or agent
+  rankings. Ambiguous entries are flagged and excluded; vote counts and source 95% intervals are retained.
 - **LiveBench 2.0:** official release CSV/JSON feed with overall plus seven task suites and
   release dates, separate from the retired LiveBench metric.
 - **Terminal-Bench 4.1:** **model + agent system** performance across all evaluated display
@@ -105,74 +105,66 @@ as unknown, and stale snapshots remain clearly labeled reference data.
 
 Source-native rankings. **Scores from different boards are not interchangeable.**
 
-### Artificial Analysis — Intelligence Index v5.0.2
+### Artificial Analysis — Intelligence Index v5.1
 
-[Source](https://artificialanalysis.ai/leaderboards/models) · 130 scored entries · published: not supplied · observed: 2026-12-09 · **available**
+[Source](https://artificialanalysis.ai/leaderboards/models) · 94 scored entries · published: not supplied · observed: 2026-12-20 · **available**
 
 | Rank | Model / configuration | Score |
 |---|---|---|
-| 1 | Claude Fable 5.2 (Max, Default Fallback) | 65 |
-| 2 | Claude Fable 5.2 (High, Default Fallback) | 62 |
-| 2 | Claude Fable 5.2 (Xhigh, Default Fallback) | 62 |
-| 2 | GPT-6.2 Astra (Max) | 62 |
-| 2 | GPT-6.2 Astra (Xhigh) | 62 |
-| 2 | Gemini 4 Neon (Xhigh) | 62 |
-| 7 | GPT-6.2 Astra (High) | 60 |
-| 7 | Gemini 4 Carbon (High) | 60 |
-| 7 | Gemini 4 Neon (High) | 60 |
-| 10 | Claude Opus 5.5 (Max, Default Fallback) | 59 |
+| 1 | Claude Fable 5.2 (Max, Default Fallback) | 62 |
+| 2 | GPT-6.3 Astra (Max) | 61 |
+| 3 | Claude Fable 5.2 (Xhigh, Default Fallback) | 59 |
+| 3 | GPT-6.3 Astra (Xhigh) | 59 |
+| 3 | Gemini 4 Neon (Xhigh) | 59 |
+| 6 | Claude Fable 5.2 (High, Default Fallback) | 58 |
+| 6 | GPT-6.3 Astra (High) | 58 |
+| 8 | Gemini 4 Neon (High) | 57 |
+| 9 | Claude Opus 5.5 (Max, Default Fallback) | 55 |
+| 9 | Gemini 4 Carbon (High) | 55 |
 
-Source-native Intelligence Index v5.0.2 (CritPt v2 regrade across the 9-benchmark v5 suite), not a Model Atlas aggregate. Reasoning effort and fallback settings are distinct entries, including configurations collapsed under release groups on the source page. Public table scores are rounded integers; equal displayed scores share a rank here. No confidence intervals are published in this table. Cost per task is not API price per million tokens; a rounded $0.00 is not proof of free usage. The source's current-model view is not a guarantee of public availability.
+Source-native Intelligence Index v5.1 (nine evaluations including FrontierPhysics and Terminal-Bench-Science), not a Model Atlas aggregate. Reasoning effort and fallback settings are distinct entries, including configurations collapsed under release groups on the source page. Public table scores are rounded integers; equal displayed scores share a rank here. No confidence intervals are published in this table. Cost per task is not API price per million tokens; a rounded $0.00 is not proof of free usage. The source's current-model view is not a guarantee of public availability.
 
 > Evaluation/publication date not supplied by the table; observed date is retrieval only.
 
-> Last refresh failed; retaining the last valid snapshot.
-
 ### Arena — Text · style-controlled · overall
 
-[Source](https://arena.ai/leaderboard/text) · 427 scored entries · published: 2026-11-22 · observed: 2026-11-23 · **stale**
+[Source](https://arena.ai/leaderboard/text) · 429 scored entries · published: 2026-12-18 · observed: 2026-12-20 · **available**
 
 | Rank | Model / configuration | Score |
 |---|---|---|
-| 1 | Gemini 4 Carbon (High) | 1526.5 |
-| 2 | Gemini 4 Argon (High) | 1519.8 |
-| 3 | Gemini 4 Neon (High) | 1512.2 |
-| 4 | Muse Wonder (Max) | 1511.9 |
-| 5 | Claude Opus 5.5 (High) | 1507.0 |
-| 6 | Claude Fable 5 (High) | 1504.1 |
-| 7 | Claude Opus 4.6 (High) | 1502.9 |
-| 8 | Claude Fable 5.2 (Max) | 1502.2 |
-| 9 | Claude Fable 5.1 (Max) | 1502.1 |
-| 10 | Claude Opus 4.7 (High) | 1501.2 |
+| 1 | GPT-6.3 Astra (Max) | 1549.6 |
+| 2 | Gemini 4 Carbon (High) | 1527.0 |
+| 3 | Gemini 4 Argon (High) | 1522.7 |
+| 4 | Gemini 4 Neon (xHigh) | 1513.5 |
+| 5 | Muse Wonder (Max) | 1513.2 |
+| 6 | Claude Fable 5.2 (Max) | 1506.6 |
+| 7 | Claude Fable 5 (High) | 1503.9 |
+| 8 | Claude Opus 5.5 (High) | 1503.7 |
+| 9 | Claude Opus 4.6 (High) | 1502.9 |
+| 10 | Claude Opus 4.7 (High) | 1501.3 |
 
-Official text_style_control dataset, overall category only. Not the raw text, coding, or agent board. Retains the full source roster, including historical models. A recent board publication does not mean every model was recently released or re-evaluated. Source 95% intervals and vote counts are preserved; adjacent ranks are not claims of statistical separation.
+Official text_style_control dataset, overall category only. Not the raw text, coding, or agent board. Includes historical models. Reviewed ambiguous identities are excluded with a warning. A recent board publication does not mean every model was recently released or re-evaluated. Source 95% intervals and vote counts are preserved; adjacent ranks are not claims of statistical separation.
 
-> Stale snapshot (28 days); not a current ranking.
-
-> Last refresh failed; retaining the last valid snapshot.
+> Excluded Qwen3.8-27B due to conflicting Arena results on 2026-12-18: rank 112, 1436.7242653196174 [1412.0448097435076, 1461.4037208957272] (563 votes) and rank 117, 1434.815483973895 [1430.5114804632651, 1439.1194874845248] (41080 votes).
 
 ### LiveBench — LiveBench 2.0
 
-[Source](https://livebench.ai/) · 46 scored entries · published: 2026-11-11 · observed: 2026-12-09 · **stale**
+[Source](https://livebench.ai/) · 34 scored entries · published: 2026-12-16 · observed: 2026-12-20 · **available**
 
 | Rank | Model / configuration | Score |
 |---|---|---|
-| 1 | Gemini 4 Neon | 87.4 |
-| 2 | Claude Fable 5.2 (xhigh) | 84.9 |
-| 2 | GPT-6.2 Astra | 84.9 |
-| 4 | GPT-6 Astra | 84.2 |
-| 5 | Claude Fable 5.1 | 84.0 |
-| 6 | Claude Opus 5.5 | 83.4 |
-| 7 | Gemini 4 Carbon | 83.3 |
-| 8 | GPT-6.1 Sol | 81.2 |
-| 9 | GPT-6.2 Sol | 80.3 |
-| 10 | GPT-6.1 Terra | 78.6 |
+| 1 | Gemini 4 Neon | 85.7 |
+| 2 | Claude Fable 5.2 (xhigh) | 85.1 |
+| 3 | GPT-6.3 Astra | 85.0 |
+| 4 | Claude Opus 5.5 | 82.3 |
+| 5 | Gemini 4 Carbon | 82.2 |
+| 6 | Gemini Helium | 80.9 |
+| 7 | GPT-6.2 Sol | 80.0 |
+| 8 | GPT-6.1 Terra | 76.9 |
+| 9 | Claude Sonnet 5.5 | 75.4 |
+| 9 | Gemini 4 Hydrogen | 75.4 |
 
 LiveBench 2.0 official release feed, NOT the retired LiveBench overall benchmark. Overall is the source's weighted mean (Long Agentic ×2; Design and Coding ×1.5; other suites ×1). Suites are single runs; effort is highest supported unless the source's model notes say otherwise. No per-model confidence intervals are supplied. Missing suite results stay missing, not zero. Cost is per successful task.
-
-> Stale snapshot (39 days); not a current ranking.
-
-> Last refresh failed; retaining the last valid snapshot.
 
 ### Terminal-Bench — Terminal-Bench 4.1
 
@@ -210,7 +202,7 @@ publishes rankings. Usage is context-only, split aliases count once, and data ga
 - Only 0 comparable models; need at least 5.
 - No comparable data for entire pillars: agentic, coding, human_preference, knowledge_reasoning, math.
 
-427 models remain in the evidence roster; none are deleted for being absent from a usage top ten. Use the source-native rankings above. Missing data is not a low score.
+429 models remain in the evidence roster; none are deleted for being absent from a usage top ten. Use the source-native rankings above. Missing data is not a low score.
 
 <!-- composite:end -->
 
@@ -278,14 +270,14 @@ Commercial coding subscriptions joined to verified Model Atlas and Terminal-Benc
 
 | Provider | Entry API plan | Catalog | Quota windows | Peak Atlas model | Peak Terminal-Bench | [Autorouter](https://github.com/Nan0pk/Autorouter) fit |
 |---|---:|---:|---|---|---|---|
-| [OpenCode Go](https://opencode.ai/console/go) | $10/mo (Go) | 37 | 20% per 5h rolling · 50% per week (Mon 00:00 UTC) · shared pool across paid models (live `/usage`) | – | Kimi K3.1 Pro (**59.7%**, #14) | Native first-class target |
-| [Command Code](https://commandcode.ai/pricing) | $10/mo (GOAT) | 113 | GOAT: $20/5h, $50/7d, $100/mo · Pro: $22/5h, $55/7d, $110/mo · $1 Go plan is CLI-only (excludes Provider API) (no live meter) | – | Claude Fable 5.2 (**65.8%**, #3) | Highest frontier ceiling ($20 Pro+), manual meter confirmation |
-| [Synthetic](https://synthetic.new/pricing) | $9/mo (Go) | 9 | Weekly regenerating pool (+2% every 202 min — no 5-hour lockout) · Big ($90+) adds zero-quota Infinite mode (live `/usage`) | – | Kimi K3.1 Pro (**59.7%**, #14) | Best ZDR continuous-regen open pool (no 5h lockouts) |
-| [Ollama Cloud](https://ollama.com/pricing) | $20/mo (Pro) | 26 | Monthly credit pool only ($60 on $20 Pro, $300 on $100 Max) — NO 5-hour or weekly caps · 3 / 10 concurrent (no live meter) | – | Kimi K3.1 Pro (**59.7%**, #14) | Best burst-friendly open pool (zero 5-hour or weekly throttles) |
-| [Z.ai GLM Coding Plan](https://docs.z.ai/devpack/overview) | $18/mo (Lite) | 3 | 5h + weekly credit windows (2k/10k Lite, 12k/60k Pro, 28k/140k Max) · 50% off-peak outside Mon–Fri 14–18 UTC+8 (no live meter) | – | GLM-5.4 (**44.2%**, #35) | Clean single-lab GLM ladder with off-peak 2x headroom |
-| [MiniMax M Plan](https://platform.minimax.io/docs/guides/pricing-token-plan) | $22/mo (Go) | 3 | MiniMax M4 uses weekly-only cap (no 5h throttle) · MiniMax M3.1 Flash uses 5h + weekly caps (no live meter) | – | – | Focused 2-tier MiniMax pair (weekly-only M4 specialist) |
+| [OpenCode Go](https://opencode.ai/console/go) | $10/mo (Go) | 37 | 20% per 5h rolling · 50% per week (Mon 00:00 UTC) · shared pool across paid models (live `/usage`) | Kimi K3.1 Pro (**58.2**, #10) | Kimi K3.1 Pro (**59.7%**, #14) | Native first-class target |
+| [Command Code](https://commandcode.ai/pricing) | $10/mo (GOAT) | 113 | GOAT: $20/5h, $50/7d, $100/mo · Pro: $22/5h, $55/7d, $110/mo · $1 Go plan is CLI-only (excludes Provider API) (no live meter) | Gemini 4 Neon (**94.3**, #2) | Claude Fable 5.2 (**65.8%**, #3) | Highest frontier ceiling ($20 Pro+), manual meter confirmation |
+| [Synthetic](https://synthetic.new/pricing) | $9/mo (Go) | 9 | Weekly regenerating pool (+2% every 202 min — no 5-hour lockout) · Big ($90+) adds zero-quota Infinite mode (live `/usage`) | Kimi K3.1 Pro (**58.2**, #10) | Kimi K3.1 Pro (**59.7%**, #14) | Best ZDR continuous-regen open pool (no 5h lockouts) |
+| [Ollama Cloud](https://ollama.com/pricing) | $20/mo (Pro) | 26 | Monthly credit pool only ($60 on $20 Pro, $300 on $100 Max) — NO 5-hour or weekly caps · 3 / 10 concurrent (no live meter) | Kimi K3.1 Pro (**58.2**, #10) | Kimi K3.1 Pro (**59.7%**, #14) | Best burst-friendly open pool (zero 5-hour or weekly throttles) |
+| [Z.ai GLM Coding Plan](https://docs.z.ai/devpack/overview) | $18/mo (Lite) | 3 | 5h + weekly credit windows (2k/10k Lite, 12k/60k Pro, 28k/140k Max) · 50% off-peak outside Mon–Fri 14–18 UTC+8 (no live meter) | GLM-5.4 (**33.3**, #19) | GLM-5.4 (**44.2%**, #35) | Clean single-lab GLM ladder with off-peak 2x headroom |
+| [MiniMax M Plan](https://platform.minimax.io/docs/guides/pricing-token-plan) | $22/mo (Go) | 3 | MiniMax M4 uses weekly-only cap (no 5h throttle) · MiniMax M3.1 Flash uses 5h + weekly caps (no live meter) | MiniMax M4 (**51.2**, #16) | – | Focused 2-tier MiniMax pair (weekly-only M4 specialist) |
 | [Alibaba Coding Plan](https://docs.modelstudio.console.alibabacloud.com/en/model-studio/coding-plan) | $50/mo (Pro) | 8 | Request-metered (not token-metered): 6,000 req / 5h · 45,000 / wk · 90,000 / mo (Lite plan discontinued) (no live meter) | – | – | High request quota for long contexts, but lags 1 generation on models |
-| [Chutes.ai (PAYG ref.)](https://chutes.ai/pricing) | PAYG | 40 | No monthly subscription — strictly metered pay-per-token (PAYG) + optional TEE confidential compute (no live meter) | – | Qwen4 Max (**45.2%**, #32) | Not a subscription (excluded by AutoRouter included-only policy; useful as PAYG/TEE overflow) |
+| [Chutes.ai (PAYG ref.)](https://chutes.ai/pricing) | PAYG | 40 | No monthly subscription — strictly metered pay-per-token (PAYG) + optional TEE confidential compute (no live meter) | Qwen4 Max (**56.4**, #11) | Qwen4 Max (**45.2%**, #32) | Not a subscription (excluded by AutoRouter included-only policy; useful as PAYG/TEE overflow) |
 
 #### AutoRouter harness takeaways (`Nan0pk/Autorouter`)
 
@@ -298,22 +290,22 @@ Commercial coding subscriptions joined to verified Model Atlas and Terminal-Benc
 
 | Slug (`opencode-go/…`) | Model | Go / Plus cap | 5h est. req (Go) | Atlas | Terminal-Bench | AA $/task | Gate | Hermes |
 |---|---|---:|---:|---:|---:|---:|---|---|
-| `kimi-k3.1-pro` | Kimi K3.1 Pro | $60 / $120 | ~588 | – | 59.7% | $3.68 | `T4` | specialist (eligible) |
-| `gemini-4-argon` | Gemini 4 Argon | $15 / $60 | ~142 | – | 55.5% | $7.84 | `T5` | specialist (eligible) |
-| `qwen4-max` | Qwen4 Max | $15 / $60 | ~463 | – | 45.2% | $3.27 | `T4` | specialist (eligible) |
-| `glm-5.4` | GLM-5.4 | $15 / $60 | ~198 | – | 44.2% | $3.30 | `T4` | specialist (eligible) |
+| `kimi-k3.1-pro` | Kimi K3.1 Pro | $60 / $120 | ~588 | **58.2** (#10) | 59.7% | $4.59 | `T4` | specialist (eligible) |
+| `qwen4-max` | Qwen4 Max | $15 / $60 | ~463 | **56.4** (#11) | 45.2% | $3.72 | `T4` | specialist (eligible) |
+| `muse-spark-1.3-contributor` | Muse Spark 1.3 Contributor | $60 / $120 | ~45,300 | **52.1** (#15) | 14.8% | – | `T2` | both (privacy_opt_in) |
+| `minimax-m4` | MiniMax M4 | $15 / $60 | ~790 | **51.2** (#16) | – | $1.70 | `T4` | specialist (eligible) |
+| `mimo-v2.6-pro` | MiMo-V2.6-Pro | $15 / $60 | ~3,260 | **34.1** (#18) | 27.0% | $0.32 | `T3` | both (eligible) |
+| `glm-5.4` | GLM-5.4 | $15 / $60 | ~198 | **33.3** (#19) | 44.2% | $5.04 | `T4` | specialist (eligible) |
+| `grok-4.7` | Grok 4.7 | $15 / $60 | ~169 | **29.7** (#20) | 38.8% | $11.31 | `T3` | specialist (eligible) |
+| `glm-5.3-flash` | GLM-5.3-Flash | $60 / $180 | ~6,320 | **26.5** (#21) | 37.0% | $0.81 | `T1` | routine (eligible) |
+| `claude-haiku-5-5` | Claude Haiku 5.5 | $15 / $60 | ~3,850 | **25.6** (#22) | 40.0% | $0.84 | `T3` | both (eligible) |
+| `gpt-6-luna` | GPT-6 Luna | $15 / $60 | ~4,230 | **11.5** (#25) | 15.2% | $0.14 | `T2` | routine (eligible) |
+| `gemini-4-argon` | Gemini 4 Argon | $15 / $60 | ~142 | – | 55.5% | – | `T5` | specialist (eligible) |
 | `glm-5.3` | GLM-5.3 | $200 / $400 | ~2,640 | – | 41.2% | – | `T2` | both (eligible) |
-| `claude-haiku-5-5` | Claude Haiku 5.5 | $15 / $60 | ~3,850 | – | 40.0% | $0.16 | `T3` | both (eligible) |
-| `grok-4.7` | Grok 4.7 | $15 / $60 | ~169 | – | 38.8% | $6.18 | `T3` | specialist (eligible) |
-| `deepseek-v4.1-flash` | DeepSeek V4.1 Flash 1017 | $100 / $200 | ~43,300 | – | 38.5% | $0.46 | `T1` | routine (eligible) |
-| `hy4` | Hy4 | $60 / $240 | ~2,710 | – | 37.9% | $1.03 | `T2` | both (eligible) |
-| `glm-5.3-flash` | GLM-5.3-Flash | $60 / $180 | ~6,320 | – | 37.0% | $0.58 | `T1` | routine (eligible) |
-| `mimo-v2.6-pro` | MiMo-V2.6-Pro | $15 / $60 | ~3,260 | – | 27.0% | $0.26 | `T3` | both (eligible) |
+| `deepseek-v4.1-flash` | DeepSeek V4.1 Flash 1017 | $100 / $200 | ~43,300 | – | 38.5% | – | `T1` | routine (eligible) |
+| `hy4` | Hy4 | $60 / $240 | ~2,710 | – | 37.9% | $1.19 | `T2` | both (eligible) |
 | `kimi-k3` | Kimi K3 | $15 / $60 | ~98 | – | 23.0% | – | `T3` | specialist (eligible) |
 | `hy4-preview` | Hy4 preview | $30 / $120 | ~1,350 | – | 19.1% | – | `T2` | routine (eligible) |
-| `gpt-5.6-luna` | GPT-5.6 Luna | $15 / $60 | ~2,050 | – | 17.6% | – | `T2` | routine (eligible) |
-| `mimo-v2.6-flash` | MiMo-V2.6-Flash | $60 / $120 | ~30,100 | – | 16.1% | $0.13 | `T1` | routine (eligible) |
-| `gpt-6-luna` | GPT-6 Luna | $15 / $60 | ~4,230 | – | 15.2% | $0.07 | `T2` | routine (eligible) |
 
 </details>
 

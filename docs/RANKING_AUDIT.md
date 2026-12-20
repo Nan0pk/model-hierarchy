@@ -56,3 +56,24 @@ were accessible through the research page-retrieval tools. This is why the initi
 are labeled manual source-table transcriptions rather than a successful unattended refresh.
 Do not disable TLS verification to make a fetch appear successful. Recheck in the scheduled
 runner; until it succeeds the dashboard explicitly retains and labels the audited snapshots.
+
+
+## Source review on 2026-12-20
+
+- [Artificial Analysis methodology](https://artificialanalysis.ai/methodology/intelligence-benchmarking)
+  identifies v5.1 as current. Its nine evaluations include FrontierPhysics and
+  Terminal-Bench-Science. Archive v5.0.2 separately. The [model table](https://artificialanalysis.ai/leaderboards/models)
+  returned 94 scored configurations spanning 3?62 on the existing 0?100 scale.
+  Creator, context, cost per task and output speed still use the same fields.
+- The LiveBench 2.0 app selected 20261216. Its [score file](https://livebench.ai/data/20261216/table.csv)
+  and [cost file](https://livebench.ai/data/20261216/cost.csv) agree on all 34 distinct
+  model IDs. The seven suites and weights are unchanged. Only this release's exact
+  scored roster can replace 46 entries below the 80% guard. Reproduce the digest
+  with hierarchy.boards.digest on the sorted parsed model names. Shorter lists
+  for this release fail even after migration. Freshness still uses December 16.
+- [Arena](https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset) returned 431
+  overall rows for December 18. Ranks 112 and 117 both name Qwen3.8-27B on the same
+  page, with 563 and 41,080 votes respectively. No stable identifier distinguishes
+  them. Exclude both from native and composite rankings, retaining ratings, intervals,
+  votes and ranks in the warning. Never merge votes or pick a winner by row order.
+  A single corrected row passes normally. Changed conflicts require another review.
