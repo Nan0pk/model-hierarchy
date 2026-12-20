@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "methodology_version": "2.1.3",
-  "generated_at": "2026-12-09T19:47:05+00:00",
+  "generated_at": "2026-12-20T08:33:58+00:00",
   "default_board": "artificial_analysis",
   "config_hash": "c2845f2e95871081",
   "freshness": {
@@ -1496,7 +1496,7 @@
       },
       "published_at": null,
       "observed_at": "2026-12-09",
-      "age_days": 0,
+      "age_days": 11,
       "freshness": {
         "warn_after_days": 14,
         "expire_after_days": 90
@@ -6666,7 +6666,7 @@
       ],
       "status": "stale",
       "warnings": [
-        "Stale snapshot (17 days); not a current ranking."
+        "Stale snapshot (28 days); not a current ranking."
       ],
       "last_fetch": {
         "status": "ok",
@@ -6675,7 +6675,7 @@
       },
       "published_at": "2026-11-22",
       "observed_at": "2026-11-23",
-      "age_days": 17,
+      "age_days": 28,
       "freshness": {
         "warn_after_days": 14,
         "expire_after_days": 90
@@ -7478,8 +7478,10 @@
           "rank": 46
         }
       ],
-      "status": "available",
-      "warnings": [],
+      "status": "stale",
+      "warnings": [
+        "Stale snapshot (39 days); not a current ranking."
+      ],
       "last_fetch": {
         "status": "ok",
         "rows": 46,
@@ -7487,7 +7489,7 @@
       },
       "published_at": "2026-11-11",
       "observed_at": "2026-12-09",
-      "age_days": 28,
+      "age_days": 39,
       "freshness_basis": "published_at",
       "source": "https://livebench.ai/",
       "data_hash": "ecee8c47c8b74cd4eecf2d533df9e77d7bf2632d6e9c051a03a2845b8d6a25e6",
@@ -8234,8 +8236,10 @@
           "rank": 70
         }
       ],
-      "status": "available",
-      "warnings": [],
+      "status": "stale",
+      "warnings": [
+        "Stale snapshot (15 days); not a current ranking."
+      ],
       "last_fetch": {
         "status": "ok",
         "rows": 70,
@@ -8243,7 +8247,7 @@
       },
       "published_at": "2026-12-05",
       "observed_at": "2026-12-05",
-      "age_days": 4,
+      "age_days": 15,
       "freshness": {
         "warn_after_days": 14,
         "expire_after_days": 90

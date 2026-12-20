@@ -28,9 +28,6 @@ def test_native_board_registry_version_tracks_the_methodology_version():
 
 
 def test_package_version_matches_the_method_version():
-    from importlib import metadata
-    import pathlib
-
     pyproject = (METHODOLOGY_FILE.parent / "pyproject.toml").read_text(encoding="utf-8")
     match = re.search(r'^version\s*=\s*"(\d+\.\d+\.\d+)"', pyproject, re.M)
     assert match, "pyproject.toml must state the package version"

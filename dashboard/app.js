@@ -381,8 +381,14 @@ function renderSubTabs() {
 function subscriptionMapSVG(econRows, axis, planContextLabel) {
   const {plottable, frontier} = subscriptionFrontier(econRows, axis);
   if (plottable.length < 3) {
+    // Name the actual blocker: no current intelligence (every evaluator board is
+    // outside its freshness window) is a different fact from vendor-unit quotas.
+    const hasIntelligence = econRows.some(r => Number.isFinite(r.intelligence) && r.intelligence > 0);
+    const reason = hasIntelligence
+      ? 'This provider meters quotas in vendor request/credit units rather than USD caps, so exact tasks-per-dollar-quota cannot be plotted without inventing an exchange rate. Inspect benchmarked intelligence and AA $/task in the table below.'
+      : 'No evaluator board is currently inside its freshness window, so the Atlas hierarchy has no current intelligence score to plot. Quota and AA $/task below remain exact; the map returns when at least two evaluator boards republish.';
     return `<figure class="value-map sub-empty-map"><figcaption><strong>Quota vs. intelligence</strong> · ${esc(planContextLabel)}</figcaption>
-      <p class="sub-muted sub-map-fallback">This provider meters quotas in vendor request/credit units rather than USD caps, so exact tasks-per-dollar-quota cannot be plotted without inventing an exchange rate. Inspect benchmarked intelligence and AA $/task in the table below.</p></figure>`;
+      <p class="sub-muted sub-map-fallback">${esc(reason)}</p></figure>`;
   }
   const W = 560, H = 304, L = 44, R = 18, T = 32, B = 38;
   const xVal = r => axis === 'cost' ? r.costPerTask : r.tasksPerMonth;
