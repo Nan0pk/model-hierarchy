@@ -107,7 +107,7 @@ Source-native rankings. **Scores from different boards are not interchangeable.*
 
 ### Artificial Analysis — Intelligence Index v5.1
 
-[Source](https://artificialanalysis.ai/leaderboards/models) · 94 scored entries · published: not supplied · observed: 2026-12-20 · **available**
+[Source](https://artificialanalysis.ai/leaderboards/models) · 94 scored entries · published: not supplied · observed: 2026-12-21 · **available**
 
 | Rank | Model / configuration | Score |
 |---|---|---|
