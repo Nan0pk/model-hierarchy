@@ -1,6 +1,24 @@
 {
+  "claude opus 5.6 (max, default fallback)": {
+    "model": "Claude Opus 5.6 (Max, Default Fallback)",
+    "boards": [
+      "artificial_analysis"
+    ]
+  },
   "claude fable 5.2 (max, default fallback)": {
     "model": "Claude Fable 5.2 (Max, Default Fallback)",
+    "boards": [
+      "artificial_analysis"
+    ]
+  },
+  "claude opus 5.6 (xhigh, default fallback)": {
+    "model": "Claude Opus 5.6 (Xhigh, Default Fallback)",
+    "boards": [
+      "artificial_analysis"
+    ]
+  },
+  "claude opus 5.6 (high, default fallback)": {
+    "model": "Claude Opus 5.6 (High, Default Fallback)",
     "boards": [
       "artificial_analysis"
     ]
@@ -15,6 +33,24 @@
   },
   "claude fable 5.2 (xhigh, default fallback)": {
     "model": "Claude Fable 5.2 (Xhigh, Default Fallback)",
+    "boards": [
+      "artificial_analysis"
+    ]
+  },
+  "claude opus 5.6 (low, default fallback)": {
+    "model": "Claude Opus 5.6 (Low, Default Fallback)",
+    "boards": [
+      "artificial_analysis"
+    ]
+  },
+  "claude opus 5.6 (medium, default fallback)": {
+    "model": "Claude Opus 5.6 (Medium, Default Fallback)",
+    "boards": [
+      "artificial_analysis"
+    ]
+  },
+  "claude sonnet 5.6 (max, default fallback)": {
+    "model": "Claude Sonnet 5.6 (Max, Default Fallback)",
     "boards": [
       "artificial_analysis"
     ]
@@ -45,14 +81,14 @@
       "artificial_analysis"
     ]
   },
-  "gemini 4 neon (high)": {
-    "model": "Gemini 4 Neon (High)",
+  "claude sonnet 5.6 (xhigh, default fallback)": {
+    "model": "Claude Sonnet 5.6 (Xhigh, Default Fallback)",
     "boards": [
       "artificial_analysis"
     ]
   },
-  "claude opus 5.5 (max, default fallback)": {
-    "model": "Claude Opus 5.5 (Max, Default Fallback)",
+  "gemini 4 neon (high)": {
+    "model": "Gemini 4 Neon (High)",
     "boards": [
       "artificial_analysis"
     ]
@@ -79,8 +115,8 @@
       "artificial_analysis"
     ]
   },
-  "claude opus 5.5 (xhigh, default fallback)": {
-    "model": "Claude Opus 5.5 (Xhigh, Default Fallback)",
+  "claude sonnet 5.6 (high, default fallback)": {
+    "model": "Claude Sonnet 5.6 (High, Default Fallback)",
     "boards": [
       "artificial_analysis"
     ]
@@ -101,12 +137,6 @@
   },
   "gemini 4 carbon (medium)": {
     "model": "Gemini 4 Carbon (Medium)",
-    "boards": [
-      "artificial_analysis"
-    ]
-  },
-  "claude sonnet 5.5 (max, default fallback)": {
-    "model": "Claude Sonnet 5.5 (Max, Default Fallback)",
     "boards": [
       "artificial_analysis"
     ]
@@ -154,8 +184,8 @@
       "artificial_analysis"
     ]
   },
-  "claude opus 5.5 (high, default fallback)": {
-    "model": "Claude Opus 5.5 (High, Default Fallback)",
+  "claude sonnet 5.6 (medium, default fallback)": {
+    "model": "Claude Sonnet 5.6 (Medium, Default Fallback)",
     "boards": [
       "artificial_analysis"
     ]
@@ -181,8 +211,8 @@
       "terminal_bench"
     ]
   },
-  "claude sonnet 5.5 (xhigh, default fallback)": {
-    "model": "Claude Sonnet 5.5 (Xhigh, Default Fallback)",
+  "claude sonnet 5.6 (low, default fallback)": {
+    "model": "Claude Sonnet 5.6 (Low, Default Fallback)",
     "boards": [
       "artificial_analysis"
     ]
@@ -193,17 +223,18 @@
       "artificial_analysis"
     ]
   },
-  "claude opus 5.5 (medium, default fallback)": {
-    "model": "Claude Opus 5.5 (Medium, Default Fallback)",
-    "boards": [
-      "artificial_analysis"
-    ]
-  },
-  "kimi k3.1 pro": {
-    "model": "Kimi K3.1 Pro",
+  "kimi k3.1 pro (max)": {
+    "model": "Kimi K3.1 Pro (Max)",
     "boards": [
       "artificial_analysis",
-      "livebench"
+      "arena_text",
+      "terminal_bench"
+    ]
+  },
+  "kimi k3.2 flash": {
+    "model": "Kimi K3.2 Flash",
+    "boards": [
+      "artificial_analysis"
     ]
   },
   "minimax m4 (max)": {
@@ -250,12 +281,6 @@
       "livebench"
     ]
   },
-  "claude sonnet 5.5 (high, default fallback)": {
-    "model": "Claude Sonnet 5.5 (High, Default Fallback)",
-    "boards": [
-      "artificial_analysis"
-    ]
-  },
   "deepseek v4.1 flash 1214 (max)": {
     "model": "DeepSeek V4.1 Flash 1214 (Max)",
     "boards": [
@@ -290,6 +315,12 @@
   },
   "muse ember 1.1 (max)": {
     "model": "Muse Ember 1.1 (Max)",
+    "boards": [
+      "artificial_analysis"
+    ]
+  },
+  "subq savant 1.5": {
+    "model": "SubQ Savant 1.5",
     "boards": [
       "artificial_analysis"
     ]
@@ -330,6 +361,13 @@
       "artificial_analysis"
     ]
   },
+  "muse ember 1.1 (xhigh)": {
+    "model": "Muse Ember 1.1 (Xhigh)",
+    "boards": [
+      "artificial_analysis",
+      "terminal_bench"
+    ]
+  },
   "claude haiku 5.5 (max)": {
     "model": "Claude Haiku 5.5 (Max)",
     "boards": [
@@ -350,6 +388,12 @@
       "terminal_bench"
     ]
   },
+  "muse ember 1.1 (high)": {
+    "model": "Muse Ember 1.1 (High)",
+    "boards": [
+      "artificial_analysis"
+    ]
+  },
   "grok 4.7 (high)": {
     "model": "Grok 4.7 (High)",
     "boards": [
@@ -358,12 +402,6 @@
   },
   "mistral 5 nano (max)": {
     "model": "Mistral 5 Nano (Max)",
-    "boards": [
-      "artificial_analysis"
-    ]
-  },
-  "claude opus 5.5 (low, default fallback)": {
-    "model": "Claude Opus 5.5 (Low, Default Fallback)",
     "boards": [
       "artificial_analysis"
     ]
@@ -394,12 +432,6 @@
   },
   "ling 3.2 flash": {
     "model": "Ling 3.2 Flash",
-    "boards": [
-      "artificial_analysis"
-    ]
-  },
-  "claude sonnet 5.5 (medium, default fallback)": {
-    "model": "Claude Sonnet 5.5 (Medium, Default Fallback)",
     "boards": [
       "artificial_analysis"
     ]
@@ -480,12 +512,6 @@
   },
   "qwen4 35b a3b (xhigh)": {
     "model": "Qwen4 35B A3B (Xhigh)",
-    "boards": [
-      "artificial_analysis"
-    ]
-  },
-  "claude sonnet 5.5 (low, default fallback)": {
-    "model": "Claude Sonnet 5.5 (Low, Default Fallback)",
     "boards": [
       "artificial_analysis"
     ]
@@ -723,13 +749,6 @@
     "model": "GPT-5.6 Sol (xHigh)",
     "boards": [
       "arena_text"
-    ]
-  },
-  "kimi k3.1 pro (max)": {
-    "model": "Kimi K3.1 Pro (Max)",
-    "boards": [
-      "arena_text",
-      "terminal_bench"
     ]
   },
   "qwen3.8 max": {
@@ -3098,6 +3117,12 @@
       "arena_text"
     ]
   },
+  "claude opus 5.6": {
+    "model": "Claude Opus 5.6",
+    "boards": [
+      "livebench"
+    ]
+  },
   "gemini 4 neon": {
     "model": "Gemini 4 Neon",
     "boards": [
@@ -3112,6 +3137,12 @@
   },
   "gpt 6.3 astra": {
     "model": "GPT-6.3 Astra",
+    "boards": [
+      "livebench"
+    ]
+  },
+  "claude sonnet 5.6": {
+    "model": "Claude Sonnet 5.6",
     "boards": [
       "livebench"
     ]
@@ -3184,6 +3215,12 @@
   },
   "claude haiku 5.5": {
     "model": "Claude Haiku 5.5",
+    "boards": [
+      "livebench"
+    ]
+  },
+  "kimi k3.1 pro": {
+    "model": "Kimi K3.1 Pro",
     "boards": [
       "livebench"
     ]
@@ -3340,12 +3377,6 @@
   },
   "opus 5 (high)": {
     "model": "Opus 5 (high)",
-    "boards": [
-      "terminal_bench"
-    ]
-  },
-  "muse ember 1.1 (xhigh)": {
-    "model": "Muse Ember 1.1 (xhigh)",
     "boards": [
       "terminal_bench"
     ]

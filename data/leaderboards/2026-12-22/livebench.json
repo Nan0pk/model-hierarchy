@@ -2,7 +2,7 @@
   "board": "livebench",
   "version": "LiveBench 2.0",
   "source": "https://livebench.ai/",
-  "observed_at": "2026-12-20",
+  "observed_at": "2026-12-22",
   "published_at": "2026-12-16",
   "retrieval_method": "automatic_public_source",
   "scope": "Complete official LiveBench 2.0 release (20261216)",
@@ -50,6 +50,20 @@
       "provider": "Anthropic"
     },
     {
+      "model": "Claude Opus 5.6",
+      "score": 87.4,
+      "agentic": 80.0,
+      "reasoning": 92.1,
+      "coding": 88.5,
+      "browser_use": 97.4,
+      "data_analysis": 84.9,
+      "research": 93.4,
+      "design": 83.8,
+      "open_weights": false,
+      "cost_per_success": 5.754,
+      "provider": "Anthropic"
+    },
+    {
       "model": "Claude Sonnet 5.5",
       "score": 75.4,
       "agentic": 62.5,
@@ -61,6 +75,20 @@
       "design": 81.3,
       "open_weights": false,
       "cost_per_success": 6.126,
+      "provider": "Anthropic"
+    },
+    {
+      "model": "Claude Sonnet 5.6",
+      "score": 82.8,
+      "agentic": 75.5,
+      "reasoning": 89.2,
+      "coding": 88.1,
+      "browser_use": 83.3,
+      "data_analysis": 75.7,
+      "research": 86.3,
+      "design": 84.9,
+      "open_weights": false,
+      "cost_per_success": 3.169,
       "provider": "Anthropic"
     },
     {
