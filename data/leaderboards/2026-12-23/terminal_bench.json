@@ -2,8 +2,8 @@
   "board": "terminal_bench",
   "version": "Terminal-Bench 4.1",
   "source": "https://www.tbench.ai/",
-  "observed_at": "2026-12-20",
-  "published_at": "2026-12-20",
+  "observed_at": "2026-12-23",
+  "published_at": "2026-12-22",
   "retrieval_method": "automatic_public_source",
   "scope": "Complete official display roster (all evaluated model + agent systems)",
   "rows": [
@@ -14,6 +14,22 @@
       "margin": 2.9,
       "release_date": "2026-11-17",
       "provider": "GitHub"
+    },
+    {
+      "model": "Opus 5.6 (max)",
+      "harness": "Claude Code",
+      "score": 70.3,
+      "margin": 2.3,
+      "release_date": "2026-12-21",
+      "provider": "Anthropic"
+    },
+    {
+      "model": "Sonnet 5.6 (max)",
+      "harness": "Claude Code",
+      "score": 69.4,
+      "margin": 2.7,
+      "release_date": "2026-12-21",
+      "provider": "Anthropic"
     },
     {
       "model": "GPT-6.3 Astra (max)",

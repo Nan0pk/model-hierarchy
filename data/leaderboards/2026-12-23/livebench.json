@@ -2,7 +2,7 @@
   "board": "livebench",
   "version": "LiveBench 2.0",
   "source": "https://livebench.ai/",
-  "observed_at": "2026-12-22",
+  "observed_at": "2026-12-23",
   "published_at": "2026-12-16",
   "retrieval_method": "automatic_public_source",
   "scope": "Complete official LiveBench 2.0 release (20261216)",
@@ -425,6 +425,20 @@
       "design": 70.7,
       "open_weights": false,
       "cost_per_success": 0.039,
+      "provider": "Meta"
+    },
+    {
+      "model": "Muse Glimmer 1.5",
+      "score": 61.2,
+      "agentic": 37.0,
+      "reasoning": 86.9,
+      "coding": 55.6,
+      "browser_use": 48.4,
+      "data_analysis": 77.2,
+      "research": 81.3,
+      "design": 66.3,
+      "open_weights": true,
+      "cost_per_success": 0.266,
       "provider": "Meta"
     },
     {

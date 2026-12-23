@@ -107,7 +107,7 @@ Source-native rankings. **Scores from different boards are not interchangeable.*
 
 ### Artificial Analysis — Intelligence Index v5.1
 
-[Source](https://artificialanalysis.ai/leaderboards/models) · 98 scored entries · published: not supplied · observed: 2026-12-22 · **available**
+[Source](https://artificialanalysis.ai/leaderboards/models) · 98 scored entries · published: not supplied · observed: 2026-12-23 · **available**
 
 | Rank | Model / configuration | Score |
 |---|---|---|
@@ -151,7 +151,7 @@ Official text_style_control dataset, overall category only. Not the raw text, co
 
 ### LiveBench — LiveBench 2.0
 
-[Source](https://livebench.ai/) · 36 scored entries · published: 2026-12-16 · observed: 2026-12-22 · **available**
+[Source](https://livebench.ai/) · 37 scored entries · published: 2026-12-16 · observed: 2026-12-23 · **available**
 
 | Rank | Model / configuration | Score |
 |---|---|---|
@@ -170,20 +170,20 @@ LiveBench 2.0 official release feed, NOT the retired LiveBench overall benchmark
 
 ### Terminal-Bench — Terminal-Bench 4.1
 
-[Source](https://www.tbench.ai/) · 74 scored entries · published: 2026-12-20 · observed: 2026-12-20 · **available**
+[Source](https://www.tbench.ai/) · 76 scored entries · published: 2026-12-22 · observed: 2026-12-23 · **available**
 
 | Rank | Model / configuration | Score |
 |---|---|---|
 | 1 | Copilot Fusion (max) / GitHub Copilot | 71.2 |
-| 2 | GPT-6.3 Astra (max) / Codex | 68.2 |
-| 3 | Fable 5.2 (max) / Claude Code | 65.8 |
-| 3 | Opus 5.5 (max) / Claude Code | 65.8 |
-| 5 | Gemini 4 Carbon (high) / Antigravity CLI | 64.5 |
-| 6 | Sonnet 5.5 (max) / Claude Code | 63.9 |
-| 7 | GPT-6.2 Astra (max) / Codex | 62.1 |
-| 8 | GPT-6.2 Sol (max) / Codex | 61.5 |
-| 9 | Gemini 4 Neon (xhigh) / Antigravity CLI | 61.2 |
-| 10 | GPT-6.1 Sol (max) / Codex | 60.9 |
+| 2 | Opus 5.6 (max) / Claude Code | 70.3 |
+| 3 | Sonnet 5.6 (max) / Claude Code | 69.4 |
+| 4 | GPT-6.3 Astra (max) / Codex | 68.2 |
+| 5 | Fable 5.2 (max) / Claude Code | 65.8 |
+| 5 | Opus 5.5 (max) / Claude Code | 65.8 |
+| 7 | Gemini 4 Carbon (high) / Antigravity CLI | 64.5 |
+| 8 | Sonnet 5.5 (max) / Claude Code | 63.9 |
+| 9 | GPT-6.2 Astra (max) / Codex | 62.1 |
+| 10 | GPT-6.2 Sol (max) / Codex | 61.5 |
 
 SYSTEM ranking: model + reasoning setting + agent harness on Terminal-Bench 4.1. Mixed harnesses must not be interpreted as an isolated model comparison. No best-agent cherry-picking or reuse in the legacy Terminal-Bench composite slots. Release dates are model release dates, NOT evaluation dates. Published ± margins reflect the source's 95% confidence half-widths across evaluation trials.
 
@@ -272,14 +272,14 @@ Commercial coding subscriptions joined to verified Model Atlas and Terminal-Benc
 
 | Provider | Entry API plan | Catalog | Quota windows | Peak Atlas model | Peak Terminal-Bench | [Autorouter](https://github.com/Nan0pk/Autorouter) fit |
 |---|---:|---:|---|---|---|---|
-| [OpenCode Go](https://opencode.ai/console/go) | $10/mo (Go) | 37 | 20% per 5h rolling · 50% per week (Mon 00:00 UTC) · shared pool across paid models (live `/usage`) | Kimi K3.1 Pro (**55.9**, #12) | Kimi K3.1 Pro (**59.7%**, #14) | Native first-class target |
-| [Command Code](https://commandcode.ai/pricing) | $10/mo (GOAT) | 113 | GOAT: $20/5h, $50/7d, $100/mo · Pro: $22/5h, $55/7d, $110/mo · $1 Go plan is CLI-only (excludes Provider API) (no live meter) | Gemini 4 Neon (**91.1**, #3) | Claude Fable 5.2 (**65.8%**, #3) | Highest frontier ceiling ($20 Pro+), manual meter confirmation |
-| [Synthetic](https://synthetic.new/pricing) | $9/mo (Go) | 9 | Weekly regenerating pool (+2% every 202 min — no 5-hour lockout) · Big ($90+) adds zero-quota Infinite mode (live `/usage`) | Kimi K3.1 Pro (**55.9**, #12) | Kimi K3.1 Pro (**59.7%**, #14) | Best ZDR continuous-regen open pool (no 5h lockouts) |
-| [Ollama Cloud](https://ollama.com/pricing) | $20/mo (Pro) | 26 | Monthly credit pool only ($60 on $20 Pro, $300 on $100 Max) — NO 5-hour or weekly caps · 3 / 10 concurrent (no live meter) | Kimi K3.1 Pro (**55.9**, #12) | Kimi K3.1 Pro (**59.7%**, #14) | Best burst-friendly open pool (zero 5-hour or weekly throttles) |
-| [Z.ai GLM Coding Plan](https://docs.z.ai/devpack/overview) | $18/mo (Lite) | 3 | 5h + weekly credit windows (2k/10k Lite, 12k/60k Pro, 28k/140k Max) · 50% off-peak outside Mon–Fri 14–18 UTC+8 (no live meter) | GLM-5.4 (**33.0**, #21) | GLM-5.4 (**44.2%**, #35) | Clean single-lab GLM ladder with off-peak 2x headroom |
-| [MiniMax M Plan](https://platform.minimax.io/docs/guides/pricing-token-plan) | $22/mo (Go) | 3 | MiniMax M4 uses weekly-only cap (no 5h throttle) · MiniMax M3.1 Flash uses 5h + weekly caps (no live meter) | MiniMax M4 (**48.5**, #18) | – | Focused 2-tier MiniMax pair (weekly-only M4 specialist) |
+| [OpenCode Go](https://opencode.ai/console/go) | $10/mo (Go) | 37 | 20% per 5h rolling · 50% per week (Mon 00:00 UTC) · shared pool across paid models (live `/usage`) | Kimi K3.1 Pro (**57.0**, #12) | Kimi K3.1 Pro (**59.7%**, #16) | Native first-class target |
+| [Command Code](https://commandcode.ai/pricing) | $10/mo (GOAT) | 113 | GOAT: $20/5h, $50/7d, $100/mo · Pro: $22/5h, $55/7d, $110/mo · $1 Go plan is CLI-only (excludes Provider API) (no live meter) | Gemini 4 Neon (**91.4**, #3) | Claude Fable 5.2 (**65.8%**, #5) | Highest frontier ceiling ($20 Pro+), manual meter confirmation |
+| [Synthetic](https://synthetic.new/pricing) | $9/mo (Go) | 9 | Weekly regenerating pool (+2% every 202 min — no 5-hour lockout) · Big ($90+) adds zero-quota Infinite mode (live `/usage`) | Kimi K3.1 Pro (**57.0**, #12) | Kimi K3.1 Pro (**59.7%**, #16) | Best ZDR continuous-regen open pool (no 5h lockouts) |
+| [Ollama Cloud](https://ollama.com/pricing) | $20/mo (Pro) | 26 | Monthly credit pool only ($60 on $20 Pro, $300 on $100 Max) — NO 5-hour or weekly caps · 3 / 10 concurrent (no live meter) | Kimi K3.1 Pro (**57.0**, #12) | Kimi K3.1 Pro (**59.7%**, #16) | Best burst-friendly open pool (zero 5-hour or weekly throttles) |
+| [Z.ai GLM Coding Plan](https://docs.z.ai/devpack/overview) | $18/mo (Lite) | 3 | 5h + weekly credit windows (2k/10k Lite, 12k/60k Pro, 28k/140k Max) · 50% off-peak outside Mon–Fri 14–18 UTC+8 (no live meter) | GLM-5.4 (**35.1**, #20) | GLM-5.4 (**44.2%**, #37) | Clean single-lab GLM ladder with off-peak 2x headroom |
+| [MiniMax M Plan](https://platform.minimax.io/docs/guides/pricing-token-plan) | $22/mo (Go) | 3 | MiniMax M4 uses weekly-only cap (no 5h throttle) · MiniMax M3.1 Flash uses 5h + weekly caps (no live meter) | MiniMax M4 (**49.5**, #18) | – | Focused 2-tier MiniMax pair (weekly-only M4 specialist) |
 | [Alibaba Coding Plan](https://docs.modelstudio.console.alibabacloud.com/en/model-studio/coding-plan) | $50/mo (Pro) | 8 | Request-metered (not token-metered): 6,000 req / 5h · 45,000 / wk · 90,000 / mo (Lite plan discontinued) (no live meter) | – | – | High request quota for long contexts, but lags 1 generation on models |
-| [Chutes.ai (PAYG ref.)](https://chutes.ai/pricing) | PAYG | 40 | No monthly subscription — strictly metered pay-per-token (PAYG) + optional TEE confidential compute (no live meter) | Qwen4 Max (**53.5**, #14) | Qwen4 Max (**45.2%**, #32) | Not a subscription (excluded by AutoRouter included-only policy; useful as PAYG/TEE overflow) |
+| [Chutes.ai (PAYG ref.)](https://chutes.ai/pricing) | PAYG | 40 | No monthly subscription — strictly metered pay-per-token (PAYG) + optional TEE confidential compute (no live meter) | Qwen4 Max (**54.8**, #14) | Qwen4 Max (**45.2%**, #34) | Not a subscription (excluded by AutoRouter included-only policy; useful as PAYG/TEE overflow) |
 
 #### AutoRouter harness takeaways (`Nan0pk/Autorouter`)
 
@@ -292,16 +292,16 @@ Commercial coding subscriptions joined to verified Model Atlas and Terminal-Benc
 
 | Slug (`opencode-go/…`) | Model | Go / Plus cap | 5h est. req (Go) | Atlas | Terminal-Bench | AA $/task | Gate | Hermes |
 |---|---|---:|---:|---:|---:|---:|---|---|
-| `kimi-k3.1-pro` | Kimi K3.1 Pro | $60 / $120 | ~588 | **55.9** (#12) | 59.7% | $4.59 | `T4` | specialist (eligible) |
-| `qwen4-max` | Qwen4 Max | $15 / $60 | ~463 | **53.5** (#14) | 45.2% | $3.72 | `T4` | specialist (eligible) |
-| `muse-spark-1.3-contributor` | Muse Spark 1.3 Contributor | $60 / $120 | ~45,300 | **50.8** (#17) | 14.8% | – | `T2` | both (privacy_opt_in) |
-| `minimax-m4` | MiniMax M4 | $15 / $60 | ~790 | **48.5** (#18) | – | $1.70 | `T4` | specialist (eligible) |
-| `mimo-v2.6-pro` | MiMo-V2.6-Pro | $15 / $60 | ~3,260 | **33.6** (#20) | 27.0% | $0.32 | `T3` | both (eligible) |
-| `glm-5.4` | GLM-5.4 | $15 / $60 | ~198 | **33.0** (#21) | 44.2% | $5.04 | `T4` | specialist (eligible) |
-| `grok-4.7` | Grok 4.7 | $15 / $60 | ~169 | **29.1** (#22) | 38.8% | $11.31 | `T3` | specialist (eligible) |
-| `glm-5.3-flash` | GLM-5.3-Flash | $60 / $180 | ~6,320 | **26.1** (#23) | 37.0% | $0.81 | `T1` | routine (eligible) |
-| `claude-haiku-5-5` | Claude Haiku 5.5 | $15 / $60 | ~3,850 | **24.5** (#24) | 40.0% | $0.84 | `T3` | both (eligible) |
-| `gpt-6-luna` | GPT-6 Luna | $15 / $60 | ~4,230 | **11.2** (#27) | 15.2% | $0.14 | `T2` | routine (eligible) |
+| `kimi-k3.1-pro` | Kimi K3.1 Pro | $60 / $120 | ~588 | **57.0** (#12) | 59.7% | $4.59 | `T4` | specialist (eligible) |
+| `qwen4-max` | Qwen4 Max | $15 / $60 | ~463 | **54.8** (#14) | 45.2% | $3.72 | `T4` | specialist (eligible) |
+| `muse-spark-1.3-contributor` | Muse Spark 1.3 Contributor | $60 / $120 | ~45,300 | **52.2** (#16) | 14.8% | – | `T2` | both (privacy_opt_in) |
+| `minimax-m4` | MiniMax M4 | $15 / $60 | ~790 | **49.5** (#18) | – | $1.70 | `T4` | specialist (eligible) |
+| `glm-5.4` | GLM-5.4 | $15 / $60 | ~198 | **35.1** (#20) | 44.2% | $5.04 | `T4` | specialist (eligible) |
+| `mimo-v2.6-pro` | MiMo-V2.6-Pro | $15 / $60 | ~3,260 | **34.1** (#21) | 27.0% | $0.32 | `T3` | both (eligible) |
+| `grok-4.7` | Grok 4.7 | $15 / $60 | ~169 | **30.7** (#22) | 38.8% | $11.31 | `T3` | specialist (eligible) |
+| `glm-5.3-flash` | GLM-5.3-Flash | $60 / $180 | ~6,320 | **25.7** (#23) | 37.0% | $0.81 | `T1` | routine (eligible) |
+| `claude-haiku-5-5` | Claude Haiku 5.5 | $15 / $60 | ~3,850 | **24.9** (#24) | 40.0% | $0.84 | `T3` | both (eligible) |
+| `gpt-6-luna` | GPT-6 Luna | $15 / $60 | ~4,230 | **11.0** (#28) | 15.2% | $0.14 | `T2` | routine (eligible) |
 | `gemini-4-argon` | Gemini 4 Argon | $15 / $60 | ~142 | – | 55.5% | – | `T5` | specialist (eligible) |
 | `glm-5.3` | GLM-5.3 | $200 / $400 | ~2,640 | – | 41.2% | – | `T2` | both (eligible) |
 | `deepseek-v4.1-flash` | DeepSeek V4.1 Flash 1017 | $100 / $200 | ~43,300 | – | 38.5% | – | `T1` | routine (eligible) |

@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-22T13:15:13Z",
+  "generated_at": "2026-12-23T12:55:47Z",
   "observed_at": "2026-12-04",
   "qualification": "Subscription catalogs and quota rules are commercial routing overlays observed on 2026-12-04 from each provider's public documentation and /models endpoints. Included dollar figures are provider-published list-price usage equivalents under rolling window caps (typically 20% per 5 hours and 50% per week), not withdrawable cash. Models absent from an evaluator keep a dash (—), never a synthetic score.",
   "autorouter": {
@@ -201,14 +201,14 @@
         "best_atlas": {
           "id": "kimi-k3.1-pro",
           "name": "Kimi K3.1 Pro",
-          "atlas_score": 55.9,
+          "atlas_score": 57,
           "atlas_rank": 12
         },
         "best_terminal_bench": {
           "id": "kimi-k3.1-pro",
           "name": "Kimi K3.1 Pro",
           "score": 59.7,
-          "rank": 14,
+          "rank": 16,
           "harness": "Claude Code"
         }
       },
@@ -260,7 +260,7 @@
             "livebench_rank": null,
             "livebench_cost_per_success": null,
             "terminal_bench_score": 41.2,
-            "terminal_bench_rank": 37,
+            "terminal_bench_rank": 39,
             "terminal_bench_harness": "Claude Code"
           },
           "entry_cap_usd": 200.0,
@@ -314,7 +314,7 @@
             "livebench_rank": 18,
             "livebench_cost_per_success": 0.211,
             "terminal_bench_score": 38.5,
-            "terminal_bench_rank": 40,
+            "terminal_bench_rank": 42,
             "terminal_bench_harness": "Claude Code"
           },
           "entry_cap_usd": 100.0,
@@ -373,7 +373,7 @@
             "livebench_rank": null,
             "livebench_cost_per_success": null,
             "terminal_bench_score": 11.8,
-            "terminal_bench_rank": 66,
+            "terminal_bench_rank": 68,
             "terminal_bench_harness": "mini-swe-agent"
           },
           "entry_cap_usd": 100.0,
@@ -432,7 +432,7 @@
             "livebench_rank": null,
             "livebench_cost_per_success": null,
             "terminal_bench_score": 37.9,
-            "terminal_bench_rank": 42,
+            "terminal_bench_rank": 44,
             "terminal_bench_harness": "Claude Code"
           },
           "entry_cap_usd": 60.0,
@@ -583,7 +583,7 @@
           ],
           "evaluation": {
             "atlas_rank": 23,
-            "atlas_score": 26.1,
+            "atlas_score": 25.7,
             "atlas_evaluators": 3,
             "aa_score": 26.0,
             "aa_rank": 75,
@@ -591,10 +591,10 @@
             "arena_elo": 1473.8,
             "arena_rank": 47,
             "livebench_score": 59.4,
-            "livebench_rank": 30,
+            "livebench_rank": 31,
             "livebench_cost_per_success": 0.189,
             "terminal_bench_score": 37.0,
-            "terminal_bench_rank": 43,
+            "terminal_bench_rank": 45,
             "terminal_bench_harness": "Claude Code"
           },
           "entry_cap_usd": 60.0,
@@ -648,7 +648,7 @@
             "livebench_rank": null,
             "livebench_cost_per_success": null,
             "terminal_bench_score": 7.6,
-            "terminal_bench_rank": 67,
+            "terminal_bench_rank": 69,
             "terminal_bench_harness": "mini-swe-agent"
           },
           "entry_cap_usd": 60.0,
@@ -745,7 +745,7 @@
           ],
           "evaluation": {
             "atlas_rank": 12,
-            "atlas_score": 55.9,
+            "atlas_score": 57,
             "atlas_evaluators": 3,
             "aa_score": 43.0,
             "aa_rank": 36,
@@ -756,7 +756,7 @@
             "livebench_rank": 20,
             "livebench_cost_per_success": 1.128,
             "terminal_bench_score": 59.7,
-            "terminal_bench_rank": 14,
+            "terminal_bench_rank": 16,
             "terminal_bench_harness": "Claude Code"
           },
           "entry_cap_usd": 60.0,
@@ -810,7 +810,7 @@
             "livebench_rank": null,
             "livebench_cost_per_success": null,
             "terminal_bench_score": 16.1,
-            "terminal_bench_rank": 59,
+            "terminal_bench_rank": 61,
             "terminal_bench_harness": "mini-swe-agent"
           },
           "entry_cap_usd": 60.0,
@@ -853,8 +853,8 @@
             "muse spark 1.3 contributor"
           ],
           "evaluation": {
-            "atlas_rank": 17,
-            "atlas_score": 50.8,
+            "atlas_rank": 16,
+            "atlas_score": 52.2,
             "atlas_evaluators": 2,
             "aa_score": null,
             "aa_rank": null,
@@ -865,7 +865,7 @@
             "livebench_rank": 23,
             "livebench_cost_per_success": 1.708,
             "terminal_bench_score": 14.8,
-            "terminal_bench_rank": 61,
+            "terminal_bench_rank": 63,
             "terminal_bench_harness": "Muse Code"
           },
           "entry_cap_usd": 60.0,
@@ -974,7 +974,7 @@
             "livebench_rank": null,
             "livebench_cost_per_success": null,
             "terminal_bench_score": 19.1,
-            "terminal_bench_rank": 56,
+            "terminal_bench_rank": 58,
             "terminal_bench_harness": "Claude Code"
           },
           "entry_cap_usd": 30.0,
@@ -1136,7 +1136,7 @@
             "livebench_rank": null,
             "livebench_cost_per_success": null,
             "terminal_bench_score": 55.5,
-            "terminal_bench_rank": 20,
+            "terminal_bench_rank": 22,
             "terminal_bench_harness": "Antigravity CLI"
           },
           "entry_cap_usd": 15.0,
@@ -1179,7 +1179,7 @@
           ],
           "evaluation": {
             "atlas_rank": 14,
-            "atlas_score": 53.5,
+            "atlas_score": 54.8,
             "atlas_evaluators": 2,
             "aa_score": 39.0,
             "aa_rank": 42,
@@ -1190,7 +1190,7 @@
             "livebench_rank": 16,
             "livebench_cost_per_success": 0.747,
             "terminal_bench_score": 45.2,
-            "terminal_bench_rank": 32,
+            "terminal_bench_rank": 34,
             "terminal_bench_harness": "mini-swe-agent"
           },
           "entry_cap_usd": 15.0,
@@ -1232,8 +1232,8 @@
             "glm 5.4"
           ],
           "evaluation": {
-            "atlas_rank": 21,
-            "atlas_score": 33,
+            "atlas_rank": 20,
+            "atlas_score": 35.1,
             "atlas_evaluators": 2,
             "aa_score": 32.0,
             "aa_rank": 47,
@@ -1244,7 +1244,7 @@
             "livebench_rank": 22,
             "livebench_cost_per_success": 1.885,
             "terminal_bench_score": 44.2,
-            "terminal_bench_rank": 35,
+            "terminal_bench_rank": 37,
             "terminal_bench_harness": "Claude Code"
           },
           "entry_cap_usd": 15.0,
@@ -1293,7 +1293,7 @@
           ],
           "evaluation": {
             "atlas_rank": 24,
-            "atlas_score": 24.5,
+            "atlas_score": 24.9,
             "atlas_evaluators": 3,
             "aa_score": 26.0,
             "aa_rank": 59,
@@ -1304,7 +1304,7 @@
             "livebench_rank": 19,
             "livebench_cost_per_success": 1.367,
             "terminal_bench_score": 40.0,
-            "terminal_bench_rank": 38,
+            "terminal_bench_rank": 40,
             "terminal_bench_harness": "Claude Code"
           },
           "entry_cap_usd": 15.0,
@@ -1347,7 +1347,7 @@
           ],
           "evaluation": {
             "atlas_rank": 22,
-            "atlas_score": 29.1,
+            "atlas_score": 30.7,
             "atlas_evaluators": 3,
             "aa_score": 33.0,
             "aa_rank": 59,
@@ -1358,7 +1358,7 @@
             "livebench_rank": 25,
             "livebench_cost_per_success": 4.765,
             "terminal_bench_score": 38.8,
-            "terminal_bench_rank": 39,
+            "terminal_bench_rank": 41,
             "terminal_bench_harness": "Grok Build"
           },
           "entry_cap_usd": 15.0,
@@ -1400,8 +1400,8 @@
             "mimo v2.6 pro"
           ],
           "evaluation": {
-            "atlas_rank": 20,
-            "atlas_score": 33.6,
+            "atlas_rank": 21,
+            "atlas_score": 34.1,
             "atlas_evaluators": 3,
             "aa_score": 27.0,
             "aa_rank": 73,
@@ -1412,7 +1412,7 @@
             "livebench_rank": 26,
             "livebench_cost_per_success": 0.191,
             "terminal_bench_score": 27.0,
-            "terminal_bench_rank": 49,
+            "terminal_bench_rank": 51,
             "terminal_bench_harness": "mini-swe-agent"
           },
           "entry_cap_usd": 15.0,
@@ -1466,7 +1466,7 @@
             "livebench_rank": null,
             "livebench_cost_per_success": null,
             "terminal_bench_score": 23.0,
-            "terminal_bench_rank": 52,
+            "terminal_bench_rank": 54,
             "terminal_bench_harness": "Claude Code"
           },
           "entry_cap_usd": 15.0,
@@ -1567,7 +1567,7 @@
           ],
           "evaluation": {
             "atlas_rank": 18,
-            "atlas_score": 48.5,
+            "atlas_score": 49.5,
             "atlas_evaluators": 3,
             "aa_score": 40.0,
             "aa_rank": 36,
@@ -1728,8 +1728,8 @@
             "gpt 6 luna"
           ],
           "evaluation": {
-            "atlas_rank": 27,
-            "atlas_score": 11.2,
+            "atlas_rank": 28,
+            "atlas_score": 11,
             "atlas_evaluators": 3,
             "aa_score": 17.5,
             "aa_rank": 79,
@@ -1737,10 +1737,10 @@
             "arena_elo": 1440.8,
             "arena_rank": 107,
             "livebench_score": 58.3,
-            "livebench_rank": 31,
+            "livebench_rank": 32,
             "livebench_cost_per_success": 0.136,
             "terminal_bench_score": 15.2,
-            "terminal_bench_rank": 60,
+            "terminal_bench_rank": 62,
             "terminal_bench_harness": "Codex"
           },
           "entry_cap_usd": 15.0,
@@ -1794,7 +1794,7 @@
             "livebench_rank": null,
             "livebench_cost_per_success": null,
             "terminal_bench_score": 17.6,
-            "terminal_bench_rank": 58,
+            "terminal_bench_rank": 60,
             "terminal_bench_harness": "Codex"
           },
           "entry_cap_usd": 15.0,
@@ -1854,7 +1854,7 @@
             "livebench_rank": null,
             "livebench_cost_per_success": null,
             "terminal_bench_score": 6.4,
-            "terminal_bench_rank": 69,
+            "terminal_bench_rank": 71,
             "terminal_bench_harness": "mini-swe-agent"
           },
           "entry_cap_usd": null,
@@ -2369,14 +2369,14 @@
         "best_atlas": {
           "id": "google/gemini-4-neon",
           "name": "Gemini 4 Neon",
-          "atlas_score": 91.1,
+          "atlas_score": 91.4,
           "atlas_rank": 3
         },
         "best_terminal_bench": {
           "id": "claude-fable-5-2",
           "name": "Claude Fable 5.2",
           "score": 65.8,
-          "rank": 3,
+          "rank": 5,
           "harness": "Claude Code"
         }
       },
@@ -2411,7 +2411,7 @@
           ],
           "evaluation": {
             "atlas_rank": 3,
-            "atlas_score": 91.1,
+            "atlas_score": 91.4,
             "atlas_evaluators": 3,
             "aa_score": 54.0,
             "aa_rank": 6,
@@ -2422,7 +2422,7 @@
             "livebench_rank": 2,
             "livebench_cost_per_success": 2.87,
             "terminal_bench_score": 61.2,
-            "terminal_bench_rank": 9,
+            "terminal_bench_rank": 11,
             "terminal_bench_harness": "Antigravity CLI"
           },
           "entry_cap_usd": 20.0,
@@ -2459,7 +2459,7 @@
           ],
           "evaluation": {
             "atlas_rank": 6,
-            "atlas_score": 84.9,
+            "atlas_score": 85.3,
             "atlas_evaluators": 3,
             "aa_score": 53.0,
             "aa_rank": 16,
@@ -2470,7 +2470,7 @@
             "livebench_rank": 7,
             "livebench_cost_per_success": 4.31,
             "terminal_bench_score": 64.5,
-            "terminal_bench_rank": 5,
+            "terminal_bench_rank": 7,
             "terminal_bench_harness": "Antigravity CLI"
           },
           "entry_cap_usd": 30.0,
@@ -2513,7 +2513,7 @@
           ],
           "evaluation": {
             "atlas_rank": 4,
-            "atlas_score": 89.3,
+            "atlas_score": 89.5,
             "atlas_evaluators": 3,
             "aa_score": 58.0,
             "aa_rank": 2,
@@ -2524,7 +2524,7 @@
             "livebench_rank": 3,
             "livebench_cost_per_success": 10.377,
             "terminal_bench_score": 65.8,
-            "terminal_bench_rank": 3,
+            "terminal_bench_rank": 5,
             "terminal_bench_harness": "Claude Code"
           },
           "entry_cap_usd": 100.0,
@@ -2567,7 +2567,7 @@
           ],
           "evaluation": {
             "atlas_rank": 7,
-            "atlas_score": 80,
+            "atlas_score": 80.4,
             "atlas_evaluators": 2,
             "aa_score": null,
             "aa_rank": null,
@@ -2578,7 +2578,7 @@
             "livebench_rank": 6,
             "livebench_cost_per_success": 6.994,
             "terminal_bench_score": 65.8,
-            "terminal_bench_rank": 3,
+            "terminal_bench_rank": 5,
             "terminal_bench_harness": "Claude Code"
           },
           "entry_cap_usd": 100.0,
@@ -2626,7 +2626,7 @@
             "livebench_rank": null,
             "livebench_cost_per_success": null,
             "terminal_bench_score": 55.5,
-            "terminal_bench_rank": 20,
+            "terminal_bench_rank": 22,
             "terminal_bench_harness": "Antigravity CLI"
           },
           "entry_cap_usd": 20.0,
@@ -2663,7 +2663,7 @@
           ],
           "evaluation": {
             "atlas_rank": 11,
-            "atlas_score": 60.6,
+            "atlas_score": 61.2,
             "atlas_evaluators": 3,
             "aa_score": 51.0,
             "aa_rank": 18,
@@ -2674,7 +2674,7 @@
             "livebench_rank": 9,
             "livebench_cost_per_success": 0.57,
             "terminal_bench_score": 61.5,
-            "terminal_bench_rank": 8,
+            "terminal_bench_rank": 10,
             "terminal_bench_harness": "Codex"
           },
           "entry_cap_usd": 20.0,
@@ -2711,7 +2711,7 @@
           ],
           "evaluation": {
             "atlas_rank": 13,
-            "atlas_score": 53.9,
+            "atlas_score": 54.9,
             "atlas_evaluators": 3,
             "aa_score": 36.0,
             "aa_rank": 32,
@@ -2722,7 +2722,7 @@
             "livebench_rank": 10,
             "livebench_cost_per_success": 0.709,
             "terminal_bench_score": 53.3,
-            "terminal_bench_rank": 24,
+            "terminal_bench_rank": 26,
             "terminal_bench_harness": "Codex"
           },
           "entry_cap_usd": 20.0,
@@ -2764,8 +2764,8 @@
             "sonnet 5.5"
           ],
           "evaluation": {
-            "atlas_rank": 16,
-            "atlas_score": 51.1,
+            "atlas_rank": 17,
+            "atlas_score": 51.9,
             "atlas_evaluators": 2,
             "aa_score": null,
             "aa_rank": null,
@@ -2776,7 +2776,7 @@
             "livebench_rank": 11,
             "livebench_cost_per_success": 6.126,
             "terminal_bench_score": 63.9,
-            "terminal_bench_rank": 6,
+            "terminal_bench_rank": 8,
             "terminal_bench_harness": "Claude Code"
           },
           "entry_cap_usd": 10.0,
@@ -2813,7 +2813,7 @@
           ],
           "evaluation": {
             "atlas_rank": 12,
-            "atlas_score": 55.9,
+            "atlas_score": 57,
             "atlas_evaluators": 3,
             "aa_score": 43.0,
             "aa_rank": 36,
@@ -2824,7 +2824,7 @@
             "livebench_rank": 20,
             "livebench_cost_per_success": 1.128,
             "terminal_bench_score": 59.7,
-            "terminal_bench_rank": 14,
+            "terminal_bench_rank": 16,
             "terminal_bench_harness": "Claude Code"
           },
           "entry_cap_usd": 20.0,
@@ -2861,7 +2861,7 @@
           ],
           "evaluation": {
             "atlas_rank": 14,
-            "atlas_score": 53.5,
+            "atlas_score": 54.8,
             "atlas_evaluators": 2,
             "aa_score": 39.0,
             "aa_rank": 42,
@@ -2872,7 +2872,7 @@
             "livebench_rank": 16,
             "livebench_cost_per_success": 0.747,
             "terminal_bench_score": 45.2,
-            "terminal_bench_rank": 32,
+            "terminal_bench_rank": 34,
             "terminal_bench_harness": "mini-swe-agent"
           },
           "entry_cap_usd": 15.0,
@@ -2908,8 +2908,8 @@
             "glm 5.4"
           ],
           "evaluation": {
-            "atlas_rank": 21,
-            "atlas_score": 33,
+            "atlas_rank": 20,
+            "atlas_score": 35.1,
             "atlas_evaluators": 2,
             "aa_score": 32.0,
             "aa_rank": 47,
@@ -2920,7 +2920,7 @@
             "livebench_rank": 22,
             "livebench_cost_per_success": 1.885,
             "terminal_bench_score": 44.2,
-            "terminal_bench_rank": 35,
+            "terminal_bench_rank": 37,
             "terminal_bench_harness": "Claude Code"
           },
           "entry_cap_usd": 15.0,
@@ -2968,7 +2968,7 @@
             "livebench_rank": 18,
             "livebench_cost_per_success": 0.211,
             "terminal_bench_score": 38.5,
-            "terminal_bench_rank": 40,
+            "terminal_bench_rank": 42,
             "terminal_bench_harness": "Claude Code"
           },
           "entry_cap_usd": 100.0,
@@ -3005,7 +3005,7 @@
           ],
           "evaluation": {
             "atlas_rank": 23,
-            "atlas_score": 26.1,
+            "atlas_score": 25.7,
             "atlas_evaluators": 3,
             "aa_score": 26.0,
             "aa_rank": 75,
@@ -3013,10 +3013,10 @@
             "arena_elo": 1473.8,
             "arena_rank": 47,
             "livebench_score": 59.4,
-            "livebench_rank": 30,
+            "livebench_rank": 31,
             "livebench_cost_per_success": 0.189,
             "terminal_bench_score": 37.0,
-            "terminal_bench_rank": 43,
+            "terminal_bench_rank": 45,
             "terminal_bench_harness": "Claude Code"
           },
           "entry_cap_usd": 100.0,
@@ -3112,7 +3112,7 @@
             "livebench_rank": null,
             "livebench_cost_per_success": null,
             "terminal_bench_score": 41.2,
-            "terminal_bench_rank": 37,
+            "terminal_bench_rank": 39,
             "terminal_bench_harness": "Claude Code"
           },
           "entry_cap_usd": 70.0,
@@ -3160,7 +3160,7 @@
             "livebench_rank": null,
             "livebench_cost_per_success": null,
             "terminal_bench_score": 18.2,
-            "terminal_bench_rank": 57,
+            "terminal_bench_rank": 59,
             "terminal_bench_harness": "mini-SWE-agent"
           },
           "entry_cap_usd": 40.0,
@@ -3201,8 +3201,8 @@
             "inkling small 2"
           ],
           "evaluation": {
-            "atlas_rank": 25,
-            "atlas_score": 17.8,
+            "atlas_rank": 26,
+            "atlas_score": 18.4,
             "atlas_evaluators": 3,
             "aa_score": 28.0,
             "aa_rank": 70,
@@ -3213,7 +3213,7 @@
             "livebench_rank": 27,
             "livebench_cost_per_success": 0.321,
             "terminal_bench_score": 13.0,
-            "terminal_bench_rank": 62,
+            "terminal_bench_rank": 64,
             "terminal_bench_harness": "mini-swe-agent"
           },
           "entry_cap_usd": 20.0,
@@ -3249,8 +3249,8 @@
             "mistral large 4"
           ],
           "evaluation": {
-            "atlas_rank": 26,
-            "atlas_score": 14.4,
+            "atlas_rank": 27,
+            "atlas_score": 14.3,
             "atlas_evaluators": 2,
             "aa_score": 24.0,
             "aa_rank": 79,
@@ -3261,7 +3261,7 @@
             "livebench_rank": null,
             "livebench_cost_per_success": null,
             "terminal_bench_score": 27.6,
-            "terminal_bench_rank": 48,
+            "terminal_bench_rank": 50,
             "terminal_bench_harness": "Claude Code"
           },
           "entry_cap_usd": 20.0,
@@ -3314,7 +3314,7 @@
             "livebench_rank": null,
             "livebench_cost_per_success": null,
             "terminal_bench_score": 11.8,
-            "terminal_bench_rank": 66,
+            "terminal_bench_rank": 68,
             "terminal_bench_harness": "mini-swe-agent"
           },
           "entry_cap_usd": 15.0,
@@ -3369,7 +3369,7 @@
             "livebench_rank": null,
             "livebench_cost_per_success": null,
             "terminal_bench_score": 6.4,
-            "terminal_bench_rank": 69,
+            "terminal_bench_rank": 71,
             "terminal_bench_harness": "mini-swe-agent"
           },
           "entry_cap_usd": null,
@@ -3502,14 +3502,14 @@
         "best_atlas": {
           "id": "hf:moonshotai/Kimi-K3.1-Pro",
           "name": "Kimi K3.1 Pro",
-          "atlas_score": 55.9,
+          "atlas_score": 57,
           "atlas_rank": 12
         },
         "best_terminal_bench": {
           "id": "hf:moonshotai/Kimi-K3.1-Pro",
           "name": "Kimi K3.1 Pro",
           "score": 59.7,
-          "rank": 14,
+          "rank": 16,
           "harness": "Claude Code"
         }
       },
@@ -3544,7 +3544,7 @@
           ],
           "evaluation": {
             "atlas_rank": 12,
-            "atlas_score": 55.9,
+            "atlas_score": 57,
             "atlas_evaluators": 3,
             "aa_score": 43.0,
             "aa_rank": 36,
@@ -3555,7 +3555,7 @@
             "livebench_rank": 20,
             "livebench_cost_per_success": 1.128,
             "terminal_bench_score": 59.7,
-            "terminal_bench_rank": 14,
+            "terminal_bench_rank": 16,
             "terminal_bench_harness": "Claude Code"
           },
           "entry_cap_usd": null,
@@ -3603,7 +3603,7 @@
             "livebench_rank": null,
             "livebench_cost_per_success": null,
             "terminal_bench_score": 41.2,
-            "terminal_bench_rank": 37,
+            "terminal_bench_rank": 39,
             "terminal_bench_harness": "Claude Code"
           },
           "entry_cap_usd": null,
@@ -3651,7 +3651,7 @@
             "livebench_rank": 18,
             "livebench_cost_per_success": 0.211,
             "terminal_bench_score": 38.5,
-            "terminal_bench_rank": 40,
+            "terminal_bench_rank": 42,
             "terminal_bench_harness": "Claude Code"
           },
           "entry_cap_usd": null,
@@ -3688,7 +3688,7 @@
           ],
           "evaluation": {
             "atlas_rank": 23,
-            "atlas_score": 26.1,
+            "atlas_score": 25.7,
             "atlas_evaluators": 3,
             "aa_score": 26.0,
             "aa_rank": 75,
@@ -3696,10 +3696,10 @@
             "arena_elo": 1473.8,
             "arena_rank": 47,
             "livebench_score": 59.4,
-            "livebench_rank": 30,
+            "livebench_rank": 31,
             "livebench_cost_per_success": 0.189,
             "terminal_bench_score": 37.0,
-            "terminal_bench_rank": 43,
+            "terminal_bench_rank": 45,
             "terminal_bench_harness": "Claude Code"
           },
           "entry_cap_usd": null,
@@ -3783,8 +3783,8 @@
             "inkling 2 mini"
           ],
           "evaluation": {
-            "atlas_rank": 29,
-            "atlas_score": 4.4,
+            "atlas_rank": 30,
+            "atlas_score": 4.2,
             "atlas_evaluators": 3,
             "aa_score": 19.0,
             "aa_rank": 88,
@@ -3792,7 +3792,7 @@
             "arena_elo": 1368.8,
             "arena_rank": 211,
             "livebench_score": 52.9,
-            "livebench_rank": 34,
+            "livebench_rank": 35,
             "livebench_cost_per_success": 0.17,
             "terminal_bench_score": null,
             "terminal_bench_rank": null,
@@ -3956,14 +3956,14 @@
         "best_atlas": {
           "id": "kimi-k3.1-pro",
           "name": "Kimi K3.1 Pro",
-          "atlas_score": 55.9,
+          "atlas_score": 57,
           "atlas_rank": 12
         },
         "best_terminal_bench": {
           "id": "kimi-k3.1-pro",
           "name": "Kimi K3.1 Pro",
           "score": 59.7,
-          "rank": 14,
+          "rank": 16,
           "harness": "Claude Code"
         }
       },
@@ -3997,7 +3997,7 @@
           ],
           "evaluation": {
             "atlas_rank": 12,
-            "atlas_score": 55.9,
+            "atlas_score": 57,
             "atlas_evaluators": 3,
             "aa_score": 43.0,
             "aa_rank": 36,
@@ -4008,7 +4008,7 @@
             "livebench_rank": 20,
             "livebench_cost_per_success": 1.128,
             "terminal_bench_score": 59.7,
-            "terminal_bench_rank": 14,
+            "terminal_bench_rank": 16,
             "terminal_bench_harness": "Claude Code"
           },
           "entry_cap_usd": 60.0,
@@ -4043,8 +4043,8 @@
             "glm 5.4"
           ],
           "evaluation": {
-            "atlas_rank": 21,
-            "atlas_score": 33,
+            "atlas_rank": 20,
+            "atlas_score": 35.1,
             "atlas_evaluators": 2,
             "aa_score": 32.0,
             "aa_rank": 47,
@@ -4055,7 +4055,7 @@
             "livebench_rank": 22,
             "livebench_cost_per_success": 1.885,
             "terminal_bench_score": 44.2,
-            "terminal_bench_rank": 35,
+            "terminal_bench_rank": 37,
             "terminal_bench_harness": "Claude Code"
           },
           "entry_cap_usd": 60.0,
@@ -4102,7 +4102,7 @@
             "livebench_rank": 18,
             "livebench_cost_per_success": 0.211,
             "terminal_bench_score": 38.5,
-            "terminal_bench_rank": 40,
+            "terminal_bench_rank": 42,
             "terminal_bench_harness": "Claude Code"
           },
           "entry_cap_usd": 60.0,
@@ -4137,8 +4137,8 @@
             "mimo v2.6 pro"
           ],
           "evaluation": {
-            "atlas_rank": 20,
-            "atlas_score": 33.6,
+            "atlas_rank": 21,
+            "atlas_score": 34.1,
             "atlas_evaluators": 3,
             "aa_score": 27.0,
             "aa_rank": 73,
@@ -4149,7 +4149,7 @@
             "livebench_rank": 26,
             "livebench_cost_per_success": 0.191,
             "terminal_bench_score": 27.0,
-            "terminal_bench_rank": 49,
+            "terminal_bench_rank": 51,
             "terminal_bench_harness": "mini-swe-agent"
           },
           "entry_cap_usd": 60.0,
@@ -4196,7 +4196,7 @@
             "livebench_rank": null,
             "livebench_cost_per_success": null,
             "terminal_bench_score": 16.1,
-            "terminal_bench_rank": 59,
+            "terminal_bench_rank": 61,
             "terminal_bench_harness": "mini-swe-agent"
           },
           "entry_cap_usd": 60.0,
@@ -4304,14 +4304,14 @@
         "best_atlas": {
           "id": "glm-5.4",
           "name": "GLM-5.4",
-          "atlas_score": 33,
-          "atlas_rank": 21
+          "atlas_score": 35.1,
+          "atlas_rank": 20
         },
         "best_terminal_bench": {
           "id": "glm-5.4",
           "name": "GLM-5.4",
           "score": 44.2,
-          "rank": 35,
+          "rank": 37,
           "harness": "Claude Code"
         }
       },
@@ -4345,8 +4345,8 @@
             "glm 5.4"
           ],
           "evaluation": {
-            "atlas_rank": 21,
-            "atlas_score": 33,
+            "atlas_rank": 20,
+            "atlas_score": 35.1,
             "atlas_evaluators": 2,
             "aa_score": 32.0,
             "aa_rank": 47,
@@ -4357,7 +4357,7 @@
             "livebench_rank": 22,
             "livebench_cost_per_success": 1.885,
             "terminal_bench_score": 44.2,
-            "terminal_bench_rank": 35,
+            "terminal_bench_rank": 37,
             "terminal_bench_harness": "Claude Code"
           },
           "entry_cap_usd": null,
@@ -4405,7 +4405,7 @@
             "livebench_rank": null,
             "livebench_cost_per_success": null,
             "terminal_bench_score": 41.2,
-            "terminal_bench_rank": 37,
+            "terminal_bench_rank": 39,
             "terminal_bench_harness": "Claude Code"
           },
           "entry_cap_usd": null,
@@ -4442,7 +4442,7 @@
           ],
           "evaluation": {
             "atlas_rank": 23,
-            "atlas_score": 26.1,
+            "atlas_score": 25.7,
             "atlas_evaluators": 3,
             "aa_score": 26.0,
             "aa_rank": 75,
@@ -4450,10 +4450,10 @@
             "arena_elo": 1473.8,
             "arena_rank": 47,
             "livebench_score": 59.4,
-            "livebench_rank": 30,
+            "livebench_rank": 31,
             "livebench_cost_per_success": 0.189,
             "terminal_bench_score": 37.0,
-            "terminal_bench_rank": 43,
+            "terminal_bench_rank": 45,
             "terminal_bench_harness": "Claude Code"
           },
           "entry_cap_usd": null,
@@ -4560,7 +4560,7 @@
         "best_atlas": {
           "id": "MiniMax-M4",
           "name": "MiniMax M4",
-          "atlas_score": 48.5,
+          "atlas_score": 49.5,
           "atlas_rank": 18
         },
         "best_terminal_bench": null
@@ -4596,7 +4596,7 @@
           ],
           "evaluation": {
             "atlas_rank": 18,
-            "atlas_score": 48.5,
+            "atlas_score": 49.5,
             "atlas_evaluators": 3,
             "aa_score": 40.0,
             "aa_rank": 36,
@@ -5000,14 +5000,14 @@
         "best_atlas": {
           "id": "Qwen/Qwen4-Max-TEE",
           "name": "Qwen4 Max",
-          "atlas_score": 53.5,
+          "atlas_score": 54.8,
           "atlas_rank": 14
         },
         "best_terminal_bench": {
           "id": "Qwen/Qwen4-Max-TEE",
           "name": "Qwen4 Max",
           "score": 45.2,
-          "rank": 32,
+          "rank": 34,
           "harness": "mini-swe-agent"
         }
       },
@@ -5040,7 +5040,7 @@
           ],
           "evaluation": {
             "atlas_rank": 14,
-            "atlas_score": 53.5,
+            "atlas_score": 54.8,
             "atlas_evaluators": 2,
             "aa_score": 39.0,
             "aa_rank": 42,
@@ -5051,7 +5051,7 @@
             "livebench_rank": 16,
             "livebench_cost_per_success": 0.747,
             "terminal_bench_score": 45.2,
-            "terminal_bench_rank": 32,
+            "terminal_bench_rank": 34,
             "terminal_bench_harness": "mini-swe-agent"
           },
           "entry_cap_usd": null,
@@ -5097,7 +5097,7 @@
             "livebench_rank": 18,
             "livebench_cost_per_success": 0.211,
             "terminal_bench_score": 38.5,
-            "terminal_bench_rank": 40,
+            "terminal_bench_rank": 42,
             "terminal_bench_harness": "Claude Code"
           },
           "entry_cap_usd": null,
@@ -5113,7 +5113,7 @@
       "name": "Gemini 4 Neon",
       "evaluation": {
         "atlas_rank": 3,
-        "atlas_score": 91.1,
+        "atlas_score": 91.4,
         "atlas_evaluators": 3,
         "aa_score": 54.0,
         "aa_rank": 6,
@@ -5124,7 +5124,7 @@
         "livebench_rank": 2,
         "livebench_cost_per_success": 2.87,
         "terminal_bench_score": 61.2,
-        "terminal_bench_rank": 9,
+        "terminal_bench_rank": 11,
         "terminal_bench_harness": "Antigravity CLI"
       },
       "offerings": [
@@ -5156,7 +5156,7 @@
       "name": "Claude Fable 5.2",
       "evaluation": {
         "atlas_rank": 4,
-        "atlas_score": 89.3,
+        "atlas_score": 89.5,
         "atlas_evaluators": 3,
         "aa_score": 58.0,
         "aa_rank": 2,
@@ -5167,7 +5167,7 @@
         "livebench_rank": 3,
         "livebench_cost_per_success": 10.377,
         "terminal_bench_score": 65.8,
-        "terminal_bench_rank": 3,
+        "terminal_bench_rank": 5,
         "terminal_bench_harness": "Claude Code"
       },
       "offerings": [
@@ -5199,7 +5199,7 @@
       "name": "Gemini 4 Carbon",
       "evaluation": {
         "atlas_rank": 6,
-        "atlas_score": 84.9,
+        "atlas_score": 85.3,
         "atlas_evaluators": 3,
         "aa_score": 53.0,
         "aa_rank": 16,
@@ -5210,7 +5210,7 @@
         "livebench_rank": 7,
         "livebench_cost_per_success": 4.31,
         "terminal_bench_score": 64.5,
-        "terminal_bench_rank": 5,
+        "terminal_bench_rank": 7,
         "terminal_bench_harness": "Antigravity CLI"
       },
       "offerings": [
@@ -5242,7 +5242,7 @@
       "name": "Claude Opus 5.5",
       "evaluation": {
         "atlas_rank": 7,
-        "atlas_score": 80,
+        "atlas_score": 80.4,
         "atlas_evaluators": 2,
         "aa_score": null,
         "aa_rank": null,
@@ -5253,7 +5253,7 @@
         "livebench_rank": 6,
         "livebench_cost_per_success": 6.994,
         "terminal_bench_score": 65.8,
-        "terminal_bench_rank": 3,
+        "terminal_bench_rank": 5,
         "terminal_bench_harness": "Claude Code"
       },
       "offerings": [
@@ -5285,7 +5285,7 @@
       "name": "GPT-6.2 Sol",
       "evaluation": {
         "atlas_rank": 11,
-        "atlas_score": 60.6,
+        "atlas_score": 61.2,
         "atlas_evaluators": 3,
         "aa_score": 51.0,
         "aa_rank": 18,
@@ -5296,7 +5296,7 @@
         "livebench_rank": 9,
         "livebench_cost_per_success": 0.57,
         "terminal_bench_score": 61.5,
-        "terminal_bench_rank": 8,
+        "terminal_bench_rank": 10,
         "terminal_bench_harness": "Codex"
       },
       "offerings": [
@@ -5328,7 +5328,7 @@
       "name": "Kimi K3.1 Pro",
       "evaluation": {
         "atlas_rank": 12,
-        "atlas_score": 55.9,
+        "atlas_score": 57,
         "atlas_evaluators": 3,
         "aa_score": 43.0,
         "aa_rank": 36,
@@ -5339,7 +5339,7 @@
         "livebench_rank": 20,
         "livebench_cost_per_success": 1.128,
         "terminal_bench_score": 59.7,
-        "terminal_bench_rank": 14,
+        "terminal_bench_rank": 16,
         "terminal_bench_harness": "Claude Code"
       },
       "offerings": [
@@ -5433,7 +5433,7 @@
       "name": "GPT-6.1 Terra",
       "evaluation": {
         "atlas_rank": 13,
-        "atlas_score": 53.9,
+        "atlas_score": 54.9,
         "atlas_evaluators": 3,
         "aa_score": 36.0,
         "aa_rank": 32,
@@ -5444,7 +5444,7 @@
         "livebench_rank": 10,
         "livebench_cost_per_success": 0.709,
         "terminal_bench_score": 53.3,
-        "terminal_bench_rank": 24,
+        "terminal_bench_rank": 26,
         "terminal_bench_harness": "Codex"
       },
       "offerings": [
@@ -5476,7 +5476,7 @@
       "name": "Qwen4 Max",
       "evaluation": {
         "atlas_rank": 14,
-        "atlas_score": 53.5,
+        "atlas_score": 54.8,
         "atlas_evaluators": 2,
         "aa_score": 39.0,
         "aa_rank": 42,
@@ -5487,7 +5487,7 @@
         "livebench_rank": 16,
         "livebench_cost_per_success": 0.747,
         "terminal_bench_score": 45.2,
-        "terminal_bench_rank": 32,
+        "terminal_bench_rank": 34,
         "terminal_bench_harness": "mini-swe-agent"
       },
       "offerings": [
@@ -5555,54 +5555,11 @@
       ]
     },
     {
-      "canonical_key": "claude sonnet 5 5",
-      "name": "Claude Sonnet 5.5",
-      "evaluation": {
-        "atlas_rank": 16,
-        "atlas_score": 51.1,
-        "atlas_evaluators": 2,
-        "aa_score": null,
-        "aa_rank": null,
-        "aa_cost_per_task": null,
-        "arena_elo": 1473.2,
-        "arena_rank": 51,
-        "livebench_score": 75.4,
-        "livebench_rank": 11,
-        "livebench_cost_per_success": 6.126,
-        "terminal_bench_score": 63.9,
-        "terminal_bench_rank": 6,
-        "terminal_bench_harness": "Claude Code"
-      },
-      "offerings": [
-        {
-          "provider_id": "command_code",
-          "provider_label": "Command Code",
-          "subscription": true,
-          "entry_plan_usd": 10,
-          "model_id": "claude-sonnet-5-5",
-          "allowances": {
-            "goat": 10,
-            "pro": 20,
-            "max": 200
-          },
-          "entry_cap_usd": 10.0,
-          "entry_quota_usd": 10.0,
-          "est_tasks_entry_plan": null,
-          "input_per_m": 3.0,
-          "output_per_m": 15.0,
-          "zdr": false,
-          "hermes_status": "messages_only",
-          "hermes_role": "specialist",
-          "gate_tier": "T4"
-        }
-      ]
-    },
-    {
       "canonical_key": "muse spark 1.3",
       "name": "Muse Spark 1.3 Contributor",
       "evaluation": {
-        "atlas_rank": 17,
-        "atlas_score": 50.8,
+        "atlas_rank": 16,
+        "atlas_score": 52.2,
         "atlas_evaluators": 2,
         "aa_score": null,
         "aa_rank": null,
@@ -5613,7 +5570,7 @@
         "livebench_rank": 23,
         "livebench_cost_per_success": 1.708,
         "terminal_bench_score": 14.8,
-        "terminal_bench_rank": 61,
+        "terminal_bench_rank": 63,
         "terminal_bench_harness": "Muse Code"
       },
       "offerings": [
@@ -5641,11 +5598,54 @@
       ]
     },
     {
+      "canonical_key": "claude sonnet 5 5",
+      "name": "Claude Sonnet 5.5",
+      "evaluation": {
+        "atlas_rank": 17,
+        "atlas_score": 51.9,
+        "atlas_evaluators": 2,
+        "aa_score": null,
+        "aa_rank": null,
+        "aa_cost_per_task": null,
+        "arena_elo": 1473.2,
+        "arena_rank": 51,
+        "livebench_score": 75.4,
+        "livebench_rank": 11,
+        "livebench_cost_per_success": 6.126,
+        "terminal_bench_score": 63.9,
+        "terminal_bench_rank": 8,
+        "terminal_bench_harness": "Claude Code"
+      },
+      "offerings": [
+        {
+          "provider_id": "command_code",
+          "provider_label": "Command Code",
+          "subscription": true,
+          "entry_plan_usd": 10,
+          "model_id": "claude-sonnet-5-5",
+          "allowances": {
+            "goat": 10,
+            "pro": 20,
+            "max": 200
+          },
+          "entry_cap_usd": 10.0,
+          "entry_quota_usd": 10.0,
+          "est_tasks_entry_plan": null,
+          "input_per_m": 3.0,
+          "output_per_m": 15.0,
+          "zdr": false,
+          "hermes_status": "messages_only",
+          "hermes_role": "specialist",
+          "gate_tier": "T4"
+        }
+      ]
+    },
+    {
       "canonical_key": "minimax m4",
       "name": "MiniMax M4",
       "evaluation": {
         "atlas_rank": 18,
-        "atlas_score": 48.5,
+        "atlas_score": 49.5,
         "atlas_evaluators": 3,
         "aa_score": 40.0,
         "aa_rank": 36,
@@ -5705,74 +5705,11 @@
       ]
     },
     {
-      "canonical_key": "mimo v2.6 pro",
-      "name": "MiMo-V2.6-Pro",
-      "evaluation": {
-        "atlas_rank": 20,
-        "atlas_score": 33.6,
-        "atlas_evaluators": 3,
-        "aa_score": 27.0,
-        "aa_rank": 73,
-        "aa_cost_per_task": 0.32,
-        "arena_elo": 1480.0,
-        "arena_rank": 35,
-        "livebench_score": 62.2,
-        "livebench_rank": 26,
-        "livebench_cost_per_success": 0.191,
-        "terminal_bench_score": 27.0,
-        "terminal_bench_rank": 49,
-        "terminal_bench_harness": "mini-swe-agent"
-      },
-      "offerings": [
-        {
-          "provider_id": "opencode_go",
-          "provider_label": "OpenCode Go",
-          "subscription": true,
-          "entry_plan_usd": 10,
-          "model_id": "mimo-v2.6-pro",
-          "allowances": {
-            "go": 15,
-            "go_plus": 60,
-            "go_teams": 20
-          },
-          "entry_cap_usd": 15.0,
-          "entry_quota_usd": 15.0,
-          "est_tasks_entry_plan": 46.9,
-          "input_per_m": 0.435,
-          "output_per_m": 0.87,
-          "zdr": true,
-          "hermes_status": "eligible",
-          "hermes_role": "both",
-          "gate_tier": "T3"
-        },
-        {
-          "provider_id": "ollama_cloud",
-          "provider_label": "Ollama Cloud",
-          "subscription": true,
-          "entry_plan_usd": 20,
-          "model_id": "mimo-v2.6-pro",
-          "allowances": {
-            "pro": 60,
-            "max": 300
-          },
-          "entry_cap_usd": 60.0,
-          "entry_quota_usd": 60.0,
-          "est_tasks_entry_plan": 187.5,
-          "input_per_m": 0.435,
-          "output_per_m": 0.87,
-          "zdr": true,
-          "hermes_status": "eligible",
-          "hermes_role": "both",
-          "gate_tier": "T3"
-        }
-      ]
-    },
-    {
       "canonical_key": "glm 5.4",
       "name": "GLM-5.4",
       "evaluation": {
-        "atlas_rank": 21,
-        "atlas_score": 33,
+        "atlas_rank": 20,
+        "atlas_score": 35.1,
         "atlas_evaluators": 2,
         "aa_score": 32.0,
         "aa_rank": 47,
@@ -5783,7 +5720,7 @@
         "livebench_rank": 22,
         "livebench_cost_per_success": 1.885,
         "terminal_bench_score": 44.2,
-        "terminal_bench_rank": 35,
+        "terminal_bench_rank": 37,
         "terminal_bench_harness": "Claude Code"
       },
       "offerings": [
@@ -5873,11 +5810,74 @@
       ]
     },
     {
+      "canonical_key": "mimo v2.6 pro",
+      "name": "MiMo-V2.6-Pro",
+      "evaluation": {
+        "atlas_rank": 21,
+        "atlas_score": 34.1,
+        "atlas_evaluators": 3,
+        "aa_score": 27.0,
+        "aa_rank": 73,
+        "aa_cost_per_task": 0.32,
+        "arena_elo": 1480.0,
+        "arena_rank": 35,
+        "livebench_score": 62.2,
+        "livebench_rank": 26,
+        "livebench_cost_per_success": 0.191,
+        "terminal_bench_score": 27.0,
+        "terminal_bench_rank": 51,
+        "terminal_bench_harness": "mini-swe-agent"
+      },
+      "offerings": [
+        {
+          "provider_id": "opencode_go",
+          "provider_label": "OpenCode Go",
+          "subscription": true,
+          "entry_plan_usd": 10,
+          "model_id": "mimo-v2.6-pro",
+          "allowances": {
+            "go": 15,
+            "go_plus": 60,
+            "go_teams": 20
+          },
+          "entry_cap_usd": 15.0,
+          "entry_quota_usd": 15.0,
+          "est_tasks_entry_plan": 46.9,
+          "input_per_m": 0.435,
+          "output_per_m": 0.87,
+          "zdr": true,
+          "hermes_status": "eligible",
+          "hermes_role": "both",
+          "gate_tier": "T3"
+        },
+        {
+          "provider_id": "ollama_cloud",
+          "provider_label": "Ollama Cloud",
+          "subscription": true,
+          "entry_plan_usd": 20,
+          "model_id": "mimo-v2.6-pro",
+          "allowances": {
+            "pro": 60,
+            "max": 300
+          },
+          "entry_cap_usd": 60.0,
+          "entry_quota_usd": 60.0,
+          "est_tasks_entry_plan": 187.5,
+          "input_per_m": 0.435,
+          "output_per_m": 0.87,
+          "zdr": true,
+          "hermes_status": "eligible",
+          "hermes_role": "both",
+          "gate_tier": "T3"
+        }
+      ]
+    },
+    {
       "canonical_key": "grok 4.7",
       "name": "Grok 4.7",
       "evaluation": {
         "atlas_rank": 22,
-        "atlas_score": 29.1,
+        "atlas_score": 30.7,
         "atlas_evaluators": 3,
         "aa_score": 33.0,
         "aa_rank": 59,
@@ -5888,7 +5888,7 @@
         "livebench_rank": 25,
         "livebench_cost_per_success": 4.765,
         "terminal_bench_score": 38.8,
-        "terminal_bench_rank": 39,
+        "terminal_bench_rank": 41,
         "terminal_bench_harness": "Grok Build"
       },
       "offerings": [
@@ -5920,7 +5920,7 @@
       "name": "GLM-5.3-Flash",
       "evaluation": {
         "atlas_rank": 23,
-        "atlas_score": 26.1,
+        "atlas_score": 25.7,
         "atlas_evaluators": 3,
         "aa_score": 26.0,
         "aa_rank": 75,
@@ -5928,10 +5928,10 @@
         "arena_elo": 1473.8,
         "arena_rank": 47,
         "livebench_score": 59.4,
-        "livebench_rank": 30,
+        "livebench_rank": 31,
         "livebench_cost_per_success": 0.189,
         "terminal_bench_score": 37.0,
-        "terminal_bench_rank": 43,
+        "terminal_bench_rank": 45,
         "terminal_bench_harness": "Claude Code"
       },
       "offerings": [
@@ -6026,7 +6026,7 @@
       "name": "Claude Haiku 5.5",
       "evaluation": {
         "atlas_rank": 24,
-        "atlas_score": 24.5,
+        "atlas_score": 24.9,
         "atlas_evaluators": 3,
         "aa_score": 26.0,
         "aa_rank": 59,
@@ -6037,7 +6037,7 @@
         "livebench_rank": 19,
         "livebench_cost_per_success": 1.367,
         "terminal_bench_score": 40.0,
-        "terminal_bench_rank": 38,
+        "terminal_bench_rank": 40,
         "terminal_bench_harness": "Claude Code"
       },
       "offerings": [
@@ -6068,8 +6068,8 @@
       "canonical_key": "inkling 2 small",
       "name": "Inkling 2 Small",
       "evaluation": {
-        "atlas_rank": 25,
-        "atlas_score": 17.8,
+        "atlas_rank": 26,
+        "atlas_score": 18.4,
         "atlas_evaluators": 3,
         "aa_score": 28.0,
         "aa_rank": 70,
@@ -6080,7 +6080,7 @@
         "livebench_rank": 27,
         "livebench_cost_per_success": 0.321,
         "terminal_bench_score": 13.0,
-        "terminal_bench_rank": 62,
+        "terminal_bench_rank": 64,
         "terminal_bench_harness": "mini-swe-agent"
       },
       "offerings": [
@@ -6111,8 +6111,8 @@
       "canonical_key": "mistral large 4",
       "name": "Mistral Large 4",
       "evaluation": {
-        "atlas_rank": 26,
-        "atlas_score": 14.4,
+        "atlas_rank": 27,
+        "atlas_score": 14.3,
         "atlas_evaluators": 2,
         "aa_score": 24.0,
         "aa_rank": 79,
@@ -6123,7 +6123,7 @@
         "livebench_rank": null,
         "livebench_cost_per_success": null,
         "terminal_bench_score": 27.6,
-        "terminal_bench_rank": 48,
+        "terminal_bench_rank": 50,
         "terminal_bench_harness": "Claude Code"
       },
       "offerings": [
@@ -6154,8 +6154,8 @@
       "canonical_key": "gpt 6 luna",
       "name": "GPT-6 Luna",
       "evaluation": {
-        "atlas_rank": 27,
-        "atlas_score": 11.2,
+        "atlas_rank": 28,
+        "atlas_score": 11,
         "atlas_evaluators": 3,
         "aa_score": 17.5,
         "aa_rank": 79,
@@ -6163,10 +6163,10 @@
         "arena_elo": 1440.8,
         "arena_rank": 107,
         "livebench_score": 58.3,
-        "livebench_rank": 31,
+        "livebench_rank": 32,
         "livebench_cost_per_success": 0.136,
         "terminal_bench_score": 15.2,
-        "terminal_bench_rank": 60,
+        "terminal_bench_rank": 62,
         "terminal_bench_harness": "Codex"
       },
       "offerings": [
@@ -6197,8 +6197,8 @@
       "canonical_key": "inkling 2 mini",
       "name": "Inkling 2 Mini",
       "evaluation": {
-        "atlas_rank": 29,
-        "atlas_score": 4.4,
+        "atlas_rank": 30,
+        "atlas_score": 4.2,
         "atlas_evaluators": 3,
         "aa_score": 19.0,
         "aa_rank": 88,
@@ -6206,7 +6206,7 @@
         "arena_elo": 1368.8,
         "arena_rank": 211,
         "livebench_score": 52.9,
-        "livebench_rank": 34,
+        "livebench_rank": 35,
         "livebench_cost_per_success": 0.17,
         "terminal_bench_score": null,
         "terminal_bench_rank": null,
@@ -6252,7 +6252,7 @@
         "livebench_rank": null,
         "livebench_cost_per_success": null,
         "terminal_bench_score": 55.5,
-        "terminal_bench_rank": 20,
+        "terminal_bench_rank": 22,
         "terminal_bench_harness": "Antigravity CLI"
       },
       "offerings": [
@@ -6316,7 +6316,7 @@
         "livebench_rank": null,
         "livebench_cost_per_success": null,
         "terminal_bench_score": 41.2,
-        "terminal_bench_rank": 37,
+        "terminal_bench_rank": 39,
         "terminal_bench_harness": "Claude Code"
       },
       "offerings": [
@@ -6422,7 +6422,7 @@
         "livebench_rank": 18,
         "livebench_cost_per_success": 0.211,
         "terminal_bench_score": 38.5,
-        "terminal_bench_rank": 40,
+        "terminal_bench_rank": 42,
         "terminal_bench_harness": "Claude Code"
       },
       "offerings": [
@@ -6546,7 +6546,7 @@
         "livebench_rank": null,
         "livebench_cost_per_success": null,
         "terminal_bench_score": 37.9,
-        "terminal_bench_rank": 42,
+        "terminal_bench_rank": 44,
         "terminal_bench_harness": "Claude Code"
       },
       "offerings": [
@@ -6589,7 +6589,7 @@
         "livebench_rank": null,
         "livebench_cost_per_success": null,
         "terminal_bench_score": 23.0,
-        "terminal_bench_rank": 52,
+        "terminal_bench_rank": 54,
         "terminal_bench_harness": "Claude Code"
       },
       "offerings": [
@@ -6632,7 +6632,7 @@
         "livebench_rank": null,
         "livebench_cost_per_success": null,
         "terminal_bench_score": 19.1,
-        "terminal_bench_rank": 56,
+        "terminal_bench_rank": 58,
         "terminal_bench_harness": "Claude Code"
       },
       "offerings": [
@@ -6675,7 +6675,7 @@
         "livebench_rank": null,
         "livebench_cost_per_success": null,
         "terminal_bench_score": 18.2,
-        "terminal_bench_rank": 57,
+        "terminal_bench_rank": 59,
         "terminal_bench_harness": "mini-SWE-agent"
       },
       "offerings": [
@@ -6718,7 +6718,7 @@
         "livebench_rank": null,
         "livebench_cost_per_success": null,
         "terminal_bench_score": 17.6,
-        "terminal_bench_rank": 58,
+        "terminal_bench_rank": 60,
         "terminal_bench_harness": "Codex"
       },
       "offerings": [
@@ -6761,7 +6761,7 @@
         "livebench_rank": null,
         "livebench_cost_per_success": null,
         "terminal_bench_score": 16.1,
-        "terminal_bench_rank": 59,
+        "terminal_bench_rank": 61,
         "terminal_bench_harness": "mini-swe-agent"
       },
       "offerings": [
@@ -6824,7 +6824,7 @@
         "livebench_rank": null,
         "livebench_cost_per_success": null,
         "terminal_bench_score": 11.8,
-        "terminal_bench_rank": 66,
+        "terminal_bench_rank": 68,
         "terminal_bench_harness": "mini-swe-agent"
       },
       "offerings": [
@@ -6888,7 +6888,7 @@
         "livebench_rank": null,
         "livebench_cost_per_success": null,
         "terminal_bench_score": 7.6,
-        "terminal_bench_rank": 67,
+        "terminal_bench_rank": 69,
         "terminal_bench_harness": "mini-swe-agent"
       },
       "offerings": [
@@ -6931,7 +6931,7 @@
         "livebench_rank": null,
         "livebench_cost_per_success": null,
         "terminal_bench_score": 6.4,
-        "terminal_bench_rank": 69,
+        "terminal_bench_rank": 71,
         "terminal_bench_harness": "mini-swe-agent"
       },
       "offerings": [

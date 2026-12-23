@@ -1,102 +1,102 @@
 board,version,rank,model,score,harness,published_at,observed_at,source
-artificial_analysis,Intelligence Index v5.1,1,"Claude Opus 5.6 (Max, Default Fallback)",65.0,,,2026-12-22,https://artificialanalysis.ai/leaderboards/models
-artificial_analysis,Intelligence Index v5.1,2,"Claude Fable 5.2 (Max, Default Fallback)",62.0,,,2026-12-22,https://artificialanalysis.ai/leaderboards/models
-artificial_analysis,Intelligence Index v5.1,2,"Claude Opus 5.6 (Xhigh, Default Fallback)",62.0,,,2026-12-22,https://artificialanalysis.ai/leaderboards/models
-artificial_analysis,Intelligence Index v5.1,4,"Claude Opus 5.6 (High, Default Fallback)",61.0,,,2026-12-22,https://artificialanalysis.ai/leaderboards/models
-artificial_analysis,Intelligence Index v5.1,4,GPT-6.3 Astra (Max),61.0,,,2026-12-22,https://artificialanalysis.ai/leaderboards/models
-artificial_analysis,Intelligence Index v5.1,6,"Claude Fable 5.2 (Xhigh, Default Fallback)",59.0,,,2026-12-22,https://artificialanalysis.ai/leaderboards/models
-artificial_analysis,Intelligence Index v5.1,6,"Claude Opus 5.6 (Low, Default Fallback)",59.0,,,2026-12-22,https://artificialanalysis.ai/leaderboards/models
-artificial_analysis,Intelligence Index v5.1,6,"Claude Opus 5.6 (Medium, Default Fallback)",59.0,,,2026-12-22,https://artificialanalysis.ai/leaderboards/models
-artificial_analysis,Intelligence Index v5.1,6,"Claude Sonnet 5.6 (Max, Default Fallback)",59.0,,,2026-12-22,https://artificialanalysis.ai/leaderboards/models
-artificial_analysis,Intelligence Index v5.1,6,GPT-6.3 Astra (Xhigh),59.0,,,2026-12-22,https://artificialanalysis.ai/leaderboards/models
-artificial_analysis,Intelligence Index v5.1,6,Gemini 4 Neon (Xhigh),59.0,,,2026-12-22,https://artificialanalysis.ai/leaderboards/models
-artificial_analysis,Intelligence Index v5.1,12,"Claude Fable 5.2 (High, Default Fallback)",58.0,,,2026-12-22,https://artificialanalysis.ai/leaderboards/models
-artificial_analysis,Intelligence Index v5.1,12,GPT-6.3 Astra (High),58.0,,,2026-12-22,https://artificialanalysis.ai/leaderboards/models
-artificial_analysis,Intelligence Index v5.1,14,"Claude Sonnet 5.6 (Xhigh, Default Fallback)",57.0,,,2026-12-22,https://artificialanalysis.ai/leaderboards/models
-artificial_analysis,Intelligence Index v5.1,14,Gemini 4 Neon (High),57.0,,,2026-12-22,https://artificialanalysis.ai/leaderboards/models
-artificial_analysis,Intelligence Index v5.1,16,Gemini 4 Carbon (High),55.0,,,2026-12-22,https://artificialanalysis.ai/leaderboards/models
-artificial_analysis,Intelligence Index v5.1,16,Gemini Helium (Xhigh),55.0,,,2026-12-22,https://artificialanalysis.ai/leaderboards/models
-artificial_analysis,Intelligence Index v5.1,18,"Claude Fable 5.2 (Medium, Default Fallback)",54.0,,,2026-12-22,https://artificialanalysis.ai/leaderboards/models
-artificial_analysis,Intelligence Index v5.1,18,"Claude Sonnet 5.6 (High, Default Fallback)",54.0,,,2026-12-22,https://artificialanalysis.ai/leaderboards/models
-artificial_analysis,Intelligence Index v5.1,18,GPT-6.2 Sol (Max),54.0,,,2026-12-22,https://artificialanalysis.ai/leaderboards/models
-artificial_analysis,Intelligence Index v5.1,18,GPT-6.3 Astra (Medium),54.0,,,2026-12-22,https://artificialanalysis.ai/leaderboards/models
-artificial_analysis,Intelligence Index v5.1,22,Gemini 4 Carbon (Medium),53.0,,,2026-12-22,https://artificialanalysis.ai/leaderboards/models
-artificial_analysis,Intelligence Index v5.1,23,GPT-6.2 Sol (Xhigh),52.0,,,2026-12-22,https://artificialanalysis.ai/leaderboards/models
-artificial_analysis,Intelligence Index v5.1,24,"Claude Fable 5.2 (Low, Default Fallback)",51.0,,,2026-12-22,https://artificialanalysis.ai/leaderboards/models
-artificial_analysis,Intelligence Index v5.1,24,GPT-6.2 Sol (High),51.0,,,2026-12-22,https://artificialanalysis.ai/leaderboards/models
-artificial_analysis,Intelligence Index v5.1,24,Gemini 4 Neon (Medium),51.0,,,2026-12-22,https://artificialanalysis.ai/leaderboards/models
-artificial_analysis,Intelligence Index v5.1,27,Gemini 4 Carbon (Low),50.0,,,2026-12-22,https://artificialanalysis.ai/leaderboards/models
-artificial_analysis,Intelligence Index v5.1,27,Gemini 4 Hydrogen (Xhigh),50.0,,,2026-12-22,https://artificialanalysis.ai/leaderboards/models
-artificial_analysis,Intelligence Index v5.1,27,Gemini Helium (High),50.0,,,2026-12-22,https://artificialanalysis.ai/leaderboards/models
-artificial_analysis,Intelligence Index v5.1,30,"Claude Sonnet 5.6 (Medium, Default Fallback)",49.0,,,2026-12-22,https://artificialanalysis.ai/leaderboards/models
-artificial_analysis,Intelligence Index v5.1,31,GPT-6.2 Sol (Medium),48.0,,,2026-12-22,https://artificialanalysis.ai/leaderboards/models
-artificial_analysis,Intelligence Index v5.1,32,GPT-6.1 Terra (Max),47.0,,,2026-12-22,https://artificialanalysis.ai/leaderboards/models
-artificial_analysis,Intelligence Index v5.1,32,Gemini 4 Hydrogen (High),47.0,,,2026-12-22,https://artificialanalysis.ai/leaderboards/models
-artificial_analysis,Intelligence Index v5.1,34,"Claude Sonnet 5.6 (Low, Default Fallback)",46.0,,,2026-12-22,https://artificialanalysis.ai/leaderboards/models
-artificial_analysis,Intelligence Index v5.1,34,Muse Wonder Full (Max),46.0,,,2026-12-22,https://artificialanalysis.ai/leaderboards/models
-artificial_analysis,Intelligence Index v5.1,36,Kimi K3.1 Pro (Max),43.0,,,2026-12-22,https://artificialanalysis.ai/leaderboards/models
-artificial_analysis,Intelligence Index v5.1,36,Kimi K3.2 Flash,43.0,,,2026-12-22,https://artificialanalysis.ai/leaderboards/models
-artificial_analysis,Intelligence Index v5.1,36,MiniMax-M4 (Max),43.0,,,2026-12-22,https://artificialanalysis.ai/leaderboards/models
-artificial_analysis,Intelligence Index v5.1,39,GPT-6.1 Terra (Xhigh),41.0,,,2026-12-22,https://artificialanalysis.ai/leaderboards/models
-artificial_analysis,Intelligence Index v5.1,40,Gemini Helium (Medium),40.0,,,2026-12-22,https://artificialanalysis.ai/leaderboards/models
-artificial_analysis,Intelligence Index v5.1,40,Muse Wonder (Max),40.0,,,2026-12-22,https://artificialanalysis.ai/leaderboards/models
-artificial_analysis,Intelligence Index v5.1,42,GPT-6.3 Astra (Low),39.0,,,2026-12-22,https://artificialanalysis.ai/leaderboards/models
-artificial_analysis,Intelligence Index v5.1,42,Gemini 4 Neon (Low),39.0,,,2026-12-22,https://artificialanalysis.ai/leaderboards/models
-artificial_analysis,Intelligence Index v5.1,42,Qwen4 Max,39.0,,,2026-12-22,https://artificialanalysis.ai/leaderboards/models
-artificial_analysis,Intelligence Index v5.1,45,DeepSeek V4.1 Flash 1214 (Max),38.0,,,2026-12-22,https://artificialanalysis.ai/leaderboards/models
-artificial_analysis,Intelligence Index v5.1,45,GPT-6.1 Terra (High),38.0,,,2026-12-22,https://artificialanalysis.ai/leaderboards/models
-artificial_analysis,Intelligence Index v5.1,47,GLM-5.4 (Max),37.0,,,2026-12-22,https://artificialanalysis.ai/leaderboards/models
-artificial_analysis,Intelligence Index v5.1,47,MiniMax-M4 (Low),37.0,,,2026-12-22,https://artificialanalysis.ai/leaderboards/models
-artificial_analysis,Intelligence Index v5.1,47,Mistral 5 Flash (Max),37.0,,,2026-12-22,https://artificialanalysis.ai/leaderboards/models
-artificial_analysis,Intelligence Index v5.1,47,Muse Ember 1.1 (Max),37.0,,,2026-12-22,https://artificialanalysis.ai/leaderboards/models
-artificial_analysis,Intelligence Index v5.1,47,SubQ Savant 1.5,37.0,,,2026-12-22,https://artificialanalysis.ai/leaderboards/models
-artificial_analysis,Intelligence Index v5.1,52,DeepSeek V4.1 Flash 1214 (High),36.0,,,2026-12-22,https://artificialanalysis.ai/leaderboards/models
-artificial_analysis,Intelligence Index v5.1,52,GPT-6.2 Sol (Low),36.0,,,2026-12-22,https://artificialanalysis.ai/leaderboards/models
-artificial_analysis,Intelligence Index v5.1,52,Gemini 4 Hydrogen (Medium),36.0,,,2026-12-22,https://artificialanalysis.ai/leaderboards/models
-artificial_analysis,Intelligence Index v5.1,52,Muse Wonder (High),36.0,,,2026-12-22,https://artificialanalysis.ai/leaderboards/models
-artificial_analysis,Intelligence Index v5.1,52,Step 5,36.0,,,2026-12-22,https://artificialanalysis.ai/leaderboards/models
-artificial_analysis,Intelligence Index v5.1,57,Amazon Ergo,35.0,,,2026-12-22,https://artificialanalysis.ai/leaderboards/models
-artificial_analysis,Intelligence Index v5.1,57,Muse Ember 1.1 (Xhigh),35.0,,,2026-12-22,https://artificialanalysis.ai/leaderboards/models
-artificial_analysis,Intelligence Index v5.1,59,Claude Haiku 5.5 (Max),34.0,,,2026-12-22,https://artificialanalysis.ai/leaderboards/models
-artificial_analysis,Intelligence Index v5.1,59,GPT-6.1 Terra (Medium),34.0,,,2026-12-22,https://artificialanalysis.ai/leaderboards/models
-artificial_analysis,Intelligence Index v5.1,59,Grok 4.7 (Xhigh),34.0,,,2026-12-22,https://artificialanalysis.ai/leaderboards/models
-artificial_analysis,Intelligence Index v5.1,59,Muse Ember 1.1 (High),34.0,,,2026-12-22,https://artificialanalysis.ai/leaderboards/models
-artificial_analysis,Intelligence Index v5.1,63,Grok 4.7 (High),33.0,,,2026-12-22,https://artificialanalysis.ai/leaderboards/models
-artificial_analysis,Intelligence Index v5.1,63,Mistral 5 Nano (Max),33.0,,,2026-12-22,https://artificialanalysis.ai/leaderboards/models
-artificial_analysis,Intelligence Index v5.1,65,Tencent Hy4,32.0,,,2026-12-22,https://artificialanalysis.ai/leaderboards/models
-artificial_analysis,Intelligence Index v5.1,66,Claude Haiku 5.5 (Xhigh),31.0,,,2026-12-22,https://artificialanalysis.ai/leaderboards/models
-artificial_analysis,Intelligence Index v5.1,66,Muse Glimmer 1.5 (Xhigh),31.0,,,2026-12-22,https://artificialanalysis.ai/leaderboards/models
-artificial_analysis,Intelligence Index v5.1,68,ERNIE 5.5 Flash Preview,29.0,,,2026-12-22,https://artificialanalysis.ai/leaderboards/models
-artificial_analysis,Intelligence Index v5.1,68,Ling 3.2 Flash,29.0,,,2026-12-22,https://artificialanalysis.ai/leaderboards/models
-artificial_analysis,Intelligence Index v5.1,70,GPT-6.1 Terra (Non-reasoning),28.0,,,2026-12-22,https://artificialanalysis.ai/leaderboards/models
-artificial_analysis,Intelligence Index v5.1,70,Grok 4.7 (Low),28.0,,,2026-12-22,https://artificialanalysis.ai/leaderboards/models
-artificial_analysis,Intelligence Index v5.1,70,Inkling 2 Small,28.0,,,2026-12-22,https://artificialanalysis.ai/leaderboards/models
-artificial_analysis,Intelligence Index v5.1,73,GLM-5.4 (Low),27.0,,,2026-12-22,https://artificialanalysis.ai/leaderboards/models
-artificial_analysis,Intelligence Index v5.1,73,MiMo-V2.6-Pro,27.0,,,2026-12-22,https://artificialanalysis.ai/leaderboards/models
-artificial_analysis,Intelligence Index v5.1,75,Claude Haiku 5.5 (High),26.0,,,2026-12-22,https://artificialanalysis.ai/leaderboards/models
-artificial_analysis,Intelligence Index v5.1,75,GLM-5.3-Flash (Max),26.0,,,2026-12-22,https://artificialanalysis.ai/leaderboards/models
-artificial_analysis,Intelligence Index v5.1,77,GPT-6.1 Terra (Low),25.0,,,2026-12-22,https://artificialanalysis.ai/leaderboards/models
-artificial_analysis,Intelligence Index v5.1,77,Gemini Helium (Low),25.0,,,2026-12-22,https://artificialanalysis.ai/leaderboards/models
-artificial_analysis,Intelligence Index v5.1,79,GPT-6 Luna (Max),24.0,,,2026-12-22,https://artificialanalysis.ai/leaderboards/models
-artificial_analysis,Intelligence Index v5.1,79,Mistral Large 4 (High),24.0,,,2026-12-22,https://artificialanalysis.ai/leaderboards/models
-artificial_analysis,Intelligence Index v5.1,79,Qwen4 35B A3B (Xhigh),24.0,,,2026-12-22,https://artificialanalysis.ai/leaderboards/models
-artificial_analysis,Intelligence Index v5.1,82,Solar Mini 4.5,23.0,,,2026-12-22,https://artificialanalysis.ai/leaderboards/models
-artificial_analysis,Intelligence Index v5.1,83,Claude Haiku 5.5 (Medium),22.0,,,2026-12-22,https://artificialanalysis.ai/leaderboards/models
-artificial_analysis,Intelligence Index v5.1,83,Gemini 4 Hydrogen (Low),22.0,,,2026-12-22,https://artificialanalysis.ai/leaderboards/models
-artificial_analysis,Intelligence Index v5.1,83,Tencent Hy4 Flash,22.0,,,2026-12-22,https://artificialanalysis.ai/leaderboards/models
-artificial_analysis,Intelligence Index v5.1,86,GPT-6 Luna (Xhigh),21.0,,,2026-12-22,https://artificialanalysis.ai/leaderboards/models
-artificial_analysis,Intelligence Index v5.1,86,Gemini Helium (Minimal),21.0,,,2026-12-22,https://artificialanalysis.ai/leaderboards/models
-artificial_analysis,Intelligence Index v5.1,88,GPT-6 Luna (High),19.0,,,2026-12-22,https://artificialanalysis.ai/leaderboards/models
-artificial_analysis,Intelligence Index v5.1,88,Inkling 2 Mini,19.0,,,2026-12-22,https://artificialanalysis.ai/leaderboards/models
-artificial_analysis,Intelligence Index v5.1,90,Claude Haiku 5.5 (Low),17.0,,,2026-12-22,https://artificialanalysis.ai/leaderboards/models
-artificial_analysis,Intelligence Index v5.1,91,GPT-6 Luna (Medium),16.0,,,2026-12-22,https://artificialanalysis.ai/leaderboards/models
-artificial_analysis,Intelligence Index v5.1,92,Beam 1.0,15.0,,,2026-12-22,https://artificialanalysis.ai/leaderboards/models
-artificial_analysis,Intelligence Index v5.1,93,Qwen4 35B A3B (Non-reasoning),14.0,,,2026-12-22,https://artificialanalysis.ai/leaderboards/models
-artificial_analysis,Intelligence Index v5.1,94,Nemotron 3.5 Super VL,13.0,,,2026-12-22,https://artificialanalysis.ai/leaderboards/models
-artificial_analysis,Intelligence Index v5.1,95,GPT-6 Luna (Low),9.0,,,2026-12-22,https://artificialanalysis.ai/leaderboards/models
-artificial_analysis,Intelligence Index v5.1,95,GPT-6 Luna (Non-reasoning),9.0,,,2026-12-22,https://artificialanalysis.ai/leaderboards/models
-artificial_analysis,Intelligence Index v5.1,97,Command A+,6.0,,,2026-12-22,https://artificialanalysis.ai/leaderboards/models
-artificial_analysis,Intelligence Index v5.1,98,North Mini Code,3.0,,,2026-12-22,https://artificialanalysis.ai/leaderboards/models
+artificial_analysis,Intelligence Index v5.1,1,"Claude Opus 5.6 (Max, Default Fallback)",65.0,,,2026-12-23,https://artificialanalysis.ai/leaderboards/models
+artificial_analysis,Intelligence Index v5.1,2,"Claude Fable 5.2 (Max, Default Fallback)",62.0,,,2026-12-23,https://artificialanalysis.ai/leaderboards/models
+artificial_analysis,Intelligence Index v5.1,2,"Claude Opus 5.6 (Xhigh, Default Fallback)",62.0,,,2026-12-23,https://artificialanalysis.ai/leaderboards/models
+artificial_analysis,Intelligence Index v5.1,4,"Claude Opus 5.6 (High, Default Fallback)",61.0,,,2026-12-23,https://artificialanalysis.ai/leaderboards/models
+artificial_analysis,Intelligence Index v5.1,4,GPT-6.3 Astra (Max),61.0,,,2026-12-23,https://artificialanalysis.ai/leaderboards/models
+artificial_analysis,Intelligence Index v5.1,6,"Claude Fable 5.2 (Xhigh, Default Fallback)",59.0,,,2026-12-23,https://artificialanalysis.ai/leaderboards/models
+artificial_analysis,Intelligence Index v5.1,6,"Claude Opus 5.6 (Low, Default Fallback)",59.0,,,2026-12-23,https://artificialanalysis.ai/leaderboards/models
+artificial_analysis,Intelligence Index v5.1,6,"Claude Opus 5.6 (Medium, Default Fallback)",59.0,,,2026-12-23,https://artificialanalysis.ai/leaderboards/models
+artificial_analysis,Intelligence Index v5.1,6,"Claude Sonnet 5.6 (Max, Default Fallback)",59.0,,,2026-12-23,https://artificialanalysis.ai/leaderboards/models
+artificial_analysis,Intelligence Index v5.1,6,GPT-6.3 Astra (Xhigh),59.0,,,2026-12-23,https://artificialanalysis.ai/leaderboards/models
+artificial_analysis,Intelligence Index v5.1,6,Gemini 4 Neon (Xhigh),59.0,,,2026-12-23,https://artificialanalysis.ai/leaderboards/models
+artificial_analysis,Intelligence Index v5.1,12,"Claude Fable 5.2 (High, Default Fallback)",58.0,,,2026-12-23,https://artificialanalysis.ai/leaderboards/models
+artificial_analysis,Intelligence Index v5.1,12,GPT-6.3 Astra (High),58.0,,,2026-12-23,https://artificialanalysis.ai/leaderboards/models
+artificial_analysis,Intelligence Index v5.1,14,"Claude Sonnet 5.6 (Xhigh, Default Fallback)",57.0,,,2026-12-23,https://artificialanalysis.ai/leaderboards/models
+artificial_analysis,Intelligence Index v5.1,14,Gemini 4 Neon (High),57.0,,,2026-12-23,https://artificialanalysis.ai/leaderboards/models
+artificial_analysis,Intelligence Index v5.1,16,Gemini 4 Carbon (High),55.0,,,2026-12-23,https://artificialanalysis.ai/leaderboards/models
+artificial_analysis,Intelligence Index v5.1,16,Gemini Helium (Xhigh),55.0,,,2026-12-23,https://artificialanalysis.ai/leaderboards/models
+artificial_analysis,Intelligence Index v5.1,18,"Claude Fable 5.2 (Medium, Default Fallback)",54.0,,,2026-12-23,https://artificialanalysis.ai/leaderboards/models
+artificial_analysis,Intelligence Index v5.1,18,"Claude Sonnet 5.6 (High, Default Fallback)",54.0,,,2026-12-23,https://artificialanalysis.ai/leaderboards/models
+artificial_analysis,Intelligence Index v5.1,18,GPT-6.2 Sol (Max),54.0,,,2026-12-23,https://artificialanalysis.ai/leaderboards/models
+artificial_analysis,Intelligence Index v5.1,18,GPT-6.3 Astra (Medium),54.0,,,2026-12-23,https://artificialanalysis.ai/leaderboards/models
+artificial_analysis,Intelligence Index v5.1,22,Gemini 4 Carbon (Medium),53.0,,,2026-12-23,https://artificialanalysis.ai/leaderboards/models
+artificial_analysis,Intelligence Index v5.1,23,GPT-6.2 Sol (Xhigh),52.0,,,2026-12-23,https://artificialanalysis.ai/leaderboards/models
+artificial_analysis,Intelligence Index v5.1,24,"Claude Fable 5.2 (Low, Default Fallback)",51.0,,,2026-12-23,https://artificialanalysis.ai/leaderboards/models
+artificial_analysis,Intelligence Index v5.1,24,GPT-6.2 Sol (High),51.0,,,2026-12-23,https://artificialanalysis.ai/leaderboards/models
+artificial_analysis,Intelligence Index v5.1,24,Gemini 4 Neon (Medium),51.0,,,2026-12-23,https://artificialanalysis.ai/leaderboards/models
+artificial_analysis,Intelligence Index v5.1,27,Gemini 4 Carbon (Low),50.0,,,2026-12-23,https://artificialanalysis.ai/leaderboards/models
+artificial_analysis,Intelligence Index v5.1,27,Gemini 4 Hydrogen (Xhigh),50.0,,,2026-12-23,https://artificialanalysis.ai/leaderboards/models
+artificial_analysis,Intelligence Index v5.1,27,Gemini Helium (High),50.0,,,2026-12-23,https://artificialanalysis.ai/leaderboards/models
+artificial_analysis,Intelligence Index v5.1,30,"Claude Sonnet 5.6 (Medium, Default Fallback)",49.0,,,2026-12-23,https://artificialanalysis.ai/leaderboards/models
+artificial_analysis,Intelligence Index v5.1,31,GPT-6.2 Sol (Medium),48.0,,,2026-12-23,https://artificialanalysis.ai/leaderboards/models
+artificial_analysis,Intelligence Index v5.1,32,GPT-6.1 Terra (Max),47.0,,,2026-12-23,https://artificialanalysis.ai/leaderboards/models
+artificial_analysis,Intelligence Index v5.1,32,Gemini 4 Hydrogen (High),47.0,,,2026-12-23,https://artificialanalysis.ai/leaderboards/models
+artificial_analysis,Intelligence Index v5.1,34,"Claude Sonnet 5.6 (Low, Default Fallback)",46.0,,,2026-12-23,https://artificialanalysis.ai/leaderboards/models
+artificial_analysis,Intelligence Index v5.1,34,Muse Wonder Full (Max),46.0,,,2026-12-23,https://artificialanalysis.ai/leaderboards/models
+artificial_analysis,Intelligence Index v5.1,36,Kimi K3.1 Pro (Max),43.0,,,2026-12-23,https://artificialanalysis.ai/leaderboards/models
+artificial_analysis,Intelligence Index v5.1,36,Kimi K3.2 Flash (Max),43.0,,,2026-12-23,https://artificialanalysis.ai/leaderboards/models
+artificial_analysis,Intelligence Index v5.1,36,MiniMax-M4 (Max),43.0,,,2026-12-23,https://artificialanalysis.ai/leaderboards/models
+artificial_analysis,Intelligence Index v5.1,39,GPT-6.1 Terra (Xhigh),41.0,,,2026-12-23,https://artificialanalysis.ai/leaderboards/models
+artificial_analysis,Intelligence Index v5.1,40,Gemini Helium (Medium),40.0,,,2026-12-23,https://artificialanalysis.ai/leaderboards/models
+artificial_analysis,Intelligence Index v5.1,40,Muse Wonder (Max),40.0,,,2026-12-23,https://artificialanalysis.ai/leaderboards/models
+artificial_analysis,Intelligence Index v5.1,42,GPT-6.3 Astra (Low),39.0,,,2026-12-23,https://artificialanalysis.ai/leaderboards/models
+artificial_analysis,Intelligence Index v5.1,42,Gemini 4 Neon (Low),39.0,,,2026-12-23,https://artificialanalysis.ai/leaderboards/models
+artificial_analysis,Intelligence Index v5.1,42,Qwen4 Max,39.0,,,2026-12-23,https://artificialanalysis.ai/leaderboards/models
+artificial_analysis,Intelligence Index v5.1,45,DeepSeek V4.1 Flash 1214 (Max),38.0,,,2026-12-23,https://artificialanalysis.ai/leaderboards/models
+artificial_analysis,Intelligence Index v5.1,45,GPT-6.1 Terra (High),38.0,,,2026-12-23,https://artificialanalysis.ai/leaderboards/models
+artificial_analysis,Intelligence Index v5.1,47,GLM-5.4 (Max),37.0,,,2026-12-23,https://artificialanalysis.ai/leaderboards/models
+artificial_analysis,Intelligence Index v5.1,47,MiniMax-M4 (Low),37.0,,,2026-12-23,https://artificialanalysis.ai/leaderboards/models
+artificial_analysis,Intelligence Index v5.1,47,Mistral 5 Flash (Max),37.0,,,2026-12-23,https://artificialanalysis.ai/leaderboards/models
+artificial_analysis,Intelligence Index v5.1,47,Muse Ember 1.1 (Max),37.0,,,2026-12-23,https://artificialanalysis.ai/leaderboards/models
+artificial_analysis,Intelligence Index v5.1,47,SubQ Savant 1.5,37.0,,,2026-12-23,https://artificialanalysis.ai/leaderboards/models
+artificial_analysis,Intelligence Index v5.1,52,DeepSeek V4.1 Flash 1214 (High),36.0,,,2026-12-23,https://artificialanalysis.ai/leaderboards/models
+artificial_analysis,Intelligence Index v5.1,52,GPT-6.2 Sol (Low),36.0,,,2026-12-23,https://artificialanalysis.ai/leaderboards/models
+artificial_analysis,Intelligence Index v5.1,52,Gemini 4 Hydrogen (Medium),36.0,,,2026-12-23,https://artificialanalysis.ai/leaderboards/models
+artificial_analysis,Intelligence Index v5.1,52,Muse Wonder (High),36.0,,,2026-12-23,https://artificialanalysis.ai/leaderboards/models
+artificial_analysis,Intelligence Index v5.1,52,Step 5,36.0,,,2026-12-23,https://artificialanalysis.ai/leaderboards/models
+artificial_analysis,Intelligence Index v5.1,57,Amazon Ergo,35.0,,,2026-12-23,https://artificialanalysis.ai/leaderboards/models
+artificial_analysis,Intelligence Index v5.1,57,Muse Ember 1.1 (Xhigh),35.0,,,2026-12-23,https://artificialanalysis.ai/leaderboards/models
+artificial_analysis,Intelligence Index v5.1,59,Claude Haiku 5.5 (Max),34.0,,,2026-12-23,https://artificialanalysis.ai/leaderboards/models
+artificial_analysis,Intelligence Index v5.1,59,GPT-6.1 Terra (Medium),34.0,,,2026-12-23,https://artificialanalysis.ai/leaderboards/models
+artificial_analysis,Intelligence Index v5.1,59,Grok 4.7 (Xhigh),34.0,,,2026-12-23,https://artificialanalysis.ai/leaderboards/models
+artificial_analysis,Intelligence Index v5.1,59,Muse Ember 1.1 (High),34.0,,,2026-12-23,https://artificialanalysis.ai/leaderboards/models
+artificial_analysis,Intelligence Index v5.1,63,Grok 4.7 (High),33.0,,,2026-12-23,https://artificialanalysis.ai/leaderboards/models
+artificial_analysis,Intelligence Index v5.1,63,Mistral 5 Nano (Max),33.0,,,2026-12-23,https://artificialanalysis.ai/leaderboards/models
+artificial_analysis,Intelligence Index v5.1,65,Tencent Hy4,32.0,,,2026-12-23,https://artificialanalysis.ai/leaderboards/models
+artificial_analysis,Intelligence Index v5.1,66,Claude Haiku 5.5 (Xhigh),31.0,,,2026-12-23,https://artificialanalysis.ai/leaderboards/models
+artificial_analysis,Intelligence Index v5.1,66,Muse Glimmer 1.5 (Xhigh),31.0,,,2026-12-23,https://artificialanalysis.ai/leaderboards/models
+artificial_analysis,Intelligence Index v5.1,68,ERNIE 5.5 Flash Preview,29.0,,,2026-12-23,https://artificialanalysis.ai/leaderboards/models
+artificial_analysis,Intelligence Index v5.1,68,Ling 3.2 Flash,29.0,,,2026-12-23,https://artificialanalysis.ai/leaderboards/models
+artificial_analysis,Intelligence Index v5.1,70,GPT-6.1 Terra (Non-reasoning),28.0,,,2026-12-23,https://artificialanalysis.ai/leaderboards/models
+artificial_analysis,Intelligence Index v5.1,70,Grok 4.7 (Low),28.0,,,2026-12-23,https://artificialanalysis.ai/leaderboards/models
+artificial_analysis,Intelligence Index v5.1,70,Inkling 2 Small,28.0,,,2026-12-23,https://artificialanalysis.ai/leaderboards/models
+artificial_analysis,Intelligence Index v5.1,73,GLM-5.4 (Low),27.0,,,2026-12-23,https://artificialanalysis.ai/leaderboards/models
+artificial_analysis,Intelligence Index v5.1,73,MiMo-V2.6-Pro,27.0,,,2026-12-23,https://artificialanalysis.ai/leaderboards/models
+artificial_analysis,Intelligence Index v5.1,75,Claude Haiku 5.5 (High),26.0,,,2026-12-23,https://artificialanalysis.ai/leaderboards/models
+artificial_analysis,Intelligence Index v5.1,75,GLM-5.3-Flash (Max),26.0,,,2026-12-23,https://artificialanalysis.ai/leaderboards/models
+artificial_analysis,Intelligence Index v5.1,77,GPT-6.1 Terra (Low),25.0,,,2026-12-23,https://artificialanalysis.ai/leaderboards/models
+artificial_analysis,Intelligence Index v5.1,77,Gemini Helium (Low),25.0,,,2026-12-23,https://artificialanalysis.ai/leaderboards/models
+artificial_analysis,Intelligence Index v5.1,79,GPT-6 Luna (Max),24.0,,,2026-12-23,https://artificialanalysis.ai/leaderboards/models
+artificial_analysis,Intelligence Index v5.1,79,Mistral Large 4 (High),24.0,,,2026-12-23,https://artificialanalysis.ai/leaderboards/models
+artificial_analysis,Intelligence Index v5.1,79,Qwen4 35B A3B (Xhigh),24.0,,,2026-12-23,https://artificialanalysis.ai/leaderboards/models
+artificial_analysis,Intelligence Index v5.1,82,Solar Mini 4.5,23.0,,,2026-12-23,https://artificialanalysis.ai/leaderboards/models
+artificial_analysis,Intelligence Index v5.1,83,Claude Haiku 5.5 (Medium),22.0,,,2026-12-23,https://artificialanalysis.ai/leaderboards/models
+artificial_analysis,Intelligence Index v5.1,83,Gemini 4 Hydrogen (Low),22.0,,,2026-12-23,https://artificialanalysis.ai/leaderboards/models
+artificial_analysis,Intelligence Index v5.1,83,Tencent Hy4 Flash,22.0,,,2026-12-23,https://artificialanalysis.ai/leaderboards/models
+artificial_analysis,Intelligence Index v5.1,86,GPT-6 Luna (Xhigh),21.0,,,2026-12-23,https://artificialanalysis.ai/leaderboards/models
+artificial_analysis,Intelligence Index v5.1,86,Gemini Helium (Minimal),21.0,,,2026-12-23,https://artificialanalysis.ai/leaderboards/models
+artificial_analysis,Intelligence Index v5.1,88,GPT-6 Luna (High),19.0,,,2026-12-23,https://artificialanalysis.ai/leaderboards/models
+artificial_analysis,Intelligence Index v5.1,88,Inkling 2 Mini,19.0,,,2026-12-23,https://artificialanalysis.ai/leaderboards/models
+artificial_analysis,Intelligence Index v5.1,90,Claude Haiku 5.5 (Low),17.0,,,2026-12-23,https://artificialanalysis.ai/leaderboards/models
+artificial_analysis,Intelligence Index v5.1,91,GPT-6 Luna (Medium),16.0,,,2026-12-23,https://artificialanalysis.ai/leaderboards/models
+artificial_analysis,Intelligence Index v5.1,92,Beam 1.0,15.0,,,2026-12-23,https://artificialanalysis.ai/leaderboards/models
+artificial_analysis,Intelligence Index v5.1,93,Qwen4 35B A3B (Non-reasoning),14.0,,,2026-12-23,https://artificialanalysis.ai/leaderboards/models
+artificial_analysis,Intelligence Index v5.1,94,Nemotron 3.5 Super VL,13.0,,,2026-12-23,https://artificialanalysis.ai/leaderboards/models
+artificial_analysis,Intelligence Index v5.1,95,GPT-6 Luna (Low),9.0,,,2026-12-23,https://artificialanalysis.ai/leaderboards/models
+artificial_analysis,Intelligence Index v5.1,95,GPT-6 Luna (Non-reasoning),9.0,,,2026-12-23,https://artificialanalysis.ai/leaderboards/models
+artificial_analysis,Intelligence Index v5.1,97,Command A+,6.0,,,2026-12-23,https://artificialanalysis.ai/leaderboards/models
+artificial_analysis,Intelligence Index v5.1,98,North Mini Code,3.0,,,2026-12-23,https://artificialanalysis.ai/leaderboards/models
 arena_text,Text · style-controlled · overall,1,GPT-6.3 Astra (Max),1549.6385769546907,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
 arena_text,Text · style-controlled · overall,2,Gemini 4 Carbon (High),1527.0120506041255,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
 arena_text,Text · style-controlled · overall,3,Gemini 4 Argon (High),1522.6635154199782,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
@@ -526,113 +526,116 @@ arena_text,Text · style-controlled · overall,426,FastChat-T5 3B,992.7420495255
 arena_text,Text · style-controlled · overall,427,Dolly 2.0 12B,982.6641716967026,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
 arena_text,Text · style-controlled · overall,428,LLaMA 13B,975.3265811240972,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
 arena_text,Text · style-controlled · overall,429,StableLM Tuned Alpha 7B,953.4012890096715,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-livebench,LiveBench 2.0,1,Claude Opus 5.6,87.4,,2026-12-16,2026-12-22,https://livebench.ai/
-livebench,LiveBench 2.0,2,Gemini 4 Neon,85.7,,2026-12-16,2026-12-22,https://livebench.ai/
-livebench,LiveBench 2.0,3,Claude Fable 5.2 (xhigh),85.1,,2026-12-16,2026-12-22,https://livebench.ai/
-livebench,LiveBench 2.0,4,GPT-6.3 Astra,85.0,,2026-12-16,2026-12-22,https://livebench.ai/
-livebench,LiveBench 2.0,5,Claude Sonnet 5.6,82.8,,2026-12-16,2026-12-22,https://livebench.ai/
-livebench,LiveBench 2.0,6,Claude Opus 5.5,82.3,,2026-12-16,2026-12-22,https://livebench.ai/
-livebench,LiveBench 2.0,7,Gemini 4 Carbon,82.2,,2026-12-16,2026-12-22,https://livebench.ai/
-livebench,LiveBench 2.0,8,Gemini Helium,80.9,,2026-12-16,2026-12-22,https://livebench.ai/
-livebench,LiveBench 2.0,9,GPT-6.2 Sol,80.0,,2026-12-16,2026-12-22,https://livebench.ai/
-livebench,LiveBench 2.0,10,GPT-6.1 Terra,76.9,,2026-12-16,2026-12-22,https://livebench.ai/
-livebench,LiveBench 2.0,11,Claude Sonnet 5.5,75.4,,2026-12-16,2026-12-22,https://livebench.ai/
-livebench,LiveBench 2.0,11,Gemini 4 Hydrogen,75.4,,2026-12-16,2026-12-22,https://livebench.ai/
-livebench,LiveBench 2.0,13,DeepSeek V4.1 Flash 1214,70.2,,2026-12-16,2026-12-22,https://livebench.ai/
-livebench,LiveBench 2.0,14,Mistral 5 Flash (Preview),70.0,,2026-12-16,2026-12-22,https://livebench.ai/
-livebench,LiveBench 2.0,15,MiniMax M4,69.9,,2026-12-16,2026-12-22,https://livebench.ai/
-livebench,LiveBench 2.0,16,Qwen4-Max,69.3,,2026-12-16,2026-12-22,https://livebench.ai/
-livebench,LiveBench 2.0,17,Muse Wonder 1.0,67.8,,2026-12-16,2026-12-22,https://livebench.ai/
-livebench,LiveBench 2.0,18,DeepSeek V4.1 Flash 1017,67.6,,2026-12-16,2026-12-22,https://livebench.ai/
-livebench,LiveBench 2.0,19,Claude Haiku 5.5,67.5,,2026-12-16,2026-12-22,https://livebench.ai/
-livebench,LiveBench 2.0,20,Kimi K3.1 Pro,66.3,,2026-12-16,2026-12-22,https://livebench.ai/
-livebench,LiveBench 2.0,20,Muse Ember 1.1,66.3,,2026-12-16,2026-12-22,https://livebench.ai/
-livebench,LiveBench 2.0,22,GLM-5.4,66.1,,2026-12-16,2026-12-22,https://livebench.ai/
-livebench,LiveBench 2.0,23,Muse Spark 1.3,65.3,,2026-12-16,2026-12-22,https://livebench.ai/
-livebench,LiveBench 2.0,24,Mistral 5 Nano (Preview),64.5,,2026-12-16,2026-12-22,https://livebench.ai/
-livebench,LiveBench 2.0,25,Grok 4.7,64.2,,2026-12-16,2026-12-22,https://livebench.ai/
-livebench,LiveBench 2.0,26,MiMo V2.6 Pro,62.2,,2026-12-16,2026-12-22,https://livebench.ai/
-livebench,LiveBench 2.0,27,Inkling 2 Small,61.3,,2026-12-16,2026-12-22,https://livebench.ai/
-livebench,LiveBench 2.0,28,MiniMax M3.1 Flash,61.2,,2026-12-16,2026-12-22,https://livebench.ai/
-livebench,LiveBench 2.0,29,Ergo 1.0,60.5,,2026-12-16,2026-12-22,https://livebench.ai/
-livebench,LiveBench 2.0,30,GLM-5.3 Flash,59.4,,2026-12-16,2026-12-22,https://livebench.ai/
-livebench,LiveBench 2.0,31,GPT-6 Luna,58.3,,2026-12-16,2026-12-22,https://livebench.ai/
-livebench,LiveBench 2.0,32,Qwen4-35B-A3B,57.4,,2026-12-16,2026-12-22,https://livebench.ai/
-livebench,LiveBench 2.0,33,Mistral Large 4 1029,57.0,,2026-12-16,2026-12-22,https://livebench.ai/
-livebench,LiveBench 2.0,34,Inkling 2 Mini,52.9,,2026-12-16,2026-12-22,https://livebench.ai/
-livebench,LiveBench 2.0,35,Nemotron 3.5 Super VL,43.7,,2026-12-16,2026-12-22,https://livebench.ai/
-livebench,LiveBench 2.0,36,Nemotron 3.5 Super VL (NVFP4),39.3,,2026-12-16,2026-12-22,https://livebench.ai/
-terminal_bench,Terminal-Bench 4.1,1,Copilot Fusion (max),71.2,GitHub Copilot,2026-12-20,2026-12-20,https://www.tbench.ai/
-terminal_bench,Terminal-Bench 4.1,2,GPT-6.3 Astra (max),68.2,Codex,2026-12-20,2026-12-20,https://www.tbench.ai/
-terminal_bench,Terminal-Bench 4.1,3,Fable 5.2 (max),65.8,Claude Code,2026-12-20,2026-12-20,https://www.tbench.ai/
-terminal_bench,Terminal-Bench 4.1,3,Opus 5.5 (max),65.8,Claude Code,2026-12-20,2026-12-20,https://www.tbench.ai/
-terminal_bench,Terminal-Bench 4.1,5,Gemini 4 Carbon (high),64.5,Antigravity CLI,2026-12-20,2026-12-20,https://www.tbench.ai/
-terminal_bench,Terminal-Bench 4.1,6,Sonnet 5.5 (max),63.9,Claude Code,2026-12-20,2026-12-20,https://www.tbench.ai/
-terminal_bench,Terminal-Bench 4.1,7,GPT-6.2 Astra (max),62.1,Codex,2026-12-20,2026-12-20,https://www.tbench.ai/
-terminal_bench,Terminal-Bench 4.1,8,GPT-6.2 Sol (max),61.5,Codex,2026-12-20,2026-12-20,https://www.tbench.ai/
-terminal_bench,Terminal-Bench 4.1,9,Gemini 4 Neon (xhigh),61.2,Antigravity CLI,2026-12-20,2026-12-20,https://www.tbench.ai/
-terminal_bench,Terminal-Bench 4.1,10,GPT-6.1 Sol (max),60.9,Codex,2026-12-20,2026-12-20,https://www.tbench.ai/
-terminal_bench,Terminal-Bench 4.1,11,Gemini Helium (xhigh),60.6,Antigravity CLI,2026-12-20,2026-12-20,https://www.tbench.ai/
-terminal_bench,Terminal-Bench 4.1,12,GPT-6 Astra (max),60.3,Codex,2026-12-20,2026-12-20,https://www.tbench.ai/
-terminal_bench,Terminal-Bench 4.1,13,GPT-6 Astra (high),60.0,Codex,2026-12-20,2026-12-20,https://www.tbench.ai/
-terminal_bench,Terminal-Bench 4.1,14,GPT-6 Astra (xhigh),59.7,Codex,2026-12-20,2026-12-20,https://www.tbench.ai/
-terminal_bench,Terminal-Bench 4.1,14,Kimi K3.1 Pro (max),59.7,Claude Code,2026-12-20,2026-12-20,https://www.tbench.ai/
-terminal_bench,Terminal-Bench 4.1,16,Fable 5.1 (xhigh),57.6,Claude Code,2026-12-20,2026-12-20,https://www.tbench.ai/
-terminal_bench,Terminal-Bench 4.1,17,Fable 5.1 (max),57.3,Claude Code,2026-12-20,2026-12-20,https://www.tbench.ai/
-terminal_bench,Terminal-Bench 4.1,18,DeepSeek V4.1 Flash 1214 (max),57.0,Claude Code,2026-12-20,2026-12-20,https://www.tbench.ai/
-terminal_bench,Terminal-Bench 4.1,19,Gemini 4 Hydrogen (high),56.4,Antigravity CLI,2026-12-20,2026-12-20,https://www.tbench.ai/
-terminal_bench,Terminal-Bench 4.1,20,Gemini 4 Argon (high),55.5,Antigravity CLI,2026-12-20,2026-12-20,https://www.tbench.ai/
-terminal_bench,Terminal-Bench 4.1,21,GPT-6 Astra (medium),55.2,Codex,2026-12-20,2026-12-20,https://www.tbench.ai/
-terminal_bench,Terminal-Bench 4.1,22,Fable 5.1 (high),54.8,Claude Code,2026-12-20,2026-12-20,https://www.tbench.ai/
-terminal_bench,Terminal-Bench 4.1,23,Fable 5.1 (medium),53.9,Claude Code,2026-12-20,2026-12-20,https://www.tbench.ai/
-terminal_bench,Terminal-Bench 4.1,24,GPT-6.1 Terra (max),53.3,Codex,2026-12-20,2026-12-20,https://www.tbench.ai/
-terminal_bench,Terminal-Bench 4.1,24,Opus 5 (xhigh),53.3,Claude Code,2026-12-20,2026-12-20,https://www.tbench.ai/
-terminal_bench,Terminal-Bench 4.1,26,Opus 5 (max),52.1,Claude Code,2026-12-20,2026-12-20,https://www.tbench.ai/
-terminal_bench,Terminal-Bench 4.1,27,GPT-6 Astra (low),50.9,Codex,2026-12-20,2026-12-20,https://www.tbench.ai/
-terminal_bench,Terminal-Bench 4.1,28,GPT-6 Sol (max),50.3,Codex,2026-12-20,2026-12-20,https://www.tbench.ai/
-terminal_bench,Terminal-Bench 4.1,29,Opus 5 (high),49.7,Claude Code,2026-12-20,2026-12-20,https://www.tbench.ai/
-terminal_bench,Terminal-Bench 4.1,30,Muse Ember 1.1 (xhigh),47.3,Muse Code,2026-12-20,2026-12-20,https://www.tbench.ai/
-terminal_bench,Terminal-Bench 4.1,31,Muse Wonder (xhigh),47.0,Muse Code,2026-12-20,2026-12-20,https://www.tbench.ai/
-terminal_bench,Terminal-Bench 4.1,32,Opus 5 (medium),45.2,Claude Code,2026-12-20,2026-12-20,https://www.tbench.ai/
-terminal_bench,Terminal-Bench 4.1,32,Qwen4 Max (xhigh),45.2,mini-swe-agent,2026-12-20,2026-12-20,https://www.tbench.ai/
-terminal_bench,Terminal-Bench 4.1,34,Fable 5 (max),44.8,Claude Code,2026-12-20,2026-12-20,https://www.tbench.ai/
-terminal_bench,Terminal-Bench 4.1,35,GLM 5.4 (max),44.2,Claude Code,2026-12-20,2026-12-20,https://www.tbench.ai/
-terminal_bench,Terminal-Bench 4.1,36,Fable 5.1 (low),43.3,Claude Code,2026-12-20,2026-12-20,https://www.tbench.ai/
-terminal_bench,Terminal-Bench 4.1,37,GLM-5.3 (max),41.2,Claude Code,2026-12-20,2026-12-20,https://www.tbench.ai/
-terminal_bench,Terminal-Bench 4.1,38,Haiku 5.5 (max),40.0,Claude Code,2026-12-20,2026-12-20,https://www.tbench.ai/
-terminal_bench,Terminal-Bench 4.1,39,Grok 4.7 (xhigh),38.8,Grok Build,2026-12-20,2026-12-20,https://www.tbench.ai/
-terminal_bench,Terminal-Bench 4.1,40,DeepSeek V4.1 Flash 1017 (max),38.5,Claude Code,2026-12-20,2026-12-20,https://www.tbench.ai/
-terminal_bench,Terminal-Bench 4.1,40,GPT-5.6 Sol (max),38.5,Codex,2026-12-20,2026-12-20,https://www.tbench.ai/
-terminal_bench,Terminal-Bench 4.1,42,Hy4 (max),37.9,Claude Code,2026-12-20,2026-12-20,https://www.tbench.ai/
-terminal_bench,Terminal-Bench 4.1,43,GLM-5.3-Flash (max),37.0,Claude Code,2026-12-20,2026-12-20,https://www.tbench.ai/
-terminal_bench,Terminal-Bench 4.1,44,GLM-5.3-Flash (none),35.5,Claude Code,2026-12-20,2026-12-20,https://www.tbench.ai/
-terminal_bench,Terminal-Bench 4.1,45,Opus 5 (low),34.8,Claude Code,2026-12-20,2026-12-20,https://www.tbench.ai/
-terminal_bench,Terminal-Bench 4.1,46,Amazon Ergo 1.0 (max),33.9,mini-swe-agent,2026-12-20,2026-12-20,https://www.tbench.ai/
-terminal_bench,Terminal-Bench 4.1,47,Muse Ember (xhigh),30.6,Muse Code,2026-12-20,2026-12-20,https://www.tbench.ai/
-terminal_bench,Terminal-Bench 4.1,48,Mistral Large 4 (max),27.6,Claude Code,2026-12-20,2026-12-20,https://www.tbench.ai/
-terminal_bench,Terminal-Bench 4.1,49,MiMo V2.6 Pro (none),27.0,mini-swe-agent,2026-12-20,2026-12-20,https://www.tbench.ai/
-terminal_bench,Terminal-Bench 4.1,49,Qwen3.8-Max-0902 (max),27.0,Claude Code,2026-12-20,2026-12-20,https://www.tbench.ai/
-terminal_bench,Terminal-Bench 4.1,51,Opus 4.8 (max),23.6,Claude Code,2026-12-20,2026-12-20,https://www.tbench.ai/
-terminal_bench,Terminal-Bench 4.1,52,Kimi K3 (max),23.0,Claude Code,2026-12-20,2026-12-20,https://www.tbench.ai/
-terminal_bench,Terminal-Bench 4.1,53,Ember-1 (none),21.8,mini-swe-agent,2026-12-20,2026-12-20,https://www.tbench.ai/
-terminal_bench,Terminal-Bench 4.1,54,GPT-5.6 Terra (max),21.5,Codex,2026-12-20,2026-12-20,https://www.tbench.ai/
-terminal_bench,Terminal-Bench 4.1,55,Grok 4.6 (high),19.7,Grok Build,2026-12-20,2026-12-20,https://www.tbench.ai/
-terminal_bench,Terminal-Bench 4.1,56,Hy4 Preview (max),19.1,Claude Code,2026-12-20,2026-12-20,https://www.tbench.ai/
-terminal_bench,Terminal-Bench 4.1,57,Gemini 3.8 Flash (high),18.2,mini-SWE-agent,2026-12-20,2026-12-20,https://www.tbench.ai/
-terminal_bench,Terminal-Bench 4.1,58,GPT-5.6 Luna (max),17.6,Codex,2026-12-20,2026-12-20,https://www.tbench.ai/
-terminal_bench,Terminal-Bench 4.1,59,MiMo V2.6 Flash (none),16.1,mini-swe-agent,2026-12-20,2026-12-20,https://www.tbench.ai/
-terminal_bench,Terminal-Bench 4.1,60,GPT-6 Luna (max),15.2,Codex,2026-12-20,2026-12-20,https://www.tbench.ai/
-terminal_bench,Terminal-Bench 4.1,61,Muse Spark 1.3 (xhigh),14.8,Muse Code,2026-12-20,2026-12-20,https://www.tbench.ai/
-terminal_bench,Terminal-Bench 4.1,62,Inkling Small 2 (xhigh),13.0,mini-swe-agent,2026-12-20,2026-12-20,https://www.tbench.ai/
-terminal_bench,Terminal-Bench 4.1,63,Gemini 3.7 Flash (high),12.4,mini-SWE-agent,2026-12-20,2026-12-20,https://www.tbench.ai/
-terminal_bench,Terminal-Bench 4.1,63,Grok 4.5 (high),12.4,Grok Build,2026-12-20,2026-12-20,https://www.tbench.ai/
-terminal_bench,Terminal-Bench 4.1,65,Sonnet 5 (max),12.1,Claude Code,2026-12-20,2026-12-20,https://www.tbench.ai/
-terminal_bench,Terminal-Bench 4.1,66,Hy4 Flash (none),11.8,mini-swe-agent,2026-12-20,2026-12-20,https://www.tbench.ai/
-terminal_bench,Terminal-Bench 4.1,67,MiniMax M3 (none),7.6,mini-swe-agent,2026-12-20,2026-12-20,https://www.tbench.ai/
-terminal_bench,Terminal-Bench 4.1,68,DeepSeek V4 Pro 0813 (max),6.7,Claude Code,2026-12-20,2026-12-20,https://www.tbench.ai/
-terminal_bench,Terminal-Bench 4.1,69,Beam 1.0 (none),6.4,mini-swe-agent,2026-12-20,2026-12-20,https://www.tbench.ai/
-terminal_bench,Terminal-Bench 4.1,70,Gemini 3.1 Pro (high),2.7,Antigravity CLI,2026-12-20,2026-12-20,https://www.tbench.ai/
-terminal_bench,Terminal-Bench 4.1,71,GPT-5.4 Mini (xhigh),1.8,Codex,2026-12-20,2026-12-20,https://www.tbench.ai/
-terminal_bench,Terminal-Bench 4.1,72,Inkling Small (none),0.9,mini-swe-agent,2026-12-20,2026-12-20,https://www.tbench.ai/
-terminal_bench,Terminal-Bench 4.1,73,Nemotron 3.5 Super VL (none),0.3,mini-swe-agent,2026-12-20,2026-12-20,https://www.tbench.ai/
-terminal_bench,Terminal-Bench 4.1,74,Inkling (none),0.0,mini-swe-agent,2026-12-20,2026-12-20,https://www.tbench.ai/
+livebench,LiveBench 2.0,1,Claude Opus 5.6,87.4,,2026-12-16,2026-12-23,https://livebench.ai/
+livebench,LiveBench 2.0,2,Gemini 4 Neon,85.7,,2026-12-16,2026-12-23,https://livebench.ai/
+livebench,LiveBench 2.0,3,Claude Fable 5.2 (xhigh),85.1,,2026-12-16,2026-12-23,https://livebench.ai/
+livebench,LiveBench 2.0,4,GPT-6.3 Astra,85.0,,2026-12-16,2026-12-23,https://livebench.ai/
+livebench,LiveBench 2.0,5,Claude Sonnet 5.6,82.8,,2026-12-16,2026-12-23,https://livebench.ai/
+livebench,LiveBench 2.0,6,Claude Opus 5.5,82.3,,2026-12-16,2026-12-23,https://livebench.ai/
+livebench,LiveBench 2.0,7,Gemini 4 Carbon,82.2,,2026-12-16,2026-12-23,https://livebench.ai/
+livebench,LiveBench 2.0,8,Gemini Helium,80.9,,2026-12-16,2026-12-23,https://livebench.ai/
+livebench,LiveBench 2.0,9,GPT-6.2 Sol,80.0,,2026-12-16,2026-12-23,https://livebench.ai/
+livebench,LiveBench 2.0,10,GPT-6.1 Terra,76.9,,2026-12-16,2026-12-23,https://livebench.ai/
+livebench,LiveBench 2.0,11,Claude Sonnet 5.5,75.4,,2026-12-16,2026-12-23,https://livebench.ai/
+livebench,LiveBench 2.0,11,Gemini 4 Hydrogen,75.4,,2026-12-16,2026-12-23,https://livebench.ai/
+livebench,LiveBench 2.0,13,DeepSeek V4.1 Flash 1214,70.2,,2026-12-16,2026-12-23,https://livebench.ai/
+livebench,LiveBench 2.0,14,Mistral 5 Flash (Preview),70.0,,2026-12-16,2026-12-23,https://livebench.ai/
+livebench,LiveBench 2.0,15,MiniMax M4,69.9,,2026-12-16,2026-12-23,https://livebench.ai/
+livebench,LiveBench 2.0,16,Qwen4-Max,69.3,,2026-12-16,2026-12-23,https://livebench.ai/
+livebench,LiveBench 2.0,17,Muse Wonder 1.0,67.8,,2026-12-16,2026-12-23,https://livebench.ai/
+livebench,LiveBench 2.0,18,DeepSeek V4.1 Flash 1017,67.6,,2026-12-16,2026-12-23,https://livebench.ai/
+livebench,LiveBench 2.0,19,Claude Haiku 5.5,67.5,,2026-12-16,2026-12-23,https://livebench.ai/
+livebench,LiveBench 2.0,20,Kimi K3.1 Pro,66.3,,2026-12-16,2026-12-23,https://livebench.ai/
+livebench,LiveBench 2.0,20,Muse Ember 1.1,66.3,,2026-12-16,2026-12-23,https://livebench.ai/
+livebench,LiveBench 2.0,22,GLM-5.4,66.1,,2026-12-16,2026-12-23,https://livebench.ai/
+livebench,LiveBench 2.0,23,Muse Spark 1.3,65.3,,2026-12-16,2026-12-23,https://livebench.ai/
+livebench,LiveBench 2.0,24,Mistral 5 Nano (Preview),64.5,,2026-12-16,2026-12-23,https://livebench.ai/
+livebench,LiveBench 2.0,25,Grok 4.7,64.2,,2026-12-16,2026-12-23,https://livebench.ai/
+livebench,LiveBench 2.0,26,MiMo V2.6 Pro,62.2,,2026-12-16,2026-12-23,https://livebench.ai/
+livebench,LiveBench 2.0,27,Inkling 2 Small,61.3,,2026-12-16,2026-12-23,https://livebench.ai/
+livebench,LiveBench 2.0,28,MiniMax M3.1 Flash,61.2,,2026-12-16,2026-12-23,https://livebench.ai/
+livebench,LiveBench 2.0,28,Muse Glimmer 1.5,61.2,,2026-12-16,2026-12-23,https://livebench.ai/
+livebench,LiveBench 2.0,30,Ergo 1.0,60.5,,2026-12-16,2026-12-23,https://livebench.ai/
+livebench,LiveBench 2.0,31,GLM-5.3 Flash,59.4,,2026-12-16,2026-12-23,https://livebench.ai/
+livebench,LiveBench 2.0,32,GPT-6 Luna,58.3,,2026-12-16,2026-12-23,https://livebench.ai/
+livebench,LiveBench 2.0,33,Qwen4-35B-A3B,57.4,,2026-12-16,2026-12-23,https://livebench.ai/
+livebench,LiveBench 2.0,34,Mistral Large 4 1029,57.0,,2026-12-16,2026-12-23,https://livebench.ai/
+livebench,LiveBench 2.0,35,Inkling 2 Mini,52.9,,2026-12-16,2026-12-23,https://livebench.ai/
+livebench,LiveBench 2.0,36,Nemotron 3.5 Super VL,43.7,,2026-12-16,2026-12-23,https://livebench.ai/
+livebench,LiveBench 2.0,37,Nemotron 3.5 Super VL (NVFP4),39.3,,2026-12-16,2026-12-23,https://livebench.ai/
+terminal_bench,Terminal-Bench 4.1,1,Copilot Fusion (max),71.2,GitHub Copilot,2026-12-22,2026-12-23,https://www.tbench.ai/
+terminal_bench,Terminal-Bench 4.1,2,Opus 5.6 (max),70.3,Claude Code,2026-12-22,2026-12-23,https://www.tbench.ai/
+terminal_bench,Terminal-Bench 4.1,3,Sonnet 5.6 (max),69.4,Claude Code,2026-12-22,2026-12-23,https://www.tbench.ai/
+terminal_bench,Terminal-Bench 4.1,4,GPT-6.3 Astra (max),68.2,Codex,2026-12-22,2026-12-23,https://www.tbench.ai/
+terminal_bench,Terminal-Bench 4.1,5,Fable 5.2 (max),65.8,Claude Code,2026-12-22,2026-12-23,https://www.tbench.ai/
+terminal_bench,Terminal-Bench 4.1,5,Opus 5.5 (max),65.8,Claude Code,2026-12-22,2026-12-23,https://www.tbench.ai/
+terminal_bench,Terminal-Bench 4.1,7,Gemini 4 Carbon (high),64.5,Antigravity CLI,2026-12-22,2026-12-23,https://www.tbench.ai/
+terminal_bench,Terminal-Bench 4.1,8,Sonnet 5.5 (max),63.9,Claude Code,2026-12-22,2026-12-23,https://www.tbench.ai/
+terminal_bench,Terminal-Bench 4.1,9,GPT-6.2 Astra (max),62.1,Codex,2026-12-22,2026-12-23,https://www.tbench.ai/
+terminal_bench,Terminal-Bench 4.1,10,GPT-6.2 Sol (max),61.5,Codex,2026-12-22,2026-12-23,https://www.tbench.ai/
+terminal_bench,Terminal-Bench 4.1,11,Gemini 4 Neon (xhigh),61.2,Antigravity CLI,2026-12-22,2026-12-23,https://www.tbench.ai/
+terminal_bench,Terminal-Bench 4.1,12,GPT-6.1 Sol (max),60.9,Codex,2026-12-22,2026-12-23,https://www.tbench.ai/
+terminal_bench,Terminal-Bench 4.1,13,Gemini Helium (xhigh),60.6,Antigravity CLI,2026-12-22,2026-12-23,https://www.tbench.ai/
+terminal_bench,Terminal-Bench 4.1,14,GPT-6 Astra (max),60.3,Codex,2026-12-22,2026-12-23,https://www.tbench.ai/
+terminal_bench,Terminal-Bench 4.1,15,GPT-6 Astra (high),60.0,Codex,2026-12-22,2026-12-23,https://www.tbench.ai/
+terminal_bench,Terminal-Bench 4.1,16,GPT-6 Astra (xhigh),59.7,Codex,2026-12-22,2026-12-23,https://www.tbench.ai/
+terminal_bench,Terminal-Bench 4.1,16,Kimi K3.1 Pro (max),59.7,Claude Code,2026-12-22,2026-12-23,https://www.tbench.ai/
+terminal_bench,Terminal-Bench 4.1,18,Fable 5.1 (xhigh),57.6,Claude Code,2026-12-22,2026-12-23,https://www.tbench.ai/
+terminal_bench,Terminal-Bench 4.1,19,Fable 5.1 (max),57.3,Claude Code,2026-12-22,2026-12-23,https://www.tbench.ai/
+terminal_bench,Terminal-Bench 4.1,20,DeepSeek V4.1 Flash 1214 (max),57.0,Claude Code,2026-12-22,2026-12-23,https://www.tbench.ai/
+terminal_bench,Terminal-Bench 4.1,21,Gemini 4 Hydrogen (high),56.4,Antigravity CLI,2026-12-22,2026-12-23,https://www.tbench.ai/
+terminal_bench,Terminal-Bench 4.1,22,Gemini 4 Argon (high),55.5,Antigravity CLI,2026-12-22,2026-12-23,https://www.tbench.ai/
+terminal_bench,Terminal-Bench 4.1,23,GPT-6 Astra (medium),55.2,Codex,2026-12-22,2026-12-23,https://www.tbench.ai/
+terminal_bench,Terminal-Bench 4.1,24,Fable 5.1 (high),54.8,Claude Code,2026-12-22,2026-12-23,https://www.tbench.ai/
+terminal_bench,Terminal-Bench 4.1,25,Fable 5.1 (medium),53.9,Claude Code,2026-12-22,2026-12-23,https://www.tbench.ai/
+terminal_bench,Terminal-Bench 4.1,26,GPT-6.1 Terra (max),53.3,Codex,2026-12-22,2026-12-23,https://www.tbench.ai/
+terminal_bench,Terminal-Bench 4.1,26,Opus 5 (xhigh),53.3,Claude Code,2026-12-22,2026-12-23,https://www.tbench.ai/
+terminal_bench,Terminal-Bench 4.1,28,Opus 5 (max),52.1,Claude Code,2026-12-22,2026-12-23,https://www.tbench.ai/
+terminal_bench,Terminal-Bench 4.1,29,GPT-6 Astra (low),50.9,Codex,2026-12-22,2026-12-23,https://www.tbench.ai/
+terminal_bench,Terminal-Bench 4.1,30,GPT-6 Sol (max),50.3,Codex,2026-12-22,2026-12-23,https://www.tbench.ai/
+terminal_bench,Terminal-Bench 4.1,31,Opus 5 (high),49.7,Claude Code,2026-12-22,2026-12-23,https://www.tbench.ai/
+terminal_bench,Terminal-Bench 4.1,32,Muse Ember 1.1 (xhigh),47.3,Muse Code,2026-12-22,2026-12-23,https://www.tbench.ai/
+terminal_bench,Terminal-Bench 4.1,33,Muse Wonder (xhigh),47.0,Muse Code,2026-12-22,2026-12-23,https://www.tbench.ai/
+terminal_bench,Terminal-Bench 4.1,34,Opus 5 (medium),45.2,Claude Code,2026-12-22,2026-12-23,https://www.tbench.ai/
+terminal_bench,Terminal-Bench 4.1,34,Qwen4 Max (xhigh),45.2,mini-swe-agent,2026-12-22,2026-12-23,https://www.tbench.ai/
+terminal_bench,Terminal-Bench 4.1,36,Fable 5 (max),44.8,Claude Code,2026-12-22,2026-12-23,https://www.tbench.ai/
+terminal_bench,Terminal-Bench 4.1,37,GLM 5.4 (max),44.2,Claude Code,2026-12-22,2026-12-23,https://www.tbench.ai/
+terminal_bench,Terminal-Bench 4.1,38,Fable 5.1 (low),43.3,Claude Code,2026-12-22,2026-12-23,https://www.tbench.ai/
+terminal_bench,Terminal-Bench 4.1,39,GLM-5.3 (max),41.2,Claude Code,2026-12-22,2026-12-23,https://www.tbench.ai/
+terminal_bench,Terminal-Bench 4.1,40,Haiku 5.5 (max),40.0,Claude Code,2026-12-22,2026-12-23,https://www.tbench.ai/
+terminal_bench,Terminal-Bench 4.1,41,Grok 4.7 (xhigh),38.8,Grok Build,2026-12-22,2026-12-23,https://www.tbench.ai/
+terminal_bench,Terminal-Bench 4.1,42,DeepSeek V4.1 Flash 1017 (max),38.5,Claude Code,2026-12-22,2026-12-23,https://www.tbench.ai/
+terminal_bench,Terminal-Bench 4.1,42,GPT-5.6 Sol (max),38.5,Codex,2026-12-22,2026-12-23,https://www.tbench.ai/
+terminal_bench,Terminal-Bench 4.1,44,Hy4 (max),37.9,Claude Code,2026-12-22,2026-12-23,https://www.tbench.ai/
+terminal_bench,Terminal-Bench 4.1,45,GLM-5.3-Flash (max),37.0,Claude Code,2026-12-22,2026-12-23,https://www.tbench.ai/
+terminal_bench,Terminal-Bench 4.1,46,GLM-5.3-Flash (none),35.5,Claude Code,2026-12-22,2026-12-23,https://www.tbench.ai/
+terminal_bench,Terminal-Bench 4.1,47,Opus 5 (low),34.8,Claude Code,2026-12-22,2026-12-23,https://www.tbench.ai/
+terminal_bench,Terminal-Bench 4.1,48,Amazon Ergo 1.0 (max),33.9,mini-swe-agent,2026-12-22,2026-12-23,https://www.tbench.ai/
+terminal_bench,Terminal-Bench 4.1,49,Muse Ember (xhigh),30.6,Muse Code,2026-12-22,2026-12-23,https://www.tbench.ai/
+terminal_bench,Terminal-Bench 4.1,50,Mistral Large 4 (max),27.6,Claude Code,2026-12-22,2026-12-23,https://www.tbench.ai/
+terminal_bench,Terminal-Bench 4.1,51,MiMo V2.6 Pro (none),27.0,mini-swe-agent,2026-12-22,2026-12-23,https://www.tbench.ai/
+terminal_bench,Terminal-Bench 4.1,51,Qwen3.8-Max-0902 (max),27.0,Claude Code,2026-12-22,2026-12-23,https://www.tbench.ai/
+terminal_bench,Terminal-Bench 4.1,53,Opus 4.8 (max),23.6,Claude Code,2026-12-22,2026-12-23,https://www.tbench.ai/
+terminal_bench,Terminal-Bench 4.1,54,Kimi K3 (max),23.0,Claude Code,2026-12-22,2026-12-23,https://www.tbench.ai/
+terminal_bench,Terminal-Bench 4.1,55,Ember-1 (none),21.8,mini-swe-agent,2026-12-22,2026-12-23,https://www.tbench.ai/
+terminal_bench,Terminal-Bench 4.1,56,GPT-5.6 Terra (max),21.5,Codex,2026-12-22,2026-12-23,https://www.tbench.ai/
+terminal_bench,Terminal-Bench 4.1,57,Grok 4.6 (high),19.7,Grok Build,2026-12-22,2026-12-23,https://www.tbench.ai/
+terminal_bench,Terminal-Bench 4.1,58,Hy4 Preview (max),19.1,Claude Code,2026-12-22,2026-12-23,https://www.tbench.ai/
+terminal_bench,Terminal-Bench 4.1,59,Gemini 3.8 Flash (high),18.2,mini-SWE-agent,2026-12-22,2026-12-23,https://www.tbench.ai/
+terminal_bench,Terminal-Bench 4.1,60,GPT-5.6 Luna (max),17.6,Codex,2026-12-22,2026-12-23,https://www.tbench.ai/
+terminal_bench,Terminal-Bench 4.1,61,MiMo V2.6 Flash (none),16.1,mini-swe-agent,2026-12-22,2026-12-23,https://www.tbench.ai/
+terminal_bench,Terminal-Bench 4.1,62,GPT-6 Luna (max),15.2,Codex,2026-12-22,2026-12-23,https://www.tbench.ai/
+terminal_bench,Terminal-Bench 4.1,63,Muse Spark 1.3 (xhigh),14.8,Muse Code,2026-12-22,2026-12-23,https://www.tbench.ai/
+terminal_bench,Terminal-Bench 4.1,64,Inkling Small 2 (xhigh),13.0,mini-swe-agent,2026-12-22,2026-12-23,https://www.tbench.ai/
+terminal_bench,Terminal-Bench 4.1,65,Gemini 3.7 Flash (high),12.4,mini-SWE-agent,2026-12-22,2026-12-23,https://www.tbench.ai/
+terminal_bench,Terminal-Bench 4.1,65,Grok 4.5 (high),12.4,Grok Build,2026-12-22,2026-12-23,https://www.tbench.ai/
+terminal_bench,Terminal-Bench 4.1,67,Sonnet 5 (max),12.1,Claude Code,2026-12-22,2026-12-23,https://www.tbench.ai/
+terminal_bench,Terminal-Bench 4.1,68,Hy4 Flash (none),11.8,mini-swe-agent,2026-12-22,2026-12-23,https://www.tbench.ai/
+terminal_bench,Terminal-Bench 4.1,69,MiniMax M3 (none),7.6,mini-swe-agent,2026-12-22,2026-12-23,https://www.tbench.ai/
+terminal_bench,Terminal-Bench 4.1,70,DeepSeek V4 Pro 0813 (max),6.7,Claude Code,2026-12-22,2026-12-23,https://www.tbench.ai/
+terminal_bench,Terminal-Bench 4.1,71,Beam 1.0 (none),6.4,mini-swe-agent,2026-12-22,2026-12-23,https://www.tbench.ai/
+terminal_bench,Terminal-Bench 4.1,72,Gemini 3.1 Pro (high),2.7,Antigravity CLI,2026-12-22,2026-12-23,https://www.tbench.ai/
+terminal_bench,Terminal-Bench 4.1,73,GPT-5.4 Mini (xhigh),1.8,Codex,2026-12-22,2026-12-23,https://www.tbench.ai/
+terminal_bench,Terminal-Bench 4.1,74,Inkling Small (none),0.9,mini-swe-agent,2026-12-22,2026-12-23,https://www.tbench.ai/
+terminal_bench,Terminal-Bench 4.1,75,Nemotron 3.5 Super VL (none),0.3,mini-swe-agent,2026-12-22,2026-12-23,https://www.tbench.ai/
+terminal_bench,Terminal-Bench 4.1,76,Inkling (none),0.0,mini-swe-agent,2026-12-22,2026-12-23,https://www.tbench.ai/

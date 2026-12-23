@@ -231,8 +231,8 @@
       "terminal_bench"
     ]
   },
-  "kimi k3.2 flash": {
-    "model": "Kimi K3.2 Flash",
+  "kimi k3.2 flash (max)": {
+    "model": "Kimi K3.2 Flash (Max)",
     "boards": [
       "artificial_analysis"
     ]
@@ -3261,6 +3261,12 @@
       "livebench"
     ]
   },
+  "muse glimmer 1.5": {
+    "model": "Muse Glimmer 1.5",
+    "boards": [
+      "livebench"
+    ]
+  },
   "ergo 1.0": {
     "model": "Ergo 1.0",
     "boards": [
@@ -3293,6 +3299,18 @@
   },
   "copilot fusion (max)": {
     "model": "Copilot Fusion (max)",
+    "boards": [
+      "terminal_bench"
+    ]
+  },
+  "opus 5.6 (max)": {
+    "model": "Opus 5.6 (max)",
+    "boards": [
+      "terminal_bench"
+    ]
+  },
+  "sonnet 5.6 (max)": {
+    "model": "Sonnet 5.6 (max)",
     "boards": [
       "terminal_bench"
     ]
