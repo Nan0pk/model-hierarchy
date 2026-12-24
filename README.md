@@ -126,6 +126,8 @@ Source-native Intelligence Index v5.1 (nine evaluations including FrontierPhysic
 
 > Evaluation/publication date not supplied by the table; observed date is retrieval only.
 
+> Last refresh failed; retaining the last valid snapshot.
+
 ### Arena — Text · style-controlled · overall
 
 [Source](https://arena.ai/leaderboard/text) · 429 scored entries · published: 2026-12-18 · observed: 2026-12-20 · **available**
