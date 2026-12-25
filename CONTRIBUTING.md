@@ -18,7 +18,7 @@ pytest -q                      # Python suite
 npm test                       # dashboard regression suite
 ```
 
-Python ≥ 3.10 and Node ≥ 20 are required. There is no runtime dependency for
+Python ≥ 3.10 and Node ≥ 22.22.2 (or a current 24/26) are required. There is no runtime dependency for
 the dashboard; `jsdom` is a dev/test dependency only.
 
 ## Kinds of changes

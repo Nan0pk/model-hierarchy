@@ -98,7 +98,7 @@ Authoritative metadata and version pins live in [`config/leaderboards.yaml`](con
 
 | View | Metric | Unit of comparison | Important qualification |
 |---|---|---|---|
-| [Artificial Analysis](https://artificialanalysis.ai/leaderboards/models) | Intelligence Index **v5.1** | Exact model + effort + fallback configuration | Already an aggregate (nine evaluations including FrontierPhysics and Terminal-Bench-Science). Public table has rounded scores, no model-level CIs; grouped effort variants are retained. Cost/task is not $/million tokens. |
+| [Artificial Analysis](https://artificialanalysis.ai/leaderboards/models) | Intelligence Index **v5.1.1** | Exact model + effort + fallback configuration | Already an aggregate (nine evaluations including FrontierPhysics and Terminal-Bench-Science). Public table has rounded scores, no model-level CIs; grouped effort variants are retained. Cost/task is not $/million tokens. |
 | [Arena](https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset) | `text_style_control`, `latest`, `overall` | Exact model/configuration | Official paginated dataset, not raw text Elo or the agent board. Includes historical models. Preserve source 95% intervals and votes. |
 | [LiveBench](https://livebench.ai/) | **LiveBench 2.0** overall and seven suites | Source evaluation configuration | Official release CSV/JSON feed, not legacy LiveBench overall. Overall uses Long Agentic ×2, Design/Coding ×1.5, other suites ×1 over measured suites. Single runs; no invented CIs. |
 | [Terminal-Bench](https://www.tbench.ai/) | **4.1** resolution rate | Model + effort + **agent harness** | Systems, not isolated models. Preserve the published ± 95% confidence margin across evaluation trials. Model release dates are not evaluation dates. |
@@ -173,8 +173,9 @@ source URLs, duplicate identities, future/invalid dates, invalid CIs, inadequate
 source date regression, or a scored-roster shrink greater than 20% from the previous valid
 snapshot. A legitimate large pruning needs review rather than an automatic overwrite.
 The 20261216 LiveBench transition from 46 to 34 requires the reviewed roster digest.
-The two conflicting Qwen3.8-27B observations from December 18 are excluded together
-with a warning in both Arena feeds. Other duplicate identities still fail validation.
+The two conflicting Qwen3.8-27B observations from December 18, and the reviewed pair from
+December 24, are excluded together with a warning in both Arena feeds. Changed conflicts and
+other duplicate identities still fail validation.
 Arena pagination must be complete; a first-100-rows or raw-Elo mirror is not an equivalent
 fallback. Tables that become client-rendered or blocked produce an actionable failure,
 not fabricated data. Parsers have offline fixtures; this does not guarantee future page stability.

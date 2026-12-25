@@ -178,30 +178,42 @@ def _hf_rows(cfg, config: str, split: str, where: str | None = None) -> list:
         return rows
 
 
-def _review_arena_rows(rows: list) -> tuple[list, str]:
-    """Quarantine only the two conflicting observations audited on 2026-12-20."""
-    name = "Qwen3.8-27B"
-    conflicts = [r for r in rows if r.get("model_name") == name
-                 and str(r.get("category", "overall")).lower() == "overall"]
-    expected = [
+# Conflicting pairs a review has confirmed, by (identity, Arena publication date).
+# Values are (rating, rating_lower, rating_upper, vote_count, rank). A changed conflict
+# is a new observation and needs its own reviewed entry: see docs/RANKING_AUDIT.md.
+_REVIEWED_ARENA_CONFLICTS = {
+    ("Qwen3.8-27B", "2026-12-18"): [
         (1436.7242653196174, 1412.0448097435076, 1461.4037208957272, 563.0, 112),
         (1434.815483973895, 1430.5114804632651, 1439.1194874845248, 41080.0, 117),
-    ]
-    if len(conflicts) != 2 or any(
-        r.get("leaderboard_publish_date") != "2026-12-18" for r in conflicts
-    ):
-        return rows, ""
+    ],
+    ("Qwen3.8-27B", "2026-12-24"): [
+        (1437.6061251109522, 1412.7768896189575, 1462.4353606029472, 559.0, 115),
+        (1434.983291094032, 1430.683881098237, 1439.2827010898272, 40955.0, 121),
+    ],
+}
+
+
+def _review_arena_rows(rows: list) -> tuple[list, str]:
+    """Quarantine only the exact conflicting observations that were audited."""
     fields = ("rating", "rating_lower", "rating_upper", "vote_count", "rank")
-    actual = [tuple(r.get(k) for k in fields) for r in conflicts]
-    if actual != expected and actual != expected[::-1]:
-        return rows, ""
-    evidence = " and ".join(
-        f"rank {rank}, {rating} [{lo}, {hi}] ({votes:g} votes)"
-        for rating, lo, hi, votes, rank in expected
-    )
-    return [r for r in rows if r not in conflicts], (
-        f"Excluded {name} due to conflicting Arena results on 2026-12-18: {evidence}."
-    )
+    for (name, date), expected in _REVIEWED_ARENA_CONFLICTS.items():
+        conflicts = [r for r in rows if r.get("model_name") == name
+                     and str(r.get("category", "overall")).lower() == "overall"]
+        if len(conflicts) != 2 or any(
+            r.get("leaderboard_publish_date") != date for r in conflicts
+        ):
+            continue
+        actual = [tuple(r.get(k) for k in fields) for r in conflicts]
+        if actual != expected and actual != expected[::-1]:
+            continue
+        evidence = " and ".join(
+            f"rank {rank}, {rating} [{lo}, {hi}] ({votes:g} votes)"
+            for rating, lo, hi, votes, rank in expected
+        )
+        return [r for r in rows if r not in conflicts], (
+            f"Excluded {name} due to conflicting Arena results on {date}: {evidence}."
+        )
+    return rows, ""
 
 
 def _arena_values_from_rows(rows: list) -> tuple[dict, str]:

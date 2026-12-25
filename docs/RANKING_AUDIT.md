@@ -77,3 +77,18 @@ runner; until it succeeds the dashboard explicitly retains and labels the audite
   them. Exclude both from native and composite rankings, retaining ratings, intervals,
   votes and ranks in the warning. Never merge votes or pick a winner by row order.
   A single corrected row passes normally. Changed conflicts require another review.
+
+## Source review on 2026-12-25
+
+- [Artificial Analysis methodology](https://artificialanalysis.ai/methodology/intelligence-benchmarking)
+  identifies v5.1.1 as current, with the same nine evaluations. Its
+  [changelog](https://artificialanalysis.ai/changelog) (23 December) lists two changes:
+  Terminal-Bench 4.1 and Terminal-Bench-Science move to mini-swe-agent 3.1.0 with context
+  compaction, and FrontierPhysics grading now includes runs that reach the 20-hour limit during
+  a tool call. Archive v5.1 separately. The model table returned 100 scored configurations
+  spanning 3-65 on the existing 0-100 scale.
+- [Arena](https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset) still lists
+  Qwen3.8-27B twice in its December 24 release: ranks 115 and 121, with 559 and 40,955 votes.
+  Organization, license and every other identifying field are equal, so nothing distinguishes
+  them. Exclude both, as on December 20. Arena recomputes these figures in each release, so
+  expect this review to be needed again until the source removes one row.

@@ -1,531 +1,538 @@
 board,version,rank,model,score,harness,published_at,observed_at,source
-artificial_analysis,Intelligence Index v5.1,1,"Claude Opus 5.6 (Max, Default Fallback)",65.0,,,2026-12-23,https://artificialanalysis.ai/leaderboards/models
-artificial_analysis,Intelligence Index v5.1,2,"Claude Fable 5.2 (Max, Default Fallback)",62.0,,,2026-12-23,https://artificialanalysis.ai/leaderboards/models
-artificial_analysis,Intelligence Index v5.1,2,"Claude Opus 5.6 (Xhigh, Default Fallback)",62.0,,,2026-12-23,https://artificialanalysis.ai/leaderboards/models
-artificial_analysis,Intelligence Index v5.1,4,"Claude Opus 5.6 (High, Default Fallback)",61.0,,,2026-12-23,https://artificialanalysis.ai/leaderboards/models
-artificial_analysis,Intelligence Index v5.1,4,GPT-6.3 Astra (Max),61.0,,,2026-12-23,https://artificialanalysis.ai/leaderboards/models
-artificial_analysis,Intelligence Index v5.1,6,"Claude Fable 5.2 (Xhigh, Default Fallback)",59.0,,,2026-12-23,https://artificialanalysis.ai/leaderboards/models
-artificial_analysis,Intelligence Index v5.1,6,"Claude Opus 5.6 (Low, Default Fallback)",59.0,,,2026-12-23,https://artificialanalysis.ai/leaderboards/models
-artificial_analysis,Intelligence Index v5.1,6,"Claude Opus 5.6 (Medium, Default Fallback)",59.0,,,2026-12-23,https://artificialanalysis.ai/leaderboards/models
-artificial_analysis,Intelligence Index v5.1,6,"Claude Sonnet 5.6 (Max, Default Fallback)",59.0,,,2026-12-23,https://artificialanalysis.ai/leaderboards/models
-artificial_analysis,Intelligence Index v5.1,6,GPT-6.3 Astra (Xhigh),59.0,,,2026-12-23,https://artificialanalysis.ai/leaderboards/models
-artificial_analysis,Intelligence Index v5.1,6,Gemini 4 Neon (Xhigh),59.0,,,2026-12-23,https://artificialanalysis.ai/leaderboards/models
-artificial_analysis,Intelligence Index v5.1,12,"Claude Fable 5.2 (High, Default Fallback)",58.0,,,2026-12-23,https://artificialanalysis.ai/leaderboards/models
-artificial_analysis,Intelligence Index v5.1,12,GPT-6.3 Astra (High),58.0,,,2026-12-23,https://artificialanalysis.ai/leaderboards/models
-artificial_analysis,Intelligence Index v5.1,14,"Claude Sonnet 5.6 (Xhigh, Default Fallback)",57.0,,,2026-12-23,https://artificialanalysis.ai/leaderboards/models
-artificial_analysis,Intelligence Index v5.1,14,Gemini 4 Neon (High),57.0,,,2026-12-23,https://artificialanalysis.ai/leaderboards/models
-artificial_analysis,Intelligence Index v5.1,16,Gemini 4 Carbon (High),55.0,,,2026-12-23,https://artificialanalysis.ai/leaderboards/models
-artificial_analysis,Intelligence Index v5.1,16,Gemini Helium (Xhigh),55.0,,,2026-12-23,https://artificialanalysis.ai/leaderboards/models
-artificial_analysis,Intelligence Index v5.1,18,"Claude Fable 5.2 (Medium, Default Fallback)",54.0,,,2026-12-23,https://artificialanalysis.ai/leaderboards/models
-artificial_analysis,Intelligence Index v5.1,18,"Claude Sonnet 5.6 (High, Default Fallback)",54.0,,,2026-12-23,https://artificialanalysis.ai/leaderboards/models
-artificial_analysis,Intelligence Index v5.1,18,GPT-6.2 Sol (Max),54.0,,,2026-12-23,https://artificialanalysis.ai/leaderboards/models
-artificial_analysis,Intelligence Index v5.1,18,GPT-6.3 Astra (Medium),54.0,,,2026-12-23,https://artificialanalysis.ai/leaderboards/models
-artificial_analysis,Intelligence Index v5.1,22,Gemini 4 Carbon (Medium),53.0,,,2026-12-23,https://artificialanalysis.ai/leaderboards/models
-artificial_analysis,Intelligence Index v5.1,23,GPT-6.2 Sol (Xhigh),52.0,,,2026-12-23,https://artificialanalysis.ai/leaderboards/models
-artificial_analysis,Intelligence Index v5.1,24,"Claude Fable 5.2 (Low, Default Fallback)",51.0,,,2026-12-23,https://artificialanalysis.ai/leaderboards/models
-artificial_analysis,Intelligence Index v5.1,24,GPT-6.2 Sol (High),51.0,,,2026-12-23,https://artificialanalysis.ai/leaderboards/models
-artificial_analysis,Intelligence Index v5.1,24,Gemini 4 Neon (Medium),51.0,,,2026-12-23,https://artificialanalysis.ai/leaderboards/models
-artificial_analysis,Intelligence Index v5.1,27,Gemini 4 Carbon (Low),50.0,,,2026-12-23,https://artificialanalysis.ai/leaderboards/models
-artificial_analysis,Intelligence Index v5.1,27,Gemini 4 Hydrogen (Xhigh),50.0,,,2026-12-23,https://artificialanalysis.ai/leaderboards/models
-artificial_analysis,Intelligence Index v5.1,27,Gemini Helium (High),50.0,,,2026-12-23,https://artificialanalysis.ai/leaderboards/models
-artificial_analysis,Intelligence Index v5.1,30,"Claude Sonnet 5.6 (Medium, Default Fallback)",49.0,,,2026-12-23,https://artificialanalysis.ai/leaderboards/models
-artificial_analysis,Intelligence Index v5.1,31,GPT-6.2 Sol (Medium),48.0,,,2026-12-23,https://artificialanalysis.ai/leaderboards/models
-artificial_analysis,Intelligence Index v5.1,32,GPT-6.1 Terra (Max),47.0,,,2026-12-23,https://artificialanalysis.ai/leaderboards/models
-artificial_analysis,Intelligence Index v5.1,32,Gemini 4 Hydrogen (High),47.0,,,2026-12-23,https://artificialanalysis.ai/leaderboards/models
-artificial_analysis,Intelligence Index v5.1,34,"Claude Sonnet 5.6 (Low, Default Fallback)",46.0,,,2026-12-23,https://artificialanalysis.ai/leaderboards/models
-artificial_analysis,Intelligence Index v5.1,34,Muse Wonder Full (Max),46.0,,,2026-12-23,https://artificialanalysis.ai/leaderboards/models
-artificial_analysis,Intelligence Index v5.1,36,Kimi K3.1 Pro (Max),43.0,,,2026-12-23,https://artificialanalysis.ai/leaderboards/models
-artificial_analysis,Intelligence Index v5.1,36,Kimi K3.2 Flash (Max),43.0,,,2026-12-23,https://artificialanalysis.ai/leaderboards/models
-artificial_analysis,Intelligence Index v5.1,36,MiniMax-M4 (Max),43.0,,,2026-12-23,https://artificialanalysis.ai/leaderboards/models
-artificial_analysis,Intelligence Index v5.1,39,GPT-6.1 Terra (Xhigh),41.0,,,2026-12-23,https://artificialanalysis.ai/leaderboards/models
-artificial_analysis,Intelligence Index v5.1,40,Gemini Helium (Medium),40.0,,,2026-12-23,https://artificialanalysis.ai/leaderboards/models
-artificial_analysis,Intelligence Index v5.1,40,Muse Wonder (Max),40.0,,,2026-12-23,https://artificialanalysis.ai/leaderboards/models
-artificial_analysis,Intelligence Index v5.1,42,GPT-6.3 Astra (Low),39.0,,,2026-12-23,https://artificialanalysis.ai/leaderboards/models
-artificial_analysis,Intelligence Index v5.1,42,Gemini 4 Neon (Low),39.0,,,2026-12-23,https://artificialanalysis.ai/leaderboards/models
-artificial_analysis,Intelligence Index v5.1,42,Qwen4 Max,39.0,,,2026-12-23,https://artificialanalysis.ai/leaderboards/models
-artificial_analysis,Intelligence Index v5.1,45,DeepSeek V4.1 Flash 1214 (Max),38.0,,,2026-12-23,https://artificialanalysis.ai/leaderboards/models
-artificial_analysis,Intelligence Index v5.1,45,GPT-6.1 Terra (High),38.0,,,2026-12-23,https://artificialanalysis.ai/leaderboards/models
-artificial_analysis,Intelligence Index v5.1,47,GLM-5.4 (Max),37.0,,,2026-12-23,https://artificialanalysis.ai/leaderboards/models
-artificial_analysis,Intelligence Index v5.1,47,MiniMax-M4 (Low),37.0,,,2026-12-23,https://artificialanalysis.ai/leaderboards/models
-artificial_analysis,Intelligence Index v5.1,47,Mistral 5 Flash (Max),37.0,,,2026-12-23,https://artificialanalysis.ai/leaderboards/models
-artificial_analysis,Intelligence Index v5.1,47,Muse Ember 1.1 (Max),37.0,,,2026-12-23,https://artificialanalysis.ai/leaderboards/models
-artificial_analysis,Intelligence Index v5.1,47,SubQ Savant 1.5,37.0,,,2026-12-23,https://artificialanalysis.ai/leaderboards/models
-artificial_analysis,Intelligence Index v5.1,52,DeepSeek V4.1 Flash 1214 (High),36.0,,,2026-12-23,https://artificialanalysis.ai/leaderboards/models
-artificial_analysis,Intelligence Index v5.1,52,GPT-6.2 Sol (Low),36.0,,,2026-12-23,https://artificialanalysis.ai/leaderboards/models
-artificial_analysis,Intelligence Index v5.1,52,Gemini 4 Hydrogen (Medium),36.0,,,2026-12-23,https://artificialanalysis.ai/leaderboards/models
-artificial_analysis,Intelligence Index v5.1,52,Muse Wonder (High),36.0,,,2026-12-23,https://artificialanalysis.ai/leaderboards/models
-artificial_analysis,Intelligence Index v5.1,52,Step 5,36.0,,,2026-12-23,https://artificialanalysis.ai/leaderboards/models
-artificial_analysis,Intelligence Index v5.1,57,Amazon Ergo,35.0,,,2026-12-23,https://artificialanalysis.ai/leaderboards/models
-artificial_analysis,Intelligence Index v5.1,57,Muse Ember 1.1 (Xhigh),35.0,,,2026-12-23,https://artificialanalysis.ai/leaderboards/models
-artificial_analysis,Intelligence Index v5.1,59,Claude Haiku 5.5 (Max),34.0,,,2026-12-23,https://artificialanalysis.ai/leaderboards/models
-artificial_analysis,Intelligence Index v5.1,59,GPT-6.1 Terra (Medium),34.0,,,2026-12-23,https://artificialanalysis.ai/leaderboards/models
-artificial_analysis,Intelligence Index v5.1,59,Grok 4.7 (Xhigh),34.0,,,2026-12-23,https://artificialanalysis.ai/leaderboards/models
-artificial_analysis,Intelligence Index v5.1,59,Muse Ember 1.1 (High),34.0,,,2026-12-23,https://artificialanalysis.ai/leaderboards/models
-artificial_analysis,Intelligence Index v5.1,63,Grok 4.7 (High),33.0,,,2026-12-23,https://artificialanalysis.ai/leaderboards/models
-artificial_analysis,Intelligence Index v5.1,63,Mistral 5 Nano (Max),33.0,,,2026-12-23,https://artificialanalysis.ai/leaderboards/models
-artificial_analysis,Intelligence Index v5.1,65,Tencent Hy4,32.0,,,2026-12-23,https://artificialanalysis.ai/leaderboards/models
-artificial_analysis,Intelligence Index v5.1,66,Claude Haiku 5.5 (Xhigh),31.0,,,2026-12-23,https://artificialanalysis.ai/leaderboards/models
-artificial_analysis,Intelligence Index v5.1,66,Muse Glimmer 1.5 (Xhigh),31.0,,,2026-12-23,https://artificialanalysis.ai/leaderboards/models
-artificial_analysis,Intelligence Index v5.1,68,ERNIE 5.5 Flash Preview,29.0,,,2026-12-23,https://artificialanalysis.ai/leaderboards/models
-artificial_analysis,Intelligence Index v5.1,68,Ling 3.2 Flash,29.0,,,2026-12-23,https://artificialanalysis.ai/leaderboards/models
-artificial_analysis,Intelligence Index v5.1,70,GPT-6.1 Terra (Non-reasoning),28.0,,,2026-12-23,https://artificialanalysis.ai/leaderboards/models
-artificial_analysis,Intelligence Index v5.1,70,Grok 4.7 (Low),28.0,,,2026-12-23,https://artificialanalysis.ai/leaderboards/models
-artificial_analysis,Intelligence Index v5.1,70,Inkling 2 Small,28.0,,,2026-12-23,https://artificialanalysis.ai/leaderboards/models
-artificial_analysis,Intelligence Index v5.1,73,GLM-5.4 (Low),27.0,,,2026-12-23,https://artificialanalysis.ai/leaderboards/models
-artificial_analysis,Intelligence Index v5.1,73,MiMo-V2.6-Pro,27.0,,,2026-12-23,https://artificialanalysis.ai/leaderboards/models
-artificial_analysis,Intelligence Index v5.1,75,Claude Haiku 5.5 (High),26.0,,,2026-12-23,https://artificialanalysis.ai/leaderboards/models
-artificial_analysis,Intelligence Index v5.1,75,GLM-5.3-Flash (Max),26.0,,,2026-12-23,https://artificialanalysis.ai/leaderboards/models
-artificial_analysis,Intelligence Index v5.1,77,GPT-6.1 Terra (Low),25.0,,,2026-12-23,https://artificialanalysis.ai/leaderboards/models
-artificial_analysis,Intelligence Index v5.1,77,Gemini Helium (Low),25.0,,,2026-12-23,https://artificialanalysis.ai/leaderboards/models
-artificial_analysis,Intelligence Index v5.1,79,GPT-6 Luna (Max),24.0,,,2026-12-23,https://artificialanalysis.ai/leaderboards/models
-artificial_analysis,Intelligence Index v5.1,79,Mistral Large 4 (High),24.0,,,2026-12-23,https://artificialanalysis.ai/leaderboards/models
-artificial_analysis,Intelligence Index v5.1,79,Qwen4 35B A3B (Xhigh),24.0,,,2026-12-23,https://artificialanalysis.ai/leaderboards/models
-artificial_analysis,Intelligence Index v5.1,82,Solar Mini 4.5,23.0,,,2026-12-23,https://artificialanalysis.ai/leaderboards/models
-artificial_analysis,Intelligence Index v5.1,83,Claude Haiku 5.5 (Medium),22.0,,,2026-12-23,https://artificialanalysis.ai/leaderboards/models
-artificial_analysis,Intelligence Index v5.1,83,Gemini 4 Hydrogen (Low),22.0,,,2026-12-23,https://artificialanalysis.ai/leaderboards/models
-artificial_analysis,Intelligence Index v5.1,83,Tencent Hy4 Flash,22.0,,,2026-12-23,https://artificialanalysis.ai/leaderboards/models
-artificial_analysis,Intelligence Index v5.1,86,GPT-6 Luna (Xhigh),21.0,,,2026-12-23,https://artificialanalysis.ai/leaderboards/models
-artificial_analysis,Intelligence Index v5.1,86,Gemini Helium (Minimal),21.0,,,2026-12-23,https://artificialanalysis.ai/leaderboards/models
-artificial_analysis,Intelligence Index v5.1,88,GPT-6 Luna (High),19.0,,,2026-12-23,https://artificialanalysis.ai/leaderboards/models
-artificial_analysis,Intelligence Index v5.1,88,Inkling 2 Mini,19.0,,,2026-12-23,https://artificialanalysis.ai/leaderboards/models
-artificial_analysis,Intelligence Index v5.1,90,Claude Haiku 5.5 (Low),17.0,,,2026-12-23,https://artificialanalysis.ai/leaderboards/models
-artificial_analysis,Intelligence Index v5.1,91,GPT-6 Luna (Medium),16.0,,,2026-12-23,https://artificialanalysis.ai/leaderboards/models
-artificial_analysis,Intelligence Index v5.1,92,Beam 1.0,15.0,,,2026-12-23,https://artificialanalysis.ai/leaderboards/models
-artificial_analysis,Intelligence Index v5.1,93,Qwen4 35B A3B (Non-reasoning),14.0,,,2026-12-23,https://artificialanalysis.ai/leaderboards/models
-artificial_analysis,Intelligence Index v5.1,94,Nemotron 3.5 Super VL,13.0,,,2026-12-23,https://artificialanalysis.ai/leaderboards/models
-artificial_analysis,Intelligence Index v5.1,95,GPT-6 Luna (Low),9.0,,,2026-12-23,https://artificialanalysis.ai/leaderboards/models
-artificial_analysis,Intelligence Index v5.1,95,GPT-6 Luna (Non-reasoning),9.0,,,2026-12-23,https://artificialanalysis.ai/leaderboards/models
-artificial_analysis,Intelligence Index v5.1,97,Command A+,6.0,,,2026-12-23,https://artificialanalysis.ai/leaderboards/models
-artificial_analysis,Intelligence Index v5.1,98,North Mini Code,3.0,,,2026-12-23,https://artificialanalysis.ai/leaderboards/models
-arena_text,Text · style-controlled · overall,1,GPT-6.3 Astra (Max),1549.6385769546907,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,2,Gemini 4 Carbon (High),1527.0120506041255,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,3,Gemini 4 Argon (High),1522.6635154199782,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,4,Gemini 4 Neon (xHigh),1513.529972170439,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,5,Muse Wonder (Max),1513.1599390656163,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,6,Claude Fable 5.2 (Max),1506.550883081769,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,7,Claude Fable 5 (High),1503.9085374351666,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,8,Claude Opus 5.5 (High),1503.7162854836952,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,9,Claude Opus 4.6 (High),1502.9009080945373,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,10,Claude Opus 4.7 (High),1501.268923188689,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,11,Claude Fable 5.1 (Max),1500.9466834118577,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,12,Muse Spark 1.3 (Max),1497.419714292388,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,13,Claude Opus 4.6,1496.3762489235414,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,14,Gemini 3.8 Flash (High),1496.0473332631814,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,15,Gemini Helium (xHigh),1495.5095809890759,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,16,Gemini 4 Hydrogen (xHigh),1494.4885282744474,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,17,Claude Opus 4.7,1494.0036346521213,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,18,Muse Spark 1.2 (xHigh),1493.9214439341763,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,19,Muse Spark 1.1,1491.464701039274,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,20,Gemini 3.7 Flash (High),1490.1788097102758,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,21,Muse Spark,1489.952852123761,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,22,Claude Opus 5 (High),1489.605460649054,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,23,Claude Opus 5 (Max),1488.688534825639,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,24,Kimi K3 (Max),1488.0004558043634,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,25,Gemini 3.1 Pro Preview,1486.9522372344961,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,26,Gemini 3 Pro,1485.8266567856288,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,27,GPT-5.6 Sol (xHigh),1485.2591608807516,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,28,Kimi K3.1 Pro (Max),1484.5064455269378,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,29,Qwen3.8-Max,1484.445026882566,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,30,Gemini 3.6 Flash (High),1482.418910717371,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,31,GLM-5.3 (Max),1482.2948190658283,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,32,Claude Opus 4.8 (High),1481.9928697008634,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,33,GPT-6.1 Sol (Max),1481.8330605702401,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,34,GPT-5.5 (High),1481.3171977208574,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,35,MiMo-V2.6-Pro,1480.025148523197,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,36,Gemini 3.5 Flash (High),1478.4394147719986,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,37,GPT-6 Astra (Max),1477.7026699333658,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,38,GPT-5.5,1476.2569525624465,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,39,Gemini 3.5 Flash (Medium),1476.1567998694206,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,40,Muse Ember 1.0 (Max),1476.1152708262475,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,41,GPT-5.2 Chat (20260210),1475.3159197701261,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,42,GLM-5.2 (Max),1475.0784354699151,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,43,GPT-5.4 (High),1474.9705028650176,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,44,Grok 4.20 Beta 1,1474.790680713568,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,45,GPT-6.1 Terra (Max),1474.5230105335654,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,46,Claude Opus 4.8,1473.8467648885824,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,47,GLM-5.3-Flash,1473.7974899725514,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,48,Qwen3.7-Max-Preview,1473.667184499504,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,49,GPT-5.5 Instant,1473.5442468982037,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,50,"Claude Opus 4.5 (High, 32K, 20251101)",1473.5297828455168,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,51,Claude Sonnet 5.5 (xHigh),1473.1768697792447,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,52,Gemini 3 Flash,1473.118203509461,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,53,"Grok 4.20 Beta (Reasoning, 0309)",1472.3169568153435,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,54,Claude Sonnet 4.6,1472.2643359858316,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,55,Grok 4.20 Multi-Agent Beta (0309),1471.4660268991997,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,56,Claude Opus 4.5 (20251101),1469.436660244016,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,57,GPT-5.6 Terra (xHigh),1468.1265509631342,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,58,ERNIE 5.1,1466.8884529991797,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,59,MiMo-V2.5-Pro,1466.2338082830538,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,60,Grok 4.5,1465.4507961534919,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,61,Grok 4.1 (Thinking),1465.3845808129647,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,62,Qwen3.5-Max-Preview,1465.3188516484456,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,63,GLM-5.1,1465.063823312514,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,64,GPT-5.4,1465.0230250773125,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,65,GPT-6.2 Sol (Max),1464.553152838546,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,66,"DeepSeek-V4-Pro (High, 20260813)",1463.7885938507975,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,67,Kimi K2.6,1461.363989889217,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,68,Claude Sonnet 5 (High),1460.8869146264872,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,69,GPT-6.2 Astra (Max),1460.7487672211842,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,70,Qwen3.6-Max-Preview,1460.167161621424,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,71,GPT-6 Sol (Max),1459.984206065236,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,72,Grok 4.1,1459.4283992576466,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,73,DeepSeek-V4-Pro,1458.4944391795323,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,74,Gemini 3 Flash (Minimal),1458.29042063955,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,75,MiniMax-M4,1457.9526091793848,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,76,GLM-5,1457.3547899814419,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,77,Hy3,1457.0931638985285,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,78,Dola Seed 2.0 Pro,1456.8843465494872,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,79,Grok 4.6 (High),1456.7425316772562,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,80,"Claude Sonnet 4.5 (High, 32K, 20250929)",1455.9611691873113,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,81,GPT-5.1 (High),1455.46231243252,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,82,Gemini 3.5 Flash-Lite,1455.2533794089677,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,83,Qwen3.7-Plus,1455.0057023643117,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,84,DeepSeek-V4-Pro Preview (High),1454.8599122581868,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,85,Claude Sonnet 4.5 (20250929),1454.807859382178,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,86,GPT-5.6 Luna (xHigh),1453.3121667234989,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,87,Gemma 4 31B,1452.502887671296,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,88,GPT-5.3 Chat,1450.4780375220087,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,89,"Claude Opus 4.1 (Thinking 16K, 20250805)",1449.826699108606,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,90,MiMo-V2.6-Flash,1449.5431168975606,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,91,Kimi K2.5 (Thinking),1449.4652605594597,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,92,ERNIE-5.0-Preview (1203),1448.8498902368565,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,93,MiMo-V2-Pro,1447.9701396695373,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,94,Claude Opus 4.1 (20250805),1447.870363412222,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,95,Step 5 Preview,1447.8348992449096,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,96,GPT-5.4 mini (High),1447.6139345338365,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,97,ERNIE 5.0 (0110),1445.7269576614772,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,98,Gemini 2.5 Pro,1445.4066616208677,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,99,GPT-4.5 Preview (2025-02-27),1444.5997708968512,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,100,Qwen3.6-Plus,1443.06925515083,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,101,ChatGPT-4o Latest (20250326),1442.603016162951,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,102,Inkling,1442.2434811707772,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,103,Grok 4.7 (xHigh),1441.699311563949,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,104,Grok 4.3,1441.6650624345032,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,105,GLM-4.7,1441.6155255468875,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,106,Qwen3.5-397B-A17B,1441.4314456513948,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,107,GPT-6 Luna (Max),1440.835645310997,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,108,DeepSeek-V4-Flash Preview (High),1439.043186944289,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,109,GPT-5.1,1438.615988029031,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,110,Gemma 4 26B A4B,1437.9189936531504,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,111,GPT-5.2 (High),1437.4364342008935,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,112,LongCat-Flash-Chat Exp (2602),1436.0308678559506,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,113,DeepSeek-V4-Flash,1435.5684074028995,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,114,GPT-5.2,1435.3619820076822,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,115,GPT-5 (High),1435.130297235027,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,116,Qwen3-Max-Preview,1434.2906467529097,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,117,MiMo-V2.5,1434.2798882235888,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,118,Gemini 3.1 Flash-Lite Preview,1433.0682093030211,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,119,Beam 1.0 501B A23B,1432.5994679902822,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,120,MiniMax-M3,1432.5883138587842,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,121,o3 (2025-04-16),1431.7012218945094,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,122,Grok 4.1 Fast (Reasoning),1430.759984855946,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,123,Kimi K2.5 (Instant),1430.7439127272794,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,124,MiMo-V2-Omni,1430.2276906483976,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,125,Kimi K2 Thinking Turbo,1430.0064103396355,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,126,NVIDIA-Nemotron-3-Ultra-550B-A55B (NVFP4),1427.0664369055817,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,127,amazon-nova-experimental-chat (26-02-10),1427.0034220283187,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,128,GPT-5 Chat,1426.6086033403344,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,129,Mistral Medium 3.5,1426.325332518741,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,130,"Claude Opus 4 (Thinking 16K, 20250514)",1426.1683683614776,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,131,DeepSeek-V3.2-Exp (Thinking),1425.2270887956051,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,132,Muse Glimmer,1425.0125606797285,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,133,DeepSeek-V3.2,1424.9236445401393,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,134,GLM-4.6,1424.3441034407424,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,135,Qwen3-Max (2025-09-23),1423.4526931329815,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,136,DeepSeek-V3.2 (Thinking),1422.60593629166,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,137,Mistral Large 4,1422.5616648563027,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,138,Claude Haiku 5.5 (High),1422.2872605574892,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,139,Qwen3-235B-A22B-Instruct (2507),1422.1614305287849,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,140,DeepSeek-V3.2-Exp,1421.610583807257,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,141,DeepSeek-R1 (0528),1421.3743276101318,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,142,Kimi K2 Preview (0905),1418.6535749333282,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,143,Grok 4 Fast (Non-Reasoning),1418.4072565018628,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,144,Kimi K2 Preview (0711),1418.2970907390772,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,145,ERNIE-5.0-Preview (1022),1418.068786810294,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,146,DeepSeek-V3.1,1417.2511760607613,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,147,Qwen3.5-122B-A10B,1416.5759612538918,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,148,DeepSeek-V3.1-Terminus (Thinking),1416.0470495060217,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,149,DeepSeek-V3.1 (Thinking),1415.9215328044368,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,150,NVIDIA-Nemotron-3.5-Super-VL-120B-A12B (NVFP4),1414.9517360327525,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,151,MiniMax-M2.7,1414.7609733762038,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,152,GPT-4.1 (2025-04-14),1414.6610227598364,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,153,Mistral Large 3,1414.6434417736557,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,154,DeepSeek-V3.1-Terminus,1414.6001433513836,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,155,Claude Opus 4 (20250514),1414.4031083558668,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,156,Claude Haiku 4.5 (20251001),1413.9212005735947,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,157,Qwen3-VL-235B-A22B-Instruct,1413.234635250703,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,158,Grok 3 Preview (02-24),1411.2545864016301,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,159,amazon-nova-experimental-chat (26-01-10),1411.2411928668782,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,160,GLM-4.5,1411.028713778257,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,161,Grok 4 (0709),1410.972870540845,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,162,Inkling 2 Small,1410.8458321374162,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,163,Gemini 2.5 Flash,1409.0955742674798,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,164,Qwen3.5-27B,1409.0326941485262,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,165,Hy3 preview,1408.9717541800937,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,166,Mistral Medium 3.1 (2508),1407.95393188418,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,167,Inkling-Small,1405.153144455594,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,168,Grok 4 Fast (Reasoning),1405.1113942985096,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,169,Gemini 2.5 Flash Preview (09-2025),1403.1453003452168,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,170,o1 (2024-12-17),1402.3187317272652,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,171,Qwen3-235B-A22B (Non-Thinking),1402.0006254818313,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,172,"Claude Sonnet 4 (Thinking 32K, 20250514)",1401.9769450148108,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,173,GPT-5.4 nano (High),1401.3025717370137,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,174,LongCat-Flash-Chat,1400.4032612885542,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,175,Qwen3-235B-A22B-Thinking (2507),1400.121047926697,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,176,Qwen3-Next-80B-A3B-Instruct,1398.7347041249868,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,177,DeepSeek-R1,1398.0815210862893,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,178,Qwen3.5-Flash,1396.3067360033833,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,179,DeepSeek-V3 (0324),1395.0081854144928,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,180,Qwen3-VL-235B-A22B-Thinking,1394.6255870332984,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,181,Hunyuan Vision 1.5 Thinking,1394.0609956437959,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,182,Qwen3.5-35B-A3B,1394.0333925980974,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,183,amazon-nova-experimental-chat (12-10),1392.7920043011293,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,184,Step-3.5-Flash,1392.669394956798,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,185,MiMo-V2-Flash (Non-Thinking),1391.6645384812587,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,186,Claude Sonnet 4 (20250514),1390.9270160494666,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,187,o4-mini (2025-04-16),1390.852196821522,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,188,MiniMax-M2.5,1390.7748849248753,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,189,GPT-5 mini (High),1390.2640845368603,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,190,o1-preview,1388.6477328704254,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,191,"Claude 3.7 Sonnet (Thinking 32K, 20250219)",1388.4209106736462,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,192,Hunyuan T1 (20250711),1387.4235454174698,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,193,Qwen3-Coder-480B-A35B-Instruct,1387.360925075611,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,194,Mistral Medium 3 (2505),1387.2157162143676,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,195,Solar Pro 4,1387.0621749101695,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,196,MiMo-V2-Flash (Thinking),1386.455771688202,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,197,MiniMax-M2.1 Preview,1384.5705345137594,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,198,Hunyuan TurboS (20250416),1383.0707292538432,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,199,GPT-4.1 mini (2025-04-14),1382.8065054454576,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,200,Qwen3-30B-A3B-Instruct (2507),1382.1668944428523,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,201,"Gemini 2.5 Flash-Lite Preview (Non-Thinking, 09-2025)",1379.384671630826,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,202,Trinity Large Preview,1379.077213020769,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,203,GLM-4.6V,1377.9466951318257,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,204,"Gemini 2.5 Flash-Lite Preview (Thinking, 06-17)",1374.9244166547144,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,205,Qwen3-235B-A22B,1374.7853533527202,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,206,Claude 3.5 Sonnet (20241022),1374.2775495671199,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,207,Qwen2.5-Max,1373.7155564950442,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,208,GLM-4.5-Air,1372.8579454195333,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,209,Claude 3.7 Sonnet (20250219),1372.439303904969,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,210,Qwen3-Next-80B-A3B-Thinking,1369.7831016389675,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,211,Inkling 2 Mini,1368.7729810070584,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,212,Trinity Large Thinking,1367.2948230768604,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,213,Gemma 3 27B IT,1365.5222547660642,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,214,GLM-4.7-Flash,1364.812071201302,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,215,Grok 3 Mini (High),1363.7309131302907,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,216,o3-mini (High),1363.6222344850298,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,217,MiniMax-M1,1363.5985926408716,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,218,amazon-nova-experimental-chat (11-10),1363.3641902548288,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,219,Gemini 2.0 Flash (001),1360.1339174630202,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,220,NVIDIA-Nemotron-3-Super-120B-A12B,1359.9223024521082,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,221,DeepSeek-V3,1358.4268578972408,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,222,Grok 3 Mini Beta,1358.0291360494382,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,223,Mistral Small 3.2 (2506),1356.3528026743666,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,224,INTELLECT-3,1356.065948802411,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,225,Command A (03-2025),1353.8297415532284,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,226,Gemini 2.0 Flash-Lite Preview (02-05),1353.6355070967884,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,227,GLM-4.5V,1351.9254984357156,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,228,gpt-oss-120b,1351.7389474298218,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,229,Gemini 1.5 Pro (002),1351.4347215639227,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,230,NVIDIA-Nemotron-3.5-Lightning-30B-A3B (NVFP4),1351.2066998283403,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,231,Step-3,1348.8515875583532,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,232,Hunyuan TurboS (20250226),1348.8407775792734,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,233,o3-mini,1348.2707808819662,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,234,amazon-nova-experimental-chat (10-20),1347.9396767409737,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,235,Llama 3.1 Nemotron Ultra 253B v1,1347.5622772338108,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,236,Qwen3-32B,1346.7474838128876,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,237,amazon-nova-experimental-chat (10-09),1346.2867627518945,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,238,GPT-4o (2024-05-13),1346.1677180151369,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,239,Qwen-Plus (0125),1345.8681029542784,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,240,MiniMax-M2,1343.390233348995,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,241,Claude 3.5 Sonnet (20240620),1343.36224113006,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,242,Ling-flash-2.0,1343.3300206784177,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,243,Llama 3.3 Nemotron Super 49B v1.5,1343.2723041006668,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,244,GLM-4-Plus (0111),1342.8326029818136,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,245,Mercury 2,1342.553190864913,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,246,Gemma 3 12B IT,1341.8119190183882,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,247,Hunyuan Turbo (0110),1340.664018734342,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,248,Granite 4.2 30B,1339.217858736642,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,249,GPT-5 nano (High),1337.9054055322874,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,250,o1-mini,1336.804321808817,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,251,Gemini Advanced (0514),1336.0708612700805,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,252,Grok 2 (2024-08-13),1335.6867304633122,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,253,GPT-4o (2024-08-06),1335.6496304606796,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,254,Llama 3.1 405B Instruct (BF16),1335.5824527094069,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,255,QwQ-32B,1335.3281625192717,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,256,Amazon Nova 2 Lite,1334.8419459690517,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,257,Llama 3.1 405B Instruct (FP8),1333.7367244775808,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,258,Step-2 16K Exp (202412),1333.4868253074726,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,259,Olmo 3.1 32B Instruct,1329.4366025130482,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,260,Yi Lightning,1328.294312521608,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,261,Llama 3.3 Nemotron Super 49B v1,1327.7099727879283,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,262,Llama 4 Maverick 17B 128E Instruct,1327.1358877995563,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,263,Qwen3-30B-A3B,1326.4171348547732,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,264,Hunyuan Large (2025-02-10),1326.3370637844644,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,265,Claude 3.5 Haiku (20241022),1324.7947000255926,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,266,GPT-4 Turbo (2024-04-09),1324.5807042702813,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,267,Gemini 1.5 Pro (001),1324.1318517521395,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,268,DeepSeek-V2.5 (1210),1323.3741852367057,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,269,Ring-flash-2.0,1322.374090662665,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,270,Claude 3 Opus (20240229),1322.3540536274397,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,271,GPT-4.1 nano (2025-04-14),1322.2336213889857,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,272,Llama 4 Scout 17B 16E Instruct,1321.4635492280368,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,273,Molmo 2 8B,1320.6526435709056,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,274,Step-1o Turbo (202506),1319.5908616559861,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,275,GLM-4-Plus,1319.3685186242815,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,276,Llama 3.3 70B Instruct,1318.2011954164532,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,277,Qwen-Max (0919),1318.1365451396512,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,278,Gemma 3n E4B IT,1317.615372646912,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,279,GPT-4o mini (2024-07-18),1317.5712379710408,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,280,gpt-oss-20b,1317.4834932092256,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,281,Qwen2.5-Plus (1127),1314.6002866361823,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,282,Mistral Large 2 (2407),1314.4884649942271,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,283,Athene V2 Chat,1314.1323957016125,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,284,NVIDIA-Nemotron-3-Nano-30B-A3B (BF16),1313.8054605449354,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,285,GPT-4 Turbo Preview (0125),1313.3539744716054,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,286,GPT-4 Turbo Preview (1106),1313.0469861531435,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,287,Hunyuan Standard (2025-02-10),1311.2817492939685,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,288,Gemini 1.5 Flash (002),1309.4213320878052,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,289,Grok 2 mini (2024-08-13),1308.4131368990918,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,290,DeepSeek-V2.5,1307.1893657522662,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,291,Athene 70B (0725),1306.7329619422378,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,292,Olmo 3 32B Think,1305.7129479671162,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,293,Mistral Large (2411),1305.6020200905302,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,294,Mercury,1305.5037233122507,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,295,Magistral Medium (2506),1305.1235418871977,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,296,Granite 4.1 8B,1304.799065758492,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,297,Gemma 3 4B IT,1303.3077829840315,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,298,Qwen2.5-72B-Instruct,1302.8669578728266,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,299,Mistral Small 3.1 24B Instruct (2503),1302.5248201243505,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,300,Llama 3.1 Nemotron 70B Instruct,1298.765967906258,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,301,Hunyuan Large Vision,1293.9823236608029,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,302,Llama 3.1 70B Instruct,1293.4635547577,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,303,Amazon Nova Pro 1.0,1290.102086182068,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,304,Granite 4.2 8B,1289.875524967878,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,305,Granite 4.2 3B,1289.6424057949205,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,306,Gemma 2 27B IT,1289.5646705475006,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,307,Jamba 1.5 Large,1289.5005781196448,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,308,Reka Core (20240904),1288.127364975395,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,309,GPT-4 (0314),1288.0235169913658,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,310,Granite-4.0-H-Small,1287.277906163419,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,311,Llama 3.1 Nemotron 51B Instruct,1286.7934379703238,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,312,Gemini 1.5 Flash (001),1286.6099267259,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,313,Llama 3.1 Tulu 3 70B,1286.2202705316379,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,314,Olmo 3.1 32B Think,1286.0145103463697,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,315,Claude 3 Sonnet (20240229),1281.525268798272,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,316,Gemma 2 9B IT SimPO,1280.4759186073404,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,317,Nemotron-4 340B Instruct,1277.351025871304,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,318,Llama 3 70B Instruct,1276.721995861156,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,319,Command R+ (08-2024),1276.4696041757618,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,320,GPT-4 (0613),1276.4164050202319,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,321,Mistral Small 24B Instruct (2501),1274.421248012201,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,322,GLM-4 (0520),1273.551040148728,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,323,Reka Flash (20240904),1272.5794699146375,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,324,Qwen2.5-Coder-32B-Instruct,1270.667843284267,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,325,Aya Expanse 32B,1267.3747278056176,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,326,Gemma 2 9B IT,1267.0882147745772,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,327,DeepSeek-Coder-V2,1265.496605244077,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,328,Qwen2-72B-Instruct,1262.0081883806774,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,329,Command R+,1261.9720176307683,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,330,Claude 3 Haiku (20240307),1261.8342088340657,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,331,Amazon Nova Lite 1.0,1260.4786913272262,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,332,Gemini 1.5 Flash-8B (001),1258.9362267504355,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,333,Phi-4,1256.354638160573,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,334,OLMo 2 32B Instruct (0325),1251.7751219049528,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,335,Command R (08-2024),1250.607419375901,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,336,Mistral Large (2402),1242.756126996477,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,337,Amazon Nova Micro 1.0,1240.766805606102,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,338,Jamba 1.5 Mini,1239.8477812312021,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,339,Ministral 8B (2410),1237.6561244808297,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,340,Gemini Pro (Dev API),1236.985062047052,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,341,Qwen1.5-110B-Chat,1234.3604410175903,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,342,"Reka Flash 21B (Online, 20240226)",1233.7478696239723,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,343,Qwen1.5-72B-Chat,1233.729354510908,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,344,Hunyuan Standard 256K,1233.1860874509798,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,345,Mixtral 8x22B Instruct v0.1,1229.803587406124,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,346,Command R,1227.0891802319045,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,347,Reka Flash 21B (20240226),1227.0020627507229,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,348,GPT-3.5 Turbo (0125),1225.7677043802469,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,349,Llama 3 8B Instruct,1223.8006953279598,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,350,Gemini Pro,1223.772136255119,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,351,Aya Expanse 8B,1223.1730810255356,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,352,Mistral Medium,1222.9293988451384,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,353,Llama 3.1 Tulu 3 8B,1220.6003564276616,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,354,Zephyr ORPO 141B A35B v0.1,1213.2225506197512,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,355,Yi 1.5 34B Chat,1213.0065795000128,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,356,Llama 3.1 8B Instruct,1211.2878822274188,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,357,Granite 3.1 8B Instruct,1208.7125610661515,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,358,GPT-3.5 Turbo (1106),1204.4233439914751,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,359,Qwen1.5-32B-Chat,1204.2018231334632,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,360,Gemma 2 2B IT,1200.1595207480075,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,361,Phi-3 Medium 4K Instruct,1198.1071014702122,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,362,Mixtral 8x7B Instruct v0.1,1197.3784301021005,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,363,DBRX Instruct Preview,1195.7313775745147,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,364,Qwen1.5-14B-Chat,1191.28207280343,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,365,InternLM2.5 20B Chat,1190.9134551439968,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,366,DeepSeek LLM 67B Chat,1185.1483522908352,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,367,WizardLM 70B,1184.9502648058326,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,368,Yi 34B Chat,1183.92532737214,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,369,Granite 3.0 8B Instruct,1183.3252987423361,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,370,OpenChat 3.5,1183.2453916822628,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,371,OpenChat 3.5 (0106),1182.9488104834156,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,372,Gemma 1.1 7B IT,1182.667195982893,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,373,Snowflake Arctic Instruct,1180.2558537143843,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,374,Granite 3.1 2B Instruct,1179.0576702670187,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,375,Tulu 2 DPO 70B,1177.8816369661715,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,376,OpenHermes 2.5 Mistral 7B,1176.1571286744866,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,377,Vicuna 33B,1173.134020264805,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,378,Phi-3 Small 8K Instruct,1171.274116720079,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,379,Starling LM 7B Beta,1171.1630012407645,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,380,Llama 2 70B Chat,1170.8337139148605,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,381,Starling LM 7B Alpha,1167.6143679196578,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,382,Llama 3.2 3B Instruct,1166.9545268765341,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,383,Nous Hermes 2 Mixtral 8x7B DPO,1164.5978190055268,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,384,Granite 3.0 2B Instruct,1156.8483885339472,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,385,Llama 2 70B SteerLM Chat,1154.9373000541314,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,386,QwQ-32B-Preview,1154.4218386370717,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,387,SOLAR 10.7B Instruct v1.0,1152.641863272651,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,388,Dolphin 2.2.1 Mistral 7B,1152.4801228494653,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,389,MPT 30B Chat,1150.9584604649917,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,390,WizardLM 13B,1149.7289481939824,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,391,Mistral 7B Instruct v0.2,1149.6026931824754,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,392,Falcon 180B Chat,1148.3241300884301,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,393,Qwen1.5-7B-Chat,1144.0395499140034,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,394,Phi-3 Mini 4K Instruct (June 2024),1143.3134391400063,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,395,Vicuna 13B,1141.7743914774633,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,396,Llama 2 13B Chat,1141.6109617660827,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,397,Qwen-14B-Chat,1139.5654844761614,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,398,PaLM 2,1139.359834262883,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,399,Gemma 7B IT,1137.8412701915242,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,400,Code Llama 34B Instruct,1137.06213441628,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,401,Zephyr 7B Beta,1131.0226393531927,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,402,Phi-3 Mini 128K Instruct,1130.0325063789733,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,403,Phi-3 Mini 4K Instruct,1128.297224639764,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,404,Guanaco 33B,1127.7090918403824,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,405,Zephyr 7B Alpha,1127.1482574675504,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,406,StripedHyena Nous 7B,1121.8179041889287,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,407,Code Llama 70B Instruct,1119.3560366180952,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,408,Gemma 1.1 2B IT,1116.778719657556,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,409,Vicuna 7B,1115.513511623679,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,410,SmolLM2 1.7B Instruct,1114.895779866475,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,411,Llama 3.2 1B Instruct,1111.2889049809253,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,412,Mistral 7B Instruct,1110.566090106118,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,413,Llama 2 7B Chat,1108.1155693535225,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,414,Gemma 2B IT,1093.7746160803133,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,415,Qwen1.5-4B-Chat,1091.343326214334,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,416,OLMo 7B Instruct,1073.831428687431,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,417,Koala 13B,1071.1302355527027,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,418,Alpaca 13B,1070.39864491015,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,419,GPT4All 13B Snoozy,1067.891179527899,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,420,MPT 7B Chat,1063.6314042722279,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,421,ChatGLM3 6B,1056.777090802873,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,422,RWKV-4 Raven 14B,1042.5285229774522,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,423,ChatGLM2 6B,1024.9751744998189,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,424,OpenAssistant Pythia 12B,1023.7156955438966,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,425,ChatGLM 6B,996.0295316446156,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,426,FastChat-T5 3B,992.7420495255985,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,427,Dolly 2.0 12B,982.6641716967026,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,428,LLaMA 13B,975.3265811240972,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-arena_text,Text · style-controlled · overall,429,StableLM Tuned Alpha 7B,953.4012890096715,,2026-12-18,2026-12-20,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+artificial_analysis,Intelligence Index v5.1.1,1,"Claude Opus 5.6 (Max, Default Fallback)",65.0,,,2026-12-25,https://artificialanalysis.ai/leaderboards/models
+artificial_analysis,Intelligence Index v5.1.1,2,"Claude Fable 5.2 (Max, Default Fallback)",62.0,,,2026-12-25,https://artificialanalysis.ai/leaderboards/models
+artificial_analysis,Intelligence Index v5.1.1,2,"Claude Opus 5.6 (Xhigh, Default Fallback)",62.0,,,2026-12-25,https://artificialanalysis.ai/leaderboards/models
+artificial_analysis,Intelligence Index v5.1.1,4,"Claude Opus 5.6 (High, Default Fallback)",61.0,,,2026-12-25,https://artificialanalysis.ai/leaderboards/models
+artificial_analysis,Intelligence Index v5.1.1,4,GPT-6.3 Astra (Max),61.0,,,2026-12-25,https://artificialanalysis.ai/leaderboards/models
+artificial_analysis,Intelligence Index v5.1.1,4,GPT-6.3 Astra (Persistent),61.0,,,2026-12-25,https://artificialanalysis.ai/leaderboards/models
+artificial_analysis,Intelligence Index v5.1.1,7,"Claude Fable 5.2 (Xhigh, Default Fallback)",59.0,,,2026-12-25,https://artificialanalysis.ai/leaderboards/models
+artificial_analysis,Intelligence Index v5.1.1,7,"Claude Opus 5.6 (Low, Default Fallback)",59.0,,,2026-12-25,https://artificialanalysis.ai/leaderboards/models
+artificial_analysis,Intelligence Index v5.1.1,7,"Claude Opus 5.6 (Medium, Default Fallback)",59.0,,,2026-12-25,https://artificialanalysis.ai/leaderboards/models
+artificial_analysis,Intelligence Index v5.1.1,7,"Claude Sonnet 5.6 (Max, Default Fallback)",59.0,,,2026-12-25,https://artificialanalysis.ai/leaderboards/models
+artificial_analysis,Intelligence Index v5.1.1,7,GPT-6.3 Astra (Xhigh),59.0,,,2026-12-25,https://artificialanalysis.ai/leaderboards/models
+artificial_analysis,Intelligence Index v5.1.1,7,Gemini 4 Neon (Xhigh),59.0,,,2026-12-25,https://artificialanalysis.ai/leaderboards/models
+artificial_analysis,Intelligence Index v5.1.1,13,"Claude Fable 5.2 (High, Default Fallback)",58.0,,,2026-12-25,https://artificialanalysis.ai/leaderboards/models
+artificial_analysis,Intelligence Index v5.1.1,13,GPT-6.3 Astra (High),58.0,,,2026-12-25,https://artificialanalysis.ai/leaderboards/models
+artificial_analysis,Intelligence Index v5.1.1,15,"Claude Sonnet 5.6 (Xhigh, Default Fallback)",57.0,,,2026-12-25,https://artificialanalysis.ai/leaderboards/models
+artificial_analysis,Intelligence Index v5.1.1,15,Gemini 4 Neon (High),57.0,,,2026-12-25,https://artificialanalysis.ai/leaderboards/models
+artificial_analysis,Intelligence Index v5.1.1,17,Gemini 4 Carbon (High),55.0,,,2026-12-25,https://artificialanalysis.ai/leaderboards/models
+artificial_analysis,Intelligence Index v5.1.1,17,Gemini Helium (Xhigh),55.0,,,2026-12-25,https://artificialanalysis.ai/leaderboards/models
+artificial_analysis,Intelligence Index v5.1.1,19,"Claude Fable 5.2 (Medium, Default Fallback)",54.0,,,2026-12-25,https://artificialanalysis.ai/leaderboards/models
+artificial_analysis,Intelligence Index v5.1.1,19,"Claude Sonnet 5.6 (High, Default Fallback)",54.0,,,2026-12-25,https://artificialanalysis.ai/leaderboards/models
+artificial_analysis,Intelligence Index v5.1.1,19,GPT-6.2 Sol (Max),54.0,,,2026-12-25,https://artificialanalysis.ai/leaderboards/models
+artificial_analysis,Intelligence Index v5.1.1,19,GPT-6.3 Astra (Medium),54.0,,,2026-12-25,https://artificialanalysis.ai/leaderboards/models
+artificial_analysis,Intelligence Index v5.1.1,23,Gemini 4 Carbon (Medium),53.0,,,2026-12-25,https://artificialanalysis.ai/leaderboards/models
+artificial_analysis,Intelligence Index v5.1.1,24,GPT-6.2 Sol (Xhigh),52.0,,,2026-12-25,https://artificialanalysis.ai/leaderboards/models
+artificial_analysis,Intelligence Index v5.1.1,25,"Claude Fable 5.2 (Low, Default Fallback)",51.0,,,2026-12-25,https://artificialanalysis.ai/leaderboards/models
+artificial_analysis,Intelligence Index v5.1.1,25,GPT-6.2 Sol (High),51.0,,,2026-12-25,https://artificialanalysis.ai/leaderboards/models
+artificial_analysis,Intelligence Index v5.1.1,25,Gemini 4 Hydrogen (Xhigh),51.0,,,2026-12-25,https://artificialanalysis.ai/leaderboards/models
+artificial_analysis,Intelligence Index v5.1.1,25,Gemini 4 Neon (Medium),51.0,,,2026-12-25,https://artificialanalysis.ai/leaderboards/models
+artificial_analysis,Intelligence Index v5.1.1,29,Gemini 4 Carbon (Low),50.0,,,2026-12-25,https://artificialanalysis.ai/leaderboards/models
+artificial_analysis,Intelligence Index v5.1.1,29,Gemini Helium (High),50.0,,,2026-12-25,https://artificialanalysis.ai/leaderboards/models
+artificial_analysis,Intelligence Index v5.1.1,31,"Claude Sonnet 5.6 (Medium, Default Fallback)",49.0,,,2026-12-25,https://artificialanalysis.ai/leaderboards/models
+artificial_analysis,Intelligence Index v5.1.1,32,GPT-6.2 Sol (Medium),48.0,,,2026-12-25,https://artificialanalysis.ai/leaderboards/models
+artificial_analysis,Intelligence Index v5.1.1,33,GPT-6.1 Terra (Max),47.0,,,2026-12-25,https://artificialanalysis.ai/leaderboards/models
+artificial_analysis,Intelligence Index v5.1.1,33,Gemini 4 Hydrogen (High),47.0,,,2026-12-25,https://artificialanalysis.ai/leaderboards/models
+artificial_analysis,Intelligence Index v5.1.1,35,"Claude Sonnet 5.6 (Low, Default Fallback)",46.0,,,2026-12-25,https://artificialanalysis.ai/leaderboards/models
+artificial_analysis,Intelligence Index v5.1.1,35,Muse Wonder Full (Max),46.0,,,2026-12-25,https://artificialanalysis.ai/leaderboards/models
+artificial_analysis,Intelligence Index v5.1.1,37,Kimi K3.2 Flash (Max),44.0,,,2026-12-25,https://artificialanalysis.ai/leaderboards/models
+artificial_analysis,Intelligence Index v5.1.1,38,Kimi K3.1 Pro (Max),43.0,,,2026-12-25,https://artificialanalysis.ai/leaderboards/models
+artificial_analysis,Intelligence Index v5.1.1,38,MiniMax-M4 (Max),43.0,,,2026-12-25,https://artificialanalysis.ai/leaderboards/models
+artificial_analysis,Intelligence Index v5.1.1,40,GPT-6.1 Terra (Xhigh),41.0,,,2026-12-25,https://artificialanalysis.ai/leaderboards/models
+artificial_analysis,Intelligence Index v5.1.1,40,Ling 3.3 Flash,41.0,,,2026-12-25,https://artificialanalysis.ai/leaderboards/models
+artificial_analysis,Intelligence Index v5.1.1,42,DeepSeek V4.1 Flash 1214 (Max),40.0,,,2026-12-25,https://artificialanalysis.ai/leaderboards/models
+artificial_analysis,Intelligence Index v5.1.1,42,Gemini Helium (Medium),40.0,,,2026-12-25,https://artificialanalysis.ai/leaderboards/models
+artificial_analysis,Intelligence Index v5.1.1,42,Muse Wonder (Max),40.0,,,2026-12-25,https://artificialanalysis.ai/leaderboards/models
+artificial_analysis,Intelligence Index v5.1.1,45,GPT-6.3 Astra (Low),39.0,,,2026-12-25,https://artificialanalysis.ai/leaderboards/models
+artificial_analysis,Intelligence Index v5.1.1,45,Gemini 4 Neon (Low),39.0,,,2026-12-25,https://artificialanalysis.ai/leaderboards/models
+artificial_analysis,Intelligence Index v5.1.1,45,Qwen4 Max,39.0,,,2026-12-25,https://artificialanalysis.ai/leaderboards/models
+artificial_analysis,Intelligence Index v5.1.1,48,GPT-6.1 Terra (High),38.0,,,2026-12-25,https://artificialanalysis.ai/leaderboards/models
+artificial_analysis,Intelligence Index v5.1.1,48,MiniMax-M4 (Low),38.0,,,2026-12-25,https://artificialanalysis.ai/leaderboards/models
+artificial_analysis,Intelligence Index v5.1.1,48,SubQ Savant 1.5,38.0,,,2026-12-25,https://artificialanalysis.ai/leaderboards/models
+artificial_analysis,Intelligence Index v5.1.1,51,DeepSeek V4.1 Flash 1214 (High),37.0,,,2026-12-25,https://artificialanalysis.ai/leaderboards/models
+artificial_analysis,Intelligence Index v5.1.1,51,GLM-5.4 (Max),37.0,,,2026-12-25,https://artificialanalysis.ai/leaderboards/models
+artificial_analysis,Intelligence Index v5.1.1,51,Mistral 5 Flash (Max),37.0,,,2026-12-25,https://artificialanalysis.ai/leaderboards/models
+artificial_analysis,Intelligence Index v5.1.1,51,Muse Ember 1.1 (Max),37.0,,,2026-12-25,https://artificialanalysis.ai/leaderboards/models
+artificial_analysis,Intelligence Index v5.1.1,51,Muse Wonder (High),37.0,,,2026-12-25,https://artificialanalysis.ai/leaderboards/models
+artificial_analysis,Intelligence Index v5.1.1,51,Step 5,37.0,,,2026-12-25,https://artificialanalysis.ai/leaderboards/models
+artificial_analysis,Intelligence Index v5.1.1,57,GPT-6.2 Sol (Low),36.0,,,2026-12-25,https://artificialanalysis.ai/leaderboards/models
+artificial_analysis,Intelligence Index v5.1.1,57,Gemini 4 Hydrogen (Medium),36.0,,,2026-12-25,https://artificialanalysis.ai/leaderboards/models
+artificial_analysis,Intelligence Index v5.1.1,57,Muse Ember 1.1 (Xhigh),36.0,,,2026-12-25,https://artificialanalysis.ai/leaderboards/models
+artificial_analysis,Intelligence Index v5.1.1,60,Amazon Ergo,35.0,,,2026-12-25,https://artificialanalysis.ai/leaderboards/models
+artificial_analysis,Intelligence Index v5.1.1,61,Claude Haiku 5.5 (Max),34.0,,,2026-12-25,https://artificialanalysis.ai/leaderboards/models
+artificial_analysis,Intelligence Index v5.1.1,61,GPT-6.1 Terra (Medium),34.0,,,2026-12-25,https://artificialanalysis.ai/leaderboards/models
+artificial_analysis,Intelligence Index v5.1.1,61,Grok 4.7 (High),34.0,,,2026-12-25,https://artificialanalysis.ai/leaderboards/models
+artificial_analysis,Intelligence Index v5.1.1,61,Grok 4.7 (Xhigh),34.0,,,2026-12-25,https://artificialanalysis.ai/leaderboards/models
+artificial_analysis,Intelligence Index v5.1.1,61,Mistral 5 Nano (Max),34.0,,,2026-12-25,https://artificialanalysis.ai/leaderboards/models
+artificial_analysis,Intelligence Index v5.1.1,61,Muse Ember 1.1 (High),34.0,,,2026-12-25,https://artificialanalysis.ai/leaderboards/models
+artificial_analysis,Intelligence Index v5.1.1,67,Tencent Hy4,32.0,,,2026-12-25,https://artificialanalysis.ai/leaderboards/models
+artificial_analysis,Intelligence Index v5.1.1,68,Claude Haiku 5.5 (Xhigh),31.0,,,2026-12-25,https://artificialanalysis.ai/leaderboards/models
+artificial_analysis,Intelligence Index v5.1.1,68,Muse Glimmer 1.5 (Xhigh),31.0,,,2026-12-25,https://artificialanalysis.ai/leaderboards/models
+artificial_analysis,Intelligence Index v5.1.1,70,Ling 3.2 Flash,30.0,,,2026-12-25,https://artificialanalysis.ai/leaderboards/models
+artificial_analysis,Intelligence Index v5.1.1,71,ERNIE 5.5 Flash Preview,29.0,,,2026-12-25,https://artificialanalysis.ai/leaderboards/models
+artificial_analysis,Intelligence Index v5.1.1,72,GPT-6.1 Terra (Non-reasoning),28.0,,,2026-12-25,https://artificialanalysis.ai/leaderboards/models
+artificial_analysis,Intelligence Index v5.1.1,72,Grok 4.7 (Low),28.0,,,2026-12-25,https://artificialanalysis.ai/leaderboards/models
+artificial_analysis,Intelligence Index v5.1.1,72,Inkling 2 Small,28.0,,,2026-12-25,https://artificialanalysis.ai/leaderboards/models
+artificial_analysis,Intelligence Index v5.1.1,75,GLM-5.4 (Low),27.0,,,2026-12-25,https://artificialanalysis.ai/leaderboards/models
+artificial_analysis,Intelligence Index v5.1.1,75,MiMo-V2.6-Pro,27.0,,,2026-12-25,https://artificialanalysis.ai/leaderboards/models
+artificial_analysis,Intelligence Index v5.1.1,77,Claude Haiku 5.5 (High),26.0,,,2026-12-25,https://artificialanalysis.ai/leaderboards/models
+artificial_analysis,Intelligence Index v5.1.1,77,GLM-5.3-Flash (Max),26.0,,,2026-12-25,https://artificialanalysis.ai/leaderboards/models
+artificial_analysis,Intelligence Index v5.1.1,79,GPT-6.1 Terra (Low),25.0,,,2026-12-25,https://artificialanalysis.ai/leaderboards/models
+artificial_analysis,Intelligence Index v5.1.1,79,Gemini Helium (Low),25.0,,,2026-12-25,https://artificialanalysis.ai/leaderboards/models
+artificial_analysis,Intelligence Index v5.1.1,81,GPT-6 Luna (Max),24.0,,,2026-12-25,https://artificialanalysis.ai/leaderboards/models
+artificial_analysis,Intelligence Index v5.1.1,81,Mistral Large 4 (High),24.0,,,2026-12-25,https://artificialanalysis.ai/leaderboards/models
+artificial_analysis,Intelligence Index v5.1.1,81,Qwen4 35B A3B (Xhigh),24.0,,,2026-12-25,https://artificialanalysis.ai/leaderboards/models
+artificial_analysis,Intelligence Index v5.1.1,84,Solar Mini 4.5,23.0,,,2026-12-25,https://artificialanalysis.ai/leaderboards/models
+artificial_analysis,Intelligence Index v5.1.1,85,Claude Haiku 5.5 (Medium),22.0,,,2026-12-25,https://artificialanalysis.ai/leaderboards/models
+artificial_analysis,Intelligence Index v5.1.1,85,Gemini 4 Hydrogen (Low),22.0,,,2026-12-25,https://artificialanalysis.ai/leaderboards/models
+artificial_analysis,Intelligence Index v5.1.1,85,Tencent Hy4 Flash,22.0,,,2026-12-25,https://artificialanalysis.ai/leaderboards/models
+artificial_analysis,Intelligence Index v5.1.1,88,GPT-6 Luna (Xhigh),21.0,,,2026-12-25,https://artificialanalysis.ai/leaderboards/models
+artificial_analysis,Intelligence Index v5.1.1,88,Gemini Helium (Minimal),21.0,,,2026-12-25,https://artificialanalysis.ai/leaderboards/models
+artificial_analysis,Intelligence Index v5.1.1,90,GPT-6 Luna (High),19.0,,,2026-12-25,https://artificialanalysis.ai/leaderboards/models
+artificial_analysis,Intelligence Index v5.1.1,90,Inkling 2 Mini,19.0,,,2026-12-25,https://artificialanalysis.ai/leaderboards/models
+artificial_analysis,Intelligence Index v5.1.1,92,Claude Haiku 5.5 (Low),17.0,,,2026-12-25,https://artificialanalysis.ai/leaderboards/models
+artificial_analysis,Intelligence Index v5.1.1,93,GPT-6 Luna (Medium),16.0,,,2026-12-25,https://artificialanalysis.ai/leaderboards/models
+artificial_analysis,Intelligence Index v5.1.1,94,Beam 1.0,15.0,,,2026-12-25,https://artificialanalysis.ai/leaderboards/models
+artificial_analysis,Intelligence Index v5.1.1,95,Qwen4 35B A3B (Non-reasoning),14.0,,,2026-12-25,https://artificialanalysis.ai/leaderboards/models
+artificial_analysis,Intelligence Index v5.1.1,96,Nemotron 3.5 Super VL,13.0,,,2026-12-25,https://artificialanalysis.ai/leaderboards/models
+artificial_analysis,Intelligence Index v5.1.1,97,GPT-6 Luna (Low),9.0,,,2026-12-25,https://artificialanalysis.ai/leaderboards/models
+artificial_analysis,Intelligence Index v5.1.1,97,GPT-6 Luna (Non-reasoning),9.0,,,2026-12-25,https://artificialanalysis.ai/leaderboards/models
+artificial_analysis,Intelligence Index v5.1.1,99,Command A+,6.0,,,2026-12-25,https://artificialanalysis.ai/leaderboards/models
+artificial_analysis,Intelligence Index v5.1.1,100,North Mini Code,3.0,,,2026-12-25,https://artificialanalysis.ai/leaderboards/models
+arena_text,Text · style-controlled · overall,1,GPT-6.3 Astra (Max),1551.563928533007,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,2,Gemini 4 Carbon (High),1528.6040757822723,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,3,Gemini 4 Argon (High),1523.1328691707026,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,4,Gemini 4 Neon (xHigh),1517.8372472956826,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,5,Muse Wonder (Max),1514.7963102120937,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,6,Claude Fable 5.2 (Max),1505.2851623440074,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,7,Claude Fable 5 (High),1504.0061722427815,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,8,Claude Opus 4.6 (High),1502.8132876520197,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,9,Claude Opus 5.5 (High),1502.7928343872024,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,10,Claude Fable 5.1 (Max),1501.3149497824359,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,11,Claude Opus 4.7 (High),1501.2110632368012,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,12,Gemini 3.8 Flash (High),1497.644744927511,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,13,Muse Spark 1.3 (Max),1497.0425249098566,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,14,Gemini Helium (xHigh),1496.699817056426,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,15,Claude Opus 4.6,1496.2381326958537,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,16,Gemini 4 Hydrogen (xHigh),1495.4530217261517,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,17,Claude Opus 4.7,1493.895129042113,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,18,Muse Spark 1.2 (xHigh),1493.834622425183,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,19,Claude Opus 5.6 (Medium),1493.823408513992,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,20,Claude Sonnet 5.6 (Medium),1492.448271039707,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,21,Muse Spark 1.1,1491.3403910232862,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,22,Gemini 3.7 Flash (High),1490.3286878965264,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,23,Claude Opus 5 (High),1489.6969275208742,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,24,Muse Spark,1489.5593523612156,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,25,Claude Opus 5 (Max),1488.4778432358341,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,26,Kimi K3 (Max),1487.835112914733,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,27,Gemini 3.1 Pro Preview,1486.9333131916326,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,28,Gemini 3 Pro,1485.5976830316206,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,29,GPT-5.6 Sol (xHigh),1485.3903332116467,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,30,Qwen3.8-Max,1484.8674074754485,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,31,GLM-5.3 (Max),1482.5539154319224,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,32,Gemini 3.6 Flash (High),1482.5386558265254,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,33,GPT-6.1 Sol (Max),1482.2005009316977,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,34,Claude Opus 4.8 (High),1482.120673755409,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,35,GPT-5.5 (High),1481.3407486743101,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,36,MiMo-V2.6-Pro,1480.6917048606458,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,37,Kimi K3.1 Pro (Max),1480.454144459054,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,38,Gemini 3.5 Flash (High),1478.0850088711595,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,39,GPT-6 Astra (Max),1477.6282851194317,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,40,Muse Ember 1.0 (Max),1477.1704245377716,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,41,GPT-5.5,1476.1753614268307,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,42,Gemini 3.5 Flash (Medium),1475.9982019235017,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,43,GLM-5.2 (Max),1475.4022838391363,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,44,GPT-5.2 Chat (20260210),1475.2518244999444,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,45,GLM-5.3-Flash,1474.9914671968895,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,46,Grok 4.20 Beta 1,1474.9726470382357,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,47,GPT-5.4 (High),1474.8951587261279,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,48,GPT-6.1 Terra (Max),1474.4445861132356,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,49,Claude Opus 4.8,1473.7826395499565,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,50,GPT-5.5 Instant,1473.4988252964533,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,51,"Claude Opus 4.5 (High, 32K, 20251101)",1473.3985025603633,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,52,Qwen3.7-Max-Preview,1473.2811699822016,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,53,Gemini 3 Flash,1473.1350542597022,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,54,Claude Sonnet 5.5 (xHigh),1473.0262412425973,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,55,"Grok 4.20 Beta (Reasoning, 0309)",1472.286230821434,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,56,Claude Sonnet 4.6,1472.1411885650714,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,57,Grok 4.20 Multi-Agent Beta (0309),1471.3635160148385,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,58,Claude Opus 4.5 (20251101),1469.4540760215723,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,59,GPT-5.6 Terra (xHigh),1468.375276647807,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,60,ERNIE 5.1,1467.0272323693227,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,61,MiMo-V2.5-Pro,1466.1327144323132,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,62,Grok 4.5,1465.5224800935753,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,63,Grok 4.1 (Thinking),1465.3768831054006,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,64,GLM-5.1,1465.2639175015497,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,65,Qwen3.5-Max-Preview,1465.1676495682334,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,66,GPT-6.2 Sol (Max),1465.0630704804685,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,67,GPT-5.4,1464.926169066727,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,68,"DeepSeek-V4-Pro (High, 20260813)",1463.946964232151,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,69,Kimi K2.6,1461.5367938009674,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,70,Kimi K3.2 Flash (Max),1461.4167398419982,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,71,Claude Sonnet 5 (High),1460.9212983222278,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,72,GPT-6 Sol (Max),1459.77191877116,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,73,Qwen3.6-Max-Preview,1459.5581060706068,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,74,Grok 4.1,1459.35091698275,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,75,GPT-6.2 Astra (Max),1458.73761832282,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,76,DeepSeek-V4-Pro,1458.3346859938538,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,77,Gemini 3 Flash (Minimal),1458.0727481843414,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,78,GLM-5,1457.0702350409424,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,79,Dola Seed 2.0 Pro,1456.8963890789018,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,80,Grok 4.6 (High),1456.5807245609299,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,81,Hy3,1456.4362081727456,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,82,"Claude Sonnet 4.5 (High, 32K, 20250929)",1455.885273109421,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,83,GPT-5.1 (High),1455.335693946533,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,84,Gemini 3.5 Flash-Lite,1455.316190441893,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,85,DeepSeek-V4-Pro Preview (High),1455.0454758837184,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,86,Qwen3.7-Plus,1454.991393725166,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,87,Claude Sonnet 4.5 (20250929),1454.7823249394594,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,88,MiniMax-M4,1454.4617027274464,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,89,GPT-5.6 Luna (xHigh),1453.4104485497628,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,90,Gemma 4 31B,1452.3659885176012,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,91,GPT-5.3 Chat,1450.4481802163793,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,92,MiMo-V2.6-Flash,1450.1291349732821,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,93,"Claude Opus 4.1 (Thinking 16K, 20250805)",1449.7026417728555,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,94,Kimi K2.5 (Thinking),1449.23185800132,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,95,ERNIE-5.0-Preview (1203),1448.7547360627498,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,96,Step 5 Preview,1447.989511474337,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,97,Claude Opus 4.1 (20250805),1447.841821780333,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,98,MiMo-V2-Pro,1447.8161559945024,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,99,GPT-5.4 mini (High),1447.4070437211715,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,100,ERNIE 5.0 (0110),1445.6725719040473,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,101,Gemini 2.5 Pro,1445.331513861523,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,102,GPT-4.5 Preview (2025-02-27),1444.5673839144893,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,103,Mistral 5 Flash (max),1443.223412683312,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,104,Qwen3.6-Plus,1442.9246879403527,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,105,Grok 4.7 (xHigh),1442.6020192856372,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,106,ChatGPT-4o Latest (20250326),1442.4451112934435,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,107,Inkling,1442.4392754529501,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,108,Grok 4.3,1441.6376089348753,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,109,GLM-4.7,1441.5174519287496,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,110,Qwen3.5-397B-A17B,1441.3483715739133,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,111,GPT-6 Luna (Max),1440.6417443354258,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,112,DeepSeek-V4-Flash Preview (High),1438.9883159496471,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,113,GPT-5.1,1438.4590649042284,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,114,Gemma 4 26B A4B,1437.9636518333477,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,115,GPT-5.2 (High),1437.415427489174,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,116,LongCat-Flash-Chat Exp (2602),1435.9555462979242,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,117,DeepSeek-V4-Flash,1435.6762715391396,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,118,GPT-5.2,1435.3626079332787,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,119,GPT-5 (High),1435.136865170696,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,120,Qwen3-Max-Preview,1434.379669372834,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,121,MiMo-V2.5,1434.1363766612787,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,122,Gemini 3.1 Flash-Lite Preview,1432.8705809167268,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,123,Beam 1.0 501B A23B,1432.7184092021837,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,124,MiniMax-M3,1431.7984442527543,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,125,o3 (2025-04-16),1431.5973714253257,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,126,Grok 4.1 Fast (Reasoning),1430.7424932451663,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,127,Kimi K2.5 (Instant),1430.5909246215717,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,128,MiMo-V2-Omni,1430.242142983803,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,129,Kimi K2 Thinking Turbo,1429.8163822360382,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,130,amazon-nova-experimental-chat (26-02-10),1426.9246676525975,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,131,GPT-5 Chat,1426.5465293145994,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,132,NVIDIA-Nemotron-3-Ultra-550B-A55B (NVFP4),1426.490899094326,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,133,"Claude Opus 4 (Thinking 16K, 20250514)",1426.1470601810092,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,134,Mistral Medium 3.5,1425.9642411928146,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,135,Muse Glimmer,1425.391996509008,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,136,DeepSeek-V3.2-Exp (Thinking),1425.139146300812,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,137,DeepSeek-V3.2,1424.8343579419334,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,138,GLM-4.6,1424.2210152705304,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,139,Claude Haiku 5.5 (High),1423.5990075633629,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,140,Qwen3-Max (2025-09-23),1423.3634456277705,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,141,Mistral Large 4,1423.0928218113183,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,142,DeepSeek-V3.2 (Thinking),1422.5676671194174,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,143,Qwen3-235B-A22B-Instruct (2507),1421.9531458146719,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,144,DeepSeek-V3.2-Exp,1421.5823134442837,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,145,DeepSeek-R1 (0528),1421.2137156784502,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,146,Mistral 5 Nano (max),1419.007966185888,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,147,Kimi K2 Preview (0905),1418.5084596850807,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,148,Kimi K2 Preview (0711),1418.3513665204046,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,149,Grok 4 Fast (Non-Reasoning),1418.1281117797273,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,150,ERNIE-5.0-Preview (1022),1417.462959629918,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,151,DeepSeek-V3.1,1417.2972958774494,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,152,Qwen3.5-122B-A10B,1416.6437813346104,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,153,DeepSeek-V3.1 (Thinking),1415.998498043894,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,154,DeepSeek-V3.1-Terminus (Thinking),1415.8821933573722,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,155,NVIDIA-Nemotron-3.5-Super-VL-120B-A12B (NVFP4),1415.1755714050732,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,156,MiniMax-M2.7,1414.6285751338048,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,157,GPT-4.1 (2025-04-14),1414.5329178638256,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,158,Mistral Large 3,1414.494331464016,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,159,DeepSeek-V3.1-Terminus,1414.3639673822456,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,160,Claude Opus 4 (20250514),1414.262750104812,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,161,Claude Haiku 4.5 (20251001),1413.9628311204247,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,162,Qwen3-VL-235B-A22B-Instruct,1413.2291524128946,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,163,Grok 3 Preview (02-24),1411.2477912936981,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,164,amazon-nova-experimental-chat (26-01-10),1411.1188973585224,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,165,Grok 4 (0709),1410.9310687449731,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,166,GLM-4.5,1410.8253285111687,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,167,Inkling 2 Small,1409.912723730308,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,168,Gemini 2.5 Flash,1408.9860648622966,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,169,Hy3 preview,1408.8402429770535,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,170,Qwen3.5-27B,1408.7590014939208,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,171,Mistral Medium 3.1 (2508),1407.9289210808836,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,172,Inkling-Small,1405.4911649018763,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,173,Grok 4 Fast (Reasoning),1405.0123796934656,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,174,Gemini 2.5 Flash Preview (09-2025),1402.9909190023616,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,175,o1 (2024-12-17),1402.3136843734696,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,176,"Claude Sonnet 4 (Thinking 32K, 20250514)",1402.1640116267681,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,177,Qwen3-235B-A22B (Non-Thinking),1402.0542640720691,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,178,GPT-5.4 nano (High),1401.141930747466,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,179,LongCat-Flash-Chat,1400.3145968133779,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,180,Qwen3-235B-A22B-Thinking (2507),1399.926806659895,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,181,Qwen3-Next-80B-A3B-Instruct,1398.698847255337,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,182,DeepSeek-R1,1398.0361051172563,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,183,Qwen3.5-Flash,1396.401864284136,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,184,DeepSeek-V3 (0324),1394.9804357165951,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,185,Hunyuan Vision 1.5 Thinking,1394.594877034524,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,186,Qwen3-VL-235B-A22B-Thinking,1394.3669077354934,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,187,Qwen3.5-35B-A3B,1393.9595163836707,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,188,amazon-nova-experimental-chat (12-10),1392.6478545491032,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,189,Step-3.5-Flash,1392.5113760214178,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,190,MiMo-V2-Flash (Non-Thinking),1391.5031430491144,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,191,o4-mini (2025-04-16),1390.8310989416573,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,192,Claude Sonnet 4 (20250514),1390.8191724332614,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,193,MiniMax-M2.5,1390.6884102783,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,194,GPT-5 mini (High),1390.238479366407,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,195,o1-preview,1388.6248301673418,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,196,"Claude 3.7 Sonnet (Thinking 32K, 20250219)",1388.5052566987995,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,197,Hunyuan T1 (20250711),1387.4705456643908,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,198,Qwen3-Coder-480B-A35B-Instruct,1387.2913161340123,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,199,Mistral Medium 3 (2505),1387.1960620382758,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,200,Solar Pro 4,1386.9038012028677,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,201,MiMo-V2-Flash (Thinking),1386.166231761518,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,202,MiniMax-M2.1 Preview,1384.5230238133065,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,203,Hunyuan TurboS (20250416),1383.0302150573173,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,204,GPT-4.1 mini (2025-04-14),1382.8058052219442,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,205,Qwen3-30B-A3B-Instruct (2507),1382.033333649688,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,206,"Gemini 2.5 Flash-Lite Preview (Non-Thinking, 09-2025)",1379.1773558573339,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,207,Trinity Large Preview,1379.1103569518982,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,208,GLM-4.6V,1378.0889745325092,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,209,"Gemini 2.5 Flash-Lite Preview (Thinking, 06-17)",1374.8504182571035,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,210,Qwen3-235B-A22B,1374.7360078365875,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,211,Claude 3.5 Sonnet (20241022),1374.2813709399168,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,212,Qwen2.5-Max,1373.6868913254748,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,213,GLM-4.5-Air,1372.7949157509372,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,214,Claude 3.7 Sonnet (20250219),1372.447764385786,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,215,Qwen3-Next-80B-A3B-Thinking,1369.4022196205024,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,216,Inkling 2 Mini,1368.0757144008414,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,217,Trinity Large Thinking,1366.9380299958534,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,218,Gemma 3 27B IT,1365.4054986292701,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,219,GLM-4.7-Flash,1364.6431457322492,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,220,o3-mini (High),1363.6099287690874,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,221,MiniMax-M1,1363.5372989044286,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,222,Grok 3 Mini (High),1363.5159756866983,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,223,amazon-nova-experimental-chat (11-10),1363.2102236107833,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,224,Gemini 2.0 Flash (001),1360.1310057039843,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,225,NVIDIA-Nemotron-3-Super-120B-A12B,1359.9326469428365,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,226,DeepSeek-V3,1358.4020731859619,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,227,Grok 3 Mini Beta,1358.0166032094785,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,228,Mistral Small 3.2 (2506),1356.4513018160658,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,229,INTELLECT-3,1355.866389636328,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,230,Command A (03-2025),1353.8037930488101,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,231,Gemini 2.0 Flash-Lite Preview (02-05),1353.5899609612336,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,232,GLM-4.5V,1351.8973745620237,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,233,gpt-oss-120b,1351.832322989125,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,234,NVIDIA-Nemotron-3.5-Lightning-30B-A3B (NVFP4),1351.6005061943297,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,235,Gemini 1.5 Pro (002),1351.4283310531187,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,236,Hunyuan TurboS (20250226),1348.8193955809743,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,237,Step-3,1348.671103158891,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,238,o3-mini,1348.3075315577278,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,239,amazon-nova-experimental-chat (10-20),1347.700785235214,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,240,Llama 3.1 Nemotron Ultra 253B v1,1347.5166007716525,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,241,Qwen3-32B,1346.674446373617,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,242,amazon-nova-experimental-chat (10-09),1346.2419290850626,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,243,GPT-4o (2024-05-13),1346.1695539835687,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,244,Qwen-Plus (0125),1345.8350480081115,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,245,Claude 3.5 Sonnet (20240620),1343.3844016548032,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,246,MiniMax-M2,1343.322874517317,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,247,Llama 3.3 Nemotron Super 49B v1.5,1343.197114880749,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,248,Ling-flash-2.0,1343.1292816093942,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,249,Mercury 2,1342.8630492319219,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,250,GLM-4-Plus (0111),1342.7811752784135,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,251,Gemma 3 12B IT,1341.7332393925396,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,252,Hunyuan Turbo (0110),1340.6394366387117,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,253,Granite 4.2 30B,1339.5099586176893,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,254,GPT-5 nano (High),1337.9656683727862,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,255,o1-mini,1336.7519010542865,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,256,Gemini Advanced (0514),1336.070015340204,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,257,GPT-4o (2024-08-06),1335.6613466378603,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,258,Grok 2 (2024-08-13),1335.6399225924647,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,259,Llama 3.1 405B Instruct (BF16),1335.6178773844626,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,260,QwQ-32B,1335.3533816900301,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,261,Amazon Nova 2 Lite,1334.572962575397,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,262,Llama 3.1 405B Instruct (FP8),1333.7701008769263,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,263,Step-2 16K Exp (202412),1333.4424168017997,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,264,Olmo 3.1 32B Instruct,1329.4812324128904,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,265,Yi Lightning,1328.2784554211792,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,266,Llama 3.3 Nemotron Super 49B v1,1327.6514950469373,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,267,Llama 4 Maverick 17B 128E Instruct,1327.1041589562449,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,268,Qwen3-30B-A3B,1326.4353141219576,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,269,Hunyuan Large (2025-02-10),1326.3289014725187,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,270,Claude 3.5 Haiku (20241022),1324.8207814633245,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,271,GPT-4 Turbo (2024-04-09),1324.6088105722888,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,272,Gemini 1.5 Pro (001),1324.1167094310413,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,273,DeepSeek-V2.5 (1210),1323.3493642659873,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,274,Claude 3 Opus (20240229),1322.3983877234577,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,275,GPT-4.1 nano (2025-04-14),1322.2064846527294,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,276,Ring-flash-2.0,1322.1128624997295,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,277,Llama 4 Scout 17B 16E Instruct,1321.4010593537882,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,278,Molmo 2 8B,1320.970553611093,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,279,Step-1o Turbo (202506),1319.584010575576,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,280,GLM-4-Plus,1319.3409449428566,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,281,Llama 3.3 70B Instruct,1318.1640136711142,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,282,Qwen-Max (0919),1318.12463367917,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,283,gpt-oss-20b,1317.6925636076114,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,284,Gemma 3n E4B IT,1317.5508353425037,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,285,GPT-4o mini (2024-07-18),1317.5470644048187,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,286,Qwen2.5-Plus (1127),1314.5699743214016,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,287,Mistral Large 2 (2407),1314.4967283646788,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,288,Athene V2 Chat,1314.1039327251974,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,289,NVIDIA-Nemotron-3-Nano-30B-A3B (BF16),1313.8251955810797,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,290,GPT-4 Turbo Preview (0125),1313.3927941242391,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,291,GPT-4 Turbo Preview (1106),1313.092479836215,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,292,Hunyuan Standard (2025-02-10),1311.2741929209542,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,293,Gemini 1.5 Flash (002),1309.4128788558203,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,294,Grok 2 mini (2024-08-13),1308.3619062989019,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,295,DeepSeek-V2.5,1307.1747414220793,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,296,Athene 70B (0725),1306.7143493741255,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,297,Olmo 3 32B Think,1305.7846478057531,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,298,Mistral Large (2411),1305.5957292320297,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,299,Mercury,1305.3514200112213,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,300,Magistral Medium (2506),1305.1992682049188,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,301,Granite 4.1 8B,1304.2744309850987,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,302,Gemma 3 4B IT,1303.2378317825226,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,303,Qwen2.5-72B-Instruct,1302.8470929919495,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,304,Mistral Small 3.1 24B Instruct (2503),1302.543273014284,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,305,Llama 3.1 Nemotron 70B Instruct,1298.7026931384305,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,306,Hunyuan Large Vision,1294.0243582677572,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,307,Llama 3.1 70B Instruct,1293.4561871737496,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,308,Granite 4.2 8B,1290.1857863221812,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,309,Granite 4.2 3B,1290.1763620839379,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,310,Amazon Nova Pro 1.0,1290.0821973317375,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,311,Gemma 2 27B IT,1289.5494579994258,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,312,Jamba 1.5 Large,1289.5028436021755,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,313,Reka Core (20240904),1288.1262895503323,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,314,GPT-4 (0314),1288.1021023762103,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,315,Granite-4.0-H-Small,1287.3669984947394,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,316,Llama 3.1 Nemotron 51B Instruct,1286.8346402948089,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,317,Gemini 1.5 Flash (001),1286.588133881611,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,318,Llama 3.1 Tulu 3 70B,1286.2244994854327,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,319,Olmo 3.1 32B Think,1285.9026404072983,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,320,Claude 3 Sonnet (20240229),1281.5757438732787,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,321,Gemma 2 9B IT SimPO,1280.4674139993006,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,322,Nemotron-4 340B Instruct,1277.404806721899,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,323,Llama 3 70B Instruct,1276.7450801245045,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,324,Command R+ (08-2024),1276.5067981334128,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,325,GPT-4 (0613),1276.5049060736171,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,326,Mistral Small 24B Instruct (2501),1274.414405822762,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,327,GLM-4 (0520),1273.5760072063902,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,328,Reka Flash (20240904),1272.609314211392,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,329,Qwen2.5-Coder-32B-Instruct,1270.6681192273602,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,330,Aya Expanse 32B,1267.375962179234,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,331,Gemma 2 9B IT,1267.0721989786844,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,332,DeepSeek-Coder-V2,1265.5351025875839,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,333,Qwen2-72B-Instruct,1262.0678192950193,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,334,Command R+,1262.0357910241248,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,335,Claude 3 Haiku (20240307),1261.8775005972927,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,336,Amazon Nova Lite 1.0,1260.4684933225135,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,337,Gemini 1.5 Flash-8B (001),1258.9253774907606,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,338,Phi-4,1256.3521228640252,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,339,OLMo 2 32B Instruct (0325),1251.7905924950749,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,340,Command R (08-2024),1250.6616892392751,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,341,Mistral Large (2402),1242.826878185054,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,342,Amazon Nova Micro 1.0,1240.7609986668904,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,343,Jamba 1.5 Mini,1239.8432151300624,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,344,Ministral 8B (2410),1237.6527758370933,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,345,Gemini Pro (Dev API),1237.027256701372,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,346,Qwen1.5-110B-Chat,1234.4135996584812,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,347,"Reka Flash 21B (Online, 20240226)",1233.8007042620602,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,348,Qwen1.5-72B-Chat,1233.7913513180263,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,349,Hunyuan Standard 256K,1233.17165365898,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,350,Mixtral 8x22B Instruct v0.1,1229.8791269125616,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,351,Command R,1227.1647647403493,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,352,Reka Flash 21B (20240226),1227.0492893190399,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,353,GPT-3.5 Turbo (0125),1225.8588414219416,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,354,Llama 3 8B Instruct,1223.8297193081546,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,355,Gemini Pro,1223.8247098960146,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,356,Aya Expanse 8B,1223.161402155947,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,357,Mistral Medium,1223.0001599992358,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,358,Llama 3.1 Tulu 3 8B,1220.597206635265,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,359,Zephyr ORPO 141B A35B v0.1,1213.2918657591372,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,360,Yi 1.5 34B Chat,1213.0396290783874,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,361,Llama 3.1 8B Instruct,1211.2627389952531,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,362,Granite 3.1 8B Instruct,1208.7624973171612,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,363,GPT-3.5 Turbo (1106),1204.529273828927,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,364,Qwen1.5-32B-Chat,1204.2726070947022,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,365,Gemma 2 2B IT,1200.1109912061738,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,366,Phi-3 Medium 4K Instruct,1198.169795002444,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,367,Mixtral 8x7B Instruct v0.1,1197.4531288526089,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,368,DBRX Instruct Preview,1195.8131732516129,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,369,Qwen1.5-14B-Chat,1191.3417102530993,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,370,InternLM2.5 20B Chat,1190.9257252983116,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,371,DeepSeek LLM 67B Chat,1185.2344428586186,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,372,WizardLM 70B,1185.01804760063,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,373,Yi 34B Chat,1183.9738212509521,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,374,Granite 3.0 8B Instruct,1183.3956661513548,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,375,OpenChat 3.5,1183.3296027261003,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,376,OpenChat 3.5 (0106),1183.0252881119136,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,377,Gemma 1.1 7B IT,1182.678750721115,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,378,Snowflake Arctic Instruct,1180.3360859469574,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,379,Granite 3.1 2B Instruct,1179.0927286630892,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,380,Tulu 2 DPO 70B,1177.9506332565456,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,381,OpenHermes 2.5 Mistral 7B,1176.2375750528297,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,382,Vicuna 33B,1173.2031467520594,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,383,Phi-3 Small 8K Instruct,1171.3354778108333,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,384,Starling LM 7B Beta,1171.1955521426332,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,385,Llama 2 70B Chat,1170.883834403177,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,386,Starling LM 7B Alpha,1167.676472175006,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,387,Llama 3.2 3B Instruct,1166.993231121963,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,388,Nous Hermes 2 Mixtral 8x7B DPO,1164.6499581450064,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,389,Granite 3.0 2B Instruct,1156.914789640633,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,390,Llama 2 70B SteerLM Chat,1155.023512967993,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,391,QwQ-32B-Preview,1154.4278998274444,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,392,SOLAR 10.7B Instruct v1.0,1152.7224599731649,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,393,Dolphin 2.2.1 Mistral 7B,1152.553035105199,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,394,MPT 30B Chat,1151.0400257356378,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,395,WizardLM 13B,1149.8026410154794,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,396,Mistral 7B Instruct v0.2,1149.6703747788144,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,397,Falcon 180B Chat,1148.415575750659,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,398,Qwen1.5-7B-Chat,1144.0921109067665,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,399,Phi-3 Mini 4K Instruct (June 2024),1143.3745115673448,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,400,Vicuna 13B,1141.8617313320112,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,401,Llama 2 13B Chat,1141.6590743868921,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,402,Qwen-14B-Chat,1139.6588976598543,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,403,PaLM 2,1139.4568618663955,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,404,Gemma 7B IT,1137.8655255159968,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,405,Code Llama 34B Instruct,1137.131757069033,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,406,Zephyr 7B Beta,1131.094986669873,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,407,Phi-3 Mini 128K Instruct,1130.1073549832154,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,408,Phi-3 Mini 4K Instruct,1128.353236810948,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,409,Guanaco 33B,1127.7940142392986,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,410,Zephyr 7B Alpha,1127.2258321229829,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,411,StripedHyena Nous 7B,1121.9027835957388,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,412,Code Llama 70B Instruct,1119.4060444184913,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,413,Gemma 1.1 2B IT,1116.793585402696,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,414,Vicuna 7B,1115.5985254155007,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,415,SmolLM2 1.7B Instruct,1114.9598665896622,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,416,Llama 3.2 1B Instruct,1111.333941163459,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,417,Mistral 7B Instruct,1110.654656313913,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,418,Llama 2 7B Chat,1108.1633368803016,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,419,Gemma 2B IT,1093.8067026641731,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,420,Qwen1.5-4B-Chat,1091.4404814967297,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,421,OLMo 7B Instruct,1073.8846878497056,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,422,Koala 13B,1071.2112487442869,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,423,Alpaca 13B,1070.5141385526176,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,424,GPT4All 13B Snoozy,1067.9903326046708,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,425,MPT 7B Chat,1063.7273415573554,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,426,ChatGLM3 6B,1056.8685447160906,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,427,RWKV-4 Raven 14B,1042.6141942739266,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,428,ChatGLM2 6B,1025.064138815175,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,429,OpenAssistant Pythia 12B,1023.8142827117858,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,430,ChatGLM 6B,996.1097518647846,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,431,FastChat-T5 3B,992.8219155245197,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,432,Dolly 2.0 12B,982.7757166496797,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,433,LLaMA 13B,975.4303491901662,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+arena_text,Text · style-controlled · overall,434,StableLM Tuned Alpha 7B,953.48327184916,,2026-12-24,2026-12-25,https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
 livebench,LiveBench 2.0,1,Claude Opus 5.6,87.4,,2026-12-16,2026-12-23,https://livebench.ai/
 livebench,LiveBench 2.0,2,Gemini 4 Neon,85.7,,2026-12-16,2026-12-23,https://livebench.ai/
 livebench,LiveBench 2.0,3,Claude Fable 5.2 (xhigh),85.1,,2026-12-16,2026-12-23,https://livebench.ai/

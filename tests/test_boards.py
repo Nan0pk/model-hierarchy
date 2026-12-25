@@ -98,9 +98,9 @@ def test_november_24_v2_1_snapshots_are_fresh_and_complete(tmp_path):
     shutil.copyfile(BOARD_DIR / day.isoformat() / "artificial_analysis.json", target)
     archived_report = build_board_report(today=day, directory=tmp_path)
     assert not archived_report["validation_issues"]
-    # The retained v5.0.1 snapshot archived cleanly when the pin moved to v5.1;
-    # the current-board version is now v5.1 and the old rows stay on disk only.
-    assert archived_report["boards"]["artificial_analysis"]["version"] == "Intelligence Index v5.1"
+    # The retained v5.0.1 snapshot archived cleanly when the pin moved on;
+    # the current-board version is the pinned one and the old rows stay on disk only.
+    assert archived_report["boards"]["artificial_analysis"]["version"] == f"Intelligence Index {_pinned_version()}"
     assert archived_report["boards"]["artificial_analysis"]["status"] == "missing"
 
     snapshots, issues = load_board_snapshots(directory=BOARD_DIR)
@@ -116,7 +116,7 @@ def test_november_24_v2_1_snapshots_are_fresh_and_complete(tmp_path):
         # daily refreshes while retaining its last valid snapshot; it must never
         # be missing or corrupt.
         assert board["status"] in {"available", "stale"}, f"{bid} is {board['status']}"
-    assert report["boards"]["artificial_analysis"]["version"] == "Intelligence Index v5.1"
+    assert report["boards"]["artificial_analysis"]["version"] == f"Intelligence Index {_pinned_version()}"
     assert report["boards"]["arena_text"]["n_scored"] >= 420
     assert report["boards"]["livebench"]["published_at"] is not None
     assert report["boards"]["livebench"]["n_scored"] >= 34
@@ -639,6 +639,17 @@ def test_reviewed_arena_conflict_is_visible_and_order_independent(monkeypatch):
     assert list(raw["values"]) == ["Other"]
     assert snap["notes"] in raw["qualification"]
     assert "563 votes" in snap["notes"] and "41080 votes" in snap["notes"]
+    # The December 24 pair was reviewed separately, so it is excluded with its own evidence.
+    a.update(leaderboard_publish_date="2026-12-24", rank=115, vote_count=559,
+             rating=1437.6061251109522, rating_lower=1412.7768896189575,
+             rating_upper=1462.4353606029472)
+    b.update(leaderboard_publish_date="2026-12-24", rank=121, vote_count=40955,
+             rating=1434.983291094032, rating_lower=1430.683881098237,
+             rating_upper=1439.2827010898272)
+    raw = fetch.base.fetch_lm_arena({}, load_config())
+    assert list(raw["values"]) == ["Other"]
+    assert "2026-12-24" in raw["qualification"] and "40955 votes" in raw["qualification"]
+    # A changed conflict was never reviewed.
     a["rating"] += 1
     with pytest.raises(FetchError, match="duplicate"):
         fetch.base.fetch_lm_arena({}, load_config())
