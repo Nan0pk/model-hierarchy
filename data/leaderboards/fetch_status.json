@@ -1,13 +1,13 @@
 {
   "artificial_analysis": {
-    "status": "failed",
-    "error": "Artificial Analysis current index is not v5.1; methodology mentions ['v4.3', 'v5.0.1', 'v5.0.2', 'v5.1', 'v5.1.1'] \u2014 review the metric version",
-    "attempted_at": "2026-12-25T12:53:35+00:00"
+    "status": "ok",
+    "rows": 100,
+    "attempted_at": "2026-12-25T17:13:17+00:00"
   },
   "arena_text": {
-    "status": "failed",
-    "error": "Arena duplicate model row: Qwen3.8-27B",
-    "attempted_at": "2026-12-25T12:53:44+00:00"
+    "status": "ok",
+    "rows": 434,
+    "attempted_at": "2026-12-25T17:13:17+00:00"
   },
   "livebench": {
     "status": "ok",

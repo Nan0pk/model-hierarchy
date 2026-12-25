@@ -12,9 +12,11 @@ boards:
     kind: artificial_analysis
     url: https://artificialanalysis.ai/leaderboards/models
     methodology_url: https://artificialanalysis.ai/methodology/intelligence-benchmarking
-    # The v5.1 suite replaces CritPt v2. Keep prior observations archived.
-    version: "Intelligence Index v5.1"
+    # v5.1.1 is a patch of the same nine evaluations: the source changelog lists a newer
+    # Terminal-Bench agent version and a FrontierPhysics grading change. Keep prior observations archived.
+    version: "Intelligence Index v5.1.1"
     previous_versions:
+      - "Intelligence Index v5.1"
       - "Intelligence Index v5.0.2"
       - "Intelligence Index v5.0.1"
       - "Intelligence Index v5.0"
@@ -24,7 +26,7 @@ boards:
     min_rows: 40
     score_range: [0, 100]
     qualification: >-
-      Source-native Intelligence Index v5.1 (nine evaluations including FrontierPhysics
+      Source-native Intelligence Index v5.1.1 (nine evaluations including FrontierPhysics
       and Terminal-Bench-Science), not a Model Atlas aggregate. Reasoning effort and fallback settings are
       distinct entries, including configurations collapsed under release groups on the
       source page. Public table scores are rounded integers; equal displayed scores share
@@ -39,7 +41,7 @@ boards:
   arena_text:
     label: Arena
     subtitle: Human preference
-    # Quarantine only the reviewed conflicting pair with a visible warning.
+    # Quarantine only the reviewed conflicting pairs, with a visible warning.
     kind: arena_hf
     url: https://arena.ai/leaderboard/text
     data_url: https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
