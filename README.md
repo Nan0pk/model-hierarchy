@@ -107,7 +107,7 @@ Source-native rankings. **Scores from different boards are not interchangeable.*
 
 ### Artificial Analysis — Intelligence Index v5.1.1
 
-[Source](https://artificialanalysis.ai/leaderboards/models) · 100 scored entries · published: not supplied · observed: 2026-12-27 · **available**
+[Source](https://artificialanalysis.ai/leaderboards/models) · 100 scored entries · published: not supplied · observed: 2026-12-28 · **available**
 
 | Rank | Model / configuration | Score |
 |---|---|---|
@@ -292,12 +292,12 @@ Commercial coding subscriptions joined to verified Model Atlas and Terminal-Benc
 |---|---|---:|---:|---:|---:|---:|---|---|
 | `muse-spark-1.3-contributor` | Muse Spark 1.3 Contributor | $60 / $120 | ~45,300 | **55.7** (#12) | 14.8% | – | `T2` | both (privacy_opt_in) |
 | `kimi-k3.1-pro` | Kimi K3.1 Pro | $60 / $120 | ~588 | **55.6** (#13) | 59.7% | $4.55 | `T4` | specialist (eligible) |
-| `qwen4-max` | Qwen4 Max | $15 / $60 | ~463 | **54.4** (#17) | 45.2% | $3.65 | `T4` | specialist (eligible) |
+| `qwen4-max` | Qwen4 Max | $15 / $60 | ~463 | **54.4** (#17) | 45.2% | $2.38 | `T4` | specialist (eligible) |
 | `minimax-m4` | MiniMax M4 | $15 / $60 | ~790 | **50.9** (#19) | – | $1.50 | `T4` | specialist (eligible) |
 | `mimo-v2.6-pro` | MiMo-V2.6-Pro | $15 / $60 | ~3,260 | **35.1** (#22) | 27.0% | $0.32 | `T3` | both (eligible) |
-| `glm-5.4` | GLM-5.4 | $15 / $60 | ~198 | **32.4** (#23) | 44.2% | $5.00 | `T4` | specialist (eligible) |
+| `glm-5.4` | GLM-5.4 | $15 / $60 | ~198 | **32.4** (#23) | 44.2% | $8.84 | `T4` | specialist (eligible) |
 | `grok-4.7` | Grok 4.7 | $15 / $60 | ~169 | **29.7** (#24) | 38.8% | $13.13 | `T3` | specialist (eligible) |
-| `glm-5.3-flash` | GLM-5.3-Flash | $60 / $180 | ~6,320 | **27.4** (#25) | 37.0% | $0.81 | `T1` | routine (eligible) |
+| `glm-5.3-flash` | GLM-5.3-Flash | $60 / $180 | ~6,320 | **27.4** (#25) | 37.0% | $1.26 | `T1` | routine (eligible) |
 | `claude-haiku-5-5` | Claude Haiku 5.5 | $15 / $60 | ~3,850 | **26.2** (#26) | 40.0% | $0.84 | `T3` | both (eligible) |
 | `gpt-6-luna` | GPT-6 Luna | $15 / $60 | ~4,230 | **11.0** (#31) | 15.2% | $0.14 | `T2` | routine (eligible) |
 | `gemini-4-argon` | Gemini 4 Argon | $15 / $60 | ~142 | – | 55.5% | – | `T5` | specialist (eligible) |
