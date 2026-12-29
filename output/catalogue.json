@@ -256,6 +256,12 @@
       "artificial_analysis"
     ]
   },
+  "kimi k3.2 flash (xhigh)": {
+    "model": "Kimi K3.2 Flash (Xhigh)",
+    "boards": [
+      "artificial_analysis"
+    ]
+  },
   "ling 3.3 flash": {
     "model": "Ling 3.3 Flash",
     "boards": [
@@ -290,6 +296,12 @@
   },
   "gemini 4 neon (low)": {
     "model": "Gemini 4 Neon (Low)",
+    "boards": [
+      "artificial_analysis"
+    ]
+  },
+  "kimi k3.2 flash (high)": {
+    "model": "Kimi K3.2 Flash (High)",
     "boards": [
       "artificial_analysis"
     ]
@@ -382,6 +394,12 @@
       "artificial_analysis"
     ]
   },
+  "deepseek v4.1 flash 1214 (low)": {
+    "model": "DeepSeek V4.1 Flash 1214 (Low)",
+    "boards": [
+      "artificial_analysis"
+    ]
+  },
   "claude haiku 5.5 (max)": {
     "model": "Claude Haiku 5.5 (Max)",
     "boards": [
@@ -421,6 +439,12 @@
       "artificial_analysis"
     ]
   },
+  "kimi k3.2 flash (medium)": {
+    "model": "Kimi K3.2 Flash (Medium)",
+    "boards": [
+      "artificial_analysis"
+    ]
+  },
   "tencent hy4": {
     "model": "Tencent Hy4",
     "boards": [
@@ -435,12 +459,6 @@
   },
   "muse glimmer 1.5 (xhigh)": {
     "model": "Muse Glimmer 1.5 (Xhigh)",
-    "boards": [
-      "artificial_analysis"
-    ]
-  },
-  "ling 3.2 flash": {
-    "model": "Ling 3.2 Flash",
     "boards": [
       "artificial_analysis"
     ]
@@ -471,6 +489,12 @@
       "livebench"
     ]
   },
+  "kimi k3.2 flash (low)": {
+    "model": "Kimi K3.2 Flash (Low)",
+    "boards": [
+      "artificial_analysis"
+    ]
+  },
   "glm 5.4 (low)": {
     "model": "GLM-5.4 (Low)",
     "boards": [
@@ -497,6 +521,12 @@
     "boards": [
       "artificial_analysis",
       "terminal_bench"
+    ]
+  },
+  "deepseek v4.1 flash 1214 (non reasoning)": {
+    "model": "DeepSeek V4.1 Flash 1214 (Non-reasoning)",
+    "boards": [
+      "artificial_analysis"
     ]
   },
   "gpt 6.1 terra (low)": {
