@@ -1,23 +1,23 @@
 {
-  "generated_at": "2026-12-29",
+  "generated_at": "2026-12-30",
   "qualification": "Atlas averages within-board percentiles from at least two current model evaluators. Each board ranks only the entries that appear on two or more evaluators, so padding a board with single-board entries cannot inflate them; single-evaluator entries are placed against that field. Shared fields differ in strength, so each board gets a fitted offset (a percentile on a stronger field is worth more); a model scored by every evaluator keeps its plain average. A dash in Atlas score means only one evaluator contributed. AA $/task is the reported cost per task, summarized by the median of priced settings for a model. A rounded $0.00 can represent a small cost. Expand a row for configuration prices and LiveBench cost per successful task.",
   "models": {
     "label": "Atlas models",
     "n_ranked": 34,
     "field_offsets": {
-      "artificial_analysis": 3.4430818896353923,
-      "arena_text": -2.96078764013243,
-      "livebench": -0.48229424950296257
+      "artificial_analysis": 3.470414965928425,
+      "arena_text": -3.0903301491536785,
+      "livebench": -0.3800848167747467
     },
     "rows": [
       {
         "rank": 1,
         "model": "GPT-6.3 Astra",
-        "atlas_score": 94.9,
+        "atlas_score": 95,
         "evaluators": 3,
         "artificial_analysis_percentile": 95,
         "arena_text_percentile": 100,
-        "livebench_percentile": 89.7,
+        "livebench_percentile": 90,
         "cost_per_task": 2.39
       },
       {
@@ -27,17 +27,17 @@
         "evaluators": 3,
         "artificial_analysis_percentile": 88.3,
         "arena_text_percentile": 92.3,
-        "livebench_percentile": 96.6,
+        "livebench_percentile": 96.7,
         "cost_per_task": 3.97
       },
       {
         "rank": 3,
         "model": "Claude Fable 5.2",
-        "atlas_score": 90.9,
+        "atlas_score": 91,
         "evaluators": 3,
         "artificial_analysis_percentile": 95,
         "arena_text_percentile": 84.6,
-        "livebench_percentile": 93.1,
+        "livebench_percentile": 93.3,
         "cost_per_task": 11
       },
       {
@@ -53,161 +53,161 @@
       {
         "rank": 5,
         "model": "Gemini 4 Carbon",
-        "atlas_score": 86.3,
+        "atlas_score": 86.5,
         "evaluators": 3,
         "artificial_analysis_percentile": 83.3,
         "arena_text_percentile": 96.2,
-        "livebench_percentile": 79.3,
+        "livebench_percentile": 80,
         "cost_per_task": 8.05
       },
       {
         "rank": 6,
         "model": "Claude Opus 5.5",
-        "atlas_score": 83.5,
+        "atlas_score": 83.8,
         "evaluators": 2,
         "artificial_analysis_percentile": null,
         "arena_text_percentile": 80.8,
-        "livebench_percentile": 82.8,
+        "livebench_percentile": 83.3,
         "cost_per_task": null
       },
       {
         "rank": 7,
         "model": "Claude Sonnet 5.6",
-        "atlas_score": 78.7,
+        "atlas_score": 78.8,
         "evaluators": 3,
         "artificial_analysis_percentile": 88.3,
         "arena_text_percentile": 61.5,
-        "livebench_percentile": 86.2,
+        "livebench_percentile": 86.7,
         "cost_per_task": 1.42
       },
       {
         "rank": 8,
         "model": "Gemini Helium",
-        "atlas_score": 71.9,
+        "atlas_score": 72.1,
         "evaluators": 3,
         "artificial_analysis_percentile": 66.7,
         "arena_text_percentile": 73.1,
-        "livebench_percentile": 75.9,
+        "livebench_percentile": 76.7,
         "cost_per_task": 0.91
       },
       {
         "rank": 9,
         "model": "Gemini 4 Hydrogen",
-        "atlas_score": 68.8,
+        "atlas_score": 69.2,
         "evaluators": 3,
         "artificial_analysis_percentile": 73.3,
         "arena_text_percentile": 69.2,
-        "livebench_percentile": 63.8,
+        "livebench_percentile": 65,
         "cost_per_task": 1.57
       },
       {
         "rank": 10,
-        "model": "Muse Wonder",
-        "atlas_score": 64.5,
-        "evaluators": 3,
-        "artificial_analysis_percentile": 56.7,
-        "arena_text_percentile": 88.5,
-        "livebench_percentile": 48.3,
-        "cost_per_task": 6.98
-      },
-      {
-        "rank": 11,
         "model": "GPT-6.2 Sol",
-        "atlas_score": 63.6,
+        "atlas_score": 63.9,
         "evaluators": 3,
         "artificial_analysis_percentile": 80,
         "arena_text_percentile": 38.5,
-        "livebench_percentile": 72.4,
+        "livebench_percentile": 73.3,
         "cost_per_task": 0.65
+      },
+      {
+        "rank": 10,
+        "model": "Muse Wonder",
+        "atlas_score": 63.9,
+        "evaluators": 3,
+        "artificial_analysis_percentile": 56.7,
+        "arena_text_percentile": 88.5,
+        "livebench_percentile": 46.7,
+        "cost_per_task": 6.98
       },
       {
         "rank": 12,
         "model": "Kimi K3.1 Pro",
-        "atlas_score": 56.7,
+        "atlas_score": 56.3,
         "evaluators": 3,
         "artificial_analysis_percentile": 76.7,
         "arena_text_percentile": 53.8,
-        "livebench_percentile": 39.7,
+        "livebench_percentile": 38.3,
         "cost_per_task": 4.55
       },
       {
         "rank": 13,
-        "model": "Muse Spark 1.3",
-        "atlas_score": 55.7,
+        "model": "Claude Sonnet 5.5",
+        "atlas_score": 55.4,
         "evaluators": 2,
         "artificial_analysis_percentile": null,
-        "arena_text_percentile": 76.9,
-        "livebench_percentile": 31,
+        "arena_text_percentile": 42.3,
+        "livebench_percentile": 65,
         "cost_per_task": null
       },
       {
         "rank": 14,
-        "model": "Qwen4 Max",
+        "model": "Muse Spark 1.3",
         "atlas_score": 55.2,
         "evaluators": 2,
-        "artificial_analysis_percentile": 61.7,
-        "arena_text_percentile": null,
-        "livebench_percentile": 51.7,
-        "cost_per_task": 2.38
-      },
-      {
-        "rank": 15,
-        "model": "Claude Sonnet 5.5",
-        "atlas_score": 54.8,
-        "evaluators": 2,
         "artificial_analysis_percentile": null,
-        "arena_text_percentile": 42.3,
-        "livebench_percentile": 63.8,
+        "arena_text_percentile": 76.9,
+        "livebench_percentile": 30,
         "cost_per_task": null
       },
       {
-        "rank": 16,
+        "rank": 15,
         "model": "GPT-6.1 Terra",
-        "atlas_score": 53.9,
+        "atlas_score": 54.3,
         "evaluators": 3,
         "artificial_analysis_percentile": 46.7,
         "arena_text_percentile": 46.2,
-        "livebench_percentile": 69,
+        "livebench_percentile": 70,
         "cost_per_task": 0.29
       },
       {
+        "rank": 15,
+        "model": "Qwen4 Max",
+        "atlas_score": 54.3,
+        "evaluators": 2,
+        "artificial_analysis_percentile": 61.7,
+        "arena_text_percentile": null,
+        "livebench_percentile": 50,
+        "cost_per_task": 2.38
+      },
+      {
         "rank": 17,
-        "model": "MiniMax-M4",
-        "atlas_score": 52,
+        "model": "Kimi K3.2 Flash",
+        "atlas_score": 52.1,
         "evaluators": 3,
-        "artificial_analysis_percentile": 70,
-        "arena_text_percentile": 30.8,
-        "livebench_percentile": 55.2,
-        "cost_per_task": 1.495
+        "artificial_analysis_percentile": 61.7,
+        "arena_text_percentile": 34.6,
+        "livebench_percentile": 60,
+        "cost_per_task": 0.8
       },
       {
         "rank": 18,
-        "model": "DeepSeek V4.1 Flash 1214",
-        "atlas_score": 51.2,
-        "evaluators": 2,
-        "artificial_analysis_percentile": 46.7,
-        "arena_text_percentile": null,
-        "livebench_percentile": 58.6,
-        "cost_per_task": 0.955
+        "model": "MiniMax-M4",
+        "atlas_score": 51.4,
+        "evaluators": 3,
+        "artificial_analysis_percentile": 70,
+        "arena_text_percentile": 30.8,
+        "livebench_percentile": 53.3,
+        "cost_per_task": 1.495
       },
       {
         "rank": 19,
-        "model": "Kimi K3.2 Flash",
-        "atlas_score": 47.9,
+        "model": "DeepSeek V4.1 Flash 1214",
+        "atlas_score": 50.1,
         "evaluators": 2,
-        "artificial_analysis_percentile": 61.7,
-        "arena_text_percentile": 34.6,
-        "livebench_percentile": null,
-        "cost_per_task": 0.8
+        "artificial_analysis_percentile": 46.7,
+        "arena_text_percentile": null,
+        "livebench_percentile": 56.7,
+        "cost_per_task": 0.955
       },
       {
         "rank": 20,
         "model": "Muse Ember 1.1",
-        "atlas_score": 41.7,
+        "atlas_score": 41,
         "evaluators": 2,
         "artificial_analysis_percentile": 46.7,
         "arena_text_percentile": null,
-        "livebench_percentile": 39.7,
+        "livebench_percentile": 38.3,
         "cost_per_task": 0.08
       },
       {
@@ -223,51 +223,51 @@
       {
         "rank": 22,
         "model": "MiMo-V2.6-Pro",
-        "atlas_score": 35.1,
+        "atlas_score": 34.8,
         "evaluators": 3,
         "artificial_analysis_percentile": 23.3,
         "arena_text_percentile": 57.7,
-        "livebench_percentile": 24.1,
+        "livebench_percentile": 23.3,
         "cost_per_task": 0.32
       },
       {
         "rank": 23,
         "model": "GLM-5.4",
-        "atlas_score": 32.4,
+        "atlas_score": 31.8,
         "evaluators": 2,
         "artificial_analysis_percentile": 33.3,
         "arena_text_percentile": null,
-        "livebench_percentile": 34.5,
+        "livebench_percentile": 33.3,
         "cost_per_task": 8.835
       },
       {
         "rank": 24,
         "model": "Grok 4.7",
-        "atlas_score": 29.7,
+        "atlas_score": 29.4,
         "evaluators": 3,
         "artificial_analysis_percentile": 38.3,
         "arena_text_percentile": 23.1,
-        "livebench_percentile": 27.6,
+        "livebench_percentile": 26.7,
         "cost_per_task": 13.13
       },
       {
         "rank": 25,
         "model": "GLM-5.3-Flash",
-        "atlas_score": 27.4,
+        "atlas_score": 27.2,
         "evaluators": 3,
         "artificial_analysis_percentile": 18.3,
         "arena_text_percentile": 50,
-        "livebench_percentile": 13.8,
+        "livebench_percentile": 13.3,
         "cost_per_task": 1.26
       },
       {
         "rank": 26,
         "model": "Claude Haiku 5.5",
-        "atlas_score": 26.2,
+        "atlas_score": 25.7,
         "evaluators": 3,
         "artificial_analysis_percentile": 18.3,
         "arena_text_percentile": 15.4,
-        "livebench_percentile": 44.8,
+        "livebench_percentile": 43.3,
         "cost_per_task": 0.84
       },
       {
@@ -283,21 +283,21 @@
       {
         "rank": 28,
         "model": "Muse Glimmer 1.5",
-        "atlas_score": 22.1,
+        "atlas_score": 21.8,
         "evaluators": 2,
         "artificial_analysis_percentile": 30,
         "arena_text_percentile": null,
-        "livebench_percentile": 17.2,
+        "livebench_percentile": 16.7,
         "cost_per_task": 2.77
       },
       {
         "rank": 29,
         "model": "Inkling 2 Small",
-        "atlas_score": 17.1,
+        "atlas_score": 16.8,
         "evaluators": 3,
         "artificial_analysis_percentile": 26.7,
         "arena_text_percentile": 3.8,
-        "livebench_percentile": 20.7,
+        "livebench_percentile": 20,
         "cost_per_task": 1.39
       },
       {
@@ -313,21 +313,21 @@
       {
         "rank": 31,
         "model": "GPT-6 Luna",
-        "atlas_score": 11,
+        "atlas_score": 10.9,
         "evaluators": 3,
         "artificial_analysis_percentile": 3.3,
         "arena_text_percentile": 19.2,
-        "livebench_percentile": 10.3,
+        "livebench_percentile": 10,
         "cost_per_task": 0.135
       },
       {
         "rank": 32,
         "model": "Qwen4 35B A3B",
-        "atlas_score": 6.1,
+        "atlas_score": 6,
         "evaluators": 2,
         "artificial_analysis_percentile": 8.3,
         "arena_text_percentile": null,
-        "livebench_percentile": 6.9,
+        "livebench_percentile": 6.7,
         "cost_per_task": 0.245
       },
       {
@@ -337,7 +337,7 @@
         "evaluators": 3,
         "artificial_analysis_percentile": 8.3,
         "arena_text_percentile": 0,
-        "livebench_percentile": 3.4,
+        "livebench_percentile": 3.3,
         "cost_per_task": 0.72
       },
       {

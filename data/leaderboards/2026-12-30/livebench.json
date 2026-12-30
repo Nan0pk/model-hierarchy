@@ -2,7 +2,7 @@
   "board": "livebench",
   "version": "LiveBench 2.0",
   "source": "https://livebench.ai/",
-  "observed_at": "2026-12-23",
+  "observed_at": "2026-12-30",
   "published_at": "2026-12-16",
   "retrieval_method": "automatic_public_source",
   "scope": "Complete official LiveBench 2.0 release (20261216)",
@@ -327,6 +327,20 @@
       "design": 76.3,
       "open_weights": true,
       "cost_per_success": 1.128,
+      "provider": "Moonshot AI"
+    },
+    {
+      "model": "Kimi K3.2 Flash",
+      "score": 70.3,
+      "agentic": 38.7,
+      "reasoning": 90.1,
+      "coding": 71.8,
+      "browser_use": 72.1,
+      "data_analysis": 80.2,
+      "research": 92.6,
+      "design": 75.2,
+      "open_weights": true,
+      "cost_per_success": 0.256,
       "provider": "Moonshot AI"
     },
     {

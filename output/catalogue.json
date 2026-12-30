@@ -3246,6 +3246,12 @@
       "livebench"
     ]
   },
+  "kimi k3.2 flash": {
+    "model": "Kimi K3.2 Flash",
+    "boards": [
+      "livebench"
+    ]
+  },
   "deepseek v4.1 flash 1214": {
     "model": "DeepSeek V4.1 Flash 1214",
     "boards": [

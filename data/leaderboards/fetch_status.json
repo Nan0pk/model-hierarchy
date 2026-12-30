@@ -2,21 +2,21 @@
   "artificial_analysis": {
     "status": "ok",
     "rows": 105,
-    "attempted_at": "2026-12-29T14:18:36+00:00"
+    "attempted_at": "2026-12-30T13:28:31+00:00"
   },
   "arena_text": {
     "status": "failed",
     "error": "Arena duplicate model row: Qwen3.8-27B",
-    "attempted_at": "2026-12-29T14:18:36+00:00"
+    "attempted_at": "2026-12-30T13:28:32+00:00"
   },
   "livebench": {
     "status": "ok",
-    "rows": 37,
-    "attempted_at": "2026-12-29T14:18:37+00:00"
+    "rows": 38,
+    "attempted_at": "2026-12-30T13:28:32+00:00"
   },
   "terminal_bench": {
     "status": "ok",
     "rows": 76,
-    "attempted_at": "2026-12-29T14:18:39+00:00"
+    "attempted_at": "2026-12-30T13:28:33+00:00"
   }
 }
