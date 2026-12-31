@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30",
+  "generated_at": "2026-12-31",
   "qualification": "Atlas averages within-board percentiles from at least two current model evaluators. Each board ranks only the entries that appear on two or more evaluators, so padding a board with single-board entries cannot inflate them; single-evaluator entries are placed against that field. Shared fields differ in strength, so each board gets a fitted offset (a percentile on a stronger field is worth more); a model scored by every evaluator keeps its plain average. A dash in Atlas score means only one evaluator contributed. AA $/task is the reported cost per task, summarized by the median of priced settings for a model. A rounded $0.00 can represent a small cost. Expand a row for configuration prices and LiveBench cost per successful task.",
   "models": {
     "label": "Atlas models",
@@ -18,7 +18,7 @@
         "artificial_analysis_percentile": 95,
         "arena_text_percentile": 100,
         "livebench_percentile": 90,
-        "cost_per_task": 2.39
+        "cost_per_task": 2.4
       },
       {
         "rank": 2,
@@ -178,7 +178,7 @@
         "artificial_analysis_percentile": 61.7,
         "arena_text_percentile": 34.6,
         "livebench_percentile": 60,
-        "cost_per_task": 0.8
+        "cost_per_task": 0.55
       },
       {
         "rank": 18,
@@ -248,7 +248,7 @@
         "artificial_analysis_percentile": 38.3,
         "arena_text_percentile": 23.1,
         "livebench_percentile": 26.7,
-        "cost_per_task": 13.13
+        "cost_per_task": 11.6
       },
       {
         "rank": 25,
@@ -368,7 +368,7 @@
         "artificial_analysis_percentile": 94.4,
         "arena_text_percentile": 100,
         "livebench_percentile": null,
-        "cost_per_task": 8.71
+        "cost_per_task": 9.33
       },
       {
         "rank": 2,
@@ -388,7 +388,7 @@
         "artificial_analysis_percentile": 83.3,
         "arena_text_percentile": 88.2,
         "livebench_percentile": null,
-        "cost_per_task": 10.81
+        "cost_per_task": 10.79
       },
       {
         "rank": 4,
@@ -398,7 +398,7 @@
         "artificial_analysis_percentile": 69.4,
         "arena_text_percentile": 94.1,
         "livebench_percentile": null,
-        "cost_per_task": 8.75
+        "cost_per_task": 8.74
       },
       {
         "rank": 5,
@@ -418,7 +418,7 @@
         "artificial_analysis_percentile": 69.4,
         "arena_text_percentile": 70.6,
         "livebench_percentile": null,
-        "cost_per_task": 3.8
+        "cost_per_task": 3.78
       },
       {
         "rank": 7,
@@ -428,7 +428,7 @@
         "artificial_analysis_percentile": 55.6,
         "arena_text_percentile": 64.7,
         "livebench_percentile": null,
-        "cost_per_task": 3.74
+        "cost_per_task": 3.72
       },
       {
         "rank": 8,
@@ -488,7 +488,7 @@
         "artificial_analysis_percentile": 38.9,
         "arena_text_percentile": 29.4,
         "livebench_percentile": null,
-        "cost_per_task": 1.64
+        "cost_per_task": 1.13
       },
       {
         "rank": 14,
@@ -508,7 +508,7 @@
         "artificial_analysis_percentile": 13.9,
         "arena_text_percentile": 17.6,
         "livebench_percentile": null,
-        "cost_per_task": 16.07
+        "cost_per_task": 14.48
       },
       {
         "rank": 16,

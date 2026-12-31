@@ -107,7 +107,7 @@ Source-native rankings. **Scores from different boards are not interchangeable.*
 
 ### Artificial Analysis — Intelligence Index v5.1.1
 
-[Source](https://artificialanalysis.ai/leaderboards/models) · 105 scored entries · published: not supplied · observed: 2026-12-30 · **available**
+[Source](https://artificialanalysis.ai/leaderboards/models) · 106 scored entries · published: not supplied · observed: 2026-12-31 · **available**
 
 | Rank | Model / configuration | Score |
 |---|---|---|
@@ -298,7 +298,7 @@ Commercial coding subscriptions joined to verified Model Atlas and Terminal-Benc
 | `minimax-m4` | MiniMax M4 | $15 / $60 | ~790 | **51.4** (#18) | – | $1.50 | `T4` | specialist (eligible) |
 | `mimo-v2.6-pro` | MiMo-V2.6-Pro | $15 / $60 | ~3,260 | **34.8** (#22) | 27.0% | $0.32 | `T3` | both (eligible) |
 | `glm-5.4` | GLM-5.4 | $15 / $60 | ~198 | **31.8** (#23) | 44.2% | $8.84 | `T4` | specialist (eligible) |
-| `grok-4.7` | Grok 4.7 | $15 / $60 | ~169 | **29.4** (#24) | 38.8% | $13.13 | `T3` | specialist (eligible) |
+| `grok-4.7` | Grok 4.7 | $15 / $60 | ~169 | **29.4** (#24) | 38.8% | $11.60 | `T3` | specialist (eligible) |
 | `glm-5.3-flash` | GLM-5.3-Flash | $60 / $180 | ~6,320 | **27.2** (#25) | 37.0% | $1.26 | `T1` | routine (eligible) |
 | `claude-haiku-5-5` | Claude Haiku 5.5 | $15 / $60 | ~3,850 | **25.7** (#26) | 40.0% | $0.84 | `T3` | both (eligible) |
 | `gpt-6-luna` | GPT-6 Luna | $15 / $60 | ~4,230 | **10.9** (#31) | 15.2% | $0.14 | `T2` | routine (eligible) |

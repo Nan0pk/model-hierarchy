@@ -445,6 +445,12 @@
       "artificial_analysis"
     ]
   },
+  "xing4.1 flash": {
+    "model": "Xing4.1-flash",
+    "boards": [
+      "artificial_analysis"
+    ]
+  },
   "tencent hy4": {
     "model": "Tencent Hy4",
     "boards": [
