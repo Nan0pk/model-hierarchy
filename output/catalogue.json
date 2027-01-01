@@ -37,6 +37,18 @@
       "artificial_analysis"
     ]
   },
+  "grok 5 (high)": {
+    "model": "Grok 5 (High)",
+    "boards": [
+      "artificial_analysis"
+    ]
+  },
+  "grok 5 (max)": {
+    "model": "Grok 5 (Max)",
+    "boards": [
+      "artificial_analysis"
+    ]
+  },
   "claude fable 5.2 (xhigh, default fallback)": {
     "model": "Claude Fable 5.2 (Xhigh, Default Fallback)",
     "boards": [
@@ -95,6 +107,12 @@
   },
   "gemini 4 neon (high)": {
     "model": "Gemini 4 Neon (High)",
+    "boards": [
+      "artificial_analysis"
+    ]
+  },
+  "grok 5 (medium)": {
+    "model": "Grok 5 (Medium)",
     "boards": [
       "artificial_analysis"
     ]
@@ -198,6 +216,12 @@
   },
   "gpt 6.2 sol (medium)": {
     "model": "GPT-6.2 Sol (Medium)",
+    "boards": [
+      "artificial_analysis"
+    ]
+  },
+  "grok 5 (low)": {
+    "model": "Grok 5 (Low)",
     "boards": [
       "artificial_analysis"
     ]
@@ -412,20 +436,6 @@
       "artificial_analysis"
     ]
   },
-  "grok 4.7 (high)": {
-    "model": "Grok 4.7 (High)",
-    "boards": [
-      "artificial_analysis"
-    ]
-  },
-  "grok 4.7 (xhigh)": {
-    "model": "Grok 4.7 (Xhigh)",
-    "boards": [
-      "artificial_analysis",
-      "arena_text",
-      "terminal_bench"
-    ]
-  },
   "mistral 5 nano (max)": {
     "model": "Mistral 5 Nano (Max)",
     "boards": [
@@ -446,7 +456,7 @@
     ]
   },
   "xing4.1 flash": {
-    "model": "Xing4.1-flash",
+    "model": "Xing4.1-Flash",
     "boards": [
       "artificial_analysis"
     ]
@@ -477,12 +487,6 @@
   },
   "gpt 6.1 terra (non reasoning)": {
     "model": "GPT-6.1 Terra (Non-reasoning)",
-    "boards": [
-      "artificial_analysis"
-    ]
-  },
-  "grok 4.7 (low)": {
-    "model": "Grok 4.7 (Low)",
     "boards": [
       "artificial_analysis"
     ]
@@ -1234,6 +1238,13 @@
     "model": "Qwen3.6-Plus",
     "boards": [
       "arena_text"
+    ]
+  },
+  "grok 4.7 (xhigh)": {
+    "model": "Grok 4.7 (xHigh)",
+    "boards": [
+      "arena_text",
+      "terminal_bench"
     ]
   },
   "chatgpt 4o latest (20250326)": {

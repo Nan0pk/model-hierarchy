@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "methodology_version": "2.1.3",
-  "generated_at": "2026-12-31T13:43:16+00:00",
+  "generated_at": "2027-01-01T14:15:47+00:00",
   "default_board": "artificial_analysis",
   "config_hash": "9ccbfb3b0806c80c",
   "freshness": {
@@ -62,7 +62,7 @@
           "provider": "Anthropic",
           "context": "1M",
           "cost_per_task": 11.54,
-          "output_tps": 123.0,
+          "output_tps": 122.0,
           "open_weights": false,
           "id": "claude opus 5.6 (max, default fallback)|",
           "rank": 1
@@ -73,7 +73,7 @@
           "provider": "Anthropic",
           "context": "1M",
           "cost_per_task": 32.67,
-          "output_tps": 107.0,
+          "output_tps": 108.0,
           "open_weights": false,
           "id": "claude fable 5.2 (max, default fallback)|",
           "rank": 2
@@ -84,7 +84,7 @@
           "provider": "Anthropic",
           "context": "1M",
           "cost_per_task": 3.48,
-          "output_tps": 118.0,
+          "output_tps": 117.0,
           "open_weights": false,
           "id": "claude opus 5.6 (xhigh, default fallback)|",
           "rank": 2
@@ -95,7 +95,7 @@
           "provider": "Anthropic",
           "context": "1M",
           "cost_per_task": 2.2,
-          "output_tps": 119.0,
+          "output_tps": 117.0,
           "open_weights": false,
           "id": "claude opus 5.6 (high, default fallback)|",
           "rank": 4
@@ -106,7 +106,7 @@
           "provider": "OpenAI",
           "context": "1M",
           "cost_per_task": 9.33,
-          "output_tps": 49.0,
+          "output_tps": 46.0,
           "open_weights": false,
           "id": "gpt 6.3 astra (max)|",
           "rank": 4
@@ -117,10 +117,32 @@
           "provider": "OpenAI",
           "context": "1M",
           "cost_per_task": 32.18,
-          "output_tps": 51.0,
+          "output_tps": 47.0,
           "open_weights": false,
           "id": "gpt 6.3 astra (persistent)|",
           "rank": 4
+        },
+        {
+          "model": "Grok 5 (High)",
+          "score": 60.0,
+          "provider": "SpaceX",
+          "context": "500k",
+          "cost_per_task": 2.98,
+          "output_tps": 151.0,
+          "open_weights": false,
+          "id": "grok 5 (high)|",
+          "rank": 7
+        },
+        {
+          "model": "Grok 5 (Max)",
+          "score": 60.0,
+          "provider": "SpaceX",
+          "context": "500k",
+          "cost_per_task": 6.97,
+          "output_tps": 120.0,
+          "open_weights": false,
+          "id": "grok 5 (max)|",
+          "rank": 7
         },
         {
           "model": "Claude Fable 5.2 (Xhigh, Default Fallback)",
@@ -131,7 +153,7 @@
           "output_tps": 108.0,
           "open_weights": false,
           "id": "claude fable 5.2 (xhigh, default fallback)|",
-          "rank": 7
+          "rank": 9
         },
         {
           "model": "Claude Opus 5.6 (Low, Default Fallback)",
@@ -139,10 +161,10 @@
           "provider": "Anthropic",
           "context": "1M",
           "cost_per_task": 1.44,
-          "output_tps": 119.0,
+          "output_tps": 116.0,
           "open_weights": false,
           "id": "claude opus 5.6 (low, default fallback)|",
-          "rank": 7
+          "rank": 9
         },
         {
           "model": "Claude Opus 5.6 (Medium, Default Fallback)",
@@ -150,10 +172,10 @@
           "provider": "Anthropic",
           "context": "1M",
           "cost_per_task": 1.62,
-          "output_tps": 120.0,
+          "output_tps": 116.0,
           "open_weights": false,
           "id": "claude opus 5.6 (medium, default fallback)|",
-          "rank": 7
+          "rank": 9
         },
         {
           "model": "Claude Sonnet 5.6 (Max, Default Fallback)",
@@ -161,10 +183,10 @@
           "provider": "Anthropic",
           "context": "1M",
           "cost_per_task": 7.96,
-          "output_tps": 166.0,
+          "output_tps": 165.0,
           "open_weights": false,
           "id": "claude sonnet 5.6 (max, default fallback)|",
-          "rank": 7
+          "rank": 9
         },
         {
           "model": "GPT-6.3 Astra (Xhigh)",
@@ -172,10 +194,10 @@
           "provider": "OpenAI",
           "context": "1M",
           "cost_per_task": 3.39,
-          "output_tps": 51.0,
+          "output_tps": 48.0,
           "open_weights": false,
           "id": "gpt 6.3 astra (xhigh)|",
-          "rank": 7
+          "rank": 9
         },
         {
           "model": "Gemini 4 Neon (Xhigh)",
@@ -183,10 +205,10 @@
           "provider": "Google",
           "context": "1M",
           "cost_per_task": 10.79,
-          "output_tps": 103.0,
+          "output_tps": 115.0,
           "open_weights": false,
           "id": "gemini 4 neon (xhigh)|",
-          "rank": 7
+          "rank": 9
         },
         {
           "model": "Claude Fable 5.2 (High, Default Fallback)",
@@ -194,10 +216,10 @@
           "provider": "Anthropic",
           "context": "1M",
           "cost_per_task": 11.0,
-          "output_tps": 108.0,
+          "output_tps": 107.0,
           "open_weights": false,
           "id": "claude fable 5.2 (high, default fallback)|",
-          "rank": 13
+          "rank": 15
         },
         {
           "model": "GPT-6.3 Astra (High)",
@@ -205,10 +227,10 @@
           "provider": "OpenAI",
           "context": "1M",
           "cost_per_task": 2.4,
-          "output_tps": 53.0,
+          "output_tps": 50.0,
           "open_weights": false,
           "id": "gpt 6.3 astra (high)|",
-          "rank": 13
+          "rank": 15
         },
         {
           "model": "Claude Sonnet 5.6 (Xhigh, Default Fallback)",
@@ -216,10 +238,10 @@
           "provider": "Anthropic",
           "context": "1M",
           "cost_per_task": 2.84,
-          "output_tps": 159.0,
+          "output_tps": 158.0,
           "open_weights": false,
           "id": "claude sonnet 5.6 (xhigh, default fallback)|",
-          "rank": 15
+          "rank": 17
         },
         {
           "model": "Gemini 4 Neon (High)",
@@ -227,10 +249,21 @@
           "provider": "Google",
           "context": "1M",
           "cost_per_task": 4.36,
-          "output_tps": 116.0,
+          "output_tps": 118.0,
           "open_weights": false,
           "id": "gemini 4 neon (high)|",
-          "rank": 15
+          "rank": 17
+        },
+        {
+          "model": "Grok 5 (Medium)",
+          "score": 57.0,
+          "provider": "SpaceX",
+          "context": "500k",
+          "cost_per_task": 1.76,
+          "output_tps": 153.0,
+          "open_weights": false,
+          "id": "grok 5 (medium)|",
+          "rank": 17
         },
         {
           "model": "Gemini 4 Carbon (High)",
@@ -238,10 +271,10 @@
           "provider": "Google",
           "context": "1M",
           "cost_per_task": 8.74,
-          "output_tps": 70.0,
+          "output_tps": 77.0,
           "open_weights": false,
           "id": "gemini 4 carbon (high)|",
-          "rank": 17
+          "rank": 20
         },
         {
           "model": "Gemini Helium (Xhigh)",
@@ -249,10 +282,10 @@
           "provider": "Google",
           "context": "1M",
           "cost_per_task": 3.78,
-          "output_tps": 220.0,
+          "output_tps": 226.0,
           "open_weights": false,
           "id": "gemini helium (xhigh)|",
-          "rank": 17
+          "rank": 20
         },
         {
           "model": "Claude Fable 5.2 (Medium, Default Fallback)",
@@ -260,10 +293,10 @@
           "provider": "Anthropic",
           "context": "1M",
           "cost_per_task": 4.57,
-          "output_tps": 107.0,
+          "output_tps": 105.0,
           "open_weights": false,
           "id": "claude fable 5.2 (medium, default fallback)|",
-          "rank": 19
+          "rank": 22
         },
         {
           "model": "Claude Sonnet 5.6 (High, Default Fallback)",
@@ -271,10 +304,10 @@
           "provider": "Anthropic",
           "context": "1M",
           "cost_per_task": 1.42,
-          "output_tps": 157.0,
+          "output_tps": 155.0,
           "open_weights": false,
           "id": "claude sonnet 5.6 (high, default fallback)|",
-          "rank": 19
+          "rank": 22
         },
         {
           "model": "GPT-6.2 Sol (Max)",
@@ -282,10 +315,10 @@
           "provider": "OpenAI",
           "context": "1M",
           "cost_per_task": 1.14,
-          "output_tps": 81.0,
+          "output_tps": 79.0,
           "open_weights": false,
           "id": "gpt 6.2 sol (max)|",
-          "rank": 19
+          "rank": 22
         },
         {
           "model": "GPT-6.3 Astra (Medium)",
@@ -293,10 +326,10 @@
           "provider": "OpenAI",
           "context": "1M",
           "cost_per_task": 1.2,
-          "output_tps": 56.0,
+          "output_tps": 50.0,
           "open_weights": false,
           "id": "gpt 6.3 astra (medium)|",
-          "rank": 19
+          "rank": 22
         },
         {
           "model": "Gemini 4 Carbon (Medium)",
@@ -304,10 +337,10 @@
           "provider": "Google",
           "context": "1M",
           "cost_per_task": 7.44,
-          "output_tps": 67.0,
+          "output_tps": 72.0,
           "open_weights": false,
           "id": "gemini 4 carbon (medium)|",
-          "rank": 23
+          "rank": 26
         },
         {
           "model": "GPT-6.2 Sol (Xhigh)",
@@ -315,10 +348,10 @@
           "provider": "OpenAI",
           "context": "1M",
           "cost_per_task": 0.73,
-          "output_tps": 78.0,
+          "output_tps": 77.0,
           "open_weights": false,
           "id": "gpt 6.2 sol (xhigh)|",
-          "rank": 24
+          "rank": 27
         },
         {
           "model": "Claude Fable 5.2 (Low, Default Fallback)",
@@ -326,10 +359,10 @@
           "provider": "Anthropic",
           "context": "1M",
           "cost_per_task": 3.74,
-          "output_tps": 105.0,
+          "output_tps": 104.0,
           "open_weights": false,
           "id": "claude fable 5.2 (low, default fallback)|",
-          "rank": 25
+          "rank": 28
         },
         {
           "model": "GPT-6.2 Sol (High)",
@@ -337,10 +370,10 @@
           "provider": "OpenAI",
           "context": "1M",
           "cost_per_task": 0.65,
-          "output_tps": 77.0,
+          "output_tps": 76.0,
           "open_weights": false,
           "id": "gpt 6.2 sol (high)|",
-          "rank": 25
+          "rank": 28
         },
         {
           "model": "Gemini 4 Hydrogen (Xhigh)",
@@ -348,10 +381,10 @@
           "provider": "Google",
           "context": "1M",
           "cost_per_task": 3.72,
-          "output_tps": 188.0,
+          "output_tps": 196.0,
           "open_weights": false,
           "id": "gemini 4 hydrogen (xhigh)|",
-          "rank": 25
+          "rank": 28
         },
         {
           "model": "Gemini 4 Neon (Medium)",
@@ -359,10 +392,10 @@
           "provider": "Google",
           "context": "1M",
           "cost_per_task": 3.58,
-          "output_tps": 124.0,
+          "output_tps": 120.0,
           "open_weights": false,
           "id": "gemini 4 neon (medium)|",
-          "rank": 25
+          "rank": 28
         },
         {
           "model": "Gemini 4 Carbon (Low)",
@@ -370,10 +403,10 @@
           "provider": "Google",
           "context": "1M",
           "cost_per_task": 8.05,
-          "output_tps": 69.0,
+          "output_tps": 67.0,
           "open_weights": false,
           "id": "gemini 4 carbon (low)|",
-          "rank": 29
+          "rank": 32
         },
         {
           "model": "Gemini Helium (High)",
@@ -381,10 +414,10 @@
           "provider": "Google",
           "context": "1M",
           "cost_per_task": 2.25,
-          "output_tps": 206.0,
+          "output_tps": 211.0,
           "open_weights": false,
           "id": "gemini helium (high)|",
-          "rank": 29
+          "rank": 32
         },
         {
           "model": "Claude Sonnet 5.6 (Medium, Default Fallback)",
@@ -392,10 +425,10 @@
           "provider": "Anthropic",
           "context": "1M",
           "cost_per_task": 0.74,
-          "output_tps": 156.0,
+          "output_tps": 153.0,
           "open_weights": false,
           "id": "claude sonnet 5.6 (medium, default fallback)|",
-          "rank": 31
+          "rank": 34
         },
         {
           "model": "GPT-6.2 Sol (Medium)",
@@ -403,10 +436,21 @@
           "provider": "OpenAI",
           "context": "1M",
           "cost_per_task": 0.47,
-          "output_tps": 77.0,
+          "output_tps": 72.0,
           "open_weights": false,
           "id": "gpt 6.2 sol (medium)|",
-          "rank": 32
+          "rank": 35
+        },
+        {
+          "model": "Grok 5 (Low)",
+          "score": 48.0,
+          "provider": "SpaceX",
+          "context": "500k",
+          "cost_per_task": 0.47,
+          "output_tps": 149.0,
+          "open_weights": false,
+          "id": "grok 5 (low)|",
+          "rank": 35
         },
         {
           "model": "GPT-6.1 Terra (Max)",
@@ -414,10 +458,10 @@
           "provider": "OpenAI",
           "context": "1M",
           "cost_per_task": 1.08,
-          "output_tps": 73.0,
+          "output_tps": 71.0,
           "open_weights": false,
           "id": "gpt 6.1 terra (max)|",
-          "rank": 33
+          "rank": 37
         },
         {
           "model": "Gemini 4 Hydrogen (High)",
@@ -425,10 +469,10 @@
           "provider": "Google",
           "context": "1M",
           "cost_per_task": 2.19,
-          "output_tps": 191.0,
+          "output_tps": 196.0,
           "open_weights": false,
           "id": "gemini 4 hydrogen (high)|",
-          "rank": 33
+          "rank": 37
         },
         {
           "model": "Claude Sonnet 5.6 (Low, Default Fallback)",
@@ -436,10 +480,10 @@
           "provider": "Anthropic",
           "context": "1M",
           "cost_per_task": 0.56,
-          "output_tps": 153.0,
+          "output_tps": 149.0,
           "open_weights": false,
           "id": "claude sonnet 5.6 (low, default fallback)|",
-          "rank": 35
+          "rank": 39
         },
         {
           "model": "Muse Wonder Full (Max)",
@@ -450,7 +494,7 @@
           "output_tps": null,
           "open_weights": false,
           "id": "muse wonder full (max)|",
-          "rank": 35
+          "rank": 39
         },
         {
           "model": "Kimi K3.2 Flash (Max)",
@@ -458,10 +502,10 @@
           "provider": "Kimi",
           "context": "1M",
           "cost_per_task": 1.13,
-          "output_tps": 149.0,
+          "output_tps": 151.0,
           "open_weights": false,
           "id": "kimi k3.2 flash (max)|",
-          "rank": 37
+          "rank": 41
         },
         {
           "model": "Kimi K3.1 Pro (Max)",
@@ -469,10 +513,10 @@
           "provider": "Kimi",
           "context": "1M",
           "cost_per_task": 4.55,
-          "output_tps": 36.0,
+          "output_tps": 37.0,
           "open_weights": true,
           "id": "kimi k3.1 pro (max)|",
-          "rank": 38
+          "rank": 42
         },
         {
           "model": "MiniMax-M4 (Max)",
@@ -480,10 +524,10 @@
           "provider": "MiniMax",
           "context": "1M",
           "cost_per_task": 1.8,
-          "output_tps": 79.0,
+          "output_tps": 78.0,
           "open_weights": false,
           "id": "minimax m4 (max)|",
-          "rank": 38
+          "rank": 42
         },
         {
           "model": "GPT-6.1 Terra (Xhigh)",
@@ -491,10 +535,10 @@
           "provider": "OpenAI",
           "context": "1M",
           "cost_per_task": 0.46,
-          "output_tps": 69.0,
+          "output_tps": 67.0,
           "open_weights": false,
           "id": "gpt 6.1 terra (xhigh)|",
-          "rank": 40
+          "rank": 44
         },
         {
           "model": "Kimi K3.2 Flash (Xhigh)",
@@ -502,10 +546,10 @@
           "provider": "Kimi",
           "context": "1M",
           "cost_per_task": 0.67,
-          "output_tps": 157.0,
+          "output_tps": 156.0,
           "open_weights": false,
           "id": "kimi k3.2 flash (xhigh)|",
-          "rank": 40
+          "rank": 44
         },
         {
           "model": "Ling 3.3 Flash",
@@ -513,10 +557,10 @@
           "provider": "InclusionAI",
           "context": "1M",
           "cost_per_task": 4.58,
-          "output_tps": 200.0,
+          "output_tps": 198.0,
           "open_weights": true,
           "id": "ling 3.3 flash|",
-          "rank": 40
+          "rank": 44
         },
         {
           "model": "DeepSeek V4.1 Flash 1214 (Max)",
@@ -527,7 +571,7 @@
           "output_tps": 224.0,
           "open_weights": true,
           "id": "deepseek v4.1 flash 1214 (max)|",
-          "rank": 43
+          "rank": 47
         },
         {
           "model": "Gemini Helium (Medium)",
@@ -535,10 +579,10 @@
           "provider": "Google",
           "context": "1M",
           "cost_per_task": 0.91,
-          "output_tps": 213.0,
+          "output_tps": 218.0,
           "open_weights": false,
           "id": "gemini helium (medium)|",
-          "rank": 43
+          "rank": 47
         },
         {
           "model": "Muse Wonder (Max)",
@@ -546,10 +590,10 @@
           "provider": "Meta",
           "context": "1M",
           "cost_per_task": 8.32,
-          "output_tps": 253.0,
+          "output_tps": 244.0,
           "open_weights": false,
           "id": "muse wonder (max)|",
-          "rank": 43
+          "rank": 47
         },
         {
           "model": "GPT-6.3 Astra (Low)",
@@ -557,10 +601,10 @@
           "provider": "OpenAI",
           "context": "1M",
           "cost_per_task": 0.41,
-          "output_tps": 52.0,
+          "output_tps": 45.0,
           "open_weights": false,
           "id": "gpt 6.3 astra (low)|",
-          "rank": 46
+          "rank": 50
         },
         {
           "model": "Gemini 4 Neon (Low)",
@@ -568,10 +612,10 @@
           "provider": "Google",
           "context": "1M",
           "cost_per_task": 1.02,
-          "output_tps": 118.0,
+          "output_tps": 119.0,
           "open_weights": false,
           "id": "gemini 4 neon (low)|",
-          "rank": 46
+          "rank": 50
         },
         {
           "model": "Kimi K3.2 Flash (High)",
@@ -579,10 +623,10 @@
           "provider": "Kimi",
           "context": "1M",
           "cost_per_task": 0.55,
-          "output_tps": 149.0,
+          "output_tps": 151.0,
           "open_weights": false,
           "id": "kimi k3.2 flash (high)|",
-          "rank": 46
+          "rank": 50
         },
         {
           "model": "Qwen4 Max",
@@ -590,10 +634,10 @@
           "provider": "Alibaba",
           "context": "984k",
           "cost_per_task": 2.38,
-          "output_tps": 91.0,
+          "output_tps": 90.0,
           "open_weights": false,
           "id": "qwen4 max|",
-          "rank": 46
+          "rank": 50
         },
         {
           "model": "GPT-6.1 Terra (High)",
@@ -601,10 +645,10 @@
           "provider": "OpenAI",
           "context": "1M",
           "cost_per_task": 0.31,
-          "output_tps": 67.0,
+          "output_tps": 65.0,
           "open_weights": false,
           "id": "gpt 6.1 terra (high)|",
-          "rank": 50
+          "rank": 54
         },
         {
           "model": "MiniMax-M4 (Low)",
@@ -612,10 +656,10 @@
           "provider": "MiniMax",
           "context": "1M",
           "cost_per_task": 1.19,
-          "output_tps": 81.0,
+          "output_tps": 77.0,
           "open_weights": false,
           "id": "minimax m4 (low)|",
-          "rank": 50
+          "rank": 54
         },
         {
           "model": "SubQ Savant 1.5",
@@ -623,10 +667,10 @@
           "provider": "Subquadratic",
           "context": "4M",
           "cost_per_task": 0.92,
-          "output_tps": 146.0,
+          "output_tps": 140.0,
           "open_weights": false,
           "id": "subq savant 1.5|",
-          "rank": 50
+          "rank": 54
         },
         {
           "model": "DeepSeek V4.1 Flash 1214 (High)",
@@ -634,10 +678,10 @@
           "provider": "DeepSeek",
           "context": "1M",
           "cost_per_task": 1.14,
-          "output_tps": 220.0,
+          "output_tps": 214.0,
           "open_weights": true,
           "id": "deepseek v4.1 flash 1214 (high)|",
-          "rank": 53
+          "rank": 57
         },
         {
           "model": "GLM-5.4 (Max)",
@@ -645,10 +689,10 @@
           "provider": "Z.ai",
           "context": "1M",
           "cost_per_task": 9.25,
-          "output_tps": 111.0,
+          "output_tps": 108.0,
           "open_weights": true,
           "id": "glm 5.4 (max)|",
-          "rank": 53
+          "rank": 57
         },
         {
           "model": "Mistral 5 Flash (Max)",
@@ -656,10 +700,10 @@
           "provider": "Mistral",
           "context": "1M",
           "cost_per_task": 0.97,
-          "output_tps": 179.0,
+          "output_tps": 224.0,
           "open_weights": true,
           "id": "mistral 5 flash (max)|",
-          "rank": 53
+          "rank": 57
         },
         {
           "model": "Muse Ember 1.1 (Max)",
@@ -667,10 +711,10 @@
           "provider": "Meta",
           "context": "1M",
           "cost_per_task": 0.09,
-          "output_tps": 286.0,
+          "output_tps": 282.0,
           "open_weights": false,
           "id": "muse ember 1.1 (max)|",
-          "rank": 53
+          "rank": 57
         },
         {
           "model": "Muse Wonder (High)",
@@ -678,10 +722,10 @@
           "provider": "Meta",
           "context": "1M",
           "cost_per_task": 5.64,
-          "output_tps": 239.0,
+          "output_tps": 232.0,
           "open_weights": false,
           "id": "muse wonder (high)|",
-          "rank": 53
+          "rank": 57
         },
         {
           "model": "Step 5",
@@ -689,10 +733,10 @@
           "provider": "StepFun",
           "context": "1M",
           "cost_per_task": 1.9,
-          "output_tps": 165.0,
+          "output_tps": 166.0,
           "open_weights": false,
           "id": "step 5|",
-          "rank": 53
+          "rank": 57
         },
         {
           "model": "GPT-6.2 Sol (Low)",
@@ -700,10 +744,10 @@
           "provider": "OpenAI",
           "context": "1M",
           "cost_per_task": 0.22,
-          "output_tps": 74.0,
+          "output_tps": 73.0,
           "open_weights": false,
           "id": "gpt 6.2 sol (low)|",
-          "rank": 59
+          "rank": 63
         },
         {
           "model": "Gemini 4 Hydrogen (Medium)",
@@ -714,7 +758,7 @@
           "output_tps": 176.0,
           "open_weights": false,
           "id": "gemini 4 hydrogen (medium)|",
-          "rank": 59
+          "rank": 63
         },
         {
           "model": "Muse Ember 1.1 (Xhigh)",
@@ -725,7 +769,7 @@
           "output_tps": 289.0,
           "open_weights": false,
           "id": "muse ember 1.1 (xhigh)|",
-          "rank": 59
+          "rank": 63
         },
         {
           "model": "Amazon Ergo",
@@ -736,7 +780,7 @@
           "output_tps": 328.0,
           "open_weights": true,
           "id": "amazon ergo|",
-          "rank": 62
+          "rank": 66
         },
         {
           "model": "DeepSeek V4.1 Flash 1214 (Low)",
@@ -744,10 +788,10 @@
           "provider": "DeepSeek",
           "context": "1M",
           "cost_per_task": 0.77,
-          "output_tps": 234.0,
+          "output_tps": 233.0,
           "open_weights": true,
           "id": "deepseek v4.1 flash 1214 (low)|",
-          "rank": 62
+          "rank": 66
         },
         {
           "model": "Claude Haiku 5.5 (Max)",
@@ -755,10 +799,10 @@
           "provider": "Anthropic",
           "context": "1M",
           "cost_per_task": 2.28,
-          "output_tps": 253.0,
+          "output_tps": 255.0,
           "open_weights": false,
           "id": "claude haiku 5.5 (max)|",
-          "rank": 64
+          "rank": 68
         },
         {
           "model": "GPT-6.1 Terra (Medium)",
@@ -766,32 +810,10 @@
           "provider": "OpenAI",
           "context": "1M",
           "cost_per_task": 0.2,
-          "output_tps": 68.0,
+          "output_tps": 66.0,
           "open_weights": false,
           "id": "gpt 6.1 terra (medium)|",
-          "rank": 64
-        },
-        {
-          "model": "Grok 4.7 (High)",
-          "score": 34.0,
-          "provider": "SpaceXAI",
-          "context": "500k",
-          "cost_per_task": 11.6,
-          "output_tps": 70.0,
-          "open_weights": false,
-          "id": "grok 4.7 (high)|",
-          "rank": 64
-        },
-        {
-          "model": "Grok 4.7 (Xhigh)",
-          "score": 34.0,
-          "provider": "SpaceXAI",
-          "context": "500k",
-          "cost_per_task": 14.48,
-          "output_tps": 67.0,
-          "open_weights": false,
-          "id": "grok 4.7 (xhigh)|",
-          "rank": 64
+          "rank": 68
         },
         {
           "model": "Mistral 5 Nano (Max)",
@@ -799,10 +821,10 @@
           "provider": "Mistral",
           "context": "1M",
           "cost_per_task": 0.57,
-          "output_tps": 290.0,
+          "output_tps": 322.0,
           "open_weights": true,
           "id": "mistral 5 nano (max)|",
-          "rank": 64
+          "rank": 68
         },
         {
           "model": "Muse Ember 1.1 (High)",
@@ -810,10 +832,10 @@
           "provider": "Meta",
           "context": "1M",
           "cost_per_task": 0.07,
-          "output_tps": 298.0,
+          "output_tps": 295.0,
           "open_weights": false,
           "id": "muse ember 1.1 (high)|",
-          "rank": 64
+          "rank": 68
         },
         {
           "model": "Kimi K3.2 Flash (Medium)",
@@ -821,13 +843,13 @@
           "provider": "Kimi",
           "context": "1M",
           "cost_per_task": 0.4,
-          "output_tps": 144.0,
+          "output_tps": 147.0,
           "open_weights": false,
           "id": "kimi k3.2 flash (medium)|",
-          "rank": 70
+          "rank": 72
         },
         {
-          "model": "Xing4.1-flash",
+          "model": "Xing4.1-Flash",
           "score": 33.0,
           "provider": "China Telecom AI",
           "context": "1M",
@@ -835,7 +857,7 @@
           "output_tps": null,
           "open_weights": true,
           "id": "xing4.1 flash|",
-          "rank": 70
+          "rank": 72
         },
         {
           "model": "Tencent Hy4",
@@ -843,10 +865,10 @@
           "provider": "Tencent",
           "context": "1M",
           "cost_per_task": 1.19,
-          "output_tps": 91.0,
+          "output_tps": 99.0,
           "open_weights": true,
           "id": "tencent hy4|",
-          "rank": 72
+          "rank": 74
         },
         {
           "model": "Claude Haiku 5.5 (Xhigh)",
@@ -857,7 +879,7 @@
           "output_tps": 241.0,
           "open_weights": false,
           "id": "claude haiku 5.5 (xhigh)|",
-          "rank": 73
+          "rank": 75
         },
         {
           "model": "Muse Glimmer 1.5 (Xhigh)",
@@ -865,10 +887,10 @@
           "provider": "Meta",
           "context": "1M",
           "cost_per_task": 2.77,
-          "output_tps": 202.0,
+          "output_tps": 189.0,
           "open_weights": true,
           "id": "muse glimmer 1.5 (xhigh)|",
-          "rank": 73
+          "rank": 75
         },
         {
           "model": "ERNIE 5.5 Flash Preview",
@@ -876,10 +898,10 @@
           "provider": "Baidu",
           "context": "1M",
           "cost_per_task": 0.79,
-          "output_tps": 216.0,
+          "output_tps": 213.0,
           "open_weights": true,
           "id": "ernie 5.5 flash preview|",
-          "rank": 75
+          "rank": 77
         },
         {
           "model": "GPT-6.1 Terra (Non-reasoning)",
@@ -887,21 +909,10 @@
           "provider": "OpenAI",
           "context": "1M",
           "cost_per_task": 0.27,
-          "output_tps": 68.0,
+          "output_tps": 67.0,
           "open_weights": false,
           "id": "gpt 6.1 terra (non reasoning)|",
-          "rank": 76
-        },
-        {
-          "model": "Grok 4.7 (Low)",
-          "score": 28.0,
-          "provider": "SpaceXAI",
-          "context": "500k",
-          "cost_per_task": 4.28,
-          "output_tps": 66.0,
-          "open_weights": false,
-          "id": "grok 4.7 (low)|",
-          "rank": 76
+          "rank": 78
         },
         {
           "model": "Inkling 2 Small",
@@ -909,10 +920,10 @@
           "provider": "Thinking Machines",
           "context": "1M",
           "cost_per_task": 1.39,
-          "output_tps": 126.0,
+          "output_tps": 121.0,
           "open_weights": true,
           "id": "inkling 2 small|",
-          "rank": 76
+          "rank": 78
         },
         {
           "model": "Kimi K3.2 Flash (Low)",
@@ -920,10 +931,10 @@
           "provider": "Kimi",
           "context": "1M",
           "cost_per_task": 0.24,
-          "output_tps": 147.0,
+          "output_tps": 145.0,
           "open_weights": false,
           "id": "kimi k3.2 flash (low)|",
-          "rank": 76
+          "rank": 78
         },
         {
           "model": "GLM-5.4 (Low)",
@@ -931,10 +942,10 @@
           "provider": "Z.ai",
           "context": "1M",
           "cost_per_task": 8.42,
-          "output_tps": 92.0,
+          "output_tps": 86.0,
           "open_weights": true,
           "id": "glm 5.4 (low)|",
-          "rank": 80
+          "rank": 81
         },
         {
           "model": "MiMo-V2.6-Pro",
@@ -942,10 +953,10 @@
           "provider": "Xiaomi",
           "context": "1M",
           "cost_per_task": 0.32,
-          "output_tps": 209.0,
+          "output_tps": 174.0,
           "open_weights": true,
           "id": "mimo v2.6 pro|",
-          "rank": 80
+          "rank": 81
         },
         {
           "model": "Claude Haiku 5.5 (High)",
@@ -953,10 +964,10 @@
           "provider": "Anthropic",
           "context": "1M",
           "cost_per_task": 0.84,
-          "output_tps": 235.0,
+          "output_tps": 232.0,
           "open_weights": false,
           "id": "claude haiku 5.5 (high)|",
-          "rank": 82
+          "rank": 83
         },
         {
           "model": "GLM-5.3-Flash (Max)",
@@ -964,10 +975,10 @@
           "provider": "Z.ai",
           "context": "1M",
           "cost_per_task": 1.26,
-          "output_tps": 61.0,
+          "output_tps": 59.0,
           "open_weights": true,
           "id": "glm 5.3 flash (max)|",
-          "rank": 82
+          "rank": 83
         },
         {
           "model": "DeepSeek V4.1 Flash 1214 (Non-reasoning)",
@@ -975,10 +986,10 @@
           "provider": "DeepSeek",
           "context": "1M",
           "cost_per_task": 0.72,
-          "output_tps": 216.0,
+          "output_tps": 212.0,
           "open_weights": true,
           "id": "deepseek v4.1 flash 1214 (non reasoning)|",
-          "rank": 84
+          "rank": 85
         },
         {
           "model": "GPT-6.1 Terra (Low)",
@@ -986,10 +997,10 @@
           "provider": "OpenAI",
           "context": "1M",
           "cost_per_task": 0.08,
-          "output_tps": 65.0,
+          "output_tps": 62.0,
           "open_weights": false,
           "id": "gpt 6.1 terra (low)|",
-          "rank": 84
+          "rank": 85
         },
         {
           "model": "Gemini Helium (Low)",
@@ -997,10 +1008,10 @@
           "provider": "Google",
           "context": "1M",
           "cost_per_task": 0.27,
-          "output_tps": 198.0,
+          "output_tps": 202.0,
           "open_weights": false,
           "id": "gemini helium (low)|",
-          "rank": 84
+          "rank": 85
         },
         {
           "model": "GPT-6 Luna (Max)",
@@ -1008,10 +1019,10 @@
           "provider": "OpenAI",
           "context": "1M",
           "cost_per_task": 0.27,
-          "output_tps": 143.0,
+          "output_tps": 142.0,
           "open_weights": false,
           "id": "gpt 6 luna (max)|",
-          "rank": 87
+          "rank": 88
         },
         {
           "model": "Mistral Large 4 (High)",
@@ -1019,10 +1030,10 @@
           "provider": "Mistral",
           "context": "1M",
           "cost_per_task": 1.79,
-          "output_tps": 107.0,
+          "output_tps": 105.0,
           "open_weights": true,
           "id": "mistral large 4 (high)|",
-          "rank": 87
+          "rank": 88
         },
         {
           "model": "Qwen4 35B A3B (Xhigh)",
@@ -1030,10 +1041,10 @@
           "provider": "Alibaba",
           "context": "984k",
           "cost_per_task": 0.24,
-          "output_tps": 95.0,
+          "output_tps": 97.0,
           "open_weights": true,
           "id": "qwen4 35b a3b (xhigh)|",
-          "rank": 87
+          "rank": 88
         },
         {
           "model": "Solar Mini 4.5",
@@ -1041,10 +1052,10 @@
           "provider": "Upstage",
           "context": "524k",
           "cost_per_task": 1.09,
-          "output_tps": 217.0,
+          "output_tps": 158.0,
           "open_weights": false,
           "id": "solar mini 4.5|",
-          "rank": 90
+          "rank": 91
         },
         {
           "model": "Claude Haiku 5.5 (Medium)",
@@ -1055,7 +1066,7 @@
           "output_tps": 225.0,
           "open_weights": false,
           "id": "claude haiku 5.5 (medium)|",
-          "rank": 91
+          "rank": 92
         },
         {
           "model": "Gemini 4 Hydrogen (Low)",
@@ -1063,10 +1074,10 @@
           "provider": "Google",
           "context": "1M",
           "cost_per_task": 0.41,
-          "output_tps": 180.0,
+          "output_tps": 182.0,
           "open_weights": false,
           "id": "gemini 4 hydrogen (low)|",
-          "rank": 91
+          "rank": 92
         },
         {
           "model": "Tencent Hy4 Flash",
@@ -1077,7 +1088,7 @@
           "output_tps": 126.0,
           "open_weights": true,
           "id": "tencent hy4 flash|",
-          "rank": 91
+          "rank": 92
         },
         {
           "model": "GPT-6 Luna (Xhigh)",
@@ -1085,10 +1096,10 @@
           "provider": "OpenAI",
           "context": "1M",
           "cost_per_task": 0.16,
-          "output_tps": 140.0,
+          "output_tps": 138.0,
           "open_weights": false,
           "id": "gpt 6 luna (xhigh)|",
-          "rank": 94
+          "rank": 95
         },
         {
           "model": "Gemini Helium (Minimal)",
@@ -1096,10 +1107,10 @@
           "provider": "Google",
           "context": "1M",
           "cost_per_task": 0.18,
-          "output_tps": 192.0,
+          "output_tps": 194.0,
           "open_weights": false,
           "id": "gemini helium (minimal)|",
-          "rank": 94
+          "rank": 95
         },
         {
           "model": "GPT-6 Luna (High)",
@@ -1107,10 +1118,10 @@
           "provider": "OpenAI",
           "context": "1M",
           "cost_per_task": 0.11,
-          "output_tps": 135.0,
+          "output_tps": 138.0,
           "open_weights": false,
           "id": "gpt 6 luna (high)|",
-          "rank": 96
+          "rank": 97
         },
         {
           "model": "Inkling 2 Mini",
@@ -1118,10 +1129,10 @@
           "provider": "Thinking Machines",
           "context": "1M",
           "cost_per_task": 0.72,
-          "output_tps": 119.0,
+          "output_tps": 109.0,
           "open_weights": true,
           "id": "inkling 2 mini|",
-          "rank": 96
+          "rank": 97
         },
         {
           "model": "Claude Haiku 5.5 (Low)",
@@ -1129,10 +1140,10 @@
           "provider": "Anthropic",
           "context": "1M",
           "cost_per_task": 0.18,
-          "output_tps": 228.0,
+          "output_tps": 223.0,
           "open_weights": false,
           "id": "claude haiku 5.5 (low)|",
-          "rank": 98
+          "rank": 99
         },
         {
           "model": "GPT-6 Luna (Medium)",
@@ -1140,10 +1151,10 @@
           "provider": "OpenAI",
           "context": "1M",
           "cost_per_task": 0.05,
-          "output_tps": 126.0,
+          "output_tps": 127.0,
           "open_weights": false,
           "id": "gpt 6 luna (medium)|",
-          "rank": 99
+          "rank": 100
         },
         {
           "model": "Beam 1.0",
@@ -1151,10 +1162,10 @@
           "provider": "Reflection",
           "context": "1M",
           "cost_per_task": 0.38,
-          "output_tps": 388.0,
+          "output_tps": 369.0,
           "open_weights": true,
           "id": "beam 1.0|",
-          "rank": 100
+          "rank": 101
         },
         {
           "model": "Qwen4 35B A3B (Non-reasoning)",
@@ -1162,10 +1173,10 @@
           "provider": "Alibaba",
           "context": "984k",
           "cost_per_task": 0.25,
-          "output_tps": 82.0,
+          "output_tps": 84.0,
           "open_weights": true,
           "id": "qwen4 35b a3b (non reasoning)|",
-          "rank": 101
+          "rank": 102
         },
         {
           "model": "Nemotron 3.5 Super VL",
@@ -1173,10 +1184,10 @@
           "provider": "NVIDIA",
           "context": "1M",
           "cost_per_task": 0.7,
-          "output_tps": 368.0,
+          "output_tps": 354.0,
           "open_weights": true,
           "id": "nemotron 3.5 super vl|",
-          "rank": 102
+          "rank": 103
         },
         {
           "model": "GPT-6 Luna (Low)",
@@ -1187,7 +1198,7 @@
           "output_tps": 125.0,
           "open_weights": false,
           "id": "gpt 6 luna (low)|",
-          "rank": 103
+          "rank": 104
         },
         {
           "model": "GPT-6 Luna (Non-reasoning)",
@@ -1195,10 +1206,10 @@
           "provider": "OpenAI",
           "context": "1M",
           "cost_per_task": 0.16,
-          "output_tps": 119.0,
+          "output_tps": 114.0,
           "open_weights": false,
           "id": "gpt 6 luna (non reasoning)|",
-          "rank": 103
+          "rank": 104
         },
         {
           "model": "Command A+",
@@ -1206,10 +1217,10 @@
           "provider": "Cohere",
           "context": "192k",
           "cost_per_task": 0.0,
-          "output_tps": 173.0,
+          "output_tps": 182.0,
           "open_weights": true,
           "id": "command a+|",
-          "rank": 105
+          "rank": 106
         },
         {
           "model": "North Mini Code",
@@ -1217,10 +1228,10 @@
           "provider": "Cohere",
           "context": "256k",
           "cost_per_task": 0.0,
-          "output_tps": 252.0,
+          "output_tps": 258.0,
           "open_weights": true,
           "id": "north mini code|",
-          "rank": 106
+          "rank": 107
         }
       ],
       "status": "available",
@@ -1229,11 +1240,11 @@
       ],
       "last_fetch": {
         "status": "ok",
-        "rows": 106,
-        "attempted_at": "2026-12-31T13:43:14+00:00"
+        "rows": 107,
+        "attempted_at": "2027-01-01T14:15:45+00:00"
       },
       "published_at": null,
-      "observed_at": "2026-12-31",
+      "observed_at": "2027-01-01",
       "age_days": 0,
       "freshness": {
         "warn_after_days": 14,
@@ -1241,10 +1252,10 @@
       },
       "freshness_basis": "observed_at",
       "source": "https://artificialanalysis.ai/leaderboards/models",
-      "data_hash": "0585a7bfd78a749d0f4729e4e103060788aa8a04279e7a73f1ee64afb2d70910",
+      "data_hash": "2c2a2250ae2d1028f766a32934ec83ea45d258eaf7edd75a89064b3a39c88a5a",
       "retrieval_method": "automatic_public_source",
       "scope": "Complete scored current-model roster (including grouped effort variants)",
-      "n_scored": 106
+      "n_scored": 107
     },
     "arena_text": {
       "label": "Arena",
@@ -6494,11 +6505,11 @@
       "last_fetch": {
         "status": "failed",
         "error": "Arena duplicate model row: Qwen3.8-27B",
-        "attempted_at": "2026-12-31T13:43:14+00:00"
+        "attempted_at": "2027-01-01T14:15:45+00:00"
       },
       "published_at": "2026-12-24",
       "observed_at": "2026-12-25",
-      "age_days": 7,
+      "age_days": 8,
       "freshness": {
         "warn_after_days": 14,
         "expire_after_days": 90
@@ -7184,11 +7195,11 @@
       "last_fetch": {
         "status": "ok",
         "rows": 38,
-        "attempted_at": "2026-12-31T13:43:14+00:00"
+        "attempted_at": "2027-01-01T14:15:45+00:00"
       },
       "published_at": "2026-12-16",
       "observed_at": "2026-12-30",
-      "age_days": 15,
+      "age_days": 16,
       "freshness_basis": "published_at",
       "source": "https://livebench.ai/",
       "data_hash": "7aaf72f2121d3b1843b5e9a786ba89902cacdfbaf9942a7710961cd39f23a1fd",
@@ -8000,11 +8011,11 @@
       "last_fetch": {
         "status": "ok",
         "rows": 76,
-        "attempted_at": "2026-12-31T13:43:16+00:00"
+        "attempted_at": "2027-01-01T14:15:47+00:00"
       },
       "published_at": "2026-12-22",
       "observed_at": "2026-12-23",
-      "age_days": 9,
+      "age_days": 10,
       "freshness": {
         "warn_after_days": 14,
         "expire_after_days": 90
